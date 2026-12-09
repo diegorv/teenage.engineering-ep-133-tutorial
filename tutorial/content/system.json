@@ -318,7 +318,8 @@
           "note": "Nota do OS 2.0.1: 'system setting MID -> CHN -> OFF (127)'."
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "Na tabela da página system o guia diz 'only send midi if midi channel assigned in sound edit', ou seja, fala só em enviar. Seguimos a nota do OS 2.0.1, mais detalhada: os pads só enviam e recebem notas MIDI se tiverem um canal definido no SOUND EDIT."
     },
     {
       "code": "130",
@@ -1245,7 +1246,7 @@
     {
       "id": "midi-settings",
       "title": "Configurações de MIDI (mid)",
-      "body": "Na página mid das configurações do sistema:\n- clk (clock): off (padrão), in (só recebe o clock) ou out (só envia o clock). Códigos 100 a 102.\n- chn (canal): all recebe em todos os canais e envia no canal 1; ch.1 a ch.16 recebem e enviam naquele canal; off só envia MIDI se o pad tiver um canal definido no SOUND EDIT. Códigos 110 a 127.\n- thr (thru): liga ou desliga o repasse do que entra para a saída (MIDI out e USB). Códigos 130 e 131. Caminho: [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on, [ENTER].\n- rst (reset): se os controladores MIDI são reiniciados quando o sequenciador para. Códigos 140 (off, padrão) e 141 (on).\nPara enviar notas a um aparelho externo, defina o canal MIDI do pad na página MIDI do sound edit: [X] muda o canal e [Y] muda a nota raiz.",
+      "body": "Na página mid das configurações do sistema:\n- clk (clock): off (padrão), in (só recebe o clock) ou out (só envia o clock). Códigos 100 a 102.\n- chn (canal): all recebe em todos os canais e envia no canal 1; ch.1 a ch.16 recebem e enviam naquele canal; off só envia e recebe notas MIDI se o pad tiver um canal definido no SOUND EDIT. Códigos 110 a 127.\n- thr (thru): liga ou desliga o repasse do que entra para a saída (MIDI out e USB). Códigos 130 e 131. Caminho: [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on, [ENTER].\n- rst (reset): se os controladores MIDI são reiniciados quando o sequenciador para. Códigos 140 (off, padrão) e 141 (on).\nPara enviar notas a um aparelho externo, defina o canal MIDI do pad na página MIDI do sound edit: [X] muda o canal e [Y] muda a nota raiz.",
       "comboIds": [
         "midi-clock-setting-path",
         "midi-thru-enable",
@@ -1264,10 +1265,15 @@
         {
           "page": "whats-new",
           "anchor": "midi-thru"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "Nota do OS 2.0.1: 'pads only send and receive MIDI voice messages if a MIDI channel is assigned in SOUND EDIT'."
         }
       ],
       "provenance": "guide",
-      "conflictNote": "Em whats-new (OS 2.0.2) o guia diz 'system setting 140 (on) and 141 (off)'. Seguimos a página system: 140 = off (padrão) e 141 = on."
+      "conflictNote": "Em whats-new (OS 2.0.2) o guia diz 'system setting 140 (on) and 141 (off)'. Seguimos a página system: 140 = off (padrão) e 141 = on. Na tabela da página system o guia diz 'only send midi if midi channel assigned in sound edit', ou seja, fala só em enviar. Seguimos a nota do OS 2.0.1, mais detalhada: os pads só enviam e recebem notas MIDI se tiverem um canal definido no SOUND EDIT."
     },
     {
       "id": "sync-settings",

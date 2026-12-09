@@ -290,7 +290,7 @@
       },
       {
         "context": "canal MIDI geral",
-        "action": "Nas configurações (mid, chn, códigos 110 a 127) escolha receber em todos os canais, usar um canal de 1 a 16, ou enviar só se um canal estiver definido no SOUND EDIT."
+        "action": "Nas configurações (mid, chn, códigos 110 a 127) escolha receber em todos os canais, usar um canal de 1 a 16, ou enviar e receber notas só nos pads que têm um canal definido no SOUND EDIT."
       },
       {
         "context": "notas MIDI de cada grupo",
@@ -335,9 +335,15 @@
         "page": "system",
         "anchor": null,
         "note": "A tabela de códigos de configuração fica no topo da página system, sem id próprio."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Nota do OS 2.0.1: 'pads only send and receive MIDI voice messages if a MIDI channel is assigned in SOUND EDIT'."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Na tabela da página system o guia diz 'only send midi if midi channel assigned in sound edit', ou seja, fala só em enviar. Seguimos a nota do OS 2.0.1, mais detalhada: os pads só enviam e recebem notas MIDI se tiverem um canal definido no SOUND EDIT."
   },
   {
     "id": "USB",
