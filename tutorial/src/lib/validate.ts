@@ -84,7 +84,7 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
   for (const x of c.concepts) {
     const w = `concept ${x.id}`;
     traceable(w, x);
-    rich(w, x.summary, x.body);
+    rich(w, x.summary, x.body, ...x.numbers);
     for (const id of x.related) if (!conceptIds.has(id)) errors.push(`${w}: unknown related concept ${id}`);
   }
 

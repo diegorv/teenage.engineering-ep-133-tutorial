@@ -69,6 +69,18 @@ await page.click("text=mostrar resposta");
 await page.waitForTimeout(800);
 await page.screenshot({ path: join(outDir, "treino-resposta.png"), fullPage: true });
 
+// Control tokens in concept facts render as chips, never as raw "[X]" text.
+await visit("#/conceitos", null);
+const rawTokens = await page.$$eval("[id^='c-'] li", (lis) => lis.map((li) => li.textContent).filter((t) => /\[[^\]]+\]/.test(t)));
+for (const t of rawTokens) problems.push(`[raw token] conceitos: ${t}`);
+
+// The "Veja também" popover closes on a click outside it.
+const popover = page.locator("[id^='c-'] details").first();
+await popover.locator("summary").click();
+await page.mouse.click(5, 5);
+await page.waitForTimeout(60);
+if (await popover.evaluate((d) => d.open)) problems.push("[popover] conceitos: 'Veja também' stays open after an outside click");
+
 await browser.close();
 if (problems.length) {
   console.error(problems.join("\n"));

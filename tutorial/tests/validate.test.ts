@@ -90,6 +90,12 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/BANANA/));
   });
 
+  it("reports unknown control tokens in concept numbers", () => {
+    const c = valid();
+    c.concepts[0].numbers = ["60 a 180 no knob [BANANA]"];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/concept pattern.*BANANA/));
+  });
+
   it("reports unknown controls in keys", () => {
     const c = valid();
     c.combos[0].keys = [{ control: "NOPE" as never, intent: "press" }];

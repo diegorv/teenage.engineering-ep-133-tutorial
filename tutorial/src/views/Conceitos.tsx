@@ -10,6 +10,15 @@ export function Conceitos({ focus }: { focus?: string }) {
   useEffect(() => {
     if (focus) document.getElementById(`c-${focus}`)?.scrollIntoView({ block: "start" });
   }, [focus]);
+  // Native <details> has no light dismiss, so close the "Veja também" popovers on any click outside them.
+  useEffect(() => {
+    const close = (e: PointerEvent) => {
+      for (const d of document.querySelectorAll<HTMLDetailsElement>("details[data-popover][open]"))
+        if (!d.contains(e.target as Node)) d.open = false;
+    };
+    document.addEventListener("pointerdown", close);
+    return () => document.removeEventListener("pointerdown", close);
+  }, []);
 
   const terms = fold(q).split(/\s+/).filter(Boolean);
   const list = content.concepts.filter((c) => {
@@ -31,7 +40,7 @@ export function Conceitos({ focus }: { focus?: string }) {
       {list.map((c) => (
         <Card key={c.id} id={`c-${c.id}`} className={`relative ${focus === c.id ? "border-te-orange" : ""}`}>
           {c.related.length > 0 && (
-            <details className="absolute top-3 right-3">
+            <details data-popover className="absolute top-3 right-3">
               <summary
                 className="flex cursor-pointer list-none items-center gap-1 rounded-full border border-te-ink/15 px-2 py-1 text-xs text-te-ink/70 select-none hover:border-te-orange hover:text-te-orange [&::-webkit-details-marker]:hidden"
                 title="Veja também"
@@ -75,7 +84,7 @@ export function Conceitos({ focus }: { focus?: string }) {
             <ul className="mt-2 flex flex-wrap gap-1.5">
               {c.numbers.map((n, i) => (
                 <li key={i} className="rounded bg-te-ink/5 px-2 py-0.5 text-xs">
-                  {n}
+                  <Rich text={n} />
                 </li>
               ))}
             </ul>
