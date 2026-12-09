@@ -373,8 +373,8 @@
         },
         {
           "page": "whats-new",
-          "anchor": "2.0.2",
-          "note": "Nota do OS 2.0.2, que inverte 140 e 141."
+          "anchor": null,
+          "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Nota do OS 2.0.2, que inverte 140 e 141."
         }
       ],
       "provenance": "guide",
@@ -394,8 +394,8 @@
         },
         {
           "page": "whats-new",
-          "anchor": "2.0.2",
-          "note": "Nota do OS 2.0.2, que inverte 140 e 141."
+          "anchor": null,
+          "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Nota do OS 2.0.2, que inverte 140 e 141."
         }
       ],
       "provenance": "guide",

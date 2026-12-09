@@ -142,8 +142,8 @@
         },
         {
           "page": "whats-new",
-          "anchor": "2.0.2",
-          "note": "disk low warning"
+          "anchor": null,
+          "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. disk low warning"
         }
       ],
       "provenance": "guide"

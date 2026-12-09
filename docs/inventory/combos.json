@@ -3150,6 +3150,22 @@
    ]
   },
   {
+   "id": "fx-off",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "FX",
+   "action": "Navigate to OFF, the position the display shows on entering FX (drawing only, not in the text).",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    }
+   ]
+  },
+  {
    "id": "fx-level",
    "keys": [
     "FADER"

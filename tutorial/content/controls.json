@@ -1687,7 +1687,7 @@
       },
       {
         "context": "segurando um grupo [A] a [D]",
-        "action": "Segure a tecla de um grupo e mova o fader para mudar o volume de projeto do grupo. Ele não pode ser automatizado e é independente do level do pattern.",
+        "action": "Segure o botão de um grupo e mova o fader para mudar o volume de projeto do grupo. Ele não pode ser automatizado e é independente do level do pattern.",
         "comboId": "group-project-volume"
       },
       {
@@ -2003,7 +2003,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "A tecla A traz impresso um asterisco (✳), o mesmo símbolo do ícone NEW PATTERN do visor. A ligação entre o desenho e [SHIFT] + [A] é dedução nossa; o guia nunca a escreve numa frase.",
+        "action": "O botão A traz impresso um asterisco (✳), o mesmo símbolo do ícone NEW PATTERN do visor. A ligação entre o desenho e [SHIFT] + [A] é dedução nossa; o guia nunca a escreve numa frase.",
         "provenance": "inferred"
       }
     ],
@@ -2151,7 +2151,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "A tecla B traz impressa uma seta de retorno (↩). O visor mostra um guarda-chuva quando dá para desfazer. A ligação entre o desenho e [SHIFT] + [B] é dedução nossa.",
+        "action": "O botão B traz impressa uma seta de retorno (↩). O visor mostra um guarda-chuva quando dá para desfazer. A ligação entre o desenho e [SHIFT] + [B] é dedução nossa.",
         "provenance": "inferred"
       }
     ],
@@ -2324,7 +2324,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "A tecla C traz impressa uma seta para cima sobre uma barra, parecida com o ícone COPY do visor. A ligação entre o desenho e [SHIFT] + [C] é dedução nossa.",
+        "action": "O botão C traz impressa uma seta para cima sobre uma barra, parecida com o ícone COPY do visor. A ligação entre o desenho e [SHIFT] + [C] é dedução nossa.",
         "provenance": "inferred"
       }
     ],
@@ -2487,7 +2487,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "A tecla D traz impressa uma seta para baixo sobre uma barra, parecida com o ícone PASTE do visor. A ligação entre o desenho e [SHIFT] + [D] é dedução nossa.",
+        "action": "O botão D traz impressa uma seta para baixo sobre uma barra, parecida com o ícone PASTE do visor. A ligação entre o desenho e [SHIFT] + [D] é dedução nossa.",
         "provenance": "inferred"
       }
     ],

@@ -191,7 +191,7 @@
       "warning": "Não segure o pad. Segurar [MAIN] e um pad de 1 a 9 por cerca de 1 segundo troca de projeto.",
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
-        { "page": "whats-new", "anchor": "2.0.2" }
+        { "page": "whats-new", "anchor": null, "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5." }
       ],
       "provenance": "cheatsheet",
       "conflictNote": "Em modes 8.3 o guia diz que segurar MAIN e digitar o número troca de scene, e também que segurar MAIN e apertar os pads 1 a 9 troca de projeto, sem explicar a diferença. A diferença (toque rápido = scene; segurar cerca de 1 segundo = projeto) vem do cheat sheet."
