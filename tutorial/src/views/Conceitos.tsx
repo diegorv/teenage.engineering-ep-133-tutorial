@@ -29,8 +29,39 @@ export function Conceitos({ focus }: { focus?: string }) {
         </div>
       </Card>
       {list.map((c) => (
-        <Card key={c.id} id={`c-${c.id}`} className={focus === c.id ? "border-te-orange" : ""}>
-          <h3 className="text-lg font-semibold">
+        <Card key={c.id} id={`c-${c.id}`} className={`relative ${focus === c.id ? "border-te-orange" : ""}`}>
+          {c.related.length > 0 && (
+            <details className="absolute top-3 right-3">
+              <summary
+                className="flex cursor-pointer list-none items-center gap-1 rounded-full border border-te-ink/15 px-2 py-1 text-xs text-te-ink/70 select-none hover:border-te-orange hover:text-te-orange [&::-webkit-details-marker]:hidden"
+                title="Veja também"
+                aria-label={`Veja também (${c.related.length})`}
+              >
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+                  <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5" />
+                  <path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5" />
+                </svg>
+                {c.related.length}
+              </summary>
+              <div className="absolute top-full right-0 z-10 mt-1 w-64 rounded-md border border-te-ink/10 bg-white p-3 text-sm shadow-lg">
+                <p className="mb-1 text-xs text-te-ink/60">Veja também</p>
+                <ul className="space-y-1">
+                  {c.related.map((id) => (
+                    <li key={id}>
+                      <a
+                        href={`#/conceitos/${id}`}
+                        className="text-te-blue underline"
+                        onClick={(e) => e.currentTarget.closest("details")?.removeAttribute("open")}
+                      >
+                        {content.concepts.find((x) => x.id === id)?.term ?? id}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </details>
+          )}
+          <h3 className="pr-14 text-lg font-semibold">
             {c.term}
             {c.termEn && fold(c.termEn) !== fold(c.term) && <span className="ml-2 text-sm font-normal text-te-ink/50">({c.termEn})</span>}
           </h3>
@@ -48,19 +79,6 @@ export function Conceitos({ focus }: { focus?: string }) {
                 </li>
               ))}
             </ul>
-          )}
-          {c.related.length > 0 && (
-            <p className="mt-2 text-xs">
-              Veja também:{" "}
-              {c.related.map((id, i) => (
-                <span key={id}>
-                  {i > 0 && ", "}
-                  <a href={`#/conceitos/${id}`} className="text-te-blue underline">
-                    {content.concepts.find((x) => x.id === id)?.term ?? id}
-                  </a>
-                </span>
-              ))}
-            </p>
           )}
           <Trace item={c} className="mt-2" />
         </Card>
