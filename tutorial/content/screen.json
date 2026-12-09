@@ -426,8 +426,8 @@
     "id": "icon.keys-mode",
     "kind": "icon",
     "name": "KEYS MODE",
-    "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado cromático (uma nota por pad) com o som selecionado.",
-    "when": "Acende quando os 12 pads estão em modo cromático, isto é, no modo [KEYS].",
+    "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado (uma nota por pad) com o som selecionado, seguindo a escala escolhida.",
+    "when": "Acende no modo [KEYS].",
     "art": [20.5, 237.6, 55.5, 55.5],
     "paths": ["s-25-0", "s-25-1", "s-25-2", "s-25-3"],
     "controls": ["KEYS"],
@@ -441,9 +441,14 @@
         "page": "play-and-record",
         "anchor": "9.3-keys",
         "note": "O guia diz que [KEYS] espalha o sample escolhido por 12 notas, em ordem cromática, nos pads."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
   },
   {
     "id": "icon.fader-value-low",

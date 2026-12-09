@@ -183,7 +183,7 @@
     "id": "q-031",
     "question": "Você quer tocar um único som como se fosse um teclado, com uma nota diferente em cada pad. O que você aperta?",
     "comboId": "keys-enter",
-    "explanation": "[KEYS] transpõe o som do pad selecionado de forma cromática pelos 12 pads."
+    "explanation": "[KEYS] espalha o som do pad selecionado pelos 12 pads, seguindo a escala escolhida."
   },
   {
     "id": "q-032",

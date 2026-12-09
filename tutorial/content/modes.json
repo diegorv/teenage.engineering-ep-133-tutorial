@@ -1181,7 +1181,7 @@
     "items": [
       {
         "title": "Ativar o KEYS",
-        "text": "Selecione o pad que quer tocar e aperte [KEYS]. O som é transposto cromaticamente pelos 12 pads.",
+        "text": "Selecione o pad que quer tocar e aperte [KEYS]. O som é espalhado pelos 12 pads, seguindo a escala e o tom do projeto.",
         "comboIds": [
           "keys-enter"
         ]
@@ -1251,7 +1251,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema; how-to 12.2 e whats-new descrevem segurar [KEYS] e girar [X] (tom) e [Y] (escala), que é o que vale aqui."
+    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema; how-to 12.2 e whats-new descrevem segurar [KEYS] e girar [X] (tom) e [Y] (escala), que é o que vale aqui. Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
   },
   {
     "id": "fader",

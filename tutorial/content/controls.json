@@ -1490,7 +1490,7 @@
     "functions": [
       {
         "context": "sozinho",
-        "action": "Escolha um pad e aperte [KEYS] no modo MAIN: o som dele é transposto cromaticamente (nota a nota) pelos 12 pads.",
+        "action": "Escolha um pad e aperte [KEYS] no modo MAIN: o som dele é espalhado pelos 12 pads, seguindo a escala e o tom escolhidos.",
         "comboId": "keys-enter"
       },
       {
@@ -1566,7 +1566,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema. Em how-to 12.2 e nas novidades da versão, o guia manda segurar [KEYS] e girar [X] (tom) ou [Y] (escala). Seguimos o how-to, que é mais específico e mais recente."
+    "conflictNote": "Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema. Em how-to 12.2 e nas novidades da versão, o guia manda segurar [KEYS] e girar [X] (tom) ou [Y] (escala). Seguimos o how-to, que é mais específico e mais recente. Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
   },
   {
     "id": "FADER",
