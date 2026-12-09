@@ -6,7 +6,7 @@ import { Card, Chip, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
 const KINDS: { kind: ScreenItem["kind"]; title: string; intro: string }[] = [
-  { kind: "icon", title: "Ícones", intro: "O visor tem 66 ícones. Passe o mouse para ver onde fica cada um (quando o desenho do painel tem esse ícone), ou clique num botão do painel para ver os ícones dele." },
+  { kind: "icon", title: "Ícones", intro: "O visor tem 66 ícones. Passe o mouse para ver onde fica cada um ou clique num botão do painel para ver os ícones dele." },
   { kind: "readout", title: "Leituras", intro: "As áreas do visor que mostram números e níveis." },
   { kind: "message", title: "Mensagens", intro: "Textos que aparecem nos três caracteres do visor." },
 ];
@@ -31,7 +31,7 @@ export function Visor() {
         : active.length
           ? []
           : [{ id: "SCREEN", intent: "press", label: "VISOR" }],
-      litLayers: active.flatMap((s) => (s.layer ? [s.layer] : [])),
+      litPaths: active.flatMap((s) => s.paths ?? []),
       segmentText: active.length === 1 && active[0].kind === "message" ? active[0].name : "",
     });
   }, [active, pick, setPanel]);
@@ -115,7 +115,6 @@ export function Visor() {
                       <Rich text={s.when} />
                     </p>
                   )}
-                  {kind === "icon" && !s.layer && <p className="mt-1 text-[11px] text-te-ink/40">(não destacado no desenho)</p>}
                   <Trace item={s} className="mt-1" />
                 </li>
               ))}

@@ -7,7 +7,9 @@ Local changes:
 - `@ep133/core/device` imports point to `./device`.
 - `HardwareControlId` adds POWER, SPEAKER, MIC and SCREEN, and the unit makes those clickable
   and highlightable (POWER tab, speaker grille, a mic dot at the grille's lower left, the screen).
-- `Ep133Screen` takes `litLayers` (light exactly these icon layers) and `segmentText`
+- `Ep133Screen` takes `litLayers` (light exactly these icon layers), `litPaths` (light exactly
+  these paths; the tutorial maps each of the 66 icons to its paths in `content/screen.json`,
+  since several icons share a layer or sit in `ambient`) and `segmentText`
   (draw the 3-character display with the TenSegTeen font instead of 7-segment digits, which
   cannot show strings such as FMT or DEL).
 

@@ -6,6 +6,8 @@ export interface PanelState {
   highlights: ControlHighlight[];
   /** undefined = all icons dim. */
   litLayers?: ScreenLayerId[];
+  /** Screen paths to light; when set, litLayers is ignored. */
+  litPaths?: string[];
   segmentText?: string;
 }
 
@@ -42,6 +44,7 @@ export function Panel({ state, onControlClick }: { state: PanelState; onControlC
         dialYActive: false,
         defaultStatus: "",
         litLayers: state.litLayers ?? [],
+        litPaths: state.litPaths,
         segmentText: state.segmentText ?? "",
       }}
       tutorialHighlights={state.highlights}

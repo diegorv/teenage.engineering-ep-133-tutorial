@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from "react";
 import type { Lesson, PanelId } from "../content/schema";
 import { highlightsFor } from "../lib/highlight";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
-import type { ScreenLayerId } from "../vendor/loosand/ep133-screen-data";
 import { Card, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
@@ -66,11 +65,8 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
   const last = index === lesson.steps.length - 1;
   const done = progress.completedLessons.includes(lesson.id);
 
-  const layers = useMemo(
-    () =>
-      (step.expect?.icons ?? [])
-        .map((id) => content.screen.find((s) => s.id === id)?.layer)
-        .filter((l): l is ScreenLayerId => Boolean(l)),
+  const litPaths = useMemo(
+    () => (step.expect?.icons ?? []).flatMap((id) => content.screen.find((s) => s.id === id)?.paths ?? []),
     [step, content.screen],
   );
 
@@ -83,8 +79,8 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
     const highlights: ControlHighlight[] = highlightsFor(step.controls, reg).map((h) =>
       clicked.includes(h.id as PanelId) ? { ...h, intent: "verified", label: "✓" } : h,
     );
-    setPanel({ highlights, litLayers: layers, segmentText: step.expect?.display ?? "" });
-  }, [step, clicked, layers, reg, setPanel]);
+    setPanel({ highlights, litPaths, segmentText: step.expect?.display ?? "" });
+  }, [step, clicked, litPaths, reg, setPanel]);
 
   useEffect(() => {
     // Clicking the controls of the step ticks them off; it does not check order.

@@ -3,7 +3,6 @@
 // tokens in square brackets, e.g. "segure [SHIFT] e aperte [SOUND]" (see lib/chips.ts).
 
 import type { HardwareControlId } from "../vendor/loosand/tutorial-types";
-import type { ScreenLayerId } from "../vendor/loosand/ep133-screen-data";
 
 export const GUIDE_PAGES = [
   "index",
@@ -155,8 +154,8 @@ export interface ScreenItem extends Traceable {
   name: string;
   meaning: string;
   when: string;
-  /** Layer of the drawn screen to light up, when one matches. */
-  layer?: ScreenLayerId;
+  /** Icons only: ids of the drawn screen's paths (ep133-screen-data.ts) that make up this icon. */
+  paths?: string[];
   /** Icons only: crop [x, y, width, height] of the guide's icon map (src/assets/icon-map.svg, 866×1033). */
   art?: [number, number, number, number];
   /** Panel controls this item belongs to; clicking one in the Visor tab selects the item. */

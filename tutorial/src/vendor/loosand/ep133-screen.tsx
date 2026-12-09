@@ -33,6 +33,8 @@ export interface Ep133ScreenProps {
   previewOverlay?: ScreenPreviewOverlay | null;
   /** When set, exactly these layers are lit and the props above no longer drive the icons. */
   litLayers?: readonly ScreenLayerId[];
+  /** When set, exactly these paths (ids from ep133-screen-data) are lit; overrides litLayers. */
+  litPaths?: readonly string[];
   /** When set, replaces the 7-segment digits with this text in the TenSegTeen font. */
   segmentText?: string;
 }
@@ -168,6 +170,7 @@ export function Ep133Screen({
   defaultStatus = "ready",
   previewOverlay = null,
   litLayers,
+  litPaths,
   segmentText,
 }: Ep133ScreenProps) {
   const segRefs = useRef<(SVGPathElement | null)[][]>([[], [], []]);
@@ -259,6 +262,8 @@ export function Ep133Screen({
     [renderDigits],
   );
 
+  const litPathSet = litPaths ? new Set(litPaths) : null;
+
   const isLayerActive = (id: ScreenLayerId): boolean => {
     if (litLayers) return litLayers.includes(id);
     const hasPreviewMode = previewOverlay !== null && previewOverlay.activeMode !== undefined;
@@ -331,6 +336,7 @@ export function Ep133Screen({
           const active = isLayerActive(layerId);
           const isDynamicMeter = layerId.startsWith("meter") || layerId.startsWith("rightMeter");
           const paths = SCREEN_LAYERS[layerId];
+          const dim = layerId === "ambient" ? 0.1 : 0.14;
 
           return (
             <g
@@ -339,15 +345,19 @@ export function Ep133Screen({
                 layerRefs.current[layerId] = el;
               }}
               data-layer={layerId}
-              className={active ? "ko-svg-layer active" : "ko-svg-layer"}
+              className={active && !litPathSet ? "ko-svg-layer active" : "ko-svg-layer"}
               style={
-                isDynamicMeter
-                  ? { opacity: 0.14 }
-                  : { opacity: active ? 1 : layerId === "ambient" ? 0.1 : 0.14 }
+                litPathSet ? undefined : isDynamicMeter ? { opacity: 0.14 } : { opacity: active ? 1 : dim }
               }
             >
               {paths.map((p) => (
-                <path key={p.id} d={p.d} fill={p.fill} fillRule="evenodd" />
+                <path
+                  key={p.id}
+                  d={p.d}
+                  fill={p.fill}
+                  fillRule="evenodd"
+                  style={litPathSet ? { opacity: litPathSet.has(p.id) ? 1 : dim } : undefined}
+                />
               ))}
             </g>
           );

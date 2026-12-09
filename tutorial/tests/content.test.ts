@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { GUIDE_PAGES, type Content } from "../src/content/schema";
 import { PANEL_IDS } from "../src/lib/panel";
+import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
 
 const ROOT = join(__dirname, "..", "..");
@@ -78,6 +79,19 @@ describe("content", () => {
       MIC: "icon.mic", INPUT: "icon.line-in",
     };
     for (const [control, icon] of Object.entries(expected)) expect([control, iconsFor(control)]).toContainEqual(expect.arrayContaining([icon]));
+  });
+
+  it("lights each screen icon with its own paths of the drawn screen", () => {
+    const known = new Set(Object.values(SCREEN_LAYERS).flatMap((ps) => ps.map((x) => x.id)));
+    const owner = new Map<string, string>();
+    for (const s of content.screen.filter((i) => i.kind === "icon")) {
+      expect([s.id, (s.paths ?? []).length > 0]).toEqual([s.id, true]);
+      for (const id of s.paths ?? []) {
+        expect([s.id, id, known.has(id)]).toEqual([s.id, id, true]);
+        expect([id, owner.get(id) ?? s.id]).toEqual([id, s.id]);
+        owner.set(id, s.id);
+      }
+    }
   });
 
   it("gives every screen icon a crop of the guide's icon map", () => {
