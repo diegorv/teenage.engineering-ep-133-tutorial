@@ -138,7 +138,9 @@ export interface Mode extends Traceable {
 
 export interface Concept extends Traceable {
   id: string;
+  /** Portuguese translation, shown in parentheses after termEn. */
   term: string;
+  /** The English term, shown as the concept title. */
   termEn: string;
   summary: string;
   body: string;

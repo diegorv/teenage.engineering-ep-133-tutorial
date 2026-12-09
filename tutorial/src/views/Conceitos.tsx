@@ -53,7 +53,7 @@ export function Conceitos({ focus }: { focus?: string }) {
                         className="text-te-blue underline"
                         onClick={(e) => e.currentTarget.closest("details")?.removeAttribute("open")}
                       >
-                        {content.concepts.find((x) => x.id === id)?.term ?? id}
+                        {content.concepts.find((x) => x.id === id)?.termEn ?? id}
                       </a>
                     </li>
                   ))}
@@ -62,8 +62,8 @@ export function Conceitos({ focus }: { focus?: string }) {
             </details>
           )}
           <h3 className="pr-14 text-lg font-semibold">
-            {c.term}
-            {c.termEn && fold(c.termEn) !== fold(c.term) && <span className="ml-2 text-sm font-normal text-te-ink/50">({c.termEn})</span>}
+            {c.termEn}
+            {fold(c.term) !== fold(c.termEn) && <span className="ml-2 text-sm font-normal text-te-ink/50">({c.term})</span>}
           </h3>
           <p className="mt-1 font-medium">
             <Rich text={c.summary} />
