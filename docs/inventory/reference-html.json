@@ -1,0 +1,1841 @@
+{
+ "ux": {
+  "file": {
+   "path": "/Users/diegorv/Downloads/KO II botoes e funcoes.html",
+   "shape": "Single self-contained HTML, ~105 KB, 1101 lines, lang pt-BR. Three inline <style> blocks, one inline <script> (~800 lines, no framework, no build). Only external dependency: Google Fonts link (IBM Plex Mono and Sans). Light/dark follows prefers-color-scheme (CSS also supports data-theme, but no toggle exists). prefers-reduced-motion respected.",
+   "claudeSearchMeta": "Has a <meta name=claude:search> describing the page as an interactive PT course/cheat sheet."
+  },
+  "layout": "Header + nav of 8 hash links (#explorar #funcoes #licoes #treino #atalhos #conceitos #tela #sistema). go() hides/shows <section id=v-*>. For the 4 interactive views (explorar, funcoes, licoes, treino) a 2-column grid .stage shows a sticky virtual panel on the left (max 500 px) and the view content on the right; the other 4 views are full-width text/tables. Below 900 px it stacks.",
+  "panel": {
+   "technology": "One inline SVG (#dev, viewBox 442x608) built by a JS IIFE from measured coordinate arrays (column X=[20.6..380.3], row Y=[286.9..526.6]). Own drawing, no photo or official artwork. Contains: top connectors (OUTPUT, INPUT, SYNC, MIDI, USB, POWER switch), speaker/mic dot-pattern, black display strip with 60 icon chips plus a 3-digit read-out, volume knob, X and Y knobs, two-tier split buttons (SOUND/EDIT, MAIN/COMMIT, TEMPO/LOOP, SAMPLE/CHOP, TIMING/CORRECT, FX/OUTPUT, ERASE/SYSTEM), half buttons KEYS/FADER/SHIFT, vertical fader, group caps A-D with tiny SHIFT labels (novo/desfaz/copia/cola), 12 pad caps with printed fader-target names, -/+ and REC/PLAY.",
+   "clickability": "Each control is <g class=k data-k=id tabindex=0 role=button aria-label>. A transparent .ring rect gives state classes: sel, held, lit, dim, target (pulsing), good. One dispatcher press(id) routes by current view (clickX / clickF / clickL / clickQ). Enter/Space work on focused controls. The physical Shift key holds SHIFT in Explorar. Display icons (.ic) are clickable and jump to the Visor tab. Controls are tap-only: 'hold' is modelled as a toggle state.",
+   "display": "Display is mocked, not simulated: screen() sets a few icon chips on (LITMODE per mode) and a text read-out (READ per mode) plus a status line (sinfo) and held-key label (sheld). Icons are labelled chips ('A', 'BAR', 'SMP'...) because the original artwork is not reproduced."
+  },
+  "tabs": {
+   "Explorar": "Chips to 'hold' a button (Nada, SHIFT, REC, ERASE, FADER, TIMING, KEYS, MAIN, FX, SAMPLE, SOUND, TEMPO). While held, every partner key from the combo table lights, others dim; clicking a partner shows only that combo list. Without hold, clicking any control shows its card (KEY[id]) and every combo that includes it. Second card: 8 mode buttons (MAIN, SOUND, SOUND EDIT, TEMPO, FX, SAMPLE, CHOP, KEYS) with a 5-row table of what X, Y, -/+, fader and pads do in that mode. 'Ficha completa' button jumps to Funcoes via KF/SF maps.",
+   "Funcoes": "18 function cards (F array): Efeitos, Punch-in FX, Saida e sidechain, Samplear, Resample, Chop, Timing/swing/note repeat, Timing correct, Loop ao vivo, Sound edit, Escolher sons, Modo KEYS, Fader e automacao, Gravar ao vivo, Sequenciar passo a passo, Patterns/scenes/song, Copiar/apagar/desfazer, Tempo e metronomo. Each: summary, 'Como entrar', 'O que cada controle faz aqui' (dl), optional table, 'Passo a passo', 'Detalhes e dicas', optional red 'Cuidado' warning. Related controls light up in the panel; clicking one opens its card in Explorar. [X] markup becomes <kbd>.",
+   "Licoes": "12 lessons, about 90 steps. Each step = [required keys, instruction, 'why']. The learner must click the exact controls on the SVG (any order, wildcard sets pad/num/grp/pm). Target keys pulse, others dim; wrong clicks answer 'Esse e: <control>. Procure um dos botoes que piscam.'; success reveals the 'why' line and 'Continuar'. Also Pular passo, Recomecar licao, progress dots, lesson list with 'feita' marker. Final message: 'Agora repita no aparelho de verdade.'",
+   "Treino": "Random question from the 43 shortcuts with a prompt (q). User taps the combination on the panel in any order; auto-evaluates when the number of presses equals the number of keys. Wrong answer explains what the pressed combo really does (looks it up in C) and shows the right one. Buttons: Proxima pergunta, Mostrar resposta, Soltar botoes. Score is session-only.",
+   "Atalhos": "Searchable table of 99 combos in 10 categories (Tocar e gravar, Passos e tempo, Patterns scenes e song, Copiar e desfazer, Apagar, Sons e sound edit, Samplear e chop, Teclado e fader, Efeitos e loop, Sistema). Row click opens the combo in Explorar with held+selected keys. Context tags ('em SOUND', 'em SONG').",
+   "Conceitos": "Five-card hierarchy (Projeto, Grupo, Pattern, Scene, Song), commit explanation, memory and factory sound ranges, 'Como ler o painel' bullets, power-on facts, 'O que chegou com o OS 2.x'.",
+   "Visor": "Second SVG (#bigscr) with the 60 icon chips at their real positions. 23 'situations' (MAIN parado, Tocando, Gravando, Tempo livre com swing, Escolhendo som, Sound edit Trim, Sampleando, Entrada estourando, Fatiando, Efeitos, Compressor, KEYS, Loop, Copiou, Apagando, Pattern vazio, Automacao, Ligado ao computador, Configuracoes, Pilha fraca...) each lights a set of icons and a fake read-out. Digits table, icon table grouped in 9 families. Icon meanings come from a 1.1.2 PDF the user supplied, not from the web guide.",
+   "Sistema": "Table of all system codes (100-511), power-on holds, 7 'ligar a outros aparelhos' recipe cards (2 K.O. II, PO as slave, PO as master, old drum machine, MIDI keyboard, sequence external MIDI, USB audio), error codes."
+  },
+  "dataStructures": {
+   "KEY": "{controlId: [name, subLabel, description]} for 40+ controls plus connectors",
+   "PP": "pad id -> [printed fader target, description] (LEVEL PITCH TIME LPF HPF FX ATK REL PAN TUNE VEL MOD)",
+   "C / c()": "99 combos {k:[control ids or wildcard sets pad,num,grp,pm], t:text, cat, c:context mode, seq:1 for 'depois', q:quiz prompt}. This single array drives Explorar highlighting, Atalhos table, Treino questions and wrong-answer feedback.",
+   "SETS": "wildcards: pad/num (12 pads), grp (A-D), pm (minus or plus)",
+   "MODES / MKEY / READ / LITMODE": "per-mode table rows, key->mode map, display text, lit icons",
+   "F": "18 function cards {id,n,k(lit keys),m(mode),sum,enter,ctl,tab,steps,tips,warn}",
+   "KF / SF": "key -> function card id (SF when SHIFT is held)",
+   "L": "lessons [title, subtitle, steps[[keys,text,why]]]",
+   "IC / SC / FAM": "60 icons [id,x,y,w,label,color,family,name,drawing,meaning,h?]; 23 situations [title, readout, icon ids, text]; 9 families",
+   "S": "single state object {view, held, sel, mode, pr (pressed), li, ls, q, qok, qn, done, f}"
+  },
+  "localStorage": {
+   "ko2.done": "JSON array of completed lesson indexes. Only persisted item. Quiz score, last view, last lesson step, theme are not stored."
+  },
+  "terminology": "Mixed PT-BR prose with English device terms left untranslated (see glossaryPtBr). Imperative second person 'voce' implied ('Aperte', 'Segure', 'Gire', 'Toque'). Button names in <kbd> upper case as printed (SHIFT, REC shown as RECORD only on the cap). Combos written 'A + B'; sequences 'A depois B'.",
+  "strengths": [
+   "Panel is drawn at true control positions with a fixed sticky position, so the learner always sees the same map.",
+   "'Hold a button and see the partners light up' is a very fast way to learn that the device is combination based.",
+   "Lessons force real clicks on the correct control, give instant corrective feedback ('Esse e: ...') and explain why after success.",
+   "Single combo table feeds browsing, search, quiz and error explanations, so facts stay consistent.",
+   "Accessibility basics: roles, aria-labels, keyboard focus ring, aria-live cards, reduced motion, dark mode, responsive.",
+   "Honest provenance notes (icon meanings from PDF, drawings are labels, examples are examples).",
+   "Warnings on destructive actions (auto chop overwrites pads, crop trim has no undo, ERASE+SOUND is permanent)."
+  ],
+  "weakForBeginner": [
+   "No on-ramp: lands on Explorar showing MAIN card; eight tabs with jargon names and no 'start here' path. Lessons are third tab.",
+   "No sound, no pad/LED state, no real sequencer: the display is a label mock, so the learner never sees cause and effect (what a pattern, scene or commit actually changes).",
+   "Hold vs tap vs sequence is flattened: lessons accept any order and a toggle for hold, so 'hold SHIFT then press X' is not practised as a gesture; guide notation for tap/hold/sequence is only explained in one bullet.",
+   "Tiny 99-row shortcut table and 18 dense function cards read like a manual, not a learning path; lessons are 8-9 pure button-press steps with little musical goal.",
+   "English device words (pattern, scene, commit, chop, punch-in, note repeat, sound edit, mute group) appear with no first-use gloss; 'tempo' means both beat and BPM ('quatro tempos', 'andamento').",
+   "Several facts rely on images or a PDF and could not be verified (pad names, icon meanings); invented display strings (TRM, CHP, DLY) could mislead on real hardware.",
+   "Header says OS 2.5; mirror guide is 2.6 and omits some 2.5 behaviours (SHIFT+FADER only when stopped, TIC after bar 10, seconds read-out in trim).",
+   "Treino score and lesson position are not saved; only lesson completion is.",
+   "Panel is 12 numbered pads in a 4x3 grid with decorative text; mobile has no true press-and-hold, only toggles."
+  ]
+ },
+ "facts": [
+  {
+   "claim": "Panel is labelled 'EP-133 K.O. II 128 MB OS 2.5'",
+   "refLocation": "header",
+   "status": "contradiction",
+   "mirrorSource": "index (ver 2.6); original/releases.json (fw 2.6.1 'stability and MIDI update')",
+   "note": "Reference is pinned to OS 2.5. Mirror guide is ver 2.6; whats-new text tops out at an 'os 2.5' block, so 2.6 itself has no feature notes in the mirror."
+  },
+  {
+   "claim": "128 MB memory, 999 sample slots",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.8-sample; modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "Project = a song, 9 projects on the device",
+   "refLocation": "Conceitos tree",
+   "status": "ok",
+   "mirrorSource": "workflow (project)",
+   "note": ""
+  },
+  {
+   "claim": "Group A-D, 4 per project, 12 sounds each (one per pad)",
+   "refLocation": "Conceitos tree",
+   "status": "ok",
+   "mirrorSource": "workflow (group); buttons-and-combos#4.1-groups",
+   "note": ""
+  },
+  {
+   "claim": "Suggested layout A drums, B bass, C melody, D samples/loops",
+   "refLocation": "Conceitos tree; KEY ga-gd",
+   "status": "ok",
+   "mirrorSource": "get-started#7.1 step 3",
+   "note": ""
+  },
+  {
+   "claim": "Pattern: up to 99 per group, 1 to 99 bars",
+   "refLocation": "Conceitos tree",
+   "status": "ok",
+   "mirrorSource": "workflow (pattern); play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "Scene: up to 99 per project, one pattern per group",
+   "refLocation": "Conceitos tree",
+   "status": "ok",
+   "mirrorSource": "workflow (scene)",
+   "note": ""
+  },
+  {
+   "claim": "Song: up to 99 positions; each position lasts as long as the longest pattern in the scene",
+   "refLocation": "Conceitos tree",
+   "status": "ok",
+   "mirrorSource": "workflow#6.2-song-mode; modes#8.3.1-song-mode",
+   "note": ""
+  },
+  {
+   "claim": "Commit (SHIFT+MAIN) stores current scene and opens a copy",
+   "refLocation": "Conceitos; KEY main",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (commit); workflow#6.1-commit",
+   "note": ""
+  },
+  {
+   "claim": "Factory sounds: kicks 1-99, snares 100-199, hats 200-299, perc 300-399, bass 400-499, melodic 500-599",
+   "refLocation": "Conceitos; Funcoes sound table",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound (default sample)",
+   "note": ""
+  },
+  {
+   "claim": "Library comes with 'mais de 300 sons'",
+   "refLocation": "Funcoes sound tips",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "Polyphony 16 mono or 12 stereo voices",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "whats-new#increased-polyphony",
+   "note": "Mirror also warns time-stretched, stereo and high-pitched samples reduce polyphony."
+  },
+  {
+   "claim": "Two-tier buttons: top name = tap, bottom name = SHIFT; group icons = SHIFT functions (new, undo, copy, paste)",
+   "refLocation": "Conceitos 'Como ler o painel'",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.4-shift; guide-conventions (group key functions)",
+   "note": ""
+  },
+  {
+   "claim": "Names printed above pads (level, pitch, time...) are fader destinations",
+   "refLocation": "Conceitos; PP",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.5-fader ('options above the pads')",
+   "note": ""
+  },
+  {
+   "claim": "The LED next to each printed pad name blinks when pad 'esta em uso' or has automation",
+   "refLocation": "Conceitos",
+   "status": "unsupported",
+   "mirrorSource": "play-and-record#9.4-fader",
+   "note": "Mirror only says: hold FADER, assignments with automation blink. 'In use' is not supported."
+  },
+  {
+   "claim": "+ joins buttons pressed together; arrow joins buttons pressed in sequence; REC then PLAY differs from REC+PLAY",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "guide-conventions; play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "Holding ERASE longer erases more; screen blinks TRK, PTN or SND first",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": ""
+  },
+  {
+   "claim": "Releasing ERASE before the blink cancels the erase",
+   "refLocation": "Conceitos; icon ERASE",
+   "status": "unsupported",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": "Implied by 'hold until X blinks' but never stated."
+  },
+  {
+   "claim": "Knobs X/Y are always the two parameters of the current screen; SHIFT slows them for fine adjust",
+   "refLocation": "Conceitos; KEY x/y",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.6-x-and-y",
+   "note": ""
+  },
+  {
+   "claim": "Pads become a number pad while holding SOUND, MAIN, TEMPO or a group",
+   "refLocation": "Conceitos; Visor 'Digitando um numero'",
+   "status": "ok",
+   "mirrorSource": "modes#8.1 (enter sound); modes#8.3-main; modes#8.4-tempo",
+   "note": ""
+  },
+  {
+   "claim": "4x AAA batteries under the top lid, or USB-C 5 V / min 1 A",
+   "refLocation": "Conceitos 'Ligar'",
+   "status": "ok",
+   "mirrorSource": "power-on",
+   "note": ""
+  },
+  {
+   "claim": "Orange power switch top right; display lights immediately",
+   "refLocation": "Conceitos; KEY pwr",
+   "status": "ok",
+   "mirrorSource": "power-on",
+   "note": ""
+  },
+  {
+   "claim": "3.5 mm stereo in/out; turntable needs RIAA preamp or built-in amp",
+   "refLocation": "Conceitos; KEY inp/out",
+   "status": "ok",
+   "mirrorSource": "hardware-overview#inputs-outputs",
+   "note": ""
+  },
+  {
+   "claim": "System update is done in the browser at teenage.engineering/apps/update",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "power-on#update-device; apps-manifest.json",
+   "note": ""
+  },
+  {
+   "claim": "Hold MAIN while powering on = lock mode, LOK shown, changes lost on restart",
+   "refLocation": "Sistema 'Ao ligar'; Visor digits",
+   "status": "ok",
+   "mirrorSource": "system#14.3-lock-mode",
+   "note": "Mirror: LOK shows ~1 s."
+  },
+  {
+   "claim": "Hold SHIFT+ERASE while powering on formats memory, wipes all sounds",
+   "refLocation": "Sistema 'Ao ligar'",
+   "status": "ok",
+   "mirrorSource": "erase-drive#15-factory-reset",
+   "note": "Mirror adds FMT shown ~10 s; factory sounds only recoverable with EP Sample Tool."
+  },
+  {
+   "claim": "Built-in speaker plays everything; mic sits in the same area (speaker grille on panel)",
+   "refLocation": "KEY spk; panel SVG",
+   "status": "unsupported",
+   "mirrorSource": "hardware-overview",
+   "note": "Mirror text only mentions a built-in microphone; no built-in speaker is described. Panel grille/mic position comes from images or elsewhere."
+  },
+  {
+   "claim": "VOLUME knob = overall output volume for headphone and speaker, not saved in project",
+   "refLocation": "KEY vol",
+   "status": "unsupported",
+   "mirrorSource": "-",
+   "note": "No page describes the volume knob."
+  },
+  {
+   "claim": "Knob X is printed 'BPM / GAIN'; knob Y 'METRONOME / SWING'",
+   "refLocation": "KEY x/y; panel labels",
+   "status": "unsupported",
+   "mirrorSource": "buttons-and-combos#4.6-x-and-y",
+   "note": "Behaviour (X gain in MAIN/SAMPLE, BPM in TEMPO; Y metronome in TEMPO, FX send in MAIN, swing with TIMING) is supported. The printed labels are image-only."
+  },
+  {
+   "claim": "MIDI jacks are 3.5 mm TRS; need TRS-to-DIN cable or TRS-TRS",
+   "refLocation": "KEY midi; Sistema recipes",
+   "status": "ok",
+   "mirrorSource": "how-to#12.8; hardware-overview#1.3-sync-connections",
+   "note": ""
+  },
+  {
+   "claim": "SYNC rate chosen in system: 1/8, 1/16 or 24 PPQN",
+   "refLocation": "KEY sync",
+   "status": "ok",
+   "mirrorSource": "system (200-212)",
+   "note": ""
+  },
+  {
+   "claim": "USB-C: power, sample transfer with EP Sample Tool, firmware update, MIDI, USB audio",
+   "refLocation": "KEY usb",
+   "status": "ok",
+   "mirrorSource": "hardware-overview#1.3-sync-connections; whats-new#usb-audio",
+   "note": ""
+  },
+  {
+   "claim": "SOUND = pick which library sound sits on each pad; hold SOUND + type number",
+   "refLocation": "KEY sound",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT alone does nothing; it unlocks the second function",
+   "refLocation": "KEY shift; lesson 1",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.4-shift",
+   "note": ""
+  },
+  {
+   "claim": "TEMPO tapped repeatedly = tap tempo; held = type BPM",
+   "refLocation": "KEY tempo",
+   "status": "ok",
+   "mirrorSource": "modes#8.4-tempo",
+   "note": ""
+  },
+  {
+   "claim": "KEYS turns the 12 pads into a keyboard for the selected pad's sound; pressing KEYS again returns to 12 sounds",
+   "refLocation": "KEY keys; KEYS card",
+   "status": "unsupported",
+   "mirrorSource": "play-and-record#9.3-keys",
+   "note": "Entering KEYS is documented; the exit gesture is not stated."
+  },
+  {
+   "claim": "FADER button selects what the fader controls; default is group volume",
+   "refLocation": "KEY fader",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.5-fader",
+   "note": ""
+  },
+  {
+   "claim": "Fader in FX = how much of the group goes to the effect",
+   "refLocation": "KEY slider",
+   "status": "ok",
+   "mirrorSource": "effects#11 (fx level)",
+   "note": ""
+  },
+  {
+   "claim": "The two lights under - and + follow navigation",
+   "refLocation": "KEY minus",
+   "status": "unsupported",
+   "mirrorSource": "-",
+   "note": "Not mentioned."
+  },
+  {
+   "claim": "REC pressed during recording exits recording without stopping the beat",
+   "refLocation": "KEY rec",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "PLAY toggles play/stop; 430/431 decide restart from current bar or pattern start",
+   "refLocation": "KEY play",
+   "status": "ok",
+   "mirrorSource": "system (430, 431)",
+   "note": ""
+  },
+  {
+   "claim": "Line-in signal can be processed live by internal FX (MAIN: X gain, Y fx send)",
+   "refLocation": "KEY inp; FX tips",
+   "status": "ok",
+   "mirrorSource": "effects#11.8-live-input-fx; modes#8.3-main",
+   "note": ""
+  },
+  {
+   "claim": "Pad names LEVEL, PITCH, TIME, LPF, HPF, FX, ATK, REL, PAN, TUNE, VEL, MOD and their meanings",
+   "refLocation": "PP; panel labels; Funcoes fader table",
+   "status": "unsupported",
+   "mirrorSource": "buttons-and-combos#4.5-fader; play-and-record#9.4-fader",
+   "note": "Mirror says 'printed above the pads' and shows no list in text. Full set is image-only; verify visually. Only LEVEL, PITCH, PAN and an FX send are named elsewhere."
+  },
+  {
+   "claim": "REC then PLAY = 4-beat count-in then record",
+   "refLocation": "Atalhos; rec card; lesson 3",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record; get-started#7.1 step 5",
+   "note": ""
+  },
+  {
+   "claim": "REC+PLAY together = record without count-in",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "REC armed then SHIFT+PLAY = record from pattern start",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "PLAY stops everything; REC keeps beat running but ends recording",
+   "refLocation": "rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+PLAY 'toca do comeco' as a standalone shortcut/quiz question",
+   "refLocation": "Atalhos; Treino",
+   "status": "unsupported",
+   "mirrorSource": "modes#8.3.1-song-mode; play-and-record#9.1",
+   "note": "SHIFT+PLAY is documented only (a) after REC arm and (b) in the song list editor. Outside those it is not documented; system 430/431 controls where PLAY starts."
+  },
+  {
+   "claim": "REC+-/+ sets pattern length 1-99 bars; works while playing; default 1 bar",
+   "refLocation": "Atalhos; rec card; lesson 3",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record; get-started#7.1 step 6",
+   "note": ""
+  },
+  {
+   "claim": "REC armed + SHIFT++ doubles the pattern duplicating notes",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "While playing, hold REC and tap pads = overdub",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "REC+ERASE++ overwrites existing recording",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.1-live-record",
+   "note": ""
+  },
+  {
+   "claim": "REC+fader records fader movement; stopped, it latches the value at current step",
+   "refLocation": "Atalhos; fader card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader",
+   "note": ""
+  },
+  {
+   "claim": "Stopped: -/+ steps through the pattern; SHIFT+-/+ moves a bar",
+   "refLocation": "Atalhos; step card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.2-step-sequence; modes#8.3-main (copy pro-tip)",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+- until display shows 1.1.1",
+   "refLocation": "Step card; lesson 4",
+   "status": "ok",
+   "mirrorSource": "get-started#7.2 step 5",
+   "note": ""
+  },
+  {
+   "claim": "REC+pad records the pad at the current step; ERASE+pad removes it",
+   "refLocation": "Atalhos; step card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.2-step-sequence",
+   "note": ""
+  },
+  {
+   "claim": "1/16 = 4 steps per beat so + x4 moves 1.1.1 -> 1.2.1; four-on-the-floor on 1.1.1/1.2.1/1.3.1/1.4.1",
+   "refLocation": "Step card; lesson 4",
+   "status": "ok",
+   "mirrorSource": "get-started#7.2 steps 8-9",
+   "note": ""
+  },
+  {
+   "claim": "1 tick = 1/96 of a beat; a 1/16 step = 24 ticks",
+   "refLocation": "Step card tips",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.2-step-sequence",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+pad then -/+ nudges that step's note (stopped); quantized = by step, free = by ticks",
+   "refLocation": "Atalhos; step card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.2-step-sequence; 9.7-offset-notes",
+   "note": ""
+  },
+  {
+   "claim": "Pad + -/+ (without SHIFT+TIMING) shifts all notes of that pad",
+   "refLocation": "Atalhos 'pad pm'; step card",
+   "status": "contradiction",
+   "mirrorSource": "play-and-record#9.7-offset-notes; functions#10.4.2-timing-correct",
+   "note": "Mirror: to nudge ALL notes on a pad you must first enter timing correct (SHIFT+TIMING), then hold pad + -/+. Reference lists it as a plain MAIN step-sequencer gesture. whats-new: shifts by one tick."
+  },
+  {
+   "claim": "SHIFT + knob X = velocity of the step's notes; SHIFT + knob Y = note duration (1 tick to 1 bar)",
+   "refLocation": "Atalhos; step card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.2-step-sequence",
+   "note": ""
+  },
+  {
+   "claim": "ERASE+pad while playing erases that pad's notes as they pass",
+   "refLocation": "Atalhos; rec card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": ""
+  },
+  {
+   "claim": "ERASE+pad stopped until TRK blinks erases all notes of that pad",
+   "refLocation": "Atalhos",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": ""
+  },
+  {
+   "claim": "Metronome sounds only while recording by default; 400 also on playback",
+   "refLocation": "rec card; Sistema",
+   "status": "ok",
+   "mirrorSource": "system (400-402); how-to#12.3",
+   "note": ""
+  },
+  {
+   "claim": "Intervals 1/1 to 1/32 with steps per bar 1,2,4,8,12,16,24,32; 1/16 is default",
+   "refLocation": "timing card table",
+   "status": "ok",
+   "mirrorSource": "functions#10.4-timing; buttons-and-combos#4.7-timing; get-started#7.2 step 9",
+   "note": ""
+  },
+  {
+   "claim": "TIMING + X = note interval; TIMING + Y = swing (only 1/8 and 1/16)",
+   "refLocation": "Atalhos; timing card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4-timing",
+   "note": ""
+  },
+  {
+   "claim": "TIMING+- = quantized; TIMING++ = free time",
+   "refLocation": "Atalhos; timing card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4-timing",
+   "note": ""
+  },
+  {
+   "claim": "Interval/swing apply to what is recorded afterwards, not to existing notes",
+   "refLocation": "timing card tips",
+   "status": "ok",
+   "mirrorSource": "get-started#7.2 step 10",
+   "note": ""
+  },
+  {
+   "claim": "TIMING+pad = note repeat; pressure sensitive when pad velocity is on",
+   "refLocation": "Atalhos; timing card tips",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.1-note-repeat",
+   "note": ""
+  },
+  {
+   "claim": "TIMING, then SHIFT+pad latches note repeat; same combo unlatches",
+   "refLocation": "Atalhos; timing card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.1-note-repeat; whats-new#larger-note-intervals",
+   "note": ""
+  },
+  {
+   "claim": "Arpeggio: KEYS mode + hold TIMING + several pads, sound mode oneshot or legato",
+   "refLocation": "Atalhos; timing/keys cards",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.1-note-repeat; whats-new#arpeggio",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+TIMING = timing correct; stopped, tap pad quantizes its notes; playing, hold pad for live quantize with corrected count shown",
+   "refLocation": "Atalhos; correct card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.2-timing-correct",
+   "note": ""
+  },
+  {
+   "claim": "Timing correct: hold pad + -/+ shifts all notes of the pad",
+   "refLocation": "correct card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.2-timing-correct; whats-new (one tick)",
+   "note": ""
+  },
+  {
+   "claim": "Timing correct: X = target interval, Y = swing at 1/8 or 1/16",
+   "refLocation": "correct card",
+   "status": "ok",
+   "mirrorSource": "functions#10.4.2-timing-correct",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+A = new empty pattern in the current group",
+   "refLocation": "Atalhos; scene card; lesson 10",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (new pattern)",
+   "note": "Mirror wording: 'find the next available empty pattern'."
+  },
+  {
+   "claim": "Hold group + -/+ changes that group's pattern; hold several groups to change all",
+   "refLocation": "Atalhos; scene card",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (select pattern)",
+   "note": ""
+  },
+  {
+   "claim": "Hold group + typed number goes to that pattern",
+   "refLocation": "Atalhos",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (select pattern)",
+   "note": ""
+  },
+  {
+   "claim": "Hold MAIN + -/+ or typed number selects scene 1-99",
+   "refLocation": "Atalhos; scene card",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (select scene); whats-new#os-2.0.2",
+   "note": ""
+  },
+  {
+   "claim": "Hold MAIN + pads 1-9 changes project; projects 1-5 have sounds, 6-9 empty",
+   "refLocation": "Atalhos; lesson 2",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (change project); get-started#7.1 step 1",
+   "note": ""
+  },
+  {
+   "claim": "MAIN+ENTER opens the song list editor",
+   "refLocation": "Atalhos; scene card; lesson 11",
+   "status": "ok",
+   "mirrorSource": "modes#8.3.1-song-mode",
+   "note": ""
+  },
+  {
+   "claim": "MAIN+TEMPO = time signature of the scene, X and Y adjust",
+   "refLocation": "Atalhos; tempo card",
+   "status": "ok",
+   "mirrorSource": "modes#8.4.1-time-signature",
+   "note": ""
+  },
+  {
+   "claim": "Song editor: -/+ moves position; SHIFT+- /+ swaps scene; SHIFT+C cut; SHIFT+D insert; PLAY from position; SHIFT+PLAY from start",
+   "refLocation": "scene card table; Atalhos",
+   "status": "ok",
+   "mirrorSource": "modes#8.3.1-song-mode",
+   "note": ""
+  },
+  {
+   "claim": "Song editor: SHIFT+A adds a scene 'ao fim' (at the end)",
+   "refLocation": "scene card table",
+   "status": "unsupported",
+   "mirrorSource": "modes#8.3.1-song-mode",
+   "note": "Mirror: 'add a new scene to the song list'; placement not specified."
+  },
+  {
+   "claim": "ERASE+MAIN 2 s: clears scene, or deletes it if empty and not in song",
+   "refLocation": "Atalhos; scene card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo; whats-new#os-2.0.1",
+   "note": "Mirror shows DEL / CLR on screen; reference omits those words."
+  },
+  {
+   "claim": "Scene change timing 410 immediate / 411 bar end / 412 pattern end; 420/421 song loop",
+   "refLocation": "scene card tips",
+   "status": "ok",
+   "mirrorSource": "system",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+B undo; umbrella lights when undo is possible",
+   "refLocation": "Atalhos; copy card; icon UNDO",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (undo); play-and-record#9.6-erase-undo",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+C copies current bar, twice = whole pattern; SHIFT+D pastes",
+   "refLocation": "Atalhos; copy card; lesson 10",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (copy); play-and-record#9.5-copy-paste",
+   "note": ""
+  },
+  {
+   "claim": "Hold pad + SHIFT+C / SHIFT+D copies and pastes only that pad's notes",
+   "refLocation": "Atalhos; copy card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader (per-pad pattern copy); whats-new (2.5)",
+   "note": ""
+  },
+  {
+   "claim": "In SOUND: SHIFT+C copies pad sound, twice = all 12 of the group; SHIFT+D pastes",
+   "refLocation": "Atalhos; sound card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.5-copy-paste",
+   "note": ""
+  },
+  {
+   "claim": "Undo covers almost everything except deleting a sample",
+   "refLocation": "lesson 10 last step",
+   "status": "unsupported",
+   "mirrorSource": "-",
+   "note": "Mirror never states undo scope; sample delete is 'permanently'."
+  },
+  {
+   "claim": "Erasing a sample affects every project that uses it",
+   "refLocation": "copy card warn",
+   "status": "unsupported",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": "Mirror: removes sample from device memory. Cross-project effect is an inference (shared library)."
+  },
+  {
+   "claim": "ERASE+group until PTN blinks erases that group's pattern",
+   "refLocation": "Atalhos; copy card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo",
+   "note": ""
+  },
+  {
+   "claim": "ERASE+SOUND until SND blinks permanently removes selected sample",
+   "refLocation": "Atalhos; sample warn",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo; functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "In SOUND: -/+ changes sound; SHIFT+-/+ jumps by 10; X = volume (AMP); Y = pitch (PTC)",
+   "refLocation": "Atalhos; sound card",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "Hold pad in SOUND shows sample name (only if imported/renamed with EP Sample Tool)",
+   "refLocation": "Atalhos; sound card",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "Volume/pitch edits apply only inside the project and never rewrite the sample",
+   "refLocation": "sound card; edit summary",
+   "status": "ok",
+   "mirrorSource": "modes#8.1-sound",
+   "note": "Exception: Trim crop (see below)."
+  },
+  {
+   "claim": "Preview on browse set by 310/311",
+   "refLocation": "sound card tips",
+   "status": "ok",
+   "mirrorSource": "system (310, 311)",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+SOUND = sound edit, six pages navigated with -/+",
+   "refLocation": "edit card",
+   "status": "ok",
+   "mirrorSource": "modes#8.2-sound-edit",
+   "note": ""
+  },
+  {
+   "claim": "Hold SHIFT+SOUND 2 s saves sound edits",
+   "refLocation": "edit card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "modes#8.2-sound-edit; whats-new#os-2.0.2 (2.0 notes)",
+   "note": ""
+  },
+  {
+   "claim": "Sound page: X play mode oneshot/key/legato, Y pan",
+   "refLocation": "edit table",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.1-sound-mode",
+   "note": ""
+  },
+  {
+   "claim": "oneshot mono plays whole sample, key polyphonic, legato mono continues from same point",
+   "refLocation": "edit table",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.1-sound-mode",
+   "note": ""
+  },
+  {
+   "claim": "Trim page: X start, Y length",
+   "refLocation": "edit table; lesson 7",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.2-trim",
+   "note": ""
+  },
+  {
+   "claim": "Envelope: X attack, Y release",
+   "refLocation": "edit table",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.3-envelope",
+   "note": ""
+  },
+  {
+   "claim": "Time page: X mode BPM/BAR/reverse; Y sample BPM or length in bars",
+   "refLocation": "edit table",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.4-time",
+   "note": "Display codes in mirror: 'tim', 'rev' (whats-new#reverse)."
+  },
+  {
+   "claim": "SAMPLE+TEMPO detects incoming tempo",
+   "refLocation": "edit tips; Atalhos; lesson 6",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.4-time (pro-tip); modes#8.4.2-tempo-match",
+   "note": ""
+  },
+  {
+   "claim": "MIDI page: X channel, Y root note",
+   "refLocation": "edit table; Sistema",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.5-midi; how-to#12.9",
+   "note": ""
+  },
+  {
+   "claim": "Mute group page: press pads to add; Knob Y 'only last pressed sound plays'",
+   "refLocation": "edit table",
+   "status": "unsupported",
+   "mirrorSource": "modes#8.2.6-mute-group",
+   "note": "Mirror gives no knob function on this page; the rule is a property of the group. Pads blink if none selected, pad lights when in group."
+  },
+  {
+   "claim": "Pads change which pad is being edited while in sound edit",
+   "refLocation": "edit ctl; MODES",
+   "status": "unsupported",
+   "mirrorSource": "modes#8.2-sound-edit",
+   "note": "Mirror says 'select the sound you wish to edit, then SHIFT+SOUND'. Switching pad inside the menu is plausible but undocumented."
+  },
+  {
+   "claim": "SHIFT+SOUND held in the Trim page crops the file (overwrites, no undo)",
+   "refLocation": "edit ctl/warn; lesson 7",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.2-trim (crop sample); whats-new 'Crop sample to trim points'",
+   "note": ""
+  },
+  {
+   "claim": "A bar on screen shows playback position during trim",
+   "refLocation": "edit tips",
+   "status": "contradiction",
+   "mirrorSource": "whats-new (Playback position display)",
+   "note": "Mirror: 'SOUND EDIT TRI shows position in seconds while a pad is held'. It is a seconds read-out, not a bar. Also SHIFT+X/Y fine trim zooms to a 1 s window."
+  },
+  {
+   "claim": "Open and closed hi-hat in the same mute group cut each other",
+   "refLocation": "edit tips",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.6-mute-group (concept)",
+   "note": ""
+  },
+  {
+   "claim": "SAMPLE: all buttons light, pad LEDs blink",
+   "refLocation": "sample card",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "Hold a pad to record; pad stops blinking and lights when saved; tap pad to audition",
+   "refLocation": "sample card; lesson 6",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "-/+ choose source: mic, in (mono/stereo), rsp (mono/stereo), L.IN, R.IN, usb (mono/stereo)",
+   "refLocation": "sample card",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "Knob X input level; Y threshold",
+   "refLocation": "sample card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "CLIP icon lights when input is clipping",
+   "refLocation": "sample card; lesson 6; icon CLIP",
+   "status": "unsupported",
+   "mirrorSource": "screen#3.1-icon-map (image only)",
+   "note": "Meaning plausible but only in the icon image."
+  },
+  {
+   "claim": "SAMPLE again retakes the sample",
+   "refLocation": "sample card",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+pad = hands-free (device holds the pad); SAMPLE stops",
+   "refLocation": "sample card; lesson 6",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample; whats-new#hands-free-sampling",
+   "note": ""
+  },
+  {
+   "claim": "Hands-free sampling stops automatically after 20 s",
+   "refLocation": "-",
+   "status": "unsupported",
+   "mirrorSource": "whats-new#2.0.1",
+   "note": "Reference does not mention; whats-new 2.0.1 lists it as a fix. Missing, not wrong."
+  },
+  {
+   "claim": "Each recording goes to next free library slot; HOLD SOUND + number + ENTER first to choose slot",
+   "refLocation": "sample tips",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample (sound library)",
+   "note": ""
+  },
+  {
+   "claim": "Mono samples up to 40 s",
+   "refLocation": "sample tips",
+   "status": "ok",
+   "mirrorSource": "whats-new#mono-samples",
+   "note": ""
+  },
+  {
+   "claim": "Disk-low warning when under 20 s free",
+   "refLocation": "sample tips",
+   "status": "ok",
+   "mirrorSource": "whats-new#2.0.2",
+   "note": ""
+  },
+  {
+   "claim": "Recording quality 500/501/502 = 26.25 / 32 / 46.875 kHz (default high)",
+   "refLocation": "sample tips; Sistema",
+   "status": "ok",
+   "mirrorSource": "system (500-502); whats-new#choose-your-sample-rate",
+   "note": "Mirror also gives the menu path: SHIFT+ERASE, + to 'smp', ENTER 'rec', -/+ lo/mid/hi."
+  },
+  {
+   "claim": "EP Sample Tool keeps files below 46,875 Hz at original rate; mono 11.025 kHz ~100 min in 128 MB",
+   "refLocation": "sample tips",
+   "status": "ok",
+   "mirrorSource": "functions#10.2-sample-tool",
+   "note": ""
+  },
+  {
+   "claim": "Resample: SAMPLE + '+' to rsp, SHIFT+pad arms, PLAY records exactly one pattern cycle",
+   "refLocation": "resample card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample (resample pattern); whats-new (os 2.0)",
+   "note": ""
+  },
+  {
+   "claim": "Resample: -/+ while armed chooses number of bars, starts on PLAY",
+   "refLocation": "resample card",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample (resample bars)",
+   "note": ""
+  },
+  {
+   "claim": "Hold FX during latched resampling to tweak FX X/Y",
+   "refLocation": "resample card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "whats-new (Sequencer and Performance)",
+   "note": ""
+  },
+  {
+   "claim": "Resample chord recipe: KEYS, SAMPLE, + to rsp, group, SHIFT+pad, back to group, play chord, SAMPLE",
+   "refLocation": "resample steps",
+   "status": "ok",
+   "mirrorSource": "how-to#12.10-resample-a-chord",
+   "note": ""
+  },
+  {
+   "claim": "Resample can start with the pattern already playing",
+   "refLocation": "resample tips",
+   "status": "ok",
+   "mirrorSource": "functions#10.1-sample (pro-tip)",
+   "note": ""
+  },
+  {
+   "claim": "After resampling a loop, Time page stretches it to the tempo",
+   "refLocation": "resample tips",
+   "status": "unsupported",
+   "mirrorSource": "modes#8.2.4-time",
+   "note": "Time page exists; the resample-then-stretch advice is not in the mirror."
+  },
+  {
+   "claim": "USB audio: SAMPLE, + to usb, pad to record",
+   "refLocation": "Sistema recipes",
+   "status": "ok",
+   "mirrorSource": "how-to#12.11-record-a-sample-using-usb-audio",
+   "note": ""
+  },
+  {
+   "claim": "510/511 USB input mode sampler-only vs live monitoring",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system (510, 511)",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+SAMPLE = chop; group pad = auto chop writing slices from bottom-left to top-right",
+   "refLocation": "chop card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "functions#10.3-chop",
+   "note": ""
+  },
+  {
+   "claim": "-/+ chooses number of slices",
+   "refLocation": "chop card",
+   "status": "ok",
+   "mirrorSource": "functions#10.3-chop",
+   "note": ""
+  },
+  {
+   "claim": "Hold the same group to alternate equal-length vs attack mode (no -/+ mentioned)",
+   "refLocation": "chop card; lesson 7; Atalhos",
+   "status": "contradiction",
+   "mirrorSource": "functions#10.3-chop; whats-new#auto-chop",
+   "note": "Mirror: hold the group pad THEN press -/+ to choose EQU (equal) or attack; release and pick slice count with -/+. Reference omits the -/+ and the release step."
+  },
+  {
+   "claim": "Auto chop replaces the sounds on the destination group's pads",
+   "refLocation": "chop warn; lesson 7",
+   "status": "ok",
+   "mirrorSource": "functions#10.3-chop",
+   "note": ""
+  },
+  {
+   "claim": "Chop from one group into another is possible",
+   "refLocation": "chop tips",
+   "status": "ok",
+   "mirrorSource": "whats-new#2.0.1",
+   "note": ""
+  },
+  {
+   "claim": "Live chop: tap pads while the sample plays to mark cuts",
+   "refLocation": "chop card",
+   "status": "ok",
+   "mirrorSource": "functions#10.3-chop (live chop)",
+   "note": ""
+  },
+  {
+   "claim": "Select pad then X/Y = slice start/end, SHIFT = fine",
+   "refLocation": "chop card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "functions#10.3-chop (in and outputs)",
+   "note": ""
+  },
+  {
+   "claim": "KEYS: octave = hold KEYS + -/+",
+   "refLocation": "Atalhos; keys card; lesson 5",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.3-keys; how-to#12.2",
+   "note": ""
+  },
+  {
+   "claim": "KEYS: key = hold KEYS + X, scale = hold KEYS + Y",
+   "refLocation": "Atalhos; keys card",
+   "status": "ok",
+   "mirrorSource": "how-to#12.2 steps 6-7; whats-new (keys mode)",
+   "note": ""
+  },
+  {
+   "claim": "KEYS+pad transposes",
+   "refLocation": "Atalhos; keys card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.3-keys (root note)",
+   "note": ""
+  },
+  {
+   "claim": "Key and scale are saved per project",
+   "refLocation": "keys tips; Conceitos",
+   "status": "ok",
+   "mirrorSource": "whats-new (keys mode)",
+   "note": ""
+  },
+  {
+   "claim": "New scales Blues, Harmonic Minor, Melodic Minor",
+   "refLocation": "Conceitos",
+   "status": "ok",
+   "mirrorSource": "whats-new (keys mode)",
+   "note": "Display codes BLU, H.MI, M.MI."
+  },
+  {
+   "claim": "REC+pad in KEYS records a note on the current step",
+   "refLocation": "keys card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.3-keys",
+   "note": ""
+  },
+  {
+   "claim": "For chords set the sound to 'key' mode (polyphonic)",
+   "refLocation": "keys tips",
+   "status": "ok",
+   "mirrorSource": "modes#8.2.1-sound-mode",
+   "note": ""
+  },
+  {
+   "claim": "MIDI keyboard plays the KEYS sound across the keyboard",
+   "refLocation": "keys tips; Sistema",
+   "status": "ok",
+   "mirrorSource": "how-to#12.8 step 4",
+   "note": ""
+  },
+  {
+   "claim": "With a scale on, pads only play notes of that scale",
+   "refLocation": "keys card; lesson 5",
+   "status": "ok",
+   "mirrorSource": "how-to#12.2 step 3",
+   "note": ""
+  },
+  {
+   "claim": "Hold FADER + pad chooses destination",
+   "refLocation": "Atalhos; fader card; lesson 9",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader",
+   "note": ""
+  },
+  {
+   "claim": "Hold FADER: pads with automation blink",
+   "refLocation": "fader card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+FADER resets virtual fader position; again undoes it (no restriction)",
+   "refLocation": "Atalhos; fader card; lesson 9",
+   "status": "contradiction",
+   "mirrorSource": "play-and-record#9.4-fader; whats-new (fix: SHIFT+FADER disabled during playback)",
+   "note": "Mirror: only available when stopped (disabled during playback in 2.5); screen shows RES then SET."
+  },
+  {
+   "claim": "SHIFT + moving fader = fine adjust",
+   "refLocation": "Atalhos",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader",
+   "note": ""
+  },
+  {
+   "claim": "Hold group + move fader = group project volume, not automatable",
+   "refLocation": "Atalhos; fader card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.4-fader (group project volume)",
+   "note": ""
+  },
+  {
+   "claim": "ERASE+FADER while playing deletes fader movements; stopped 2 s resets group and pattern; until FDR blinks erases all assignments",
+   "refLocation": "Atalhos; fader card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo; 9.4-fader",
+   "note": ""
+  },
+  {
+   "claim": "ERASE+FADER+pad erases automation of just that destination",
+   "refLocation": "Atalhos; fader card",
+   "status": "ok",
+   "mirrorSource": "play-and-record#9.6-erase-undo (individual); whats-new",
+   "note": ""
+  },
+  {
+   "claim": "330 scaling vs 331 catch takeover",
+   "refLocation": "fader tips; Sistema",
+   "status": "ok",
+   "mirrorSource": "system (330, 331)",
+   "note": ""
+  },
+  {
+   "claim": "Six effects: delay, reverb, distortion, chorus, filter, compressor; one active FX per project, each group sends its own amount",
+   "refLocation": "fx card; lesson 8",
+   "status": "ok",
+   "mirrorSource": "effects#11-effects",
+   "note": ""
+  },
+  {
+   "claim": "FX + -/+ chooses effect; fader sets group send; fader at bottom = dry",
+   "refLocation": "fx card",
+   "status": "ok",
+   "mirrorSource": "effects#11-effects",
+   "note": ""
+  },
+  {
+   "claim": "FX table: delay X time, Y feedback",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.1-delay",
+   "note": ""
+  },
+  {
+   "claim": "FX table: reverb X size, Y color",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.2-reverb",
+   "note": ""
+  },
+  {
+   "claim": "FX table: distortion X drive, Y color",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.3-distortion",
+   "note": ""
+  },
+  {
+   "claim": "FX table: chorus X rate of movement, Y feedback/prominence",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.3-chorus",
+   "note": ""
+  },
+  {
+   "claim": "FX table: filter X cutoff (left cuts highs, right cuts lows), Y resonance",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.5-filter",
+   "note": ""
+  },
+  {
+   "claim": "FX table: compressor X drive, Y speed",
+   "refLocation": "fx table",
+   "status": "ok",
+   "mirrorSource": "effects#11.6-compressor",
+   "note": ""
+  },
+  {
+   "claim": "Use FX while playing",
+   "refLocation": "fx card",
+   "status": "ok",
+   "mirrorSource": "effects#11-effects",
+   "note": ""
+  },
+  {
+   "claim": "After leaving FX with MAIN the effect stays on",
+   "refLocation": "fx steps",
+   "status": "unsupported",
+   "mirrorSource": "effects#11-effects",
+   "note": "Plausible, not stated."
+  },
+  {
+   "claim": "Fader-to-FX-send via FADER + pad 6 for automation outside FX mode",
+   "refLocation": "fx tips",
+   "status": "unsupported",
+   "mirrorSource": "whats-new (fix: FADER exited FX send mode)",
+   "note": "An 'FX send' fader destination exists, but pad 6 label is image-only."
+  },
+  {
+   "claim": "FX+pad = punch-in FX, pressure sensitive, combinable",
+   "refLocation": "punch card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "effects#11.7-punch-in-fx",
+   "note": ""
+  },
+  {
+   "claim": "There are twelve punch-in effects, one per pad",
+   "refLocation": "punch card",
+   "status": "unsupported",
+   "mirrorSource": "effects#11.7-punch-in-fx",
+   "note": "Count not stated. whats-new mentions pad 1 = beat repeat, pad 0 and ENTER are punch-ins, tape-stop exists, so a per-pad mapping exists but is not published as text."
+  },
+  {
+   "claim": "Guide does not list which pad does which punch-in",
+   "refLocation": "punch tips",
+   "status": "ok",
+   "mirrorSource": "effects#11.7-punch-in-fx",
+   "note": ""
+  },
+  {
+   "claim": "FX+group = solo, several groups = multi solo",
+   "refLocation": "Atalhos; punch card; lesson 8",
+   "status": "ok",
+   "mirrorSource": "effects#11-effects (solo)",
+   "note": "2.5 fix: solo also selects that group as the active edit group - reference omits."
+  },
+  {
+   "claim": "SHIFT+FX = master compressor (output); + opens sidechain",
+   "refLocation": "out card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "effects#11.9-output; effects#11.9.1-sidechain",
+   "note": ""
+  },
+  {
+   "claim": "Sidechain: hold group + pad = source; SHIFT+group = destination; X length; Y shape",
+   "refLocation": "out card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "effects#11.9.1-sidechain",
+   "note": ""
+  },
+  {
+   "claim": "Sidechain reacts to note triggers, works with volume-zero pad",
+   "refLocation": "out tips",
+   "status": "ok",
+   "mirrorSource": "effects#11.9.1-sidechain",
+   "note": ""
+  },
+  {
+   "claim": "Knob X BPM range 60-180; typed BPM 40-399; '.' gives decimals",
+   "refLocation": "tempo card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "modes#8.4-tempo",
+   "note": ""
+  },
+  {
+   "claim": "Knob Y in TEMPO = record metronome volume",
+   "refLocation": "tempo card",
+   "status": "ok",
+   "mirrorSource": "modes#8.4-tempo",
+   "note": ""
+  },
+  {
+   "claim": "-/+ in TEMPO changes BPM by one",
+   "refLocation": "MODES table",
+   "status": "unsupported",
+   "mirrorSource": "buttons-and-combos#4.3-minus-and-plus",
+   "note": "Only 'adjust tempo' is listed."
+  },
+  {
+   "claim": "Swing is stored per project",
+   "refLocation": "tempo tips",
+   "status": "ok",
+   "mirrorSource": "whats-new (os 2.0 smaller features)",
+   "note": ""
+  },
+  {
+   "claim": "SHIFT+TEMPO live loop: hold to set length; X slides, Y length; TEMPO exits now, MAIN exits next bar",
+   "refLocation": "loop card; Atalhos",
+   "status": "ok",
+   "mirrorSource": "functions#10.5-loop",
+   "note": ""
+  },
+  {
+   "claim": "Loop does not alter what is recorded",
+   "refLocation": "loop card",
+   "status": "unsupported",
+   "mirrorSource": "functions#10.5-loop",
+   "note": "Plausible; not stated."
+  },
+  {
+   "claim": "SHIFT+ERASE opens system; -/+ navigates; ENTER confirms; SHIFT+ENTER back; MAIN exits; codes typed + ENTER",
+   "refLocation": "Sistema",
+   "status": "ok",
+   "mirrorSource": "system; how-to#12.1",
+   "note": ""
+  },
+  {
+   "claim": "System code 100-102 MIDI clock off(default)/in/out",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 110-127 MIDI channel (110 all/send 1; 111-126 ch1-16; 127 only pads with channel in sound edit)",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 130-131 MIDI thru off/on",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 140-141 reset controllers at stop: 140 off (default), 141 on",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 200-202 sync in 1/8, 1/16 (default), 24 PPQN",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 210-212 sync out 1/8, 1/16 (default), 24 PPQN",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 300-302 pad velocity off (default)/high/low",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 310-311 sample audition on/off",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 320-322 LED brightness low/mid/high",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 330-331 knob/fader takeover scaling (default)/catch",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 400-402 metronome rec+play / rec only (default) / count-in only",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 410-412 scene change immediate (default) / bar end / pattern end",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 420-421 song loop off/on",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 430-431 PLAY from current bar / pattern start",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 500-502 recording rate low/mid/high(default)",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "System code 510-511 USB audio input sampler only (default) / + live monitoring",
+   "refLocation": "Sistema table",
+   "status": "ok",
+   "mirrorSource": "system#settings table",
+   "note": ""
+  },
+  {
+   "claim": "301 = pads sensitive to force 'alta'; 302 'baixa'",
+   "refLocation": "lesson 12",
+   "status": "ok",
+   "mirrorSource": "system (300-302); how-to#12.1",
+   "note": "Mirror explains: HI = play with soft touch, LOW = for vigorous playing. Reference omits that rule of thumb."
+  },
+  {
+   "claim": "Mirror inconsistency to watch: whats-new 2.0.2 says 140=on/141=off; system page says 140=off(default)/141=on",
+   "refLocation": "Sistema (follows system page)",
+   "status": "ok",
+   "mirrorSource": "system vs whats-new#2.0.2",
+   "note": "Reference follows the system page. Use system page."
+  },
+  {
+   "claim": "Sync recipes: two K.O. II both 1/16 in and out, cable out->in",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.4",
+   "note": ""
+  },
+  {
+   "claim": "PO following K.O. II: PO on SY2, K.O. II sync out 8, press play on PO then K.O. II",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.5",
+   "note": ""
+  },
+  {
+   "claim": "K.O. II following PO: split TRS cable, right to audio in, left to sync in, PO SY1, sync in 8",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.6",
+   "note": ""
+  },
+  {
+   "claim": "Old drum machine: sync out to K.O. II sync in via DIN adaptor (MIDI cable not usable), sync in 24",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.7; hardware-overview#1.3-sync-connections",
+   "note": ""
+  },
+  {
+   "claim": "MIDI keyboard: TRS cable or USB through a host; notes recognised automatically; CC1 vibrato, CC12/13 FX X/Y, CC64 sustain",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.8; system#14.5-midi-cc-map",
+   "note": ""
+  },
+  {
+   "claim": "Sequence external MIDI: sound edit MIDI page X channel, Y root note; clock in system MIDI > clock",
+   "refLocation": "Sistema cards",
+   "status": "ok",
+   "mirrorSource": "how-to#12.9",
+   "note": ""
+  },
+  {
+   "claim": "Error codes E.01-E.03 hardware; E.05, E.10-E.12 file system, fix by formatting",
+   "refLocation": "Sistema",
+   "status": "ok",
+   "mirrorSource": "system#14.4-error-codes",
+   "note": ""
+  },
+  {
+   "claim": "Visor shows 3 digits: bar.beat.step in MAIN, sound 1-999 in SOUND, BPM 40-399, scene/pattern 1-99, TRK/PTN/SND/FDR with ERASE",
+   "refLocation": "Visor digits table",
+   "status": "ok",
+   "mirrorSource": "modes; play-and-record#9.6-erase-undo; whats-new",
+   "note": ""
+  },
+  {
+   "claim": "With TIC lit, the position is in ticks / TIC icon = free-time ticks",
+   "refLocation": "Visor digits; icon TIC; SC 'Tempo livre'",
+   "status": "contradiction",
+   "mirrorSource": "whats-new (os 2.0: steps shown with the TIC display after bar 10)",
+   "note": "Mirror: TIC display is used for steps when the position would not fit after bar 9 (e.g. 10.1.2). Free-time nudge is in ticks (9.2) but the icon is not described as a free-time marker."
+  },
+  {
+   "claim": "Display has about 60 icons",
+   "refLocation": "Visor intro",
+   "status": "contradiction",
+   "mirrorSource": "screen",
+   "note": "Mirror: 'custom display that features 66 unique icons'. Reference draws 60 chips."
+  },
+  {
+   "claim": "Icon map comes from PDF manual 1.1.2 because guide table is an image",
+   "refLocation": "Visor footnote",
+   "status": "ok",
+   "mirrorSource": "screen#3.1-icon-map (image only)",
+   "note": "Confirmed: the mirror icon map is an image, so no icon meaning can be text-verified."
+  },
+  {
+   "claim": "Individual icon meanings (SMP, STR, ST, MONO, MET, MUTE, COMP/valve, A.SV, NEW, PC, AUTO, Q, FREE, LOOP, 123 etc.)",
+   "refLocation": "Visor icon table",
+   "status": "unsupported",
+   "mirrorSource": "screen#3.1-icon-map (image)",
+   "note": "Cannot be checked against mirror text. Spot checks below."
+  },
+  {
+   "claim": "UNDO umbrella lit when undo possible",
+   "refLocation": "icon UNDO",
+   "status": "ok",
+   "mirrorSource": "modes#8.3-main (undo)",
+   "note": ""
+  },
+  {
+   "claim": "MIDI/USB icon lights when MIDI notes arrive",
+   "refLocation": "icon MIDI/USB",
+   "status": "ok",
+   "mirrorSource": "how-to#12.8 step 2",
+   "note": ""
+  },
+  {
+   "claim": "USB icon is lit just by having the cable connected",
+   "refLocation": "icon USB; SC 'Ligado ao computador'",
+   "status": "unsupported",
+   "mirrorSource": "how-to#12.8 step 2",
+   "note": "Mirror: icon lights when notes are detected over USB."
+  },
+  {
+   "claim": "CHOP icon = scissors, lit in chop mode",
+   "refLocation": "icon CHOP; SC 'Fatiando'",
+   "status": "unsupported",
+   "mirrorSource": "whats-new#2.0.2 ('small trims would not enable the scissors icon')",
+   "note": "Mirror associates the scissors with a trimmed sample, not chop mode. Possible mislabel; verify on device."
+  },
+  {
+   "claim": "A.SV icon = auto-saving",
+   "refLocation": "icon A.SV",
+   "status": "unsupported",
+   "mirrorSource": "whats-new (os 2.0: 'no longer need the brain icon to show unsaved changes')",
+   "note": "Brain/face-profile icon historically showed UNSAVED changes and was retired in 2.0."
+  },
+  {
+   "claim": "Stereo icon: stereo sample uses two voices",
+   "refLocation": "icon ST",
+   "status": "contradiction",
+   "mirrorSource": "whats-new#increased-polyphony",
+   "note": "2.0 gives 16 mono / 12 stereo voices, i.e. stereo is not simply 2 voices (it was 12 mono / 6 stereo before 2.0)."
+  },
+  {
+   "claim": "Battery icon blinks when low",
+   "refLocation": "icon BAT",
+   "status": "unsupported",
+   "mirrorSource": "whats-new (BAT message on power dips / critical low)",
+   "note": "Mirror describes a BAT text message and clean reboot, not a blinking icon."
+  },
+  {
+   "claim": "Example display strings TRM, CHP, DLY, OUT, LOP, IN, MIC, EDIT, 104, 1.48, 301",
+   "refLocation": "Visor situations",
+   "status": "unsupported",
+   "mirrorSource": "whats-new (TRI, tim, rev, EQU, BLU, H.MI, M.MI, RSP, RES, SET, DEL, CLR, FMT, LOK, BAT, FUL, FDR, ln.1/len:1)",
+   "note": "Reference admits these are examples. Mirror shows real strings: 'TRI' (not TRM), 'tim', 'rev', 'EQU', 'rsp', 'smp', 'rec', 'thr', 'RES/SET', 'DEL/CLR', 'FMT', 'LOK', 'BAT', 'FUL'."
+  },
+  {
+   "claim": "Lesson 'Projeto novo': MAIN + pad 6 opens project 6; SOUND, group A, pad, -/+, SHIFT++, SOUND+number+ENTER",
+   "refLocation": "Licoes 2",
+   "status": "ok",
+   "mirrorSource": "get-started#7.1 steps 1-3; modes#8.1-sound",
+   "note": ""
+  },
+  {
+   "claim": "Lesson 'Gravar ao vivo' flow (REC, PLAY, pads, REC exits, SHIFT+B, REC++, PLAY, SHIFT+MAIN)",
+   "refLocation": "Licoes 3",
+   "status": "ok",
+   "mirrorSource": "get-started#7.1 steps 5-6; play-and-record#9.1",
+   "note": ""
+  },
+  {
+   "claim": "Lesson 'Sequenciar passo a passo' flow",
+   "refLocation": "Licoes 4",
+   "status": "ok",
+   "mirrorSource": "get-started#7.2",
+   "note": ""
+  },
+  {
+   "claim": "Swing 'atrasa as notas pares' (delays even steps)",
+   "refLocation": "Licoes 4 timing y",
+   "status": "unsupported",
+   "mirrorSource": "functions#10.4-timing",
+   "note": "Mirror only says Y controls swing."
+  },
+  {
+   "claim": "Lesson 'Baixo e melodia' (group B, sound 400-499, KEYS, octave, scale, REC, PLAY; commit; melody in C)",
+   "refLocation": "Licoes 5",
+   "status": "ok",
+   "mirrorSource": "get-started#7.1 steps 7-10",
+   "note": "Note: get-started still says scale is changed in system settings (outdated; how-to#12.2 says KEYS+Y)."
+  },
+  {
+   "claim": "Lesson Efeitos / Fader / Copiar / Scenes / Sistema flows",
+   "refLocation": "Licoes 8-12",
+   "status": "ok",
+   "mirrorSource": "effects; play-and-record#9.4; modes#8.3.1; system",
+   "note": ""
+  },
+  {
+   "claim": "Lesson 'Conhecer o painel': X and Y are always the two parameters of the current screen",
+   "refLocation": "Licoes 1",
+   "status": "ok",
+   "mirrorSource": "buttons-and-combos#4.6-x-and-y",
+   "note": ""
+  }
+ ],
+ "missingOs26": [
+  {
+   "item": "Version labelling",
+   "detail": "Mirror guide is ver 2.6 and original/releases.json lists firmware 2.6.1 with note 'OS 2.6 is a stability and MIDI update'. whats-new.txt itself has no '2.6' heading: its newest block is 'os 2.5' (usb audio, reverse, sample rate, mono 40 s, equal chop, arpeggio) followed by an unlabeled long changelog (audio/sampling, sequencer/performance, keys mode, MIDI/sync, improvements). The reference already covers the headline 2.5 features. Treat the changelog bullets below as the 'new vs reference' list.",
+   "source": "whats-new#os-2.5; original/releases.json"
+  },
+  {
+   "item": "SHIFT+FADER (fader reset/recall) is disabled during playback",
+   "detail": "Reference shows it as unconditional (Atalhos, Fader card, lesson 9).",
+   "source": "whats-new (Sequencer and Performance) + play-and-record#9.4-fader"
+  },
+  {
+   "item": "FX+GROUP solo now also selects that group as the active edit group",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Playback position display in SOUND EDIT TRI shows seconds while a pad is held; SHIFT+X/Y trim fine-tune zooms to a 1 second window",
+   "detail": "Reference says 'uma barra'.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Long sample names scroll in a loop when holding a pad in SOUND",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Timing correct per-pad shift moves notes by one tick",
+   "detail": "Reference gives no unit.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Improved timestretching (heavily stretched samples cleaner); BAR time stretch correct in non-4/4",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Trim points preserved when exporting/re-importing via EP Sample Tool; sample trim crop writes file permanently",
+   "detail": "Crop covered; export/import behaviour not.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Per-pad copy/paste fix: pasting a single track (TRK) no longer shortens destination pattern",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Undo umbrella lights when erasing notes with ERASE+GROUP while playing",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Songs no longer cut sounds instantly at song end; song stops at end and returns to start position (2.0.1); max 99 positions x 99 bars = 9,801 bars",
+   "detail": "Not in reference.",
+   "source": "whats-new#os-2.0 and 2.0.1"
+  },
+  {
+   "item": "MIDI: identity request/reply over TRS MIDI; CC12/13 for FX X/Y (covered); CC64 sustain (covered); program change support removed in 2.0.2; MIDI note map 36-83 (groups A-D) and bank select for sounds 1-999",
+   "detail": "Only CC list is in reference.",
+   "source": "whats-new; system#14.1, 14.2, 14.5"
+  },
+  {
+   "item": "FX dry/wet change: reverb, delay, chorus keep more dry signal as wet rises; mono panning is constant power",
+   "detail": "Not in reference.",
+   "source": "whats-new (improvements)"
+  },
+  {
+   "item": "BAT message and clean reboot on battery power dips (2.5) and BAT shown when powering down on critical battery",
+   "detail": "Reference describes a blinking battery icon only.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Sync: SYNC 16/24 IN handles noisy start/stop; PO sync (SYNC 8) auto-start restarts from beginning; BLE MIDI clock jitter reduced; MIDI SPP relative to song start",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Firmware update rewritten for robustness",
+   "detail": "Not in reference.",
+   "source": "whats-new"
+  },
+  {
+   "item": "Menu path for recording sample rate: SHIFT+ERASE, + to 'smp', ENTER 'rec', ENTER, -/+ lo/mid/hi; reverse path: SHIFT+SOUND, + to 'tim', X until 'rev'",
+   "detail": "Reference gives only the numeric codes / generic text.",
+   "source": "whats-new (sample rate, reverse)"
+  },
+  {
+   "item": "Real on-screen strings: tim, rev, EQU, BLU, H.MI, M.MI, RSP/rsp, smp, rec, thr, TRI, RES, SET, DEL, CLR, FMT, LOK, BAT, FUL, ln.1 / len:1",
+   "detail": "Useful to replace invented read-outs.",
+   "source": "whats-new; play-and-record; system; erase-drive"
+  },
+  {
+   "item": "Hands-free sampling stops automatically after 20 s; stereo 20 s vs mono 40 s; disk-low warning below 20 s (covered)",
+   "detail": "Auto-stop not in reference.",
+   "source": "whats-new#2.0.1"
+  },
+  {
+   "item": "Larger note intervals 1/1, 1/2, 1/4 and latched note repeat (covered); note repeat 1 can play a sampled loop",
+   "detail": "Loop use not in reference.",
+   "source": "functions#10.4.1-note-repeat"
+  },
+  {
+   "item": "KEYS: when exceeding the highest octave the notes repeat; octave wraps",
+   "detail": "Not in reference.",
+   "source": "play-and-record#9.3-keys"
+  },
+  {
+   "item": "Empty MIDI-only pad: hold SOUND and type 000 on a pad",
+   "detail": "Not in reference.",
+   "source": "how-to#12.9"
+  },
+  {
+   "item": "Hardware: sync dual 8th (two POs with splitter), 16th Eurorack-style start/reset on ring, USB-C MIDI clock and transport, two K.O. II plus K.O. SIDEKICK setup; tech specs (24-bit, 96 PPQN)",
+   "detail": "Partially covered.",
+   "source": "hardware-overview#1.3-sync-connections; tech-specs"
+  },
+  {
+   "item": "Mirror inconsistencies the tutorial should avoid copying",
+   "detail": "(1) whats-new 2.0.2 says 140 on / 141 off, system page says 140 off (default) / 141 on. (2) get-started still says change the scale in system settings; how-to#12.2 and whats-new say KEYS+X/Y. (3) pattern length shows 'ln.1' in one page and 'len:1' in another. (4) sample-rate text writes 'khz' for Hz values (26,250 / 46,875). (5) copy/paste heading for 'copy all sounds in a group' repeats the per-pad pattern heading. (6) 'FX+1' beat repeat and punch-in pad 0/ENTER mentioned only in changelog.",
+   "source": "whats-new; get-started; how-to; system; play-and-record#9.5"
+  }
+ ],
+ "glossaryPtBr": {
+  "_note": "Terms as used in the reference. Bold choice = recommended to keep. English device words are kept as-is in running text.",
+  "hardware": {
+   "button": "botão (botões); 'aperte' = tap, 'segure' = hold, 'toque' = tap/touch; 'solte' = release",
+   "pad": "pad (m., plural pads); 'Pad 7'; 'os 12 pads'; pads viram 'teclado numérico'",
+   "group A-D": "grupo A, B, C, D; informal 'pista' (track)",
+   "knob": "knob (kept in English) 'knob X', 'knob Y'; verb 'gire'",
+   "fader": "fader / 'fader deslizante'; button FADER 'segure FADER'",
+   "display": "visor (main word in reference) / tela (also used); 'três dígitos'; 'ícone'; 'acende/apaga/pisca' for lit/off/blinking; 'luz'/'LED'",
+   "connectors": "OUTPUT saída, INPUT entrada, SYNC in/out, MIDI in/out, USB-C, 'conector', 'cabo', 'chave POWER' (switch), 'alto-falante', 'microfone', 'line in'",
+   "battery": "pilha (pilhas AAA)"
+  },
+  "structure": {
+   "project": "projeto (1 a 9)",
+   "pattern": "pattern (m.) - kept in English, 'trocar o pattern do grupo'",
+   "scene": "scene (f.: 'a scene atual') - kept in English",
+   "song": "song; 'editor de song'; 'posição na song'",
+   "commit": "commit; 'dar commit', 'fazer commit'",
+   "bar / beat / step": "compasso / tempo (note: 'tempo' also = beat) / passo; position 'compasso.tempo.passo'; 'quatro tempos de contagem' count-in",
+   "tempo/BPM": "andamento (BPM); 'tap tempo'; 'metrônomo'; 'fórmula de compasso' (time signature)",
+   "note interval": "intervalo de nota; 'tercina' triplet; 'semicolcheia' 1/16",
+   "tick": "tick"
+  },
+  "sound": {
+   "sound": "som (número do som, 1 a 999)",
+   "sample": "sample (m.); verb 'samplear'; 'gravar um sample'",
+   "library": "biblioteca; 'vaga' = slot",
+   "source": "fonte / entrada (mic, line in, resample, USB)",
+   "input level": "nível de entrada / ganho da entrada",
+   "threshold": "limiar",
+   "hands-free": "mãos livres",
+   "chop": "chop (kept) / 'fatiar', 'fatia'; 'tamanho igual' (equal), 'ataque' (attack), 'ao vivo' (live)",
+   "resample": "resample",
+   "sound edit pages": "Sound, Trim, Envelope, Time, MIDI, Mute group (kept in English); 'página'",
+   "play mode": "modo de tocar: oneshot, key, legato (kept)",
+   "trim": "trim / 'cortar'; 'início', 'comprimento'",
+   "envelope": "ataque (attack), release",
+   "time stretch": "esticamento; modos BPM, BAR, reverso",
+   "pan": "pan",
+   "mute group": "mute group (once 'grupos de corte')",
+   "root note": "nota raiz; 'canal MIDI'"
+  },
+  "performance": {
+   "KEYS": "modo KEYS; 'oitava', 'tom' (key), 'escala' (scale), 'transpor', 'arpejo'",
+   "timing": "timing; 'quantizado' vs 'tempo livre'; 'swing'; 'note repeat'; 'timing correct'; 'deslocar / empurrar a nota'",
+   "record": "gravar; 'armar a gravação'; 'overdub'; 'regravar por cima'; 'contagem'",
+   "loop": "loop ao vivo",
+   "automation": "automação do fader; 'destino do fader'",
+   "FX": "efeito(s) / FX; 'punch-in FX'; 'envio' (send); 'solo do grupo'; 'compressor geral / da saída'; 'sidechain'; 'mergulho' (duck); 'seco' (dry); effect names delay, reverb, distortion, chorus, filter, compressor kept in English; parameters 'drive', 'feedback', 'cor', 'corte', 'ressonancia', 'velocidade'"
+  },
+  "actions": {
+   "erase": "apagar (notes, pattern, sample), 'limpar' (clear scene), 'remover' (sample from memory)",
+   "undo / copy / paste": "desfazer / copiar / colar ('guarda-chuva' = undo umbrella icon)",
+   "lock mode": "modo travado (LOK)",
+   "system settings": "configurações de sistema; 'código'; 'formatar a memória'",
+   "navigate": "'navegar', 'confirmar' (ENTER), 'voltar' (SHIFT+ENTER), 'sair' (MAIN)"
+  },
+  "conventions": {
+   "combo notation": "'A + B' = together/hold A then press B; 'A depois B' = sequence; 'Segure SHIFT e aperte X'",
+   "ui labels": "tabs: Explorar, Funções, Lições, Treino, Atalhos, Conceitos, Visor, Sistema",
+   "UI buttons": "Continuar, Pular passo, Recomeçar lição, Próxima pergunta, Mostrar resposta, Soltar botoes, Ficha completa",
+   "feedback": "'Isso.' (correct), 'Certo.', 'Não é essa.', 'Cuidado.' (warning)",
+   "section labels": "Como entrar; O que cada controle faz aqui; Passo a passo; Detalhes e dicas"
+  }
+ },
+ "meta": {
+  "claimsChecked": 226,
+  "counts": {
+   "ok": 189,
+   "contradiction": 8,
+   "unsupported": 29
+  },
+  "caveat": "Mirror whats-new has no explicit 2.6 section. Icon meanings and pad/fader labels are image-only in the mirror and could not be text-verified."
+ }
+}

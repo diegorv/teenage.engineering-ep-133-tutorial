@@ -1,0 +1,1953 @@
+[
+  {
+    "id": "sampler",
+    "term": "sampler",
+    "termEn": "sampler",
+    "summary": "Um sampler é um instrumento que grava pedaços de som e deixa você tocar e organizar esses pedaços como uma música.",
+    "body": "Um sample é uma gravação de áudio curta que pode ser usada numa faixa. O EP-133 K.O. II é, nas palavras do guia, um sampler e compositor: você grava sons com o microfone embutido ou pela entrada de linha, ou usa os sons que já vêm no aparelho, e toca esses sons nos pads. Um sequenciador interno grava o que você toca e toca de novo. Para montar uma música você escolhe sons, grava o que toca em patterns e organiza os patterns em scenes.",
+    "numbers": [
+      "12 pads e 4 grupos",
+      "999 vagas de sample",
+      "128 MB de memória",
+      "6 efeitos embutidos"
+    ],
+    "related": [
+      "sample",
+      "som",
+      "pad",
+      "projeto",
+      "pattern",
+      "gravacao-ao-vivo"
+    ],
+    "sources": [
+      {
+        "page": "hardware-overview",
+        "anchor": "EP-highlights"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "projeto",
+    "term": "projeto",
+    "termEn": "project",
+    "summary": "Um projeto é a composição em que você está trabalhando; pense nele como uma música.",
+    "body": "O K.O. II tem espaço para 9 projetos. Cada projeto tem 4 grupos, cada grupo tem até 99 patterns, e os patterns se organizam em até 99 scenes. Para trocar de projeto, segure [MAIN] e segure um dos pads de [1] a [9]. Um toque rápido no pad, em vez disso, vai para a scene com esse número (veja a nota sobre essa diferença). Quando o aparelho sai da caixa, os projetos 1 a 5 já vêm com sons e os projetos 6 a 9 estão vazios; use um vazio para começar do zero. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto.",
+    "numbers": [
+      "9 projetos",
+      "4 grupos por projeto",
+      "99 patterns por grupo",
+      "99 scenes por projeto",
+      "de fábrica: projetos 1 a 5 com sons, 6 a 9 vazios"
+    ],
+    "related": [
+      "grupo",
+      "scene",
+      "swing",
+      "tom-e-escala",
+      "sound-edit",
+      "salvar"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em modes 8.3 o guia diz que segurar MAIN e escolher os pads 1 a 9 troca de projeto, e também que segurar MAIN e digitar o número nos pads troca de scene (o changelog do OS 2.0 confirma: MAIN + numpad vai para qualquer scene de 1 a 99). O guia não explica a diferença; o cheat sheet diz que um toque rápido no pad vai para a scene e segurar o pad troca de projeto."
+  },
+  {
+    "id": "grupo",
+    "term": "grupo",
+    "termEn": "group",
+    "summary": "Um grupo é uma coleção de 12 sons, um por pad; cada projeto tem 4 grupos, de A a D.",
+    "body": "Os botões [A] a [D] escolhem o grupo. Cada grupo tem os seus 12 sons, os seus 99 patterns e as suas configurações de pad, que ficam salvas por projeto. Como cada grupo tem o seu próprio pattern, você pode gravar a bateria num grupo e o baixo em outro. O guia sugere [A] para bateria, [B] para baixo, [C] para melodias e [D] para loops e samples (deixe o D vazio para samplear depois). É só uma sugestão: você pode pôr o som que quiser em qualquer grupo.",
+    "numbers": [
+      "4 grupos (A a D) por projeto",
+      "12 sons (pads) por grupo",
+      "99 patterns por grupo"
+    ],
+    "related": [
+      "pad",
+      "pattern",
+      "som",
+      "efeitos",
+      "mute-group"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.1-groups"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "pad",
+    "term": "pad",
+    "termEn": "pad",
+    "summary": "Os 12 pads são os botões onde você toca os sons; eles também servem de teclado numérico.",
+    "body": "Cada pad pode ter um som. Você aperta o pad para ouvir o som e, durante a gravação, para registrar a nota. Quando um pad é gravado num passo, ele acende; no modo [SAMPLE] os pads piscam para avisar que podem receber um sample. Os pads também funcionam como teclado numérico (7 8 9 / 4 5 6 / 1 2 3 / . 0 ENTER) para digitar valores: o número de um som (segure [SOUND]), uma scene (segure [MAIN]), um pattern (segure um grupo), o andamento (segure [TEMPO], com [.] para decimais) ou um código das configurações do sistema.",
+    "numbers": [
+      "12 pads",
+      "12 sons por grupo"
+    ],
+    "related": [
+      "grupo",
+      "som",
+      "velocidade",
+      "configuracoes-de-sistema"
+    ],
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.2-pads"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "EP-highlights"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "som",
+    "term": "som",
+    "termEn": "sound",
+    "summary": "Um som é o sample que está ligado a um pad; o número dele aparece no visor.",
+    "body": "No modo [SOUND] você decide qual sample vai em cada pad. Escolha um grupo, escolha um pad e aperte [-] ou [+] para trocar o som, ou segure [SOUND] e digite o número do som nos pads. [SHIFT] com [-] ou [+] pula de dez em dez. O guia usa as palavras som e sample quase como sinônimos. Com o pad apertado no modo SOUND, o visor mostra o nome do sample, mas só se ele foi importado ou renomeado com o EP Sample Tool. O knob [X] muda o volume (AMP) e o knob [Y] muda a afinação (PTC) do som.",
+    "numbers": [
+      "sons numerados de 1 a 999"
+    ],
+    "related": [
+      "sample",
+      "vaga-de-sample",
+      "sound-edit",
+      "pad",
+      "ep-sample-tool"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sample",
+    "term": "sample",
+    "termEn": "sample",
+    "summary": "Um sample é uma gravação de áudio curta que pode ser usada numa música.",
+    "body": "Você captura sons ao redor com o microfone embutido, ou usa a entrada de linha estéreo para samplear um sintetizador, um microfone CM-15 ou até um celular. Depois de gravado, o sample vai para a biblioteca de sons e pode ser tocado num pad e gravado no sequenciador. Samplear é o verbo que usamos aqui para gravar um sample. Você também pode trazer arquivos de áudio do computador com o EP Sample Tool.",
+    "numbers": [
+      "samples mono de até 40 s",
+      "limite normal de 20 s por sample"
+    ],
+    "related": [
+      "som",
+      "samplear",
+      "vaga-de-sample",
+      "fonte-de-entrada",
+      "ep-sample-tool"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "vaga-de-sample",
+    "term": "vaga de sample (biblioteca de sons)",
+    "termEn": "sample slot / sound library",
+    "summary": "As vagas são os lugares numerados, de 1 a 999, onde os samples ficam guardados na biblioteca de sons do aparelho.",
+    "body": "O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro. Todo sample que você grava vai para a biblioteca na próxima vaga livre e é atribuído automaticamente, em ordem. Para escolher a vaga, segure [SOUND], digite o número nos pads (por exemplo 3, 0, 3), aperte [ENTER] e depois [SAMPLE]. Os sons de fábrica ficam organizados por tipo: bumbos de 1 a 99, caixas de 100 a 199, chimbais de 200 a 299, percussão de 300 a 399, baixos de 400 a 499 e sons melódicos de 500 a 599. De fábrica vêm mais de 300 samples.",
+    "numbers": [
+      "999 vagas",
+      "128 MB de memória",
+      "bumbos 1-99",
+      "caixas 100-199",
+      "chimbais 200-299",
+      "percussão 300-399",
+      "baixos 400-499",
+      "melódicos 500-599",
+      "mais de 300 samples de fábrica"
+    ],
+    "related": [
+      "som",
+      "sample",
+      "taxa-de-amostragem",
+      "apagar",
+      "ep-sample-tool"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.8-sample"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "taxa-de-amostragem",
+    "term": "taxa de amostragem",
+    "termEn": "sample rate",
+    "summary": "A taxa de amostragem diz com quanto detalhe o som é gravado; taxas mais baixas ocupam menos memória e soam mais lo-fi.",
+    "body": "Você escolhe a taxa de gravação nas configurações do sistema: aperte [SHIFT] + [ERASE], vá até smp e depois rec, e escolha lo, mid ou hi. O hi é o padrão e a qualidade normal do K.O. II. O guia diz que lo é bem lo-fi e que mid dá um pouco de caráter. Samples importados pelo EP Sample Tool mantêm a taxa original se ela for menor que 46875, o que economiza espaço.",
+    "numbers": [
+      "lo: 26.250",
+      "mid: 32.000",
+      "hi: 46.875 (padrão)",
+      "cerca de 100 minutos de áudio mono 11,025 kHz/16 bits cabem em 128 MB"
+    ],
+    "related": [
+      "vaga-de-sample",
+      "ep-sample-tool",
+      "configuracoes-de-sistema"
+    ],
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "choose-your-sample-rate"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em whats-new e na tabela de sistema o guia escreve 'khz' depois de 26,250, 32,000 e 46,875, mas em functions 10.2 a mesma taxa aparece como 46875 sem unidade e o valor 11.025 kHz mostra a unidade correta. Tratamos esses números como Hz."
+  },
+  {
+    "id": "pattern",
+    "term": "pattern",
+    "termEn": "pattern",
+    "summary": "Um pattern é a sequência de notas gravada num grupo; cada grupo guarda até 99 por projeto.",
+    "body": "O pattern guarda o que você grava num grupo: quais pads tocam e em que momento. Cada pattern tem no máximo 99 compassos. Para escolher o pattern, segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads; segure vários grupos para mudar os patterns de todos de uma vez. [SHIFT] + [A] encontra o próximo pattern vazio. Os patterns de vários grupos se juntam numa scene.",
+    "numbers": [
+      "99 patterns por grupo, por projeto",
+      "máximo de 99 compassos por pattern",
+      "1 compasso por padrão"
+    ],
+    "related": [
+      "grupo",
+      "scene",
+      "comprimento-do-pattern",
+      "gravacao-ao-vivo",
+      "copiar-e-colar"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "comprimento-do-pattern",
+    "term": "comprimento do pattern",
+    "termEn": "pattern length",
+    "summary": "O comprimento do pattern é quantos compassos ele tem antes de voltar ao início.",
+    "body": "Todo pattern novo começa com 1 compasso. Com o aparelho parado, aperte [RECORD] (a gravação fica armada) e depois [+] para aumentar ou [-] para diminuir. Com o pattern tocando, segure [RECORD] e aperte [+] ou [-]. Em gravação armada (depois de apertar [RECORD]), [SHIFT] + [+] duplica as notas existentes e dobra o comprimento. Se a sua linha é maior que o pattern e você acaba tocando por cima dela, aumente o comprimento.",
+    "numbers": [
+      "1 compasso por padrão",
+      "máximo de 99 compassos por pattern"
+    ],
+    "related": [
+      "pattern",
+      "compasso",
+      "gravacao-ao-vivo"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz só para segurar RECORD e apertar PLUS, sem separar parado e tocando; seguimos play-and-record 9.1, mais específico. O visor mostra o comprimento como ln.1 em get-started 7.1 e len:1 em 7.2."
+  },
+  {
+    "id": "scene",
+    "term": "scene",
+    "termEn": "scene",
+    "summary": "Uma scene é um arranjo de patterns: as seções que formam uma música.",
+    "body": "Cada projeto guarda até 99 scenes. Para escolher a scene, segure [MAIN] e aperte [-] ou [+] (de 01 a 99), ou segure [MAIN] e toque rapidamente o número nos pads (segurar um pad de [1] a [9] troca de projeto). Com scenes você monta a estrutura da música rápido e testa variações sem parar o som, usando o commit. Nas configurações do sistema (seq > scn) você escolhe quando a troca de scene acontece: na hora (padrão), no fim do compasso ou no fim do pattern.",
+    "numbers": [
+      "99 scenes por projeto",
+      "troca de scene: tic (imediata, padrão), bar ou ptn"
+    ],
+    "related": [
+      "pattern",
+      "commit",
+      "song",
+      "formula-de-compasso",
+      "projeto"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em modes 8.3 o guia diz que segurar MAIN e escolher os pads 1 a 9 troca de projeto, e também que segurar MAIN e digitar o número nos pads troca de scene (o changelog do OS 2.0 confirma: MAIN + numpad vai para qualquer scene de 1 a 99). O guia não explica a diferença; o cheat sheet diz que um toque rápido no pad vai para a scene e segurar o pad troca de projeto."
+  },
+  {
+    "id": "song",
+    "term": "song",
+    "termEn": "song / song mode",
+    "summary": "Uma song junta scenes em ordem para a música tocar sozinha do começo ao fim.",
+    "body": "O modo song toca as posições da song, de 1 a 99. Cada posição guarda uma scene e dura o tempo do maior pattern daquela scene. A posição da song é independente de scenes, patterns e grupos, então você pode encadear as scenes na ordem que quiser. A song para quando chega ao fim e volta para a posição onde começou. Com 99 posições e patterns de até 99 compassos, uma song pode chegar a 9.801 compassos.",
+    "numbers": [
+      "99 posições na song",
+      "até 9.801 compassos (99 x 99)"
+    ],
+    "related": [
+      "scene",
+      "pattern",
+      "editor-de-song",
+      "commit"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "6.2-song-mode"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "song-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "editor-de-song",
+    "term": "editor de song",
+    "termEn": "song list editor",
+    "summary": "O editor de song é onde você diz qual scene toca em cada posição da song.",
+    "body": "Para abrir, segure [MAIN] e aperte o pad [ENTER]; o visor mostra a posição atual. [+] vai para a próxima posição e [-] volta uma. [SHIFT] + [A] adiciona uma scene à lista, [SHIFT] com [-] ou [+] troca a scene da posição atual, [SHIFT] + [C] corta a scene e [SHIFT] + [D] insere uma scene. [PLAY] toca a partir da posição escolhida e [SHIFT] + [PLAY] toca desde o início.",
+    "numbers": [
+      "99 posições na song"
+    ],
+    "related": [
+      "song",
+      "scene",
+      "copiar-e-colar"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode"
+      },
+      {
+        "page": "workflow",
+        "anchor": "6.2-song-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "commit",
+    "term": "commit",
+    "termEn": "commit",
+    "summary": "Dar commit guarda o que você montou como uma scene e abre uma nova scene igual, para você continuar sem estragar a anterior.",
+    "body": "Use [SHIFT] + [MAIN] para dar commit. O K.O. II salva os patterns atuais como uma scene e cria uma nova scene baseada nela, ou seja, duplica a scene atual. Isso serve para guardar uma ideia de que você gostou antes de passar para a próxima, e para criar variações sem sobrescrever a seção anterior. O guia recomenda dar commit antes de gravar sons novos por cima (punch in) e quantas vezes você quiser, para montar a estrutura da música rápido.",
+    "numbers": [],
+    "related": [
+      "scene",
+      "pattern",
+      "song",
+      "punch-in-fx"
+    ],
+    "sources": [
+      {
+        "page": "workflow",
+        "anchor": "6.1-commit"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "tres-modos",
+    "term": "os três modos principais",
+    "termEn": "three main modes",
+    "summary": "O K.O. II trabalha em três modos principais: SOUND, MAIN e TEMPO.",
+    "body": "[SOUND] é onde você escolhe e edita os sons dos pads. [MAIN] é a página inicial, onde você grava e organiza projetos, scenes e patterns. [TEMPO] é onde você ajusta o andamento. [SHIFT] abre funções extras a partir de quase todos os botões, como o sound edit ([SHIFT] + [SOUND]).",
+    "numbers": [
+      "3 modos: SOUND, MAIN, TEMPO"
+    ],
+    "related": [
+      "modo-main",
+      "sound-edit",
+      "andamento",
+      "shift"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": null,
+        "note": "A frase de abertura da página modes não tem id."
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.4-shift"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "modo-main",
+    "term": "modo MAIN (página inicial)",
+    "termEn": "main mode",
+    "summary": "MAIN é a página inicial do aparelho, o lugar para onde você sempre volta.",
+    "body": "É em MAIN que você controla projetos, scenes e patterns, arranja songs, grava e toca ao vivo. Aperte [MAIN] para entrar a partir de qualquer página. Em MAIN, [-] e [+] andam pelos passos, o knob [X] ajusta o volume da entrada e o knob [Y] ajusta o envio para os efeitos internos. O K.O. II sequencia por passo.",
+    "numbers": [],
+    "related": [
+      "tres-modos",
+      "passo",
+      "projeto",
+      "scene",
+      "pattern",
+      "efeitos"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "compasso",
+    "term": "compasso",
+    "termEn": "bar",
+    "summary": "O compasso é um bloco de tempo da música que se repete; os patterns são medidos em compassos.",
+    "body": "O guia usa a palavra bar sem defini-la. Pelos exemplos dele, um compasso comum tem quatro tempos: a contagem tem quatro batidas e o exemplo de 'four on the floor' põe um bumbo em cada um dos quatro tempos do compasso 1. Todo pattern novo tem 1 compasso e pode ter até 99. A fórmula de compasso da scene pode ser mudada. Em MAIN, [SHIFT] com [-] ou [+] anda pelos compassos.",
+    "numbers": [
+      "1 compasso por padrão",
+      "até 99 compassos por pattern"
+    ],
+    "related": [
+      "passo",
+      "posicao-no-visor",
+      "comprimento-do-pattern",
+      "formula-de-compasso",
+      "intervalo-de-nota"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "passo",
+    "term": "passo",
+    "termEn": "step",
+    "summary": "Um passo é uma pequena divisão do tempo que mostra em que ponto da batida você está.",
+    "body": "O K.O. II sequencia por passo. Com o aparelho parado, [-] e [+] andam pelos passos do pattern. Para gravar um pad num passo, segure [RECORD] e aperte o pad; o pad acende quando está gravado naquele passo. Passos menores permitem sequências bem precisas, e passos maiores permitem gravar sequências simples muito rápido. O menor tempo que o sequenciador usa é o tick: são 96 ticks por tempo (96 ppqn), e um passo vale 24 ticks.",
+    "numbers": [
+      "96 ticks por tempo (96 ppqn)",
+      "24 ticks por passo"
+    ],
+    "related": [
+      "intervalo-de-nota",
+      "sequenciamento-por-passo",
+      "posicao-no-visor",
+      "deslocar-nota"
+    ],
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "tech-specs",
+        "anchor": null,
+        "note": "A página tech-specs não tem ids."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "posicao-no-visor",
+    "term": "posição no visor (1.1.1)",
+    "termEn": "position display",
+    "summary": "Em MAIN o visor mostra a posição da batida em três números, como 1.1.1.",
+    "body": "Segure [SHIFT] e aperte [-] até o visor mostrar 1.1.1: esse é o primeiro passo do pattern. O guia põe bumbos em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 (os quatro tempos do compasso 1). Pelos exemplos, o primeiro número é o compasso, o segundo é o tempo e o terceiro é o passo dentro do tempo; essa leitura é nossa, o guia não explica o formato. Depois do compasso 10 uma posição como 10.1.2 não cabe no visor, então os passos aparecem no formato TIC.",
+    "numbers": [
+      "1.1.1 = primeiro passo do pattern"
+    ],
+    "related": [
+      "compasso",
+      "passo",
+      "quatro-no-chao",
+      "sequenciamento-por-passo"
+    ],
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "quatro-no-chao",
+    "term": "four on the floor e back beat",
+    "termEn": "four on the floor / back beat",
+    "summary": "Dois ritmos clássicos do guia: bumbo em todos os tempos e caixa nos tempos 2 e 4.",
+    "body": "O guia ensina a sequenciar passo a passo com estes exemplos. Bumbo nas posições 1.1.1, 1.2.1, 1.3.1 e 1.4.1 se chama four on the floor. Caixa em 1.2.1 e 1.4.1 se chama back beat. Juntos, formam uma batida básica que você pode usar para praticar o sequenciamento por passo.",
+    "numbers": [],
+    "related": [
+      "posicao-no-visor",
+      "sequenciamento-por-passo",
+      "passo"
+    ],
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "intervalo-de-nota",
+    "term": "intervalo de nota (timing)",
+    "termEn": "note interval / timing",
+    "summary": "O intervalo de nota diz em quantas partes iguais o compasso é dividido para gravar; 1/16 é o padrão.",
+    "body": "Aperte [TIMING] e gire o knob [X] para escolher. O guia aceita 1/1, 1/2, 1/4, 1/8, 1/8T, 1/16, 1/16T e 1/32. O número é a quantidade de passos por compasso (1/16 são 16 passos). O T quer dizer tercina: 1/8T são 12 passos e 1/16T são 24 passos por compasso. Mais passos por compasso (como 1/32) deixam você gravar com mais detalhe; menos passos (como 1/4) são ótimos para sequenciar rápido. O intervalo de nota e o swing valem antes de gravar, não depois.",
+    "numbers": [
+      "1/1, 1/2, 1/4, 1/8, 1/8T, 1/16 (padrão), 1/16T, 1/32",
+      "1/8T = 12 passos por compasso",
+      "1/16T = 24 passos por compasso"
+    ],
+    "related": [
+      "passo",
+      "quantizacao-e-tempo-livre",
+      "swing",
+      "repeticao-de-nota",
+      "compasso"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.7-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "larger-note-intervals"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em play-and-record 9.2 o guia diz que intervalos menores dão mais precisão e intervalos maiores dão rapidez; em get-started 7.2 diz que um intervalo mais alto dá mais detalhe. Aqui usamos o número de passos por compasso: mais passos, mais detalhe."
+  },
+  {
+    "id": "quantizacao-e-tempo-livre",
+    "term": "quantizado e tempo livre",
+    "termEn": "quantize / free time",
+    "summary": "Quantizado encaixa o que você toca na grade do intervalo de nota; tempo livre grava exatamente como você tocou.",
+    "body": "Em [TIMING], [-] liga o modo quantizado e [+] liga o tempo livre. A gravação quantizada sempre ajusta o que você grava ao intervalo de nota escolhido, o que deixa tudo no tempo. O tempo livre mantém a pegada solta e grava exatamente como você tocou. Isso vale na hora de gravar: o intervalo de nota e o swing atuam antes da gravação e não depois.",
+    "numbers": [],
+    "related": [
+      "intervalo-de-nota",
+      "timing-correct",
+      "deslocar-nota",
+      "swing"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "swing",
+    "term": "swing",
+    "termEn": "swing",
+    "summary": "Swing dá balanço à batida, mudando o ritmo certinho da grade.",
+    "body": "Aperte [TIMING] e gire o knob [Y]. O swing só vale para os intervalos de nota 1/8 e 1/16. Ele é uma configuração do projeto, e não global: cada projeto guarda o seu. No timing correct ([SHIFT] + [TIMING]), o knob [Y] também ajusta o swing quando o intervalo é 8 ou 16.",
+    "numbers": [
+      "só vale para 1/8 e 1/16"
+    ],
+    "related": [
+      "intervalo-de-nota",
+      "projeto",
+      "timing-correct"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "repeticao-de-nota",
+    "term": "repetição de nota",
+    "termEn": "note repeat",
+    "summary": "Repetição de nota toca o pad sozinho várias vezes, no ritmo do intervalo de nota, enquanto você segura.",
+    "body": "Segure [TIMING] e aperte um pad. É ótimo para gravar um chimbal rápido. Para o aparelho segurar a repetição por você, aperte [TIMING], segure [SHIFT] e aperte o pad; para soltar, repita a combinação com o mesmo pad. A repetição é sensível à pressão quando a velocidade está ligada. Com o intervalo 1/1, a repetição de nota pode tocar um loop sampleado.",
+    "numbers": [],
+    "related": [
+      "intervalo-de-nota",
+      "arpejo",
+      "velocidade",
+      "gravacao-ao-vivo"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "timing-correct",
+    "term": "timing correct",
+    "termEn": "timing correct",
+    "summary": "Timing correct quantiza só um pad ou só algumas notas, sem mexer no resto da batida.",
+    "body": "Abra com [SHIFT] + [TIMING]. Com o aparelho parado, aperte um pad para quantizar todos os passos gravados nele. Tocando, segure um pad para quantizar as notas tocadas enquanto você segura (o visor mostra quantas notas foram corrigidas). O knob [X] escolhe o intervalo de nota e o knob [Y] o swing (quando o intervalo é 8 ou 16). Segure um pad e aperte [-] ou [+] para deslocar todas as notas dele.",
+    "numbers": [],
+    "related": [
+      "quantizacao-e-tempo-livre",
+      "deslocar-nota",
+      "intervalo-de-nota",
+      "swing"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.7-offset-notes"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "deslocar-nota",
+    "term": "deslocar nota (nudge)",
+    "termEn": "offset notes / nudge",
+    "summary": "Deslocar uma nota é empurrá-la um pouco para frente ou para trás para dar mais sentimento à batida.",
+    "body": "Com o aparelho parado, segure [SHIFT] e o pad e aperte [-] ou [+]. No modo quantizado a nota anda de acordo com o intervalo de nota; no tempo livre ela sai da grade e anda em ticks, entre um intervalo e outro. Para deslocar todas as notas de um pad, entre no timing correct com [SHIFT] + [TIMING], segure o pad e aperte [-] ou [+]. A mudança de todas as notas é de um tick por vez.",
+    "numbers": [
+      "1 tick por apertada no timing correct"
+    ],
+    "related": [
+      "passo",
+      "quantizacao-e-tempo-livre",
+      "timing-correct"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.7-offset-notes"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "andamento",
+    "term": "andamento (BPM)",
+    "termEn": "tempo / BPM",
+    "summary": "O andamento é a velocidade da música, medida em BPM (batidas por minuto).",
+    "body": "Aperte [TEMPO] para entrar no modo de andamento e gire o knob [X] para mudar o BPM. Aperte [TEMPO] repetidamente no ritmo para usar o tap tempo. Ou segure [TEMPO] e digite o valor nos pads; use [.] para decimais, por exemplo 120.51. O knob só vai de 60 a 180, mas digitando você vai de 40 a 399 BPM.",
+    "numbers": [
+      "40 a 399 BPM digitando",
+      "60 a 180 BPM no knob [X]"
+    ],
+    "related": [
+      "metronomo",
+      "formula-de-compasso",
+      "detectar-andamento",
+      "time-stretch"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "detectar-andamento",
+    "term": "detectar andamento (tempo match)",
+    "termEn": "tempo match",
+    "summary": "O K.O. II pode escutar um áudio e descobrir o andamento dele para ajustar o projeto a esse som.",
+    "body": "Segure [SAMPLE] e [TEMPO] e toque um áudio na entrada de linha ou no microfone. O K.O. II escuta, encontra o andamento, mostra no visor e muda o andamento do projeto para o mesmo valor. A mesma combinação serve na página time do sound edit, para achar o andamento do áudio de entrada.",
+    "numbers": [],
+    "related": [
+      "andamento",
+      "time-stretch",
+      "fonte-de-entrada"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "metronomo",
+    "term": "metrônomo e contagem",
+    "termEn": "metronome / count-in",
+    "summary": "O metrônomo marca o tempo com cliques; a contagem são quatro batidas antes de a gravação começar.",
+    "body": "Ao apertar [RECORD] e depois [PLAY], você ouve uma contagem de quatro tempos antes de gravar. Por padrão o metrônomo toca só enquanto você grava. Nas configurações do sistema (seq > met) você escolhe: on (com record + play), rec (só gravando, padrão) ou cnt (só na contagem). O volume do metrônomo é o knob [Y] no modo [TEMPO].",
+    "numbers": [
+      "contagem de 4 tempos",
+      "met: on, rec (padrão), cnt"
+    ],
+    "related": [
+      "gravacao-ao-vivo",
+      "andamento",
+      "configuracoes-de-sistema"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.3-turn-on-metronome-while-playing"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "formula-de-compasso",
+    "term": "fórmula de compasso",
+    "termEn": "time signature",
+    "summary": "A fórmula de compasso diz quantos tempos cada compasso tem; pode ser simples como 4/4 ou bem estranha.",
+    "body": "Aperte [MAIN] + [TEMPO] para mudar a fórmula de compasso da scene atual e use os knobs [X] e [Y] para ajustar. O guia cita 4/4 como exemplo simples. O esticamento de tempo no modo BAR funciona corretamente também em fórmulas diferentes de 4/4.",
+    "numbers": [],
+    "related": [
+      "scene",
+      "compasso",
+      "andamento",
+      "time-stretch"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4.1-time-signature"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "gravacao-ao-vivo",
+    "term": "gravação ao vivo",
+    "termEn": "live record",
+    "summary": "Gravar ao vivo é tocar nos pads enquanto o pattern roda e deixar o aparelho registrar tudo.",
+    "body": "Com o aparelho parado, aperte [RECORD] e depois [PLAY]: você ouve uma contagem de quatro tempos e a gravação começa; toque nos pads. Para gravar sem contagem, aperte [RECORD] e [PLAY] juntos. Aperte [PLAY] para parar a gravação e pausar a batida, ou [RECORD] para manter a batida tocando e só parar de gravar. Para gravar desde o início do pattern, e não do compasso atual, aperte [RECORD] para armar a gravação e depois [SHIFT] + [PLAY].",
+    "numbers": [
+      "contagem de 4 tempos"
+    ],
+    "related": [
+      "metronomo",
+      "overdub",
+      "comprimento-do-pattern",
+      "sequenciamento-por-passo",
+      "desfazer"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sequenciamento-por-passo",
+    "term": "sequenciamento por passo",
+    "termEn": "step sequencing",
+    "summary": "Em vez de tocar no tempo, você coloca cada nota em um passo exato do pattern.",
+    "body": "Com o aparelho parado, use [-] e [+] para andar pelos passos. Segure [RECORD] e aperte um pad para gravá-lo no passo atual; o pad acende naquele passo. Para tirar uma nota, segure [ERASE] e aperte o pad. Segure [SHIFT] e gire o knob [X] para mudar a velocidade das notas do passo, ou o knob [Y] para mudar a duração. Com intervalos de nota pequenos o resultado é muito preciso.",
+    "numbers": [
+      "duração: de 1 tick a 1 compasso"
+    ],
+    "related": [
+      "passo",
+      "intervalo-de-nota",
+      "posicao-no-visor",
+      "velocidade",
+      "apagar"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "overdub",
+    "term": "overdub (gravar por cima)",
+    "termEn": "overdub / overwrite",
+    "summary": "Overdub é gravar mais notas por cima de um pattern que já existe, sem apagar o que estava lá.",
+    "body": "Aperte [PLAY] para iniciar o pattern, segure [RECORD] e toque nos pads para adicionar notas à batida. Se errar, apague a nota (veja apagar e desfazer). Para substituir a gravação em vez de somar, aperte [RECORD], [ERASE] e [+]: isso apaga a gravação existente e grava a nova no lugar.",
+    "numbers": [],
+    "related": [
+      "gravacao-ao-vivo",
+      "apagar",
+      "desfazer"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "velocidade",
+    "term": "velocidade (sensibilidade ao toque)",
+    "termEn": "velocity",
+    "summary": "Velocidade é a força com que você toca o pad; ligada, ela muda o volume da nota.",
+    "body": "Nas configurações do sistema (pad > vel) você escolhe: off (sem sensibilidade, padrão), hi (para tocar com pouca força) ou lo (para tocar com mais força). O código 301 liga a velocidade alta. A repetição de nota é sensível à pressão quando a velocidade está ligada, e os punch-in FX também são sensíveis à pressão. Em um passo gravado, [SHIFT] com o knob [X] muda a velocidade de todas as notas, e [SHIFT] com o knob [Y] muda a duração delas.",
+    "numbers": [
+      "pad > vel: off (padrão), hi, lo"
+    ],
+    "related": [
+      "configuracoes-de-sistema",
+      "punch-in-fx",
+      "repeticao-de-nota",
+      "sequenciamento-por-passo"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "modo-keys",
+    "term": "modo KEYS",
+    "termEn": "keys mode",
+    "summary": "No modo KEYS o som de um pad vira um teclado: os 12 pads tocam o mesmo sample em notas diferentes.",
+    "body": "Escolha o pad que você quer e aperte [KEYS]; os pads passam a tocar esse sample em 12 notas, como num teclado (também dá para usar um teclado MIDI conectado). Segure [KEYS] e aperte [-] ou [+] para mudar a oitava; passando da oitava mais alta, as notas da mesma oitava se repetem para você continuar tocando. Para gravar uma nota num passo, segure [RECORD] e aperte o pad; para gravar ao vivo, aperte [RECORD] e [PLAY]. É assim que o guia manda tocar a linha de baixo e a melodia.",
+    "numbers": [
+      "12 pads = 12 notas"
+    ],
+    "related": [
+      "tom-e-escala",
+      "arpejo",
+      "pad",
+      "modo-de-tocar",
+      "midi"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "tom-e-escala",
+    "term": "tom, escala e oitava",
+    "termEn": "key / scale / octave",
+    "summary": "O tom diz qual é a nota principal e a escala diz quais notas os pads tocam; juntos escolhem o clima do modo KEYS.",
+    "body": "No modo KEYS, segure [KEYS] e gire o knob [X] para mudar o tom, ou o knob [Y] para mudar a escala. Segure [KEYS] e aperte um pad para transpor a escala (a nota raiz), e segure [KEYS] com [-] ou [+] para a oitava. A versão atual trouxe três escalas novas: Blues (BLU), Harmônica menor (H.MI) e Melódica menor (M.MI). A escala e o tom ficam salvos por projeto.",
+    "numbers": [
+      "escalas novas: BLU, H.MI, M.MI"
+    ],
+    "related": [
+      "modo-keys",
+      "projeto",
+      "arpejo"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema. Em how-to 12.2 e em whats-new a escala e o tom mudam segurando KEYS e girando os knobs; seguimos esta versão mais nova e específica."
+  },
+  {
+    "id": "arpejo",
+    "term": "arpejo",
+    "termEn": "arpeggio",
+    "summary": "Arpejo toca as notas que você segura uma de cada vez, em sequência, em vez de todas juntas.",
+    "body": "Entre no modo [KEYS], segure [TIMING] e aperte vários pads: as notas são tocadas uma após a outra, na ordem em que você apertou, no ritmo do intervalo de nota. Isso só funciona se o som estiver no modo de tocar oneshot ou legato. Você muda o modo de tocar do som no sound edit, com [SHIFT] + [SOUND].",
+    "numbers": [],
+    "related": [
+      "modo-keys",
+      "repeticao-de-nota",
+      "modo-de-tocar",
+      "intervalo-de-nota"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "arpeggio"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sound-edit",
+    "term": "sound edit",
+    "termEn": "sound edit",
+    "summary": "O sound edit é o menu onde você ajusta como um som toca: modo de tocar, trim, envelope, tempo, MIDI e mute group.",
+    "body": "Escolha o som, depois aperte [SHIFT] + [SOUND]. Use [-] e [+] para passar pelas 6 páginas de edição: sound, trim, envelope, time, midi e mute group. Cada página usa os knobs [X] e [Y]. As edições valem só dentro do projeto selecionado e não regravam o sample em si. Para salvar as edições do som atual, segure [SHIFT] + [SOUND] por dois segundos.",
+    "numbers": [
+      "6 páginas de edição",
+      "salvar: segurar SHIFT + SOUND por 2 s"
+    ],
+    "related": [
+      "som",
+      "modo-de-tocar",
+      "trim",
+      "envelope",
+      "time-stretch",
+      "mute-group",
+      "midi"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "modo-de-tocar",
+    "term": "modo de tocar e pan",
+    "termEn": "play mode / pan",
+    "summary": "O modo de tocar define se um som toca inteiro, várias vezes ao mesmo tempo ou emendando; o pan o posiciona entre esquerda e direita.",
+    "body": "Na página sound do sound edit, o knob [X] escolhe entre oneshot, key e legato. Oneshot toca o sample inteiro, um de cada vez. Key deixa tocar várias cópias do mesmo sample ao mesmo tempo, ótimo para tocar o sample num teclado. Legato também toca um por vez, mas se a nota muda enquanto você segura, o som continua de onde parou. O knob [Y] é o pan: esquerda, direita ou centro.",
+    "numbers": [
+      "3 modos: oneshot, key, legato"
+    ],
+    "related": [
+      "sound-edit",
+      "modo-keys",
+      "arpejo",
+      "polifonia"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "trim",
+    "term": "trim",
+    "termEn": "trim",
+    "summary": "Trim ajusta onde o sample começa e onde termina, para você tocar só o pedaço que quer.",
+    "body": "Na página trim do sound edit, o knob [X] muda o ponto de início e o knob [Y] muda o comprimento. Segure [SHIFT] enquanto gira os knobs para um ajuste mais fino (o zoom vai para uma janela de 1 segundo). Segurando [SHIFT] + [SOUND] na página trim, os pontos são gravados no sample: isso sobrescreve o arquivo e não dá para desfazer. O visor mostra a posição em segundos enquanto você segura um pad.",
+    "numbers": [
+      "janela de zoom de 1 segundo com SHIFT"
+    ],
+    "related": [
+      "sound-edit",
+      "chop",
+      "desfazer"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "envelope",
+    "term": "envelope",
+    "termEn": "envelope",
+    "summary": "O envelope define como o som entra e como ele sai: suave ou seco.",
+    "body": "Na página envelope, o knob [X] controla o ataque (attack): você pode fazer o som entrar suavemente ou tocar exatamente como foi gravado. O knob [Y] controla o release: o som continua tocando depois que você solta o pad ou é cortado na hora. Com isso você cria sons macios ou secos.",
+    "numbers": [],
+    "related": [
+      "sound-edit",
+      "modo-de-tocar"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "time-stretch",
+    "term": "time stretch",
+    "termEn": "time stretch",
+    "summary": "Time stretch estica ou encolhe um sample para ele acompanhar o andamento do projeto.",
+    "body": "Na página time do sound edit, o knob [X] escolhe o modo: BPM, BAR ou reverse. BPM estica o sample para o andamento do projeto, mas você precisa informar o BPM do sample. BAR encaixa o sample num número de compassos (1 compasso, 2 compassos...) usando o andamento do projeto. Reverse toca o sample ao contrário. O knob [Y] define o andamento do sample (BPM) ou o comprimento (BAR). Para descobrir o andamento de um áudio de entrada, segure [SAMPLE] + [TEMPO].",
+    "numbers": [
+      "modos: BPM, BAR, reverse"
+    ],
+    "related": [
+      "sound-edit",
+      "andamento",
+      "detectar-andamento",
+      "polifonia"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "mute-group",
+    "term": "mute group",
+    "termEn": "mute group",
+    "summary": "Um mute group junta sons que não devem tocar ao mesmo tempo: o último que você aperta corta os anteriores.",
+    "body": "É útil para sons que se atrapalham (exemplo nosso: chimbal aberto e fechado). Na página mute group do sound edit, se nenhum pad estiver selecionado todos os pads piscam; aperte um pad para colocá-lo no mute group, e ele acende. Em um mute group toca apenas o último som apertado.",
+    "numbers": [],
+    "related": [
+      "sound-edit",
+      "pad",
+      "grupo"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "polifonia",
+    "term": "polifonia",
+    "termEn": "polyphony",
+    "summary": "Polifonia é quantos sons o aparelho consegue tocar ao mesmo tempo.",
+    "body": "O K.O. II toca até 16 sons mono e 12 estéreo ao mesmo tempo (antes eram 12 mono e 6 estéreo). Samples com time stretch, estéreo ou muito agudos podem reduzir esse número. Se você notar sons sendo cortados, pode ser o limite de polifonia.",
+    "numbers": [
+      "16 sons mono",
+      "12 sons estéreo"
+    ],
+    "related": [
+      "modo-de-tocar",
+      "time-stretch",
+      "sample"
+    ],
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "increased-polyphony"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "samplear",
+    "term": "samplear (modo SAMPLE)",
+    "termEn": "sampling",
+    "summary": "Samplear é gravar um som novo direto num pad usando o microfone, a entrada de linha ou outras fontes.",
+    "body": "Aperte [SAMPLE] para entrar no modo sample; os pads piscam. Segure um pad para gravar enquanto o som entra; ao soltar, a gravação para e o pad acende. Aperte o pad de novo para ouvir. Se não gostou, aperte [SAMPLE] outra vez para regravar. Saia do modo com [MAIN]. O sample é guardado automaticamente na próxima vaga livre da biblioteca.",
+    "numbers": [
+      "samples mono de até 40 s"
+    ],
+    "related": [
+      "sample",
+      "fonte-de-entrada",
+      "maos-livres",
+      "resample",
+      "vaga-de-sample"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fonte-de-entrada",
+    "term": "fonte de entrada, nível e limiar",
+    "termEn": "sample source / input level / threshold",
+    "summary": "A fonte diz de onde vem o som que você vai gravar; o nível e o limiar controlam o volume e quando a gravação começa.",
+    "body": "No modo [SAMPLE], [-] e [+] trocam a fonte: microfone, line in mono (in), line in estéreo (in), resample mono ou estéreo (rsp), line in esquerda (L.IN), line in direita (R.IN), USB mono ou estéreo (usb). O knob [X] é o nível de entrada. O knob [Y] é o limiar (threshold): a gravação só começa quando o som passa de determinado volume. Em MAIN, o knob [X] também ajusta o volume da entrada.",
+    "numbers": [
+      "fontes: mic, in, in estéreo, rsp, rsp estéreo, L.IN, R.IN, usb, usb estéreo"
+    ],
+    "related": [
+      "samplear",
+      "resample",
+      "usb-audio",
+      "maos-livres",
+      "efeitos"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "maos-livres",
+    "term": "samplear de mãos livres",
+    "termEn": "hands-free sampling",
+    "summary": "No modo mãos livres o K.O. II segura o pad por você enquanto grava.",
+    "body": "No modo [SAMPLE], segure [SHIFT] e aperte um pad: o aparelho segura o pad e você pode cantar, tocar ou gritar com as duas mãos livres. Aperte [SAMPLE] para parar. Com a fonte resample, [SHIFT] + pad e depois [PLAY] samplea o comprimento do pattern selecionado; [-] e [+] escolhem um número de compassos.",
+    "numbers": [],
+    "related": [
+      "samplear",
+      "resample",
+      "fonte-de-entrada"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "hands-free-sampling"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "resample",
+    "term": "resample",
+    "termEn": "resample",
+    "summary": "Resample grava a saída do próprio K.O. II em um novo sample, para você juntar sons em um só.",
+    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp; depois segure [SHIFT], aperte um pad e aperte [PLAY]. Para samplear um acorde, toque o acorde no modo [KEYS] enquanto o resample grava e aperte [SAMPLE] para parar.",
+    "numbers": [],
+    "related": [
+      "maos-livres",
+      "samplear",
+      "fonte-de-entrada",
+      "modo-keys"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "chop",
+    "term": "chop (fatiar)",
+    "termEn": "chop",
+    "summary": "Chop fatia um sample em pedaços e distribui as fatias pelos pads para você tocá-las em outra ordem.",
+    "body": "Aperte [SHIFT] + [SAMPLE] para entrar em CHOP. O AUTO-CHOP divide o sample sozinho: aperte um grupo, de [A] a [D], para escolher onde as fatias vão (isso apaga os pads daquele grupo) e use [-] e [+] para o número de fatias. Segure o pad do mesmo grupo e use [-] e [+] para alternar entre EQU (fatias de tamanho igual) e ataque (corta nas partes mais fortes). No LIVE CHOP você aperta um pad enquanto o sample toca e cada corte é feito no momento do toque. Para refinar, escolha o pad e gire os knobs [X] e [Y] (início e fim); [SHIFT] dá ajuste mais fino.",
+    "numbers": [
+      "fatias distribuídas de baixo à esquerda para cima à direita"
+    ],
+    "related": [
+      "sample",
+      "trim",
+      "samplear",
+      "grupo"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "efeitos",
+    "term": "efeitos (envio de FX)",
+    "termEn": "effects / fx send",
+    "summary": "O botão FX tem seis efeitos; cada grupo pode ser enviado para um deles e você controla a quantidade com o fader.",
+    "body": "Os efeitos são delay (eco), reverb (espaço), distortion, chorus, filter e compressor. Cada grupo envia para um efeito mestre e a soma da mistura passa por um compressor mestre. Aperte [FX] enquanto toca, use [-] e [+] para escolher o efeito e mova o [FADER] para definir quanto do efeito vai no grupo atual. Os knobs [X] e [Y] ajustam os parâmetros de cada efeito. Segure [FX] e aperte um pad de grupo para dar solo àquele grupo. A entrada de linha também pode passar pelo efeito: em MAIN, o knob [X] é o volume de entrada e o knob [Y] é o envio para o efeito interno.",
+    "numbers": [
+      "6 efeitos: delay, reverb, distortion, chorus, filter, compressor",
+      "1 efeito mestre por envio de grupo"
+    ],
+    "related": [
+      "punch-in-fx",
+      "fader",
+      "compressor-geral",
+      "sidechain",
+      "grupo"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.8-live-input-fx"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "punch-in-fx",
+    "term": "punch-in FX",
+    "termEn": "punch-in FX",
+    "summary": "Segurando FX, os pads viram efeitos para fazer variações rápidas na batida enquanto ela toca.",
+    "body": "Aperte [PLAY], segure [FX] e aperte os pads. Os punch-in FX são uma forma muito rápida de criar variações e de tocar ao vivo com o que você montou. São sensíveis à pressão e podem ser combinados. O guia não lista o nome de cada um no texto; as notas de versão citam, por exemplo, beat repeat e tape-stop.",
+    "numbers": [],
+    "related": [
+      "efeitos",
+      "velocidade",
+      "commit"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "compressor-geral",
+    "term": "compressor geral (output)",
+    "termEn": "master compressor / output",
+    "summary": "O compressor geral controla o volume final de toda a mistura para deixá-la mais firme.",
+    "body": "Aperte [SHIFT] + [FX] para abrir as configurações de saída (output). O knob [X] é o drive: quanto mais drive, mais forte a compressão. O knob [Y] é a velocidade: a rapidez com que o compressor reage ao som que entra.",
+    "numbers": [],
+    "related": [
+      "efeitos",
+      "sidechain"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9-output"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sidechain",
+    "term": "sidechain",
+    "termEn": "sidechain",
+    "summary": "O sidechain abaixa o volume de um som quando outro toca, por exemplo o baixo cede espaço quando o bumbo entra.",
+    "body": "Aperte [SHIFT] + [FX] para abrir a saída e depois [+] para ir ao sidechain. Segure um pad de grupo e escolha um som para ser a fonte. Segure [SHIFT] e aperte um pad de grupo para adicionar o destino que será abaixado. O knob [X] ajusta o comprimento e o knob [Y] a forma da queda. No K.O. II o sidechain usa notas como gatilho, então ele funciona mesmo sem som.",
+    "numbers": [],
+    "related": [
+      "compressor-geral",
+      "efeitos",
+      "grupo"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9.1-sidechain"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "midi-sidechain"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fader",
+    "term": "fader",
+    "termEn": "fader",
+    "summary": "O fader é o controle deslizante que muda um parâmetro do grupo; por padrão, o volume.",
+    "body": "Por padrão o fader controla o volume do grupo (level). Segure [FADER] e aperte um pad para escolher outra função; as opções estão impressas acima dos pads. Segure [SHIFT] ao mover o fader para um ajuste mais preciso. Com o aparelho parado, [SHIFT] + [FADER] redefine a posição virtual do fader (o visor mostra RES) e, apertando de novo, desfaz o reset (SET). Segurando um pad de grupo e movendo o fader você muda o volume do grupo no projeto, que não pode ser automatizado e vale para todos os patterns e scenes do projeto. No modo [FX], o fader define a quantidade de efeito do grupo atual.",
+    "numbers": [],
+    "related": [
+      "automacao-do-fader",
+      "efeitos",
+      "grupo",
+      "knobs-x-y"
+    ],
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.5-fader"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "automacao-do-fader",
+    "term": "automação do fader",
+    "termEn": "fader automation",
+    "summary": "Você pode gravar o movimento do fader no pattern e ele se repete a cada volta.",
+    "body": "Segure [RECORD] e mova o [FADER] para gravar o movimento na batida. No sequenciamento por passo, segure [RECORD] e mova o fader para gravar a posição dele no passo atual; esse registro é de trava (latching), não momentâneo. Segure [FADER] para ver as automações gravadas: as funções com automação piscam. Para apagar, com o aparelho parado segure [ERASE] + [FADER] até FDR piscar; tocando, [ERASE] + [FADER] apaga os movimentos de todas as funções. Para apagar uma função só, segure [ERASE] + [FADER] e o pad dela.",
+    "numbers": [],
+    "related": [
+      "fader",
+      "apagar",
+      "sequenciamento-por-passo"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "knobs-x-y",
+    "term": "knobs X e Y",
+    "termEn": "X and Y knobs",
+    "summary": "Os knobs X e Y são dois botões giratórios que mudam os parâmetros da página em que você está.",
+    "body": "Eles controlam parâmetros de todo tipo, de níveis de efeito a andamento, swing e velocidade do compressor. O que cada um faz depende do modo: por exemplo, em [TEMPO] o [X] é o BPM e o [Y] o volume do metrônomo, e em [TIMING] o [X] é o intervalo de nota e o [Y] o swing. Segurar [SHIFT] enquanto gira faz o knob reagir mais devagar, para ajustes precisos.",
+    "numbers": [],
+    "related": [
+      "shift",
+      "andamento",
+      "swing",
+      "efeitos"
+    ],
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.6-x-and-y"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "shift",
+    "term": "SHIFT (segunda função)",
+    "termEn": "SHIFT",
+    "summary": "SHIFT é a porta de entrada para outras funções e menus; funciona com quase todos os botões.",
+    "body": "Apertar [SOUND] entra no modo SOUND, mas [SHIFT] + [SOUND] entra no sound edit. Do mesmo jeito, [SHIFT] + [MAIN] dá commit e [SHIFT] + [ERASE] abre as configurações do sistema. Nos grupos, [SHIFT] + [A] acha o próximo pattern vazio, [SHIFT] + [B] desfaz, [SHIFT] + [C] copia e [SHIFT] + [D] cola.",
+    "numbers": [],
+    "related": [
+      "tres-modos",
+      "sound-edit",
+      "commit",
+      "desfazer",
+      "copiar-e-colar"
+    ],
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.4-shift"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "desfazer",
+    "term": "desfazer (undo)",
+    "termEn": "undo",
+    "summary": "Desfazer anula a última ação; o ícone do guarda-chuva acende quando há algo a desfazer.",
+    "body": "Aperte [SHIFT] + [B] para desfazer. Quando um desfazer é possível, o guarda-chuva acende no visor. O guia não diz até onde o desfazer alcança. Uma exceção clara: apagar um sample da memória é permanente, e gravar os pontos do trim no sample também não pode ser desfeito.",
+    "numbers": [],
+    "related": [
+      "apagar",
+      "trim",
+      "overdub"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "apagar",
+    "term": "apagar (ERASE)",
+    "termEn": "erase",
+    "summary": "ERASE remove notas, automações, patterns, scenes, samples e até tudo; quanto mais você segura, mais apaga.",
+    "body": "Tocando, segure [ERASE] e o pad para tirar as notas dele (vários pads de uma vez). Parado, segure [ERASE] e um pad até TRK piscar para apagar todas as notas do pad no pattern; [ERASE] + grupo até PTN piscar apaga os patterns atuais. [ERASE] + [MAIN] por dois segundos apaga a scene: se ela está vazia e fora da song ela é excluída (DEL), senão o conteúdo é limpo (CLR). [ERASE] + [SOUND] até SND piscar remove o sample selecionado da memória de forma permanente. Para formatar tudo, segure [SHIFT] + [ERASE] ao ligar: aparece FMT por cerca de 10 segundos e o aparelho volta sem nenhum conteúdo, inclusive sem os sons de fábrica, que só voltam pelo EP Sample Tool.",
+    "numbers": [
+      "FMT aparece por cerca de 10 s ao formatar"
+    ],
+    "related": [
+      "desfazer",
+      "automacao-do-fader",
+      "vaga-de-sample",
+      "ep-sample-tool",
+      "scene"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "copiar-e-colar",
+    "term": "copiar e colar",
+    "termEn": "copy / paste",
+    "summary": "Copiar e colar leva um compasso, um pattern ou um som de um lugar para outro.",
+    "body": "Em MAIN, [SHIFT] + [C] copia (uma vez para um compasso, duas vezes para o pattern; copia o compasso atual) e [SHIFT] + [D] cola. Em [SOUND], [SHIFT] + [C] copia o som do pad selecionado, e [SHIFT] + [D] cola em outro pad; apertando [SHIFT] + [C] duas vezes você copia todos os sons de um grupo. Para copiar só o pattern de um pad, segure o pad e use [SHIFT] + [C] e [SHIFT] + [D].",
+    "numbers": [],
+    "related": [
+      "pattern",
+      "compasso",
+      "som",
+      "grupo"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "loop-ao-vivo",
+    "term": "loop ao vivo",
+    "termEn": "loop",
+    "summary": "O loop repete um pedaço da música enquanto você toca, como base para empilhar sons.",
+    "body": "Aperte [SHIFT] + [TEMPO] para criar um loop. Se segurar os dois, o loop começa quando você aperta e termina quando solta, o que define o comprimento. O knob [X] desliza a posição do loop no ritmo, e o knob [Y] define o comprimento. [TEMPO] sai do loop na hora e [MAIN] sai no próximo compasso. A função é inspirada no OB-4.",
+    "numbers": [],
+    "related": [
+      "andamento",
+      "modo-main",
+      "compasso"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "salvar",
+    "term": "salvar o trabalho",
+    "termEn": "saving",
+    "summary": "O guia não descreve um comando para salvar o projeto; o K.O. II guarda as mudanças sozinho.",
+    "body": "Os samples são guardados automaticamente. As mudanças são gravadas em disco, inclusive durante a reprodução de um sample. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto. Uma exceção é o sound edit: para salvar as edições de um som, segure [SHIFT] + [SOUND] por dois segundos.",
+    "numbers": [],
+    "related": [
+      "projeto",
+      "sound-edit",
+      "modo-travado",
+      "vaga-de-sample"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "modo-travado",
+    "term": "modo travado (lock)",
+    "termEn": "lock mode",
+    "summary": "O modo travado impede que você mude projetos, patterns, scenes, pads e configurações por engano.",
+    "body": "Segure [MAIN] ao ligar o aparelho; o visor mostra lok por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando o aparelho é reiniciado.",
+    "numbers": [
+      "lok no visor por cerca de 1 s"
+    ],
+    "related": [
+      "salvar",
+      "projeto"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.3-lock-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "configuracoes-de-sistema",
+    "term": "configurações do sistema",
+    "termEn": "system settings",
+    "summary": "As configurações do sistema são um menu para ajustar como o aparelho se comporta, como velocidade dos pads, MIDI, sync e metrônomo.",
+    "body": "Aperte [SHIFT] + [ERASE] para abrir. Use [-] e [+] para navegar e [ENTER] para escolher; [SHIFT] + [ENTER] volta uma página; [MAIN] sai. Cada opção também tem um código de três números que você digita nos pads e confirma com [ENTER]: por exemplo, 301 liga a velocidade alta. Os grupos do menu são mid (MIDI), syn (sync), pad, seq (sequenciador) e smp (sample).",
+    "numbers": [
+      "grupos: mid, syn, pad, seq, smp"
+    ],
+    "related": [
+      "velocidade",
+      "metronomo",
+      "taxa-de-amostragem",
+      "sync",
+      "midi",
+      "usb-audio"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "midi"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sync",
+    "term": "sync",
+    "termEn": "sync",
+    "summary": "Sync é um cabo que faz dois aparelhos tocarem no mesmo andamento.",
+    "body": "O K.O. II tem entrada e saída de sync em 3,5 mm. Nas configurações do sistema (syn > in e out) você escolhe a taxa: 8, 16 (padrão) ou 24. Para dois K.O. II, use 1/16 nos dois, entrada e saída. Para um Pocket Operator, 1/8. Para baterias eletrônicas antigas, 24 (pode precisar de cabo ou adaptador DIN-sync; um cabo MIDI não serve). A ponta (tip) leva o pulso e o anel (ring) leva start/stop.",
+    "numbers": [
+      "sync: taxas 8, 16 (padrão) e 24 pulsos"
+    ],
+    "related": [
+      "midi",
+      "configuracoes-de-sistema",
+      "andamento"
+    ],
+    "sources": [
+      {
+        "page": "hardware-overview",
+        "anchor": "sync-connections"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.4-sync-two-koii-units"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.5-sync-a-pocket-operator-to-koii"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+      },
+      {
+        "page": "tech-specs",
+        "anchor": null,
+        "note": "A página tech-specs não tem ids."
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em tech-specs o anel (ring) leva start/stop, mas em hardware-overview a saída dual 8th note (para dois Pocket Operators) manda clock na ponta e no anel. Mostramos a especificação técnica."
+  },
+  {
+    "id": "midi",
+    "term": "MIDI",
+    "termEn": "MIDI",
+    "summary": "MIDI é uma linguagem para o K.O. II conversar com outros instrumentos, teclados e computadores.",
+    "body": "Com MIDI in e out (ou o USB-C), o K.O. II pode ser tocado por um teclado MIDI ou controlar outro instrumento. Notas de um teclado acionam os pads; para tocar melodia e bateria juntas, ajuste o teclado para o canal MIDI do pad. Aperte [KEYS] para tocar um só pad ao longo do teclado. Na página midi do sound edit, o knob [X] escolhe o canal do pad e o [Y] a nota raiz. Definir o som de um pad como 000 (segure [SOUND]) cria um pad vazio que guarda MIDI sem roubar vozes. Teclados MIDI USB precisam de um MIDI host entre eles e o K.O. II.",
+    "numbers": [
+      "MIDI in e out",
+      "canais 1 a 16",
+      "notas MIDI 36 a 83 para os grupos A a D"
+    ],
+    "related": [
+      "sync",
+      "usb-audio",
+      "modo-keys",
+      "sound-edit",
+      "configuracoes-de-sistema"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.8-control-koii-with-a-midi-keyboard"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi"
+      },
+      {
+        "page": "system",
+        "anchor": "14.2-midi-note-map"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "usb-audio",
+    "term": "USB audio",
+    "termEn": "USB audio",
+    "summary": "O USB-C do K.O. II manda e recebe áudio de um computador ou celular, sem precisar de cabo de áudio.",
+    "body": "Conecte o K.O. II a qualquer aparelho com USB audio class compliant. Para samplear o som do computador, aperte [SAMPLE], aperte [+] até a fonte usb e aperte um pad. Também dá para gravar o K.O. II direto numa DAW. O USB-C também serve como MIDI e para transferir samples e atualizar o firmware. Nas configurações do sistema (smp > usb) você escolhe: rec (só o sampler, padrão) ou mon (sampler com monitoramento ao vivo).",
+    "numbers": [
+      "smp > usb: rec (padrão) ou mon"
+    ],
+    "related": [
+      "fonte-de-entrada",
+      "midi",
+      "ep-sample-tool"
+    ],
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "usb-audio"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "sync-connections"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "ep-sample-tool",
+    "term": "EP Sample Tool",
+    "termEn": "EP Sample Tool",
+    "summary": "O EP Sample Tool é o programa para passar arquivos de áudio entre o computador e o K.O. II.",
+    "body": "Conecte o K.O. II pelo USB-C e abra teenage.engineering/apps/ep-sample-tool. O programa converte qualquer combinação de taxa e profundidade com um resampler de alta qualidade, dá nome aos samples e é o único jeito de recuperar os sons de fábrica depois de formatar. Se a taxa do arquivo for menor que 46875, ela é mantida, o que economiza espaço e dá um som lo-fi.",
+    "numbers": [
+      "cerca de 100 minutos de áudio mono 11,025 kHz/16 bits em 128 MB"
+    ],
+    "related": [
+      "sample",
+      "vaga-de-sample",
+      "taxa-de-amostragem",
+      "apagar"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      }
+    ],
+    "provenance": "guide"
+  }
+]

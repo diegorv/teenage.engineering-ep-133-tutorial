@@ -1,0 +1,640 @@
+{
+  "id": "chop",
+  "order": 3,
+  "title": "Fatiar um sample (chop)",
+  "level": 2,
+  "goal": "Você vai cortar um sample seu em fatias espalhadas pelos pads de um grupo, tocar as fatias em outra ordem e ajustar o início e o tamanho de uma delas.",
+  "minutes": 15,
+  "prerequisites": [
+    "Lição \"Samplear do microfone ou da entrada\": ter pelo menos um sample seu gravado num pad.",
+    "Um grupo cujos pads você não se importa em reorganizar (o guia sugere deixar o grupo [D] para samples)."
+  ],
+  "sources": [
+    {
+      "page": "functions",
+      "anchor": "10.3-chop"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "auto-chop"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "2.0.1"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.2-sound-edit"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.2.2-trim"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "everything-else"
+    }
+  ],
+  "steps": [
+    {
+      "id": "o-que-e-chop",
+      "text": "Chop (fatiar) é cortar um sample em pedaços menores, as fatias, e colocar cada fatia num pad. Depois você toca os pedaços em outra ordem até achar um groove novo.",
+      "controls": [],
+      "tip": "Funciona melhor com um sample que tenha vários sons em sequência: uma batida, uma frase cantada ou alguns acordes.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "duas-formas",
+      "text": "O K.O. II tem duas formas de fatiar. No AUTO-CHOP o aparelho corta sozinho. No LIVE CHOP você marca os cortes na mão. Nesta lição você vai usar o AUTO-CHOP.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main",
+      "text": "Aperte [MAIN]. Assim você sai do modo SAMPLE, se ainda estiver nele: lá, segurar um pad começa uma gravação.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-main"
+        ],
+        "text": "O ícone MAIN acende no visor."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupo-do-sample",
+      "text": "Aperte o grupo onde está o seu sample, por exemplo [D]. Os pads passam a tocar os sons desse grupo.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.group-d"
+        ],
+        "text": "O ícone do grupo D acende no visor."
+      },
+      "tip": "Se você gravou o sample em outro grupo, aperte esse grupo no lugar do [D].",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-sample",
+      "text": "Aperte o [PAD] onde você gravou o sample. Você ouve o sample, e esse pad fica selecionado: é ele que vai ser fatiado.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o seu sample."
+      },
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Correção do OS 2.5: SHIFT+CHOP fatiava o pad errado depois de trocar de grupo. Isso confirma que o chop usa o pad selecionado."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-chop",
+      "text": "Segure [SHIFT] e aperte [SAMPLE]. Você entra no modo CHOP, a segunda função do botão SAMPLE.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "Cho",
+        "icons": [
+          "icon.chop"
+        ],
+        "text": "O visor mostra Cho e o ícone da tesoura (CHOP) acende."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-grupo-destino",
+      "text": "Aperte [D] para escolher o grupo que vai receber as fatias. O K.O. II detecta os pontos de corte sozinho e espalha as fatias pelos pads desse grupo.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.chop"
+        ],
+        "text": "O visor mostra um número: a quantidade de fatias (no desenho do guia aparece 12)."
+      },
+      "warning": "Isso apaga tudo o que estava nos pads desse grupo. Escolha um grupo vazio ou um que você aceite perder. Os samples continuam guardados na memória: só somem dela com [ERASE] + [SOUND]. O guia não diz como desfazer um chop.",
+      "tip": "O destino pode ser outro grupo: desde o OS 2.0.1 dá para fatiar um sample de um grupo para outro. Aperte [B], por exemplo, para mandar as fatias para o grupo B.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-equ",
+      "text": "Segure [D] e aperte [+] ou [-] até o visor mostrar EQU. EQU é o corte em fatias de tamanho igual.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "hold"
+        },
+        {
+          "control": "PLUS",
+          "intent": "press",
+          "or": [
+            "MINUS"
+          ]
+        }
+      ],
+      "expect": {
+        "display": "EQU",
+        "text": "O visor mostra EQU enquanto você segura o grupo."
+      },
+      "tip": "Segure sempre o mesmo grupo que você escolheu como destino.",
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em functions 10.3 o guia escolhe primeiro o número de fatias e depois o modo. Seguimos a ordem de whats-new (OS 2.5): primeiro o modo, depois as fatias."
+    },
+    {
+      "id": "equal-vs-attack",
+      "text": "Ao segurar o grupo, [-] e [+] também levam ao modo attack. O EQU corta em pedaços iguais, bom para loops com tempo exato. O attack corta nas partes mais fortes do som, bom para batidas e sons percussivos.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "tip": "O guia não mostra o texto que o visor exibe no modo attack. Para esta lição, fique no EQU.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "numero-de-fatias",
+      "text": "Solte o grupo e aperte [-] ou [+] até o visor mostrar 4. Esse número é a quantidade de fatias.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.chop"
+        ],
+        "text": "O visor mostra o número de fatias escolhido."
+      },
+      "tip": "Começar com 4 fatias facilita ouvir onde cada corte caiu. Depois teste outros números. O guia não diz qual é o máximo.",
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "confirmar-main",
+      "text": "Aperte [MAIN]. Você volta ao modo principal e o sample está fatiado.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-main"
+        ],
+        "text": "O ícone MAIN acende e a tesoura apaga."
+      },
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "primeira-fatia",
+      "text": "Aperte [.]. As fatias são colocadas de baixo para cima e da esquerda para a direita, então a primeira fica no pad de baixo à esquerda.",
+      "controls": [
+        {
+          "control": "PAD_DOT",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve só o começo do sample."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop",
+          "note": "A ilustração mostra as fatias nos pads ., 0, ENTER e 1, nessa ordem."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fatias-em-ordem",
+      "text": "Aperte [0], depois [ENTER], depois [1]. Você ouve as fatias seguintes, na ordem do sample original.",
+      "controls": [
+        {
+          "control": "PAD_0",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_ENTER",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Cada pad toca um pedaço diferente do sample."
+      },
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop",
+          "note": "Ordem dos pads vista na ilustração do equal length / attack mode."
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "tocar-fora-de-ordem",
+      "text": "Agora toque esses quatro pads fora de ordem, repetindo alguns. É assim que um sample vira um groove novo.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Gostou de alguma sequência? Na lição sobre gravar patterns você aprende a gravá-la.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "live-chop",
+      "text": "Conheça também o LIVE CHOP. No modo CHOP, enquanto o sample toca, você aperta um pad a cada corte. O tamanho de cada fatia depende do tempo entre um toque e o próximo.",
+      "controls": [],
+      "tip": "O guia não explica como o sample começa a tocar no LIVE CHOP. Teste com calma num grupo vazio, porque ele também reorganiza os pads.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-fatia",
+      "text": "Aperte [.] para escolher a primeira fatia. Agora você vai ajustar onde ela começa e quanto ela dura.",
+      "controls": [
+        {
+          "control": "PAD_DOT",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve a primeira fatia."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sound-edit",
+      "text": "Segure [SHIFT] e aperte [SOUND]. Você entra no SOUND EDIT, onde se ajusta o som do pad selecionado.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "SND",
+        "text": "O visor mostra SND, a primeira página do SOUND EDIT."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "pagina-trim",
+      "text": "Aperte [+] uma vez. Você vai para a página trim, que ajusta o início e o tamanho do som.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "TRI",
+        "icons": [
+          "icon.sound-edit-trim"
+        ],
+        "text": "O visor mostra TRI e o ícone TRIM acende."
+      },
+      "warning": "Nesta página, NÃO segure [SHIFT] + [SOUND]. Aqui esse atalho corta o arquivo do sample de vez (o visor mostra CRP) e não dá para desfazer. Numa fatia, isso pode cortar o sample original inteiro e estragar as outras fatias.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em modes 8.2 o guia diz que segurar SHIFT + SOUND por dois segundos salva as edições do som. Na página trim (modes 8.2.2 e whats-new OS 2.5) o mesmo atalho corta o arquivo de vez. Seguimos a passagem da página trim. O risco para as outras fatias é dedução nossa."
+    },
+    {
+      "id": "ajustar-inicio",
+      "text": "Gire [X] devagar. Ele move o ponto onde a fatia começa.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.sound-edit-trim"
+        ],
+        "text": "O visor mostra o valor do início enquanto você gira."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-fatia",
+      "text": "Segure [.] para ouvir a fatia com o novo início.",
+      "controls": [
+        {
+          "control": "PAD_DOT",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve a fatia. Enquanto segura o pad, o visor mostra a posição do som em segundos."
+      },
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajustar-tamanho",
+      "text": "Gire [Y]. Ele muda o tamanho da fatia, ou seja, onde ela termina.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.sound-edit-trim"
+        ],
+        "text": "O visor mostra o valor do tamanho enquanto você gira."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajuste-fino",
+      "text": "Segure [SHIFT] e gire [X] ou [Y]. O ajuste fica mais fino, numa janela de 1 segundo, para achar o ponto exato.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "KNOB_X",
+          "intent": "turn",
+          "or": [
+            "KNOB_Y"
+          ]
+        }
+      ],
+      "expect": {
+        "text": "Os valores mudam em passos menores."
+      },
+      "tip": "Segure [.] de novo para conferir o resultado.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sair-sound-edit",
+      "text": "Aperte [MAIN] para sair do SOUND EDIT. O ajuste vale só para este projeto e não muda o arquivo do sample.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-main"
+        ],
+        "text": "O ícone MAIN acende. A fatia toca com o novo início e o novo tamanho."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "recap",
+      "text": "Resumo: escolha o sample apertando o pad dele. Entre no CHOP com SHIFT + SAMPLE. Aperte o grupo de destino. Segure esse grupo e use − / + para escolher o modo (EQU ou attack). Solte o grupo e use − / + para o número de fatias. Confirme com MAIN. As fatias começam no pad de baixo à esquerda. Para ajustar uma fatia, use a página trim do SOUND EDIT com os knobs X e Y, sem segurar SHIFT + SOUND ali. Próxima lição: \"Gravar e editar um pattern\", onde você pode usar as suas fatias.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "auto-chop"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

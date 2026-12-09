@@ -1,0 +1,236 @@
+// Content types for content/*.json. All user-facing strings are Brazilian Portuguese;
+// control names stay as printed on the device. "Rich" strings may contain control
+// tokens in square brackets, e.g. "segure [SHIFT] e aperte [SOUND]" (see lib/chips.ts).
+
+import type { HardwareControlId } from "../vendor/loosand/tutorial-types";
+import type { ScreenLayerId } from "../vendor/loosand/ep133-screen-data";
+
+export const GUIDE_PAGES = [
+  "index",
+  "apps",
+  "buttons-and-combos",
+  "credits",
+  "effects",
+  "erase-drive",
+  "functions",
+  "get-started",
+  "guide-conventions",
+  "hardware-overview",
+  "how-to",
+  "modes",
+  "play-and-record",
+  "power-on",
+  "screen",
+  "software-licenses",
+  "supreme",
+  "system",
+  "tech-specs",
+  "warnings-warranty-fcc",
+  "whats-new",
+  "workflow",
+] as const;
+export type GuidePage = (typeof GUIDE_PAGES)[number];
+
+/** A section of the official guide. `anchor` is an element id in the mirrored page; null when the section has none. */
+export interface SourceRef {
+  page: GuidePage;
+  anchor: string | null;
+  note?: string;
+}
+
+/**
+ * guide: stated in the guide text.
+ * guide-image: only visible in a guide illustration (printed labels, icon map).
+ * cheatsheet: only in the community cheat sheet by Joey Harrington (CC BY 4.0), not confirmed by the guide.
+ * inferred: deduced by us, not stated anywhere.
+ */
+export type Provenance = "guide" | "guide-image" | "cheatsheet" | "inferred";
+
+export interface Traceable {
+  sources: SourceRef[];
+  provenance: Provenance;
+  /** Shown when the guide contradicts itself: what the other passage says. */
+  conflictNote?: string;
+}
+
+/** Physical elements that exist on the drawn panel. */
+export type PanelId = HardwareControlId | "POWER" | "SPEAKER" | "MIC" | "SCREEN";
+/** Placeholders used in combos: any pad, any number pad 0-9, any group button. */
+export type Wildcard = "PAD_ANY" | "PAD_DIGIT" | "GROUP_ANY";
+export type KeyRef = PanelId | Wildcard;
+
+export type Intent = "press" | "hold" | "turn" | "slide" | "double" | "power-on" | "plug";
+
+export interface KeyStep {
+  control: KeyRef;
+  intent: Intent;
+  /** Alternatives accepted at this position, e.g. MINUS or PLUS. Keys are otherwise a sequence. */
+  or?: KeyRef[];
+}
+
+export type ControlKind = "button" | "pad" | "group" | "knob" | "fader" | "connector" | "screen" | "other";
+
+export interface ControlFunction {
+  /** When it applies, e.g. "sozinho", "com [SHIFT]", "no modo SOUND". */
+  context: string;
+  action: string;
+  comboId?: string;
+  /** Overrides the control's provenance for this one function. */
+  provenance?: Provenance;
+}
+
+export interface Control extends Traceable {
+  id: PanelId;
+  label: string;
+  secondaryLabel?: string;
+  aliases: string[];
+  kind: ControlKind;
+  name: string;
+  summary: string;
+  functions: ControlFunction[];
+}
+
+export const COMBO_CATEGORIES = [
+  "basico",
+  "projeto",
+  "som",
+  "sample",
+  "chop",
+  "sequencer",
+  "gravacao",
+  "pattern",
+  "cena",
+  "song",
+  "fx",
+  "fader",
+  "keys",
+  "tempo",
+  "apagar-desfazer",
+  "sistema",
+  "midi-sync",
+] as const;
+export type ComboCategory = (typeof COMBO_CATEGORIES)[number];
+
+export interface Combo extends Traceable {
+  id: string;
+  keys: KeyStep[];
+  context: string;
+  action: string;
+  category: ComboCategory;
+  os?: string;
+  /** Ids in docs/inventory/combos.json that this entry covers. */
+  inventoryIds: string[];
+}
+
+export interface ModeItem {
+  title: string;
+  text: string;
+  comboIds: string[];
+}
+
+export interface Mode extends Traceable {
+  id: string;
+  name: string;
+  enter: KeyStep[];
+  summary: string;
+  items: ModeItem[];
+}
+
+export interface Concept extends Traceable {
+  id: string;
+  term: string;
+  termEn: string;
+  summary: string;
+  body: string;
+  numbers: string[];
+  related: string[];
+}
+
+export interface ScreenItem extends Traceable {
+  id: string;
+  kind: "icon" | "readout" | "message";
+  /** As shown on the device (icon caption or display text). */
+  name: string;
+  meaning: string;
+  when: string;
+  /** Layer of the drawn screen to light up, when one matches. */
+  layer?: ScreenLayerId;
+}
+
+export interface SystemSetting extends Traceable {
+  code: string;
+  group: string;
+  value: string;
+  meaning: string;
+  isDefault: boolean;
+}
+
+export interface Effect extends Traceable {
+  id: string;
+  name: string;
+  display?: string;
+  summary: string;
+  x: string;
+  y: string;
+}
+
+export interface SystemTopic extends Traceable {
+  id: string;
+  title: string;
+  body: string;
+  comboIds: string[];
+}
+
+export interface SystemContent {
+  settings: SystemSetting[];
+  effects: Effect[];
+  topics: SystemTopic[];
+}
+
+export interface ExpectedScreen {
+  /** Text on the segment display, exactly as the device shows it. */
+  display?: string;
+  /** ScreenItem ids that should be lit. */
+  icons?: string[];
+  text: string;
+}
+
+export interface LessonStep extends Traceable {
+  id: string;
+  text: string;
+  controls: KeyStep[];
+  expect?: ExpectedScreen;
+  tip?: string;
+  warning?: string;
+}
+
+export interface Lesson {
+  id: string;
+  /** Position in the lesson list. */
+  order: number;
+  title: string;
+  level: 1 | 2 | 3;
+  goal: string;
+  minutes: number;
+  prerequisites: string[];
+  steps: LessonStep[];
+  sources: SourceRef[];
+}
+
+export interface QuizItem {
+  id: string;
+  question: string;
+  comboId: string;
+  explanation?: string;
+}
+
+export interface Content {
+  controls: Control[];
+  combos: Combo[];
+  modes: Mode[];
+  concepts: Concept[];
+  screen: ScreenItem[];
+  system: SystemContent;
+  lessons: Lesson[];
+  quiz: QuizItem[];
+}

@@ -1,0 +1,99 @@
+import { describe, expect, it } from "vitest";
+import type { Content } from "../src/content/schema";
+import { validateContent } from "../src/lib/validate";
+import { combos, controls } from "./fixtures";
+
+const anchors = { modes: new Set(["8.3-main"]), "get-started": new Set(["7.1-make-a-beat-from-scratch"]) };
+const src = [{ page: "modes" as const, anchor: "8.3-main" }];
+
+function valid(): Content {
+  return structuredClone({
+    controls,
+    combos,
+    modes: [{ id: "main", name: "MAIN", enter: [{ control: "MAIN", intent: "press" }], summary: "aperte [MAIN]", items: [{ title: "t", text: "x", comboIds: ["commit"] }], sources: src, provenance: "guide" }],
+    concepts: [{ id: "pattern", term: "pattern", termEn: "pattern", summary: "s", body: "b", numbers: [], related: [], sources: src, provenance: "guide" }],
+    screen: [{ id: "icon.rec", kind: "icon", name: "REC", meaning: "m", when: "w", sources: src, provenance: "guide-image" }],
+    system: { settings: [], effects: [], topics: [{ id: "t", title: "t", body: "b", comboIds: ["commit"], sources: src, provenance: "guide" }] },
+    lessons: [
+      {
+        id: "first-beat", order: 1, title: "Primeiro beat", level: 1, goal: "g", minutes: 10, prerequisites: [], sources: src,
+        steps: [
+          { id: "s1", text: "segure [SHIFT] e aperte [SOUND]", controls: [{ control: "SHIFT", intent: "hold" }, { control: "SOUND", intent: "press" }], expect: { text: "x", icons: ["icon.rec"] }, sources: src, provenance: "guide" },
+          { id: "s2", text: "aperte qualquer [PAD]", controls: [{ control: "PAD_ANY", intent: "press" }], sources: src, provenance: "guide" },
+        ],
+      },
+    ],
+    quiz: [{ id: "q1", question: "Como entrar no SOUND EDIT?", comboId: "sound-edit" }],
+  } satisfies Content);
+}
+
+describe("validateContent", () => {
+  it("accepts valid content", () => {
+    expect(validateContent(valid(), anchors)).toEqual([]);
+  });
+
+  it("reports duplicate ids", () => {
+    const c = valid();
+    c.combos.push(c.combos[0]);
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/duplicate.*sound-edit/));
+  });
+
+  it("reports unknown pages and anchors", () => {
+    const c = valid();
+    c.concepts[0].sources = [{ page: "modes", anchor: "9.9-nope" }];
+    c.screen[0].sources = [{ page: "nope" as never, anchor: null }];
+    const errors = validateContent(c, anchors);
+    expect(errors).toContainEqual(expect.stringMatching(/9\.9-nope/));
+    expect(errors).toContainEqual(expect.stringMatching(/page.*nope/));
+  });
+
+  it("requires a guide source unless the item is from the cheat sheet or inferred", () => {
+    const c = valid();
+    c.concepts[0].sources = [];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/concept pattern.*no source/));
+    c.concepts[0].provenance = "cheatsheet";
+    expect(validateContent(c, anchors)).toEqual([]);
+  });
+
+  it("reports unknown control tokens in rich text", () => {
+    const c = valid();
+    c.concepts[0].body = "aperte [BANANA]";
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/BANANA/));
+  });
+
+  it("reports unknown controls in keys", () => {
+    const c = valid();
+    c.combos[0].keys = [{ control: "NOPE" as never, intent: "press" }];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/NOPE/));
+  });
+
+  it("reports unknown alternatives", () => {
+    const c = valid();
+    c.combos[0].keys = [{ control: "SHIFT", intent: "press", or: ["NOPE" as never] }];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/NOPE/));
+  });
+
+  it("reports dangling references", () => {
+    const c = valid();
+    c.quiz[0].comboId = "missing-combo";
+    c.modes[0].items[0].comboIds = ["missing-2"];
+    c.concepts[0].related = ["missing-concept"];
+    c.lessons[0].steps[0].expect!.icons = ["icon.missing"];
+    const errors = validateContent(c, anchors).join("\n");
+    for (const id of ["missing-combo", "missing-2", "missing-concept", "icon.missing"]) expect(errors).toContain(id);
+  });
+
+  it("requires every control named in a lesson step to be highlighted by it", () => {
+    const c = valid();
+    c.lessons[0].steps[0].controls = [{ control: "SHIFT", intent: "hold" }];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/first-beat\/s1.*SOUND/));
+  });
+
+  it("requires steps and unique step ids in a lesson", () => {
+    const c = valid();
+    c.lessons[0].steps[1].id = "s1";
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/duplicate.*s1/));
+    c.lessons[0].steps = [];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/first-beat.*no steps/));
+  });
+});

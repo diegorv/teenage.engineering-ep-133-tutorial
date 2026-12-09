@@ -1,0 +1,2019 @@
+[
+  {
+    "id": "icon.battery",
+    "kind": "icon",
+    "name": "BATTERY",
+    "meaning": "Mostra que o aparelho está funcionando com pilhas.",
+    "when": "Fica aceso enquanto o aparelho usa pilhas e pisca quando elas estão fracas.",
+    "layer": "batteryIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fader-value-highest",
+    "kind": "icon",
+    "name": "FADER VALUE (HIGHEST)",
+    "meaning": "Mostra o valor do [FADER]: o nível mais alto. É uma de quatro versões do ícone de valor do fader.",
+    "when": "Acende quando o fader está no nível mais alto. O guia traz só a legenda \"HIGHEST\" e não explica em que situações isso aparece.",
+    "layer": "meterA",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.group-a",
+    "kind": "icon",
+    "name": "GROUP A",
+    "meaning": "Mostra que o grupo A está ativo. Um grupo é um conjunto de 12 pads com seus sons.",
+    "when": "Acende quando o grupo A é o grupo ativo.",
+    "layer": "groupA",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sync-activity",
+    "kind": "icon",
+    "name": "SYNC ACTIVITY",
+    "meaning": "Mostra que o aparelho está recebendo sinal de sync (relógio de outro aparelho).",
+    "when": "Acende enquanto um sinal de sync está sendo recebido.",
+    "layer": "syncIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.midi-activity",
+    "kind": "icon",
+    "name": "MIDI ACTIVITY",
+    "meaning": "Mostra que mensagens MIDI estão sendo enviadas ou recebidas.",
+    "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende.",
+    "layer": "midiIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.8-control-koii-with-a-midi-keyboard",
+        "note": "O guia diz que, ao detectar notas, o K.O. II acende o ícone MIDI ou o ícone usb, conforme a entrada usada."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "icon.usb-midi",
+    "kind": "icon",
+    "name": "USB MIDI",
+    "meaning": "Mostra que o USB está conectado e se há atividade USB MIDI.",
+    "when": "Fica aceso quando o USB está conectado e pisca quando há atividade. Também acende ao receber notas de um teclado MIDI ligado por USB.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.8-control-koii-with-a-midi-keyboard",
+        "note": "O guia diz que o ícone MIDI ou usb acende, conforme a entrada usada."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "icon.bar-mode",
+    "kind": "icon",
+    "name": "BAR MODE",
+    "meaning": "Mostra que você está se movendo na grade quantizada, ou seja, por compassos e passos encaixados no tempo.",
+    "when": "Fica aceso quando você navega pela grade quantizada.",
+    "layer": "barBadge",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.bpm",
+    "kind": "icon",
+    "name": "BPM",
+    "meaning": "Mostra que o visor está exibindo o andamento (BPM, batidas por minuto).",
+    "when": "Acende quando o número do visor é o BPM.",
+    "layer": "bpmBadge",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sample-mode",
+    "kind": "icon",
+    "name": "SAMPLE MODE",
+    "meaning": "Mostra que o aparelho está sampleando, isto é, gravando um som.",
+    "when": "Fica aceso enquanto você está sampleando.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.time-stretch-enabled",
+    "kind": "icon",
+    "name": "TIME",
+    "meaning": "Mostra se o som ativo tem time stretch ligado. Time stretch estica ou encolhe o som para acompanhar o andamento.",
+    "when": "Acende quando o som ativo está com time stretch ligado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.stereo",
+    "kind": "icon",
+    "name": "STEREO",
+    "meaning": "Mostra que o sample é estéreo (dois canais, esquerdo e direito).",
+    "when": "Acende quando o sample é estéreo.",
+    "layer": "stereoIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mute",
+    "kind": "icon",
+    "name": "MUTE",
+    "meaning": "Mostra um mute group: pads do mesmo mute group se cortam, e só o último som tocado continua soando.",
+    "when": "Indica que dois ou mais pads estão em um mute group, ou que um grupo está mudo.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fader-value-high",
+    "kind": "icon",
+    "name": "FADER VALUE (HIGH)",
+    "meaning": "Mostra o valor do [FADER]: nível alto. É uma de quatro versões do ícone de valor do fader.",
+    "when": "Acende quando o fader está no nível alto. O guia traz só a legenda \"HIGH\" e não explica em que situações isso aparece.",
+    "layer": "meterB",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.group-b",
+    "kind": "icon",
+    "name": "GROUP B",
+    "meaning": "Mostra que o grupo B está ativo.",
+    "when": "Acende quando o grupo B é o grupo ativo.",
+    "layer": "groupB",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.copy",
+    "kind": "icon",
+    "name": "COPY",
+    "meaning": "Mostra que algo foi copiado.",
+    "when": "Aparece quando um compasso, um pattern ou um som é copiado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.paste",
+    "kind": "icon",
+    "name": "PASTE",
+    "meaning": "Mostra que algo foi colado.",
+    "when": "Aparece quando um compasso, um pattern ou um som é colado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.floppy",
+    "kind": "icon",
+    "name": "FLOPPY!",
+    "meaning": "O disquete mostra que dados estão sendo salvos.",
+    "when": "Fica aceso enquanto os dados são salvos. Depois de apagar um som, o disquete pisca.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.tic-mode",
+    "kind": "icon",
+    "name": "TIC MODE",
+    "meaning": "Mostra que você está se movendo em tempo livre, medido em ticks (a menor unidade de tempo do sequenciador).",
+    "when": "Fica aceso quando você navega em tempo livre (ticks). O guia explica que um tick é a menor unidade de tempo do sequenciador, com 96 ticks por batida.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence",
+        "note": "O guia explica o que é um tic (96 por batida) ao falar de nudge em tempo livre."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.metronome",
+    "kind": "icon",
+    "name": "METRONOME",
+    "meaning": "Mostra o metrônomo.",
+    "when": "Pisca no tempo do metrônomo.",
+    "layer": "metronomeIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.chop",
+    "kind": "icon",
+    "name": "CHOP",
+    "meaning": "Mostra que você está fatiando (chop) um sample.",
+    "when": "Acende enquanto você fatia um sample.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.umbrella",
+    "kind": "icon",
+    "name": "UMBRELLA",
+    "meaning": "O guarda-chuva mostra que dá para desfazer (undo) a última ação.",
+    "when": "Acende quando um undo é possível. Para desfazer, use [SHIFT] + [GROUP B].",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main",
+        "note": "O guia diz que o guarda-chuva acende quando um undo é possível."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo",
+        "note": "Mesma informação na seção de apagar e desfazer."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "icon.mono",
+    "kind": "icon",
+    "name": "MONO",
+    "meaning": "Mostra que o sample é mono (um único canal).",
+    "when": "Acende quando o sample é mono.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.keys-mode",
+    "kind": "icon",
+    "name": "KEYS MODE",
+    "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado cromático (uma nota por pad) com o som selecionado.",
+    "when": "Acende quando os 12 pads estão em modo cromático, isto é, no modo [KEYS].",
+    "layer": "keysIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys",
+        "note": "O guia diz que [KEYS] espalha o sample escolhido por 12 notas, em ordem cromática, nos pads."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "icon.fader-value-low",
+    "kind": "icon",
+    "name": "FADER VALUE (LOW)",
+    "meaning": "Mostra o valor do [FADER]: nível baixo. É uma de quatro versões do ícone de valor do fader.",
+    "when": "Acende quando o fader está no nível baixo. O guia traz só a legenda \"LOW\" e não explica em que situações isso aparece.",
+    "layer": "meterC",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.group-c",
+    "kind": "icon",
+    "name": "GROUP C",
+    "meaning": "Mostra que o grupo C está ativo.",
+    "when": "Acende quando o grupo C é o grupo ativo.",
+    "layer": "groupC",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sound-edit-sound",
+    "kind": "icon",
+    "name": "SOUND (sample sound page)",
+    "meaning": "Mostra a página SOUND do sound edit, onde se ajusta o modo de tocar (oneshot, key, legato) e o pan do sample.",
+    "when": "Aparece no modo sound edit, na página SOUND do sample.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode",
+        "note": "Descreve a página, não o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sound-edit-trim",
+    "kind": "icon",
+    "name": "TRIM",
+    "meaning": "Mostra a página TRIM do sound edit, onde se ajustam o início e o fim do sample.",
+    "when": "Aparece no sound edit, na página TRIM do sample.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim",
+        "note": "Descreve a página, não o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sound-edit-envelope",
+    "kind": "icon",
+    "name": "ENVELOPE",
+    "meaning": "Mostra a página ENVELOPE do sound edit, onde se ajustam o ataque e a liberação do som.",
+    "when": "Aparece no sound edit, na página ENVELOPE do sample.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope",
+        "note": "Descreve a página, não o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.sound-edit-time",
+    "kind": "icon",
+    "name": "TIME (sample time stretch)",
+    "meaning": "Mostra a página TIME do sound edit, onde se ajusta o time stretch do sample.",
+    "when": "Aparece no sound edit, na página TIME do sample.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time",
+        "note": "Descreve a página, não o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.record",
+    "kind": "icon",
+    "name": "RECORD",
+    "meaning": "Mostra o estado de gravação do sequenciador.",
+    "when": "Pisca quando o aparelho está armado para gravar e fica aceso enquanto grava.",
+    "layer": "recIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.play",
+    "kind": "icon",
+    "name": "PLAY",
+    "meaning": "Mostra que o sequenciador está tocando.",
+    "when": "Fica aceso enquanto toca.",
+    "layer": "playIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.loop",
+    "kind": "icon",
+    "name": "LOOP",
+    "meaning": "Mostra que o loop está ativo.",
+    "when": "Fica aceso enquanto está em loop.",
+    "layer": "loopIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.numpad-active",
+    "kind": "icon",
+    "name": "NUMPAD ACTIVE",
+    "meaning": "Mostra que os pads estão funcionando como teclado numérico.",
+    "when": "Acende quando dá para digitar um valor nos pads (teclado numérico).",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fx-send-a",
+    "kind": "icon",
+    "name": "FX (red bars, variant 1)",
+    "meaning": "Barras vermelhas que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões das barras.",
+    "when": "Acende quando o FX está ativo.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fx-mode",
+    "kind": "icon",
+    "name": "FX (white letters)",
+    "meaning": "As letras brancas FX mostram o modo FX.",
+    "when": "Acende no modo FX.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fx-send-b",
+    "kind": "icon",
+    "name": "FX (red bars, variant 2)",
+    "meaning": "Barras vermelhas (segunda versão) que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões.",
+    "when": "Acende quando o FX está ativo.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.compressor",
+    "kind": "icon",
+    "name": "COMPRESSOR",
+    "meaning": "Mostra que o compressor de saída (mestre) está ligado. O compressor segura os picos de volume e dá mais punch.",
+    "when": "Acende quando o compressor de saída está ativo.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.9-output",
+        "note": "O guia descreve o compressor master na seção de saída; não menciona o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mic",
+    "kind": "icon",
+    "name": "MIC",
+    "meaning": "Mostra que o microfone está em uso.",
+    "when": "Acende enquanto o microfone é usado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.line-in",
+    "kind": "icon",
+    "name": "LINE-IN",
+    "meaning": "Mostra que uma entrada de linha está em uso.",
+    "when": "Acende quando uma entrada de linha é usada.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.quantize",
+    "kind": "icon",
+    "name": "QUANTIZE",
+    "meaning": "Mostra o modo quantizado: as notas gravadas se encaixam na grade de tempo.",
+    "when": "Acende quando você está no modo quantizado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4-timing",
+        "note": "O guia diz que [TIMING] liga ou desliga a gravação quantizada."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.free-time",
+    "kind": "icon",
+    "name": "FREE",
+    "meaning": "Mostra o modo de tempo livre: as notas não são encaixadas na grade.",
+    "when": "Acende quando você está no modo de tempo livre.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fader",
+    "kind": "icon",
+    "name": "FADER",
+    "meaning": "Mostra a automação do fader, ou seja, movimentos do [FADER] gravados no pattern.",
+    "when": "Aparece em conexão com a automação do fader.",
+    "layer": "faderIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader",
+        "note": "O guia explica como gravar movimentos do fader; não menciona o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.fader-value-lowest",
+    "kind": "icon",
+    "name": "FADER VALUE (LOWEST)",
+    "meaning": "Mostra o valor do [FADER]: o nível mais baixo. É uma de quatro versões do ícone de valor do fader.",
+    "when": "Acende quando o fader está no nível mais baixo. O guia traz só a legenda \"LOWEST\" e não explica em que situações isso aparece.",
+    "layer": "meterD",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.group-d",
+    "kind": "icon",
+    "name": "GROUP D",
+    "meaning": "Mostra que o grupo D está ativo.",
+    "when": "Acende quando o grupo D é o grupo ativo.",
+    "layer": "groupD",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mode-sound",
+    "kind": "icon",
+    "name": "SOUND",
+    "meaning": "Mostra que você está no modo SOUND.",
+    "when": "Acende no modo [SOUND].",
+    "layer": "modeSound",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.auto-save",
+    "kind": "icon",
+    "name": "AUTO-SAVE",
+    "meaning": "Mostra que o aparelho está salvando automaticamente.",
+    "when": "Acende durante o salvamento automático.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "O changelog cita um \"brain icon\" que antes mostrava alterações não salvas e diz que ele deixou de ser necessário; é provável, mas não certo, que seja este ícone da cabeça."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mode-main",
+    "kind": "icon",
+    "name": "MAIN",
+    "meaning": "Mostra que você está no modo MAIN.",
+    "when": "Acende no modo [MAIN].",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.new-pattern",
+    "kind": "icon",
+    "name": "NEW PATTERN",
+    "meaning": "Mostra a busca por um pattern vazio.",
+    "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]).",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main",
+        "note": "O guia diz que [SHIFT] + [GROUP A] acha o próximo pattern vazio; não menciona o ícone."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mode-tempo",
+    "kind": "icon",
+    "name": "TEMPO",
+    "meaning": "Mostra que você está mudando o andamento, no modo TEMPO.",
+    "when": "Acende quando você muda o andamento.",
+    "layer": "modeTempo",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.erase",
+    "kind": "icon",
+    "name": "ERASE",
+    "meaning": "Mostra que algo está sendo apagado.",
+    "when": "Acende enquanto algo está sendo apagado.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.mode-system",
+    "kind": "icon",
+    "name": "SYSTEM",
+    "meaning": "Mostra que você está nas configurações do sistema.",
+    "when": "Acende nas configurações do sistema.",
+    "layer": "modeSystem",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.computer",
+    "kind": "icon",
+    "name": "COMPUTER",
+    "meaning": "Mostra que o aparelho está conectado a um computador e transferindo dados.",
+    "when": "Acende quando o aparelho está conectado e transferindo dados de ou para um computador. A legenda do mapa está cortada na borda da imagem; o texto foi completado a partir das palavras visíveis.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.clip",
+    "kind": "icon",
+    "name": "CLIP",
+    "meaning": "Aviso de clipping: o sinal de entrada está alto demais e distorce.",
+    "when": "Acende quando a entrada estoura (clipa). Abaixe o nível de entrada.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.swing",
+    "kind": "icon",
+    "name": "SWING",
+    "meaning": "Mostra que o swing está ligado. Swing atrasa algumas notas para dar um balanço ao ritmo.",
+    "when": "Acende quando o swing foi ativado.",
+    "layer": "swingIcon",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.level-high",
+    "kind": "icon",
+    "name": "HIGH LEVEL",
+    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH.",
+    "when": "Acende para mostrar o volume da faixa atual.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.level-high-mid",
+    "kind": "icon",
+    "name": "HIGH MID LEVEL",
+    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH MID.",
+    "when": "Acende para mostrar o volume da faixa atual.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.level-low-mid",
+    "kind": "icon",
+    "name": "LOW MID LEVEL",
+    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW MID.",
+    "when": "Acende para mostrar o volume da faixa atual.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.level-low",
+    "kind": "icon",
+    "name": "LOW LEVEL",
+    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW.",
+    "when": "Acende para mostrar o volume da faixa atual.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "icon.x-level-tl",
+    "kind": "icon",
+    "name": "X LEVEL (segmento superior esquerdo, vermelho)",
+    "meaning": "Segmento vermelho (superior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
+    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialX",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.x-level-tr",
+    "kind": "icon",
+    "name": "X LEVEL (segmento superior direito, magenta)",
+    "meaning": "Segmento magenta (superior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
+    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialX",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.x-level-bl",
+    "kind": "icon",
+    "name": "X LEVEL (segmento inferior esquerdo, laranja)",
+    "meaning": "Segmento laranja (inferior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
+    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialX",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.x-level-br",
+    "kind": "icon",
+    "name": "X LEVEL (segmento inferior direito, azul)",
+    "meaning": "Segmento azul (inferior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
+    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialX",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.y-level-tl",
+    "kind": "icon",
+    "name": "Y LEVEL (segmento superior esquerdo, vermelho)",
+    "meaning": "Segmento vermelho (superior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
+    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialY",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.y-level-tr",
+    "kind": "icon",
+    "name": "Y LEVEL (segmento superior direito, magenta)",
+    "meaning": "Segmento magenta (superior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
+    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialY",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.y-level-bl",
+    "kind": "icon",
+    "name": "Y LEVEL (segmento inferior esquerdo, laranja)",
+    "meaning": "Segmento laranja (inferior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
+    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialY",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "icon.y-level-br",
+    "kind": "icon",
+    "name": "Y LEVEL (segmento inferior direito, azul)",
+    "meaning": "Segmento azul (inferior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
+    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
+    "layer": "dialY",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Anel lido na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e). A divisão em quatro segmentos é inferida; o guia descreve o anel como um ícone só."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "readout.segment-display",
+    "kind": "readout",
+    "name": "Visor de segmentos",
+    "meaning": "É a área de letras e números do visor. O desenho do guia mostra três caracteres, cada um com um ponto decimal. Mostra números (número do sample, BPM, scene, pattern), códigos de três letras e a posição do sequenciador.",
+    "when": "Fica sempre ligado. O que aparece depende do modo em que você está.",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": null,
+        "note": "A imagem de abertura da seção (652aefdb07d0cb5536e0edd2) mostra o visor de três caracteres entre as colunas de ícones."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "O guia diz que a tela mostra um número."
+      },
+      {
+        "page": "system",
+        "anchor": "14.4-error-codes",
+        "note": "O guia chama de \"segment display\"."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "readout.position",
+    "kind": "readout",
+    "name": "Posição 1.1.1",
+    "meaning": "No modo MAIN o visor mostra o passo atual como três números separados por pontos, por exemplo 1.1.1. O guia só diz explicitamente que o primeiro número é o compasso (fala em \"bar 10\" e em \"10.1.2\"). Ler os outros dois como batida e passo é dedução nossa.",
+    "when": "Aparece no modo [MAIN]. Para voltar ao primeiro passo do pattern, segure [SHIFT] e aperte [-] até o visor mostrar 1. 1 .1. No exemplo do guia, um bumbo em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 faz o \"four on the floor\" (bumbo em cada batida).",
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "Exemplos 1. 1 .1 e 1.1.1 / 1.2.1 / 1.3.1 / 1.4.1."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "A tela mostra o \"step\" atual."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Cita \"bar 10\" e uma posição como 10.1.2."
+      }
+    ],
+    "provenance": "inferred"
+  },
+  {
+    "id": "readout.position-tic",
+    "kind": "readout",
+    "name": "Display TIC",
+    "meaning": "A partir do compasso 10, uma posição como 10.1.2 não cabe no visor. Então [-] e [+] passam a andar por passos, e os passos aparecem no formato TIC. O guia não descreve esse formato.",
+    "when": "Aparece no modo [MAIN] depois do compasso 10.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "\"Since a position like 10.1.2 will not fit on the display, steps are shown with the TIC display.\""
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "readout.numbers",
+    "kind": "readout",
+    "name": "Números do visor",
+    "meaning": "No modo SOUND o visor mostra o número do sample do pad. No modo TEMPO mostra o BPM. Com [MAIN] apertado, [-] e [+] escolhem a scene de 01 a 99. Com um grupo apertado, [-] e [+] escolhem o pattern.",
+    "when": "Em [SOUND], [-] e [+] percorrem os sons e [SHIFT] + [-]/[+] pulam de dez em dez. Em [TEMPO], segure [TEMPO] e digite o BPM nos pads. Use o pad [.] para decimais, como 120.51.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "A tela mostra o número do sample do pad."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "readout.time-code-view",
+    "kind": "readout",
+    "name": "Visão de código de tempo (convenção do guia)",
+    "meaning": "Nas ilustrações do guia, quando uma célula mostra a visão de código de tempo, a função dessa visão vem descrita abaixo da célula. Os ícones acesos no visor em certos casos aparecem numa barra no topo da ilustração.",
+    "when": "Só vale para ler as ilustrações do guia. Não é algo que aparece no aparelho.",
+    "sources": [
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Seções TIME CODE VIEW e icon view, sem id próprio."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "readout.pad-leds",
+    "kind": "readout",
+    "name": "LEDs dos pads",
+    "meaning": "Os pads têm LEDs. Pad aceso quer dizer nota gravada no passo, sample gravado no pad ou pad dentro de um mute group. Pad piscando tem outros significados.",
+    "when": "Os pads piscam no modo SAMPLE (podem receber um sample), no mute group quando nenhum pad está selecionado e, segurando [FADER], nas atribuições com automação. Nas ilustrações do guia, pads piscando aparecem como pontinhos vermelhos acima dos pads.",
+    "sources": [
+      {
+        "page": "guide-conventions",
+        "anchor": null,
+        "note": "Pads piscando são desenhados como pontinhos vermelhos."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "readout.pad-layout",
+    "kind": "readout",
+    "name": "Pads como teclado numérico",
+    "meaning": "Os 12 pads também são um teclado numérico. Nas ilustrações o arranjo é 7 8 9, 4 5 6, 1 2 3 e depois . 0 ENTER.",
+    "when": "Quando o ícone NUMPAD ACTIVE está aceso, dá para digitar um valor nos pads.",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.2-pads"
+      },
+      {
+        "page": "system",
+        "anchor": "14.2-midi-note-map"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "readout.level-meters",
+    "kind": "readout",
+    "name": "Medidores de nível",
+    "meaning": "O visor tem quatro blocos de medidores de volume (HIGH, HIGH MID, LOW MID e LOW LEVEL) e dois anéis, X LEVEL e Y LEVEL. Os blocos mostram o volume da faixa atual e os anéis mostram o nível dos parâmetros X e Y.",
+    "when": "Mudam enquanto você toca ou gira os knobs [X] e [Y].",
+    "sources": [
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.amp",
+    "kind": "message",
+    "name": "AMP",
+    "meaning": "Amplitude, ou seja, o volume do som do pad.",
+    "when": "No modo [SOUND], o knob [X] controla AMP.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.ptc",
+    "kind": "message",
+    "name": "PTC",
+    "meaning": "Pitch, a altura (afinação) do som do pad. O ajuste é contínuo, sem degraus.",
+    "when": "No modo [SOUND], o knob [Y] controla PTC.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Diz que o ajuste de pitch agora é contínuo."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.l-in",
+    "kind": "message",
+    "name": "L.IN",
+    "meaning": "Fonte do sample: entrada de linha esquerda, em mono.",
+    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.r-in",
+    "kind": "message",
+    "name": "R.IN",
+    "meaning": "Fonte do sample: entrada de linha direita, em mono.",
+    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.in",
+    "kind": "message",
+    "name": "in",
+    "meaning": "Fonte do sample: entrada de linha, em mono ou estéreo.",
+    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "O guia lista \"line in mono (in)\" e \"line in stereo (in)\"."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.rsp",
+    "kind": "message",
+    "name": "rsp",
+    "meaning": "Fonte do sample: resample, mono ou estéreo. Resample grava o que o próprio K.O. II toca, para juntar samples ou empilhar efeitos.",
+    "when": "Em [SAMPLE], aperte [+] até aparecer rsp (o changelog escreve RSP).",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.usb",
+    "kind": "message",
+    "name": "usb",
+    "meaning": "Fonte do sample: áudio vindo pelo USB, mono ou estéreo.",
+    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.lvl-thr",
+    "kind": "message",
+    "name": "LVL / THR",
+    "meaning": "Em [SAMPLE], LVL é o nível de entrada (knob [X]) e THR é o limiar (threshold, knob [Y]), que só começa a gravar quando o som passa de certo volume.",
+    "when": "Aparecem no modo [SAMPLE] ao girar [X] ou [Y].",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "O guia descreve os dois knobs; as letras do visor foram lidas nos desenhos (6557336f465b920b145a1bfa e 65573370465b920b145a1c19)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.equ",
+    "kind": "message",
+    "name": "EQU",
+    "meaning": "Modo de auto chop de tamanho igual: divide o sample em fatias iguais.",
+    "when": "Em [CHOP], segure um pad de grupo e use [-] e [+] até EQU. Depois escolha o número de fatias com [-] e [+].",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.tim",
+    "kind": "message",
+    "name": "tim",
+    "meaning": "Página TIME do sound edit (time stretch).",
+    "when": "Em sound edit ([SHIFT] + [SOUND]), aperte [+] até chegar em tim.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.rev",
+    "kind": "message",
+    "name": "rev",
+    "meaning": "Modo de time stretch que toca o sample de trás para a frente (reverse).",
+    "when": "Na página tim do sound edit, gire [X] até o visor mostrar rev. O desenho do guia mostra REV em maiúsculas.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.time-modes",
+    "kind": "message",
+    "name": "BPM / BAR / REV",
+    "meaning": "Os três modos de time stretch: BPM estica o sample para o andamento do projeto, BAR encaixa o sample em um número de compassos e REV toca ao contrário.",
+    "when": "Na página tim do sound edit, o knob [X] escolhe o modo.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time",
+        "note": "O texto descreve os modos; as letras no visor foram lidas no desenho (6a2fbe827d6a3d284f0b8ed8)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.sound-edit-pages",
+    "kind": "message",
+    "name": "SND / TRI / ENV / TIM / MID / GRP",
+    "meaning": "Nomes das páginas do sound edit, na ordem: SND (som), TRI (trim), ENV (envelope), TIM (time), MID (midi) e GRP (mute group). O changelog também cita TRI, que mostra a posição em segundos enquanto você segura um pad.",
+    "when": "No sound edit ([SHIFT] + [SOUND]), [-] e [+] percorrem as páginas.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit",
+        "note": "Strings lidas no desenho 68a428dcce714f497ea4a952 (SND TRI ENV TIM MID)."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group",
+        "note": "GRP lido no desenho 655678c310a83aaf4eeecde8."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Cita TRI."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.play-modes",
+    "kind": "message",
+    "name": "ONE / KEY / LEG",
+    "meaning": "Modos de tocar o sample: oneshot (monofônico, toca o sample inteiro), key (polifônico) e legato (monofônico, continua do mesmo ponto ao trocar a nota).",
+    "when": "Na página SOUND do sound edit, o knob [X] escolhe o modo.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode",
+        "note": "O texto descreve os modos; as letras no visor foram lidas no desenho (6556721210a83aaf4eeecc16)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.pan",
+    "kind": "message",
+    "name": "PAN",
+    "meaning": "Pan: leva o som mais para o lado esquerdo, direito ou centro.",
+    "when": "Na página SOUND do sound edit, o knob [Y] controla o pan.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode",
+        "note": "Letras lidas no desenho 6556721210a83aaf4eeecc10."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.met",
+    "kind": "message",
+    "name": "MET",
+    "meaning": "Volume do metrônomo de gravação.",
+    "when": "No modo [TEMPO], o knob [Y] controla o volume do metrônomo.",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo",
+        "note": "Letras lidas no desenho 6556812810a83aaf4eeecfcd."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.sign",
+    "kind": "message",
+    "name": "4/4",
+    "meaning": "Fórmula de compasso da scene atual, ajustada com os knobs [X] e [Y]. 4/4 é só o exemplo mais simples do guia.",
+    "when": "Aperte [MAIN] e [TEMPO] e gire [X] e [Y].",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4.1-time-signature",
+        "note": "Letras lidas no desenho 655681c310a83aaf4eeed007."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.bar-ptn",
+    "kind": "message",
+    "name": "BAR / PTN",
+    "meaning": "Escopo da cópia: BAR copia só o compasso atual, PTN copia o pattern inteiro.",
+    "when": "Com [SHIFT] + [GROUP C]: uma vez copia o compasso (BAR) e duas vezes copia o pattern.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste",
+        "note": "O texto diz uma vez para BAR e duas para pattern; as letras no visor foram lidas no desenho 655693d510a83aaf4eeed3cd."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.vel-dur",
+    "kind": "message",
+    "name": "VEL / DUR",
+    "meaning": "VEL é a velocidade (força) da nota e DUR é a duração da nota de um passo.",
+    "when": "No modo [MAIN], segure [SHIFT] e gire [X] para velocity ou [Y] para duração.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence",
+        "note": "O texto descreve os dois ajustes; as letras no visor foram lidas nos desenhos 6556891710a83aaf4eeed1b4 e 6556891710a83aaf4eeed1bd."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.lev",
+    "kind": "message",
+    "name": "LEV",
+    "meaning": "Atribuição do fader: nível (level).",
+    "when": "Segure [FADER] e um pad para escolher o parâmetro do fader.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader",
+        "note": "Letras lidas no desenho 65568c3610a83aaf4eeed290."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.cho",
+    "kind": "message",
+    "name": "Cho",
+    "meaning": "Modo [CHOP] (fatiar sample).",
+    "when": "Aparece ao entrar no modo CHOP.",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop",
+        "note": "Letras lidas nos desenhos da seção de chop."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.trk",
+    "kind": "message",
+    "name": "TRK",
+    "meaning": "Apagar a faixa de um pad: todas as notas gravadas naquele pad no pattern.",
+    "when": "Com o aparelho parado, segure [ERASE] e um pad até TRK piscar.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.ptn",
+    "kind": "message",
+    "name": "PTN",
+    "meaning": "Apagar o pattern atual (ou os patterns dos grupos apertados).",
+    "when": "Segure [ERASE] e os pads de grupo [A]-[D] até PTN piscar.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.snd",
+    "kind": "message",
+    "name": "SND",
+    "meaning": "Apagar o som: remove de forma permanente o sample selecionado da memória do aparelho. Não dá para desfazer.",
+    "when": "Segure [ERASE] e [SOUND] até SND piscar.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.fdr",
+    "kind": "message",
+    "name": "FDR",
+    "meaning": "Apagar a automação do fader.",
+    "when": "Com o aparelho parado, segure [ERASE] e [FADER] até FDR piscar. Em seguida aparece DEL.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.del",
+    "kind": "message",
+    "name": "DEL",
+    "meaning": "Deleted: apagado.",
+    "when": "Pisca ao apagar uma scene vazia que não está na lista da song, e depois de apagar a automação do fader (depois de FDR).",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.clr",
+    "kind": "message",
+    "name": "CLR",
+    "meaning": "Cleared: limpo. Aparece no lugar de DEL quando a scene tem conteúdo ou está na lista da song.",
+    "when": "Aparece depois de [ERASE] + [MAIN] por dois segundos, quando a scene não está vazia ou está na lista da song.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.scn",
+    "kind": "message",
+    "name": "SCN",
+    "meaning": "Apagar a scene. Aparece com DEL no desenho do guia.",
+    "when": "Segure [ERASE] e [MAIN] por dois segundos.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo",
+        "note": "Letras lidas no desenho da seção; o texto só cita DEL e CLR."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.res",
+    "kind": "message",
+    "name": "RES",
+    "meaning": "Reset: a posição virtual do fader volta ao valor padrão para todas as atribuições do grupo atual.",
+    "when": "Aperte [SHIFT] + [FADER].",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.set",
+    "kind": "message",
+    "name": "SET",
+    "meaning": "Desfaz o reset do fader.",
+    "when": "Aperte [SHIFT] + [FADER] de novo logo depois de RES.",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.fmt",
+    "kind": "message",
+    "name": "FMT",
+    "meaning": "O aparelho está formatando a memória: apaga todos os sons e patterns.",
+    "when": "Aparece por uns 10 segundos quando você liga o aparelho segurando [SHIFT] + [ERASE]. Depois ele liga normalmente, sem conteúdo.",
+    "sources": [
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.lok",
+    "kind": "message",
+    "name": "lok",
+    "meaning": "Modo de bloqueio (lock mode) ativo: projetos, patterns, scenes, pads e configurações não mudam.",
+    "when": "Aparece por cerca de 1 segundo ao ligar o aparelho segurando [MAIN].",
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.3-lock-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.bat",
+    "kind": "message",
+    "name": "BAT",
+    "meaning": "Mensagem de carga crítica das pilhas: o aparelho desliga ou reinicia de forma limpa.",
+    "when": "Aparece quando a carga das pilhas cai a um nível crítico, ou quando uma queda de energia causa a reinicialização.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Changelog: display BAT ao desligar por bateria criticamente baixa."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.ful",
+    "kind": "message",
+    "name": "FUL",
+    "meaning": "Mensagem de disco cheio. O guia só a cita em uma correção: ela aparecia por engano ao samplear 20 segundos estéreo no modo mãos livres.",
+    "when": "O guia não diz quando ela aparece, além dessa correção.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "2.0.2"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.disk-low",
+    "kind": "message",
+    "name": "disk low",
+    "meaning": "Aviso de pouco espaço em disco para gravar 20 segundos.",
+    "when": "Aparece ao apertar [SAMPLE] sem espaço suficiente.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "2.0.2"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.ln",
+    "kind": "message",
+    "name": "ln.1",
+    "meaning": "Comprimento do pattern em compassos. Pattern novo começa com 1 compasso. O guia também escreve len:1 para o mesmo ajuste.",
+    "when": "Aparece ao mudar o comprimento do pattern. Com o aparelho parado, aperte [RECORD] (a gravação fica armada) e depois [-] ou [+]. Com o pattern tocando, segure [RECORD] e aperte [-] ou [+].",
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "Aqui o guia escreve len:1."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz só para segurar RECORD e apertar PLUS, sem separar parado e tocando. Seguimos play-and-record 9.1, mais específico."
+  },
+  {
+    "id": "msg.blu",
+    "kind": "message",
+    "name": "BLU",
+    "meaning": "Escala do modo KEYS: Blues.",
+    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.h-mi",
+    "kind": "message",
+    "name": "H.MI",
+    "meaning": "Escala do modo KEYS: Harmonic Minor (menor harmônica).",
+    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.m-mi",
+    "kind": "message",
+    "name": "M.MI",
+    "meaning": "Escala do modo KEYS: Melodic Minor (menor melódica).",
+    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.error-codes",
+    "kind": "message",
+    "name": "E.01 a E.12",
+    "meaning": "Códigos de erro mostrados no visor. E.01 (erro de sram), E.02 (erro de flash) e E.03 (erro de codec) pedem reparo do aparelho. E.05 (sample_fs), E.10 (LFS INVALID), E.11 (LFS CORRUPT) e E.12 (OTHER LFS ERROR) são erros do sistema de arquivos e pedem formatar a memória.",
+    "when": "Aparecem ao ligar quando há falha. Para formatar: desligue, segure [SHIFT] + [ERASE] e ligue. Isso apaga todos os sons.",
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.4-error-codes"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.sy1-sy2",
+    "kind": "message",
+    "name": "SY1 / SY2",
+    "meaning": "Modos de sync do Pocket Operator: SY1 envia o sync e SY2 escuta o sync. Essas mensagens aparecem no Pocket Operator, não no K.O. II.",
+    "when": "No Pocket Operator, nas receitas de sync com o K.O. II.",
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.5-sync-a-pocket-operator-to-koii"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.6-sync-koii-to-a-pocket-operator "
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.menu-labels",
+    "kind": "message",
+    "name": "mid clk chn thr rst / syn in out / pad vel aud led pot / seq met scn lop ply / smp rec usb",
+    "meaning": "Rótulos de três letras da árvore de configurações do sistema (mid, syn, pad, seq e smp são os grupos). Os valores de cada configuração estão no conteúdo de sistema.",
+    "when": "Aparecem ao abrir as configurações com [SHIFT] + [ERASE] e navegar com [-], [+] e [ENTER].",
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "A tabela de configurações usa o id \"midi\"."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "msg.fx-names",
+    "kind": "message",
+    "name": "OFF / DLY / RVB / DST / CHO / FIL / CMP",
+    "meaning": "Nomes dos efeitos na página FX: OFF (desligado), delay, reverb, distortion, chorus, filter e compressor. No desenho do chorus (6557d7fa465b920b145a55c9) o caractere do meio parece um X; CHO é a leitura provável.",
+    "when": "Em [FX], [-] e [+] percorrem os efeitos.",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects",
+        "note": "O texto cita os efeitos; as abreviações foram lidas nos desenhos do guia, na ordem dos efeitos (por exemplo 6557cdb1465b920b145a53e1 e 6557d6fa465b920b145a5507)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.fx-params",
+    "kind": "message",
+    "name": "LEN / FDB / COL / DRV / MOD / CUT / RES / SPD / SHP",
+    "meaning": "Nomes dos parâmetros dos efeitos, ajustados com [X] e [Y]: tamanho (length), feedback, cor (color), drive, modulação, corte (cutoff), ressonância, velocidade (speed) e forma (shape).",
+    "when": "Aparecem ao girar [X] ou [Y] dentro de um efeito.",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.1-delay",
+        "note": "Abreviações lidas nos desenhos de cada efeito; o texto descreve os parâmetros por extenso."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.9.1-sidechain"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.sch",
+    "kind": "message",
+    "name": "S.C.h",
+    "meaning": "Página do sidechain, dentro das configurações de saída (compressor mestre). O desenho do guia mostra as letras S, C e h separadas por pontos.",
+    "when": "Em [SHIFT] + [FX] aparece a saída; aperte [+] para abrir o sidechain.",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9.1-sidechain",
+        "note": "Letras lidas no desenho 67e266051859743953e5b096; o texto não escreve a abreviação."
+      }
+    ],
+    "provenance": "guide-image"
+  }
+]

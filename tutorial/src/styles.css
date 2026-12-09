@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "./vendor/loosand/ep133.css";
+
+@font-face {
+  font-family: "TenSegTeen";
+  src: url("./assets/fonts/TenSegTeen-Regular.woff2") format("woff2");
+  font-display: block;
+}
+
+@theme {
+  --color-te-orange: #f15a22;
+  --color-te-ink: #231f20;
+  --color-te-blue: #5394b5;
+  --color-good: #3fa96b;
+  --color-paper: #f4f3ef;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+
+html {
+  background: var(--color-paper);
+  color: var(--color-te-ink);
+}

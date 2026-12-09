@@ -1,0 +1,2533 @@
+{
+ "controls": [
+  {
+   "id": "sound",
+   "label": "SOUND",
+   "aliases": [
+    "(SOUND)",
+    "(sound)",
+    "SOUND mode",
+    "SOUND button"
+   ],
+   "kind": "button",
+   "primary": "Enters SOUND mode: assign a sample to each pad, change/preview/delete sounds, basic amplitude and pitch.",
+   "printedSecondary": "EDIT",
+   "perMode": {
+    "press": "enter SOUND mode",
+    "in SOUND mode, with group + pad selected": "MINUS/PLUS change the sound on the selected pad",
+    "hold": "hold SOUND and type a sound number on the pads (with ENTER to confirm) to pick the sound by number",
+    "with SHIFT": "SHIFT+SOUND = SOUND EDIT mode (6 edit pages: sound, trim, envelope, time, midi, mute group); MINUS/PLUS change edit page",
+    "hold SHIFT+SOUND 2 s": "save sound edits for the current sound",
+    "SHIFT+SOUND in the trim page": "save (crop) trim points into the sample; overwrites the file, cannot be undone",
+    "with ERASE": "hold ERASE+SOUND until SND blinks = permanently delete the selected sample from the device",
+    "hold SOUND, type number, ENTER, then SAMPLE": "explicitly choose the destination slot for a new recording",
+    "with SHIFT+GROUPC / GROUPD": "in SOUND mode copies a sound from the selected pad / pastes it onto another pad (see group-c, group-d)"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.4-shift"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2-sound-edit"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "label": "MAIN",
+   "aliases": [
+    "(MAIN)",
+    "(main)",
+    "(mAIN)",
+    "MAIN mode"
+   ],
+   "kind": "button",
+   "primary": "Enters MAIN mode, the home screen for projects, scenes, patterns, recording and live performance.",
+   "printedSecondary": "COMMIT",
+   "perMode": {
+    "press": "enter MAIN mode (also exits SAMPLE mode and exits system settings; exits LOOP on the next bar)",
+    "hold": "hold MAIN: MINUS/PLUS select scene 01-99; or type the scene number on the number pads",
+    "hold MAIN + pad 1-9": "change project (projects 1-5 ship populated, 6-9 empty)",
+    "hold MAIN + ENTER pad": "enter the song list editor (song mode)",
+    "with SHIFT": "SHIFT+MAIN = COMMIT: duplicates the current scene (saves patterns as a scene and creates a new one)",
+    "with TEMPO": "MAIN+TEMPO changes the time signature of the current scene (KNOBX/KNOBY adjust)",
+    "with ERASE (hold 2 s)": "erase scene: deleted (DEL) if empty and not in song list, otherwise cleared (CLR)",
+    "at power-on": "hold MAIN on start up to lock the device (lock mode, LOK shown)",
+    "in MAIN mode, knobs": "KNOBX = input gain, KNOBY = internal FX send level"
+   },
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4.1-time-signature"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "system",
+     "anchor": "14.3-lock-mode"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "label": "TEMPO",
+   "aliases": [
+    "(TEMPO)",
+    "(tempo)",
+    "TEMPO mode"
+   ],
+   "kind": "button",
+   "primary": "Enters TEMPO mode (KNOBX = BPM, KNOBY = record metronome volume).",
+   "printedSecondary": "LOOP",
+   "perMode": {
+    "press": "enter TEMPO mode",
+    "tap": "tap tempo",
+    "hold": "hold TEMPO and type the BPM on the number pads (40-399; '.' pad for decimals e.g. 120.51)",
+    "with SHIFT": "SHIFT+TEMPO = LOOP: create a loop; hold both to set loop length (loop starts on hold, ends on release)",
+    "in loop mode": "press TEMPO to exit the loop immediately (MAIN exits on next bar); KNOBX slides loop position, KNOBY sets loop length",
+    "with MAIN": "MAIN+TEMPO = time signature for current scene",
+    "hold SAMPLE+TEMPO": "tempo match: listen to line-in/mic audio, detect tempo, set project tempo"
+   },
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4.1-time-signature"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4.2-tempo-match"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "sample",
+   "label": "SAMPLE",
+   "aliases": [
+    "(SAMPLE)",
+    "(sample)",
+    "SAMPLE mode"
+   ],
+   "kind": "button",
+   "primary": "Enters SAMPLE mode (pads flash; press/hold a pad to record a sample from mic, line in, resample or USB).",
+   "printedSecondary": "CHOP",
+   "perMode": {
+    "press": "enter sample mode (all buttons light, LEDs blink)",
+    "in sample mode": "hold a pad to record; MINUS/PLUS pick the source (mic, line in mono/stereo, resample mono/stereo, line in L/R mono, usb mono/stereo); KNOBX = input level, KNOBY = threshold",
+    "press SAMPLE again": "re-take the sample; also stops hands-free sampling while recording",
+    "with SHIFT": "SHIFT+SAMPLE = CHOP (auto chop / live chop)",
+    "hold SAMPLE+TEMPO": "tempo match from incoming audio",
+    "exit": "press MAIN to exit sample mode"
+   },
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4.2-tempo-match"
+    },
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.8-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "label": "TIMING",
+   "aliases": [
+    "(TIMING)",
+    "(timing)"
+   ],
+   "kind": "button",
+   "primary": "Opens timing: note interval (KNOBX), swing (KNOBY), quantize/free time (MINUS/PLUS).",
+   "printedSecondary": "CORRECT",
+   "perMode": {
+    "press": "enter timing; KNOBX = note interval (1/1,1/2,1/4,1/8,1/8T,1/16,1/16T,1/32), KNOBY = swing (only 1/8 and 1/16), MINUS = quantize, PLUS = free time",
+    "hold + pad": "note repeat on that pad at the chosen note interval (pressure sensitive if velocity enabled)",
+    "press TIMING, then hold SHIFT + pad": "held (latched) note repeat; repeat the combo with the same pad to disengage",
+    "in KEYS mode: hold TIMING + several pads": "arpeggio for oneshot/legato sounds",
+    "with SHIFT": "SHIFT+TIMING = TIMING CORRECT: when stopped press a pad to quantize its notes; hold a pad while playing for live quantize; hold pad + MINUS/PLUS shifts all notes of the pad; KNOBX interval, KNOBY swing (interval 8 or 16)"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.7-timing"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.7-offset-notes"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "TIME ADJ."
+  },
+  {
+   "id": "fx",
+   "label": "FX",
+   "aliases": [
+    "(FX)",
+    "(fx)",
+    "FX button"
+   ],
+   "kind": "button",
+   "primary": "Opens the FX menu (send each group to one master FX); hold to turn the pads into punch-in FX.",
+   "printedSecondary": "OUTPUT",
+   "perMode": {
+    "press (while playing)": "enter FX; MINUS/PLUS choose FX (delay, reverb, distortion, chorus, filter, compressor); fader sets FX amount for current group; KNOBX/KNOBY = the two effect parameters",
+    "hold + pad": "punch-in FX 2.0 (pressure sensitive, can be combined)",
+    "hold + group pad": "solo that group (hold FX + several group pads to solo several)",
+    "with SHIFT": "SHIFT+FX = OUTPUT settings (master compressor: KNOBX drive, KNOBY speed); then PLUS opens sidechain (KNOBX length, KNOBY shape)"
+   },
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.7-punch-in-fx"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "erase",
+   "label": "ERASE",
+   "aliases": [
+    "(ERASE)",
+    "(erase)"
+   ],
+   "kind": "button",
+   "primary": "Removes notes, patterns, scenes, samples, fader automation and more when combined with other controls.",
+   "printedSecondary": "SYSTEM",
+   "perMode": {
+    "hold + pad (playing or stopped)": "erase that pad's notes (stopped: until TRK blinks erases all notes of the pad in the pattern)",
+    "hold + group pad(s) until PTN blinks": "erase current pattern",
+    "hold + MAIN (2 s)": "erase scene (DEL if empty and not in song list, else CLR)",
+    "hold + SOUND until SND blinks": "permanently delete the selected sample",
+    "hold + FADER": "erase fader automation (not playing: hold until FDR blinks / 2 s; playing: deletes fader movements); + a pad erases only that pad's fader assignment",
+    "RECORD, ERASE, PLUS": "overwrite record (delete existing recording and overwrite)",
+    "with SHIFT": "SHIFT+ERASE = SYSTEM settings (MINUS/PLUS + ENTER navigate; numeric codes via pads + ENTER)",
+    "at power-on": "hold SHIFT+ERASE while turning on = format the drive (FMT shown ~10 s; removes all content incl. factory sounds)"
+   },
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "system",
+     "note": "system settings codes table"
+    },
+    {
+     "page": "erase-drive",
+     "anchor": "15-factory-reset"
+    },
+    {
+     "page": "system",
+     "anchor": "14.4-error-codes"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "label": "KEYS",
+   "aliases": [
+    "(KEYS)",
+    "(keys)",
+    "KEYS mode"
+   ],
+   "kind": "button",
+   "primary": "Plays the selected pad's sample chromatically across the 12 pads (keyboard mode); also a MIDI-keyboard mode.",
+   "perMode": {
+    "press": "activate KEYS mode for the selected pad",
+    "hold + MINUS/PLUS": "select octave",
+    "hold + pad": "transpose the scale / set root note",
+    "hold + KNOBX": "change key",
+    "hold + KNOBY": "change scale (scale and key saved per project)",
+    "hold TIMING + several pads": "arpeggio (oneshot/legato sounds)",
+    "with RECORD": "hold RECORD + pad records that note to the current step; RECORD then PLAY live-records notes"
+   },
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "KEYS (piano icon)",
+   "printedSecondary": null
+  },
+  {
+   "id": "fader-button",
+   "label": "FADER",
+   "aliases": [
+    "(FADER)",
+    "(fader)",
+    "FADER button"
+   ],
+   "kind": "button",
+   "primary": "Button (above the fader slider) used to choose the fader function: hold it and press a pad whose printed label (above the pads) names the parameter.",
+   "perMode": {
+    "hold + pad": "change the fader parameter of the chosen group (assignments printed above the pads)",
+    "hold": "shows current recorded fader automations (assignments with automation blink)",
+    "with SHIFT": "SHIFT+FADER resets the fader's virtual position for all assignments of the current group (RES on screen); repeat to undo (SET); disabled during playback",
+    "with ERASE": "ERASE+FADER erase automation; ERASE+FADER+pad erases one assignment"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.5-fader"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "notes": "Guide tokens (FADER) denote both this button and the slider depending on context ('hold (FADER)' = this button).",
+   "printedSecondary": null
+  },
+  {
+   "id": "shift",
+   "label": "SHIFT",
+   "aliases": [
+    "(SHIFT)",
+    "(shift)"
+   ],
+   "kind": "button",
+   "primary": "Modifier: gateway to the secondary function printed under most buttons and to alternate actions on pads, knobs, group keys and fader.",
+   "perMode": {
+    "SHIFT+SOUND": "SOUND EDIT",
+    "SHIFT+MAIN": "COMMIT",
+    "SHIFT+TEMPO": "LOOP",
+    "SHIFT+SAMPLE": "CHOP",
+    "SHIFT+TIMING": "TIMING CORRECT",
+    "SHIFT+FX": "OUTPUT settings (master compressor, then PLUS = sidechain)",
+    "SHIFT+ERASE": "SYSTEM settings",
+    "SHIFT+GROUPA": "new pattern (next empty pattern); in song list editor: add new scene to song list",
+    "SHIFT+GROUPB": "undo (umbrella icon lights when possible)",
+    "SHIFT+GROUPC": "copy (once = BAR, twice = pattern); in SOUND mode copies sound (twice = whole group's sounds); with a pad held copies that pad's pattern; in song list editor cuts scene",
+    "SHIFT+GROUPD": "paste; in song list editor inserts scene",
+    "SHIFT+FADER": "reset fader virtual position",
+    "SHIFT+PLAY": "in song mode play from start; in record arm record from pattern start",
+    "SHIFT+MINUS/PLUS": "SOUND mode: jump sample numbers in tens; MAIN: navigate bars; song list editor: change scene at song position; record armed SHIFT+PLUS duplicates pattern length",
+    "hold SHIFT+MINUS": "until display shows 1.1.1 (go to first step)",
+    "SHIFT+pad": "+MINUS/PLUS nudge recorded note; in sample mode: hands-free sampling; after TIMING: held note repeat",
+    "SHIFT+KNOBX/KNOBY": "slower, finer knob response; in a step: KNOBX note velocity, KNOBY note duration; in chop: finer in/out points",
+    "SHIFT+ENTER": "in system settings, go back one page",
+    "SHIFT+group pad": "sidechain destination (while selecting sidechain)",
+    "SHIFT+ERASE at power-on": "format drive"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.4-shift"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "system",
+     "note": "SHIFT+ENTER back, in system settings table"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "minus",
+   "label": "-",
+   "aliases": [
+    "(minus)",
+    "(MINUS)",
+    "MINUS",
+    "–"
+   ],
+   "kind": "button",
+   "primary": "Central control: previous value/step; navigate scenes, patterns, steps, bars, effects, sounds, edit pages, settings.",
+   "perMode": {
+    "MAIN mode": "previous step (also after bar 10, shown with TIC display)",
+    "hold MAIN": "previous scene",
+    "hold group": "previous pattern for that group",
+    "SOUND mode": "previous sound on the selected pad",
+    "SOUND EDIT": "previous edit page",
+    "TIMING": "MINUS = quantized recording (PLUS = free time)",
+    "SAMPLE mode": "previous input source / fewer bars in hands-free resample",
+    "CHOP": "fewer auto-chop slices",
+    "FX": "previous effect",
+    "KEYS held": "lower octave",
+    "RECORD held": "shorter pattern length (hold RECORD, then MINUS)",
+    "song list editor": "previous song position",
+    "with SHIFT": "jump tens in SOUND; previous bar; previous scene at song position; hold SHIFT+MINUS = go to step 1.1.1",
+    "pad held (timing correct / SHIFT+pad)": "nudge notes back",
+    "system settings": "navigate settings"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.3-minus-and-plus"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2-sound-edit"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "STEP",
+   "printedSecondary": null
+  },
+  {
+   "id": "plus",
+   "label": "+",
+   "aliases": [
+    "(plus)",
+    "(PLUS)",
+    "PLUS"
+   ],
+   "kind": "button",
+   "primary": "Central control: next value/step; navigate scenes, patterns, steps, bars, effects, sounds, edit pages, settings.",
+   "perMode": {
+    "MAIN mode": "next step",
+    "hold MAIN": "next scene",
+    "hold group": "next pattern for that group",
+    "SOUND mode": "next sound on the selected pad",
+    "SOUND EDIT": "next edit page",
+    "TIMING": "free time (MINUS = quantize)",
+    "SAMPLE mode": "next input source (e.g. select resampling or usb) / more bars in hands-free resample",
+    "CHOP": "more auto-chop slices",
+    "FX": "next effect",
+    "output settings": "PLUS opens sidechain",
+    "KEYS held": "higher octave",
+    "RECORD held": "longer pattern length (up to 99 bars)",
+    "RECORD armed + SHIFT+PLUS": "duplicate notes and double pattern length",
+    "RECORD, ERASE, PLUS": "overwrite recording",
+    "song list editor": "next song position",
+    "with SHIFT": "jump tens; next bar; next scene at song position",
+    "pad held": "nudge notes forward"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.3-minus-and-plus"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "STEP",
+   "printedSecondary": null
+  },
+  {
+   "id": "record",
+   "label": "RECORD",
+   "aliases": [
+    "(RECORD)",
+    "(record)"
+   ],
+   "kind": "button",
+   "primary": "Arms recording (tap) or records while held; lit red/orange button.",
+   "perMode": {
+    "tap, then PLAY": "four-beat count-in then start recording",
+    "RECORD+PLAY together": "record without count-in",
+    "press while recording": "keep playing but stop recording (PLAY stops and pauses)",
+    "record armed + SHIFT+PLAY": "record from pattern start",
+    "hold + pad": "record that pad to the current step (step sequencing) / overdub while playing",
+    "hold + MINUS/PLUS": "change pattern length (default 1 bar, up to 99 bars; works while playing)",
+    "armed + SHIFT+PLUS": "duplicate pattern length",
+    "RECORD, ERASE, PLUS": "overwrite record",
+    "hold + move fader": "record fader movement (step sequencing: latching value)"
+   },
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "play",
+   "label": "PLAY",
+   "aliases": [
+    "(PLAY)",
+    "(play)",
+    "PLAY/STOP (callout)"
+   ],
+   "kind": "button",
+   "primary": "Starts/stops (pauses) the pattern or song.",
+   "perMode": {
+    "press": "play / stop pattern",
+    "song list editor": "play song from selected song position",
+    "with SHIFT": "song mode: play from start; record armed: record from pattern start",
+    "after RECORD (tap)": "count-in then recording",
+    "hands-free sampling + PLAY": "samples the length of the selected pattern (resample)"
+   },
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "PLAY/STOP",
+   "printedSecondary": null
+  },
+  {
+   "id": "group-a",
+   "label": "A",
+   "aliases": [
+    "(GROUPA)",
+    "(groupA)",
+    "(groupa)",
+    "(group a)",
+    "group A",
+    "group (GROUPA)",
+    "A"
+   ],
+   "kind": "group",
+   "primary": "Selects group A (each group holds 99 patterns and 12 sounds); has a group LED above it.",
+   "printedSecondary": "✳ (asterisk) -- same symbol as the NEW PATTERN screen icon",
+   "perMode": {
+    "press": "select group A (sound mode: then a pad; MAIN mode: play that group's pads)",
+    "hold + MINUS/PLUS or pads (MAIN)": "select pattern for group A (hold several groups to change all their patterns)",
+    "with SHIFT": "New pattern: SHIFT+GROUPA finds next empty pattern; song list editor: add new scene",
+    "with ERASE (hold until PTN)": "erase current pattern",
+    "with FX": "hold FX + group pad = solo group",
+    "hold + fader": "change that group's project volume (not automatable)",
+    "guide drawing convention": "group keys are drawn with their icons beneath when used in hold/press combinations, without icons when used to access groups",
+    "chop": "select group for AUTO-CHOP (hold same group pad to switch equal-length/attack mode)",
+    "MIDI": "external MIDI notes 36-47",
+    "suggested use (get started)": "drums"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.1-groups"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "system",
+     "anchor": "14.2-midi-note-map"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "GROUPS",
+   "iconMeaningSource": "inferred: icon-to-function pairing taken from the combo texts (SHIFT+GROUPA new pattern, B undo, C copy, D paste) and the screen icon map; the guide never explicitly says 'the asterisk means new pattern'",
+   "unverifiedIconPairing": true
+  },
+  {
+   "id": "group-b",
+   "label": "B",
+   "aliases": [
+    "(GROUPB)",
+    "(groupB)",
+    "(groupb)",
+    "(group b)",
+    "group B",
+    "group (GROUPB)",
+    "B"
+   ],
+   "kind": "group",
+   "primary": "Selects group B (each group holds 99 patterns and 12 sounds); has a group LED above it.",
+   "printedSecondary": "↩ (return/undo arrow); screen shows umbrella icon when undo is possible",
+   "perMode": {
+    "press": "select group B (sound mode: then a pad; MAIN mode: play that group's pads)",
+    "hold + MINUS/PLUS or pads (MAIN)": "select pattern for group B (hold several groups to change all their patterns)",
+    "with SHIFT": "Undo: SHIFT+GROUPB",
+    "with ERASE (hold until PTN)": "erase current pattern",
+    "with FX": "hold FX + group pad = solo group",
+    "hold + fader": "change that group's project volume (not automatable)",
+    "guide drawing convention": "group keys are drawn with their icons beneath when used in hold/press combinations, without icons when used to access groups",
+    "chop": "select group for AUTO-CHOP (hold same group pad to switch equal-length/attack mode)",
+    "MIDI": "external MIDI notes 48-59",
+    "suggested use (get started)": "bass"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.1-groups"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "system",
+     "anchor": "14.2-midi-note-map"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "GROUPS",
+   "iconMeaningSource": "inferred: icon-to-function pairing taken from the combo texts (SHIFT+GROUPA new pattern, B undo, C copy, D paste) and the screen icon map; the guide never explicitly says 'the asterisk means new pattern'",
+   "unverifiedIconPairing": true
+  },
+  {
+   "id": "group-c",
+   "label": "C",
+   "aliases": [
+    "(GROUPC)",
+    "(groupC)",
+    "(groupc)",
+    "(group c)",
+    "group C",
+    "group (GROUPC)",
+    "C"
+   ],
+   "kind": "group",
+   "primary": "Selects group C (each group holds 99 patterns and 12 sounds); has a group LED above it.",
+   "printedSecondary": "↑ over a bar (COPY icon on screen)",
+   "perMode": {
+    "press": "select group C (sound mode: then a pad; MAIN mode: play that group's pads)",
+    "hold + MINUS/PLUS or pads (MAIN)": "select pattern for group C (hold several groups to change all their patterns)",
+    "with SHIFT": "Copy: SHIFT+GROUPC (once bar, twice pattern); song list editor: cut scene",
+    "with ERASE (hold until PTN)": "erase current pattern",
+    "with FX": "hold FX + group pad = solo group",
+    "hold + fader": "change that group's project volume (not automatable)",
+    "guide drawing convention": "group keys are drawn with their icons beneath when used in hold/press combinations, without icons when used to access groups",
+    "chop": "select group for AUTO-CHOP (hold same group pad to switch equal-length/attack mode)",
+    "MIDI": "external MIDI notes 60-71",
+    "suggested use (get started)": "melodies"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.1-groups"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "system",
+     "anchor": "14.2-midi-note-map"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "GROUPS",
+   "iconMeaningSource": "inferred: icon-to-function pairing taken from the combo texts (SHIFT+GROUPA new pattern, B undo, C copy, D paste) and the screen icon map; the guide never explicitly says 'the asterisk means new pattern'",
+   "unverifiedIconPairing": true
+  },
+  {
+   "id": "group-d",
+   "label": "D",
+   "aliases": [
+    "(GROUPD)",
+    "(groupD)",
+    "(groupd)",
+    "(group d)",
+    "group D",
+    "group (GROUPD)",
+    "D"
+   ],
+   "kind": "group",
+   "primary": "Selects group D (each group holds 99 patterns and 12 sounds); has a group LED above it.",
+   "printedSecondary": "↓ over a bar (PASTE icon on screen)",
+   "perMode": {
+    "press": "select group D (sound mode: then a pad; MAIN mode: play that group's pads)",
+    "hold + MINUS/PLUS or pads (MAIN)": "select pattern for group D (hold several groups to change all their patterns)",
+    "with SHIFT": "Paste: SHIFT+GROUPD; song list editor: insert scene",
+    "with ERASE (hold until PTN)": "erase current pattern",
+    "with FX": "hold FX + group pad = solo group",
+    "hold + fader": "change that group's project volume (not automatable)",
+    "guide drawing convention": "group keys are drawn with their icons beneath when used in hold/press combinations, without icons when used to access groups",
+    "chop": "select group for AUTO-CHOP (hold same group pad to switch equal-length/attack mode)",
+    "MIDI": "external MIDI notes 72-83",
+    "suggested use (get started)": "loops and samples"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.1-groups"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "system",
+     "anchor": "14.2-midi-note-map"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "GROUPS",
+   "iconMeaningSource": "inferred: icon-to-function pairing taken from the combo texts (SHIFT+GROUPA new pattern, B undo, C copy, D paste) and the screen icon map; the guide never explicitly says 'the asterisk means new pattern'",
+   "unverifiedIconPairing": true
+  },
+  {
+   "id": "pad-7",
+   "label": "7",
+   "aliases": [
+    "(7)",
+    "pad 7"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "LEVEL (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 7 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment LEVEL (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r1,c1)": "row 1 from top, column 1 from left",
+    "hold MAIN + pad 1-9": "change project 7"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 1,
+    "col": 1
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-8",
+   "label": "8",
+   "aliases": [
+    "(8)",
+    "pad 8"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "PITCH (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 8 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment PITCH (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r1,c2)": "row 1 from top, column 2 from left",
+    "hold MAIN + pad 1-9": "change project 8"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 1,
+    "col": 2
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-9",
+   "label": "9",
+   "aliases": [
+    "(9)",
+    "pad 9"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "TIME (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 9 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment TIME (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r1,c3)": "row 1 from top, column 3 from left",
+    "hold MAIN + pad 1-9": "change project 9"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 1,
+    "col": 3
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-4",
+   "label": "4",
+   "aliases": [
+    "(4)",
+    "pad 4"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "LPF (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 4 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment LPF (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r2,c1)": "row 2 from top, column 1 from left",
+    "hold MAIN + pad 1-9": "change project 4"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 2,
+    "col": 1
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-5",
+   "label": "5",
+   "aliases": [
+    "(5)",
+    "pad 5"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "HPF (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 5 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment HPF (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r2,c2)": "row 2 from top, column 2 from left",
+    "hold MAIN + pad 1-9": "change project 5"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 2,
+    "col": 2
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-6",
+   "label": "6",
+   "aliases": [
+    "(6)",
+    "pad 6"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "→ FX (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 6 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment → FX (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r2,c3)": "row 2 from top, column 3 from left",
+    "hold MAIN + pad 1-9": "change project 6"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 2,
+    "col": 3
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-1",
+   "label": "1",
+   "aliases": [
+    "(1)",
+    "pad 1"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "ATK (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 1 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment ATK (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r3,c1)": "row 3 from top, column 1 from left",
+    "hold MAIN + pad 1-9": "change project 1",
+    "note": "FX+1 = beat repeat, named only in whats-new release notes (OS 2.5 fix list)"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "whats-new",
+     "note": "no section anchor; page only"
+    }
+   ],
+   "layout": {
+    "row": 3,
+    "col": 1
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-2",
+   "label": "2",
+   "aliases": [
+    "(2)",
+    "pad 2"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "REL (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 2 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment REL (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r3,c2)": "row 3 from top, column 2 from left",
+    "hold MAIN + pad 1-9": "change project 2"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 3,
+    "col": 2
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-3",
+   "label": "3",
+   "aliases": [
+    "(3)",
+    "pad 3"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "PAN (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 3 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment PAN (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r3,c3)": "row 3 from top, column 3 from left",
+    "hold MAIN + pad 1-9": "change project 3"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ],
+   "layout": {
+    "row": 3,
+    "col": 3
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-dot",
+   "label": ".",
+   "aliases": [
+    "( . )",
+    "pad ."
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "TUNE (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character . in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment TUNE (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r4,c1)": "row 4 from top, column 1 from left",
+    "tempo entry": "decimal point for BPM (e.g. 120.51)"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    }
+   ],
+   "layout": {
+    "row": 4,
+    "col": 1
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-0",
+   "label": "0",
+   "aliases": [
+    "(0)",
+    "pad 0"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "VEL (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character 0 in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment VEL (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r4,c2)": "row 4 from top, column 2 from left",
+    "note": "release notes mention 'punch in fx pad 0' (stuck-note fix); no pad-by-pad punch-in FX table in the guide text"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "whats-new",
+     "note": "no section anchor; page only"
+    }
+   ],
+   "layout": {
+    "row": 4,
+    "col": 2
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "pad-enter",
+   "label": "ENTER",
+   "aliases": [
+    "(enter)",
+    "pad ENTER"
+   ],
+   "kind": "pad",
+   "primary": "One of the 12 sound pads (also the number pad). Holds a sample per group.",
+   "printedSecondary": "MOD (fader-assignment label printed above this pad, by position)",
+   "perMode": {
+    "press": "plays that pad's sound / records it",
+    "number pad": "types the digit/character ENTER in numeric entry (tempo, sound number, scene, system codes)",
+    "with FADER held": "selects fader assignment MOD (printed above the pad)",
+    "with FX held": "punch-in FX slot",
+    "in SAMPLE mode": "pad flashes; hold to record a sample",
+    "grid position (r4,c3)": "row 4 from top, column 3 from left",
+    "hold MAIN + ENTER": "enter song list editor",
+    "system settings / numeric entry": "ENTER selects/confirms (SHIFT+ENTER goes back)"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "system",
+     "note": "system settings table"
+    }
+   ],
+   "layout": {
+    "row": 4,
+    "col": 3
+   },
+   "printedSecondaryNote": "Label sits in the row of text above the pad; the guide only says assignments are 'printed above the pads' (play-and-record 9.4, modes 8.3)."
+  },
+  {
+   "id": "knob-x",
+   "label": "X",
+   "aliases": [
+    "(KNOBX)",
+    "(knobX)",
+    "(knobx)",
+    "X knob",
+    "knob X",
+    "X parameter"
+   ],
+   "kind": "knob",
+   "primary": "Orange rotary encoder; its function depends on the mode (BPM in TEMPO, amp in SOUND, input gain in MAIN, first FX parameter in FX...).",
+   "printedSecondary": "BPM (top); GAIN (side bracket, links to SAMPLE); small 'X' tag beneath",
+   "perMode": {
+    "TEMPO mode": "BPM (40-399; knob range 60-180, type for full range)",
+    "SOUND mode": "amplitude/volume (AMP)",
+    "MAIN mode": "input gain (input volume)",
+    "SAMPLE mode": "input level",
+    "SOUND EDIT / sound": "play mode (oneshot, key, legato)",
+    "SOUND EDIT / trim": "start point of sample",
+    "SOUND EDIT / envelope": "attack",
+    "SOUND EDIT / time": "time stretch mode (BPM, BAR, reverse)",
+    "SOUND EDIT / midi": "MIDI channel",
+    "TIMING": "note interval",
+    "TIMING CORRECT": "note interval to correct to",
+    "CHOP": "set in/out points of selected chop (with Y)",
+    "LOOP": "slide loop position",
+    "MAIN+TEMPO": "time signature",
+    "FX delay/reverb/distortion/chorus/filter/compressor": "length / length / drive / modulation / cutoff / drive",
+    "OUTPUT (master compressor)": "drive",
+    "sidechain": "length of duck",
+    "hold KEYS": "change key",
+    "hold SHIFT while turning": "slower/finer response; in a step: note velocity",
+    "system: knob/fader takeover": "codes 330 scaling (default) / 331 catch",
+    "MIDI CC": "CC 12 = FX parameter X"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.6-x-and-y"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.1-sound-mode"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.3-envelope"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.4-time"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.5-midi"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    },
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "system",
+     "anchor": "14.5-midi-cc-map"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "POT X/Y"
+  },
+  {
+   "id": "knob-y",
+   "label": "Y",
+   "aliases": [
+    "(KNOBY)",
+    "(knobY)",
+    "(knoby)",
+    "Y knob",
+    "knob Y",
+    "Y parameter"
+   ],
+   "kind": "knob",
+   "primary": "Black rotary encoder; function depends on the mode (metronome volume in TEMPO, pitch in SOUND, FX send in MAIN, second FX parameter in FX...).",
+   "printedSecondary": "METRONOME (top); SWING (side bracket, links to TIMING); small 'Y' tag beneath",
+   "perMode": {
+    "TEMPO mode": "record metronome volume",
+    "SOUND mode": "pitch (PTC)",
+    "MAIN mode": "internal FX send level",
+    "SAMPLE mode": "threshold",
+    "SOUND EDIT / sound": "pan",
+    "SOUND EDIT / trim": "length of sample",
+    "SOUND EDIT / envelope": "release",
+    "SOUND EDIT / time": "sample tempo (BPM) or length (BAR)",
+    "SOUND EDIT / midi": "MIDI root note",
+    "TIMING": "swing (1/8 and 1/16 only)",
+    "TIMING CORRECT": "swing (interval 8 or 16)",
+    "CHOP": "set in/out points of selected chop (with X)",
+    "LOOP": "loop length",
+    "MAIN+TEMPO": "time signature",
+    "FX delay/reverb/distortion/chorus/filter/compressor": "feedback / color / color / feedback / resonance / speed",
+    "OUTPUT (master compressor)": "speed",
+    "sidechain": "shape of duck",
+    "hold KEYS": "change scale",
+    "hold SHIFT while turning": "slower/finer response; in a step: note duration",
+    "MIDI CC": "CC 13 = FX parameter Y"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.6-x-and-y"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.1-sound-mode"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.3-envelope"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.4-time"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.5-midi"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    },
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    },
+    {
+     "page": "system",
+     "anchor": "14.5-midi-cc-map"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "calloutLabel": "POT X/Y"
+  },
+  {
+   "id": "fader",
+   "label": "FADER (slider)",
+   "aliases": [
+    "(FADER)",
+    "(fader)",
+    "fader",
+    "the fader"
+   ],
+   "kind": "fader",
+   "primary": "Vertical slider (left of the group keys). By default controls group level; function chosen by holding the FADER button + a pad.",
+   "perMode": {
+    "default": "group volume (level)",
+    "FADER button + pad": "reassign to the parameter printed above that pad",
+    "FX menu": "amount of FX sent from the current group (turn up to hear FX)",
+    "hold RECORD + move": "records fader movement (automation); step sequencing: records current position to the step (latching)",
+    "hold SHIFT + move": "finer adjustment",
+    "hold group pad + move": "group project volume (independent from pattern 'level', not automatable)",
+    "fader icon positions in guide": "icons show max (up), min (down) or mid",
+    "system 330/331": "takeover mode: scaling (default) / catch"
+   },
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.5-fader"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "note": "system codes 330/331"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "notes": "Guide tokens (FADER) denote both the button and the slider depending on context.",
+   "printedSecondary": null
+  },
+  {
+   "id": "volume",
+   "label": "VOLUME",
+   "aliases": [
+    "volume knob"
+   ],
+   "kind": "knob",
+   "primary": "unverified: the guide text never describes it; printed label VOLUME and the annotated illustration labels it VOLUME.",
+   "unverified": true,
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "front"
+    }
+   ],
+   "perMode": {},
+   "printedSecondary": null
+  },
+  {
+   "id": "line-out",
+   "label": "OUTPUT",
+   "aliases": [
+    "output",
+    "LINE OUT / HEADPHONES",
+    "LINE OUT / PHONES",
+    "line out",
+    "headphone output"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm stereo output for headphones, mixer/soundcard or speakers; leftmost jack on the top edge.",
+   "perMode": {
+    "tech": "Stereo Headphone/Line output, 24 bit, SNR 98 dBA, max level 5 dBu / 1.4 Vrms"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "output"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "inputs-outputs"
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "line-in",
+   "label": "INPUT",
+   "aliases": [
+    "input",
+    "LINE IN",
+    "line-in",
+    "3.5 mm input"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm stereo line input (orange) to sample external instruments, turntables (with RIAA amp), tape recorders or phones; also live input FX.",
+   "perMode": {
+    "sampling": "selectable as source in SAMPLE mode (line in mono/stereo/L/R)",
+    "live input fx": "in MAIN mode: KNOBX input gain, KNOBY internal FX send",
+    "tech": "Stereo line input 24 bit, SNR 96 dBA, impedance 6.5 kOhm, analog gain 0-12 dB, max 8 dBu / 2.0 Vrms"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "input"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "input-example"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "input-example-ii"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.8-live-input-fx"
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "sync-in",
+   "label": "SYNC (I)",
+   "aliases": [
+    "sync in",
+    "sync input",
+    "SYNC IN"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm sync input (clock on tip, start/stop on ring); marked 'I' above the SYNC pair.",
+   "perMode": {
+    "rates": "system settings 200/201/202: 1/8, 1/16 (default), 24 ppqn",
+    "tech": "TIP: Sync 8th, 16th, 24 ppqn; RING: Start/Stop; 3.3 V; max level 10 V"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "sync-connections"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.6-sync-koii-to-a-pocket-operator "
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "note": "system codes 200-202"
+    }
+   ],
+   "layoutOrderNote": "Order of the four jacks (SYNC I, SYNC O, MIDI I, MIDI O) deduced from the I/O tick marks printed above each pair on the front panel; the guide text never names positions.",
+   "printedSecondary": null
+  },
+  {
+   "id": "sync-out",
+   "label": "SYNC (O)",
+   "aliases": [
+    "sync out",
+    "sync output",
+    "SYNC OUT"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm sync output (clock; dual 8th: clock on tip and ring; 16th: start/reset on ring; sync24); marked 'O' above the SYNC pair.",
+   "perMode": {
+    "rates": "system settings 210/211/212: 1/8, 1/16 (default), 24 ppqn",
+    "tech": "TIP: Sync 8th, 16th, 24 ppqn; RING: Start/Stop; 3.3 V"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "sync-connections"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.4-sync-two-koii-units"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.5-sync-a-pocket-operator-to-koii"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "note": "system codes 210-212"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "midi-in",
+   "label": "MIDI (I)",
+   "aliases": [
+    "midi in",
+    "midi-in",
+    "MIDI IN"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm TRS MIDI input (MMA type A, opto-coupled); receives from keyboards/controllers.",
+   "perMode": {
+    "screen": "MIDI icon lights on activity",
+    "system": "mid > chn selects channel (codes 110-127), thr = thru (130/131), clk (100-102)"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "sync-connections"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.8-control-koii-with-a-midi-keyboard"
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "note": "system codes 100-140"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "midi-out",
+   "label": "MIDI (O)",
+   "aliases": [
+    "midi out",
+    "midi-out",
+    "MIDI OUT"
+   ],
+   "kind": "connector",
+   "primary": "3.5 mm TRS MIDI output (MMA type A, 3.3 V); sends to external gear.",
+   "perMode": {
+    "how-to": "set pad MIDI channel in SOUND EDIT (KNOBX channel, KNOBY root note); MIDI clock in/out via system settings"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "sync-connections"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+    },
+    {
+     "page": "tech-specs",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "note": "system codes 100-140"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "usb-c",
+   "label": "USB",
+   "aliases": [
+    "usb-c",
+    "USB-C",
+    "usb",
+    "usb midi",
+    "(usb)"
+   ],
+   "kind": "connector",
+   "primary": "USB-C port: MIDI device with clock/transport, USB audio (class compliant), file transfer with EP SAMPLE TOOL, firmware update, and power (5 V / min 1 A).",
+   "perMode": {
+    "power": "can power the unit (5V/min 1A; USB-IF compliant charger recommended)",
+    "sampling": "usb mono/stereo source in SAMPLE mode (system 510/511: sampler only / sampler + live monitoring)",
+    "screen": "USB MIDI icon lights when USB is connected"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "sync-connections",
+     "note": "usb-c / firmware / file transfer entries share duplicate anchor '215-headline' under 1.2"
+    },
+    {
+     "page": "power-on",
+     "anchor": "usb"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.11-record-a-sample-using-usb-audio"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.2-sample-tool"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "usb-audio"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "power-switch",
+   "label": "POWER",
+   "aliases": [
+    "POWER ON",
+    "power switch",
+    "orange power-switch"
+   ],
+   "kind": "other",
+   "primary": "Orange slide switch on the top edge, top right of the front panel: slide to power on. There is no separate DC jack; power is 4x AAA or USB-C.",
+   "perMode": {
+    "at power-on": "hold MAIN = lock mode; hold SHIFT+ERASE = format drive"
+   },
+   "sources": [
+    {
+     "page": "power-on",
+     "anchor": "switch-on"
+    },
+    {
+     "page": "power-on",
+     "anchor": "usb"
+    },
+    {
+     "page": "system",
+     "anchor": "14.3-lock-mode"
+    },
+    {
+     "page": "erase-drive",
+     "anchor": "15-factory-reset"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "battery-compartment",
+   "label": "4 x AAA",
+   "aliases": [
+    "battery compartment",
+    "battery lid",
+    "top lid"
+   ],
+   "kind": "other",
+   "primary": "Compartment for 4 fresh AAA batteries, revealed by lifting off the top lid.",
+   "perMode": {
+    "screen": "battery icon lights when on battery power and blinks on low battery; BAT shown on critically low power"
+   },
+   "sources": [
+    {
+     "page": "power-on",
+     "anchor": "open-lid"
+    },
+    {
+     "page": "power-on",
+     "anchor": "insert-batteries"
+    },
+    {
+     "page": "screen",
+     "anchor": "3.1-icon-map"
+    },
+    {
+     "page": "whats-new",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "speaker",
+   "label": "SPEAKER",
+   "aliases": [
+    "speaker"
+   ],
+   "kind": "other",
+   "primary": "Built-in speaker grille (top right of the front panel, right of the K.O. II label).",
+   "unverified": true,
+   "notes": "Only the annotated illustration labels it; no guide text describes it.",
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    }
+   ],
+   "perMode": {},
+   "printedSecondary": null
+  },
+  {
+   "id": "mic",
+   "label": "MIC",
+   "aliases": [
+    "built-in mic",
+    "internal microphone",
+    "microphone"
+   ],
+   "kind": "other",
+   "primary": "Built-in microphone (marked at the lower left of the speaker grille in the annotated illustration); selectable source in SAMPLE mode and for tempo match.",
+   "perMode": {
+    "sampling": "default sampling source 'mic'",
+    "tempo match": "SAMPLE+TEMPO listens via line-in or built-in mic",
+    "screen": "MIC icon lit when microphone is in use"
+   },
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration",
+     "note": "annotated front illustration with callout labels (SPEAKER, MIC, POT X/Y, STEP, PLAY/STOP, etc.)"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.4.2-tempo-match"
+    },
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.8-sample"
+    },
+    {
+     "page": "screen",
+     "anchor": "3.1-icon-map"
+    }
+   ],
+   "printedSecondary": null
+  },
+  {
+   "id": "screen",
+   "label": "SCREEN",
+   "aliases": [
+    "display",
+    "led screen",
+    "segment display",
+    "custom display"
+   ],
+   "kind": "screen",
+   "primary": "Custom display with 66 icons plus a 3-character segment display (the current step/position like 1.1.1, BPM, sample number, values and 3-letter messages such as DEL, CLR, RES, SET, PTN, TRK, SND, FDR, LOK, FMT, BAT).",
+   "perMode": {
+    "icons": "icon bar across the top shows lit mode/status icons (group A-D, mode, fader value, mic, line-in, undo umbrella, etc.; see icon map)",
+    "messages": "error codes E.xx shown on the segment display"
+   },
+   "sources": [
+    {
+     "page": "screen",
+     "anchor": "3.1-icon-map"
+    },
+    {
+     "page": "hardware-overview",
+     "anchor": "hardware-overview-illustration"
+    },
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "system",
+     "anchor": "14.4-error-codes"
+    },
+    {
+     "page": "power-on",
+     "anchor": "on"
+    }
+   ],
+   "layoutNote": "Black area between the K.O. II label and the control surface; diagonal split with the dark grey area.",
+   "printedSecondary": null
+  },
+  {
+   "id": "pad-leds",
+   "label": "(LED dots)",
+   "aliases": [
+    "pad leds",
+    "leds"
+   ],
+   "kind": "other",
+   "primary": "Small LED dots above each pad row (and above each group key); blink in SAMPLE mode / when a pad can be selected, light when a pad holds a sample or note.",
+   "sources": [
+    {
+     "page": "guide-conventions",
+     "note": "no section anchor; page only"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.6-mute-group"
+    }
+   ],
+   "unverified": true,
+   "notes": "The guide mentions pad/group-key LEDs without naming the group LED dots; system setting 320-322 sets LED brightness.",
+   "perMode": {},
+   "printedSecondary": null
+  },
+  {
+   "id": "record-leds",
+   "label": "(two hollow circles above RECORD)",
+   "aliases": [],
+   "kind": "other",
+   "primary": "unverified: two hollow circles printed above RECORD on the panel; the guide text never mentions them.",
+   "unverified": true,
+   "sources": [
+    {
+     "page": "hardware-overview",
+     "anchor": "front"
+    }
+   ],
+   "perMode": {},
+   "printedSecondary": null
+  }
+ ],
+ "layoutNotes": "Front panel (SVG 69787b2c965bf01b27d19664_opt.svg, viewBox 440x511; approx. centers in SVG units measured from the render, halve the 2x PNG pixels). TOP EDGE strip (y~68), left to right: OUTPUT jack label (x~100), INPUT (orange, x~154), SYNC/MIDI black block (x~180-246; marks 'I O' above SYNC and 'I O' above MIDI, so four jacks SYNC-I, SYNC-O, MIDI-I, MIDI-O), USB (x~299, blue-grey), POWER (x~338) with an orange slide-switch tab sticking up above it (x~338). Below it: white K.O. II label panel (x~76-272, y~75-152, text 'K.O. II', orange katakana, '128 MB SAMPLER COMPOSER'), speaker grille to its right (x~272-364, y~75-152, mic callout points to its lower-left); then the black SCREEN region (x~76-364, y~152-231, diagonal cut to dark grey on the right). CONTROL SURFACE (y~232-455) is a 6-column x 4-row grid plus a left strip. Columns (x): left strip ~102 (VOLUME knob, KEYS, FADER button, fader slider, SHIFT); col1 ~141 (group keys A,B,C,D with a group LED dot above each); col2 ~180; col3 ~220; col4 ~259; col5 ~298; col6 ~338. TOP ROW (y~258): VOLUME knob (white ring, x~102); SOUND/EDIT (x~141); MAIN/COMMIT (x~180); TEMPO/LOOP (x~220); KNOB X orange with printed BPM above, GAIN bracket on its left (x~298); KNOB Y black with METRONOME above, SWING bracket on its right (x~338); small orange 'X' and black 'Y' tags under the knobs; a line links TEMPO to BPM and METRONOME. Col4 of this row is empty (nothing right of TEMPO before the knobs). ROW 1 (y~298): KEYS (left strip, y~290, small black button); A (x~141); pads 7 8 9 (x~180,220,259); SAMPLE/CHOP (x~298); TIMING/CORRECT (x~338). Fader-assignment labels printed above the pad rows: above 7,8,9 = LEVEL, PITCH, TIME. ROW 2 (y~337): FADER button (left strip, y~316); B; pads 4 5 6 (labels above: LPF, HPF, ->FX); FX/OUTPUT (x~298); ERASE/SYSTEM (x~338). ROW 3 (y~376): fader slider vertical track in left strip (x~102, y~337-402, handle near the top ~y356, mid-tick line); C; pads 1 2 3 (printed as 'I','2','3'; labels above: ATK, REL, PAN); MINUS (x~298, light button); PLUS (x~338, light button). ROW 4 (y~415): SHIFT (left strip, small grey, y~420); D; pad '.' , pad 0, pad ENTER (labels above: TUNE, VEL, MOD); RECORD (orange, x~298) with two hollow circle indicators above it; PLAY (grey-blue, x~338). Pad block is 3 columns x 4 rows: row1 7 8 9; row2 4 5 6; row3 1 2 3; row4 . 0 ENTER (standard numpad, 7 on top). Group keys A-D run in a vertical column down the left of the pads. MINUS/PLUS and RECORD/PLAY form the two right-hand columns at the bottom. Two-label buttons: SOUND/EDIT, MAIN/COMMIT, TEMPO/LOOP, SAMPLE/CHOP, TIMING/CORRECT, FX/OUTPUT, ERASE/SYSTEM show the primary label on top and the SHIFT function underneath; group keys carry a letter and a function icon beneath. Colours as drawn: MAIN/COMMIT lower label orange; TEMPO/LOOP lower label grey-blue; SAMPLE label orange; ERASE label light; RECORD orange; PLAY grey-blue; MINUS/PLUS light; pads black; group keys grey; KNOB X orange, KNOB Y black. Back view (654b6ea308da743f4b55ec15_opt.svg) is unlabeled plate; annotated front (69787b0bd130ba1b288b87cb_opt.svg) adds callouts: LINE OUT / HEADPHONES, LINE IN, SYNC/MIDI, USB, POWER ON, 4 x AAA, SPEAKER, MIC, TEMPO, MAIN, SOUND, VOLUME, KEYS, FADER, GROUPS, SHIFT, PADS, RECORD, PLAY/STOP, STEP (-/+), ERASE, FX, TIME ADJ. (TIMING), SAMPLE, POT X/Y. Top-side view (655cd58ae77e331eee90491a_opt.svg) is mirrored (viewed from behind): POWER ON slide switch, USB-C, a blank section, 4 SYNC/MIDI jacks, LINE IN, LINE OUT / PHONES.",
+ "openQuestions": [
+  "VOLUME knob: guide never describes its function (labelled VOLUME; presumably headphone/master output volume) -- unverified.",
+  "Two hollow circles above RECORD: not mentioned in guide text; function unknown.",
+  "Group-key icons (asterisk, return arrow, up-arrow, down-arrow): the pairing to new pattern/undo/copy/paste is inferred from the SHIFT+A/B/C/D combos and the screen icon map, never stated as a sentence.",
+  "Fader-assignment labels above pads (LEVEL, PITCH, TIME, LPF, HPF, ->FX, ATK, REL, PAN, TUNE, VEL, MOD): the guide only says assignments are printed above the pads; it defines none of them individually (only 'level, pitch, pan, etc.' in the OS 2.5 release notes). Which pad sits under each label is geometric (label directly above the pad).",
+  "(FADER) token means both the FADER button ('hold (FADER)') and the slider ('move the fader'); modeled as two controls: fader-button and fader.",
+  "Pad digit '1' is drawn as a bar glyph (looks like 'I') on the device; label kept as '1'.",
+  "how-to ids 12.6 and 12.9 carry a trailing space in the mirror HTML (id=\"12.6-...pocket-operator \"), so their fragment links may not resolve until normalised. usb-c / firmware / file transfer and midi entries in hardware-overview share the duplicate section id '215-headline'; references use 'sync-connections' (the 1.2 heading) instead. Within the offline HTML '215-headline' resolves to the first occurrence (dual 8th note).",
+  "SYNC/MIDI jack order (SYNC-I, SYNC-O, MIDI-I, MIDI-O) comes from I/O tick marks on the front panel, not from guide text.",
+  "Punch-in FX per-pad assignments (e.g. FX+1 = beat repeat, pad 0 stuck-note fix, FX+ENTER) appear only as release-note fixes; the guide has no pad-by-pad punch-in FX table in text (may exist only in an SVG).",
+  "No DC power jack exists in the guide; 'POWER' on the panel is the slide switch, powered by 4 AAA or USB-C.",
+  "Side views (left/right) show screw holes and an unlabeled lid-release icon; no guide text; omitted as controls.",
+  "guide-conventions, tech-specs and system (settings code table) have no section anchors; refs use the page alone."
+ ]
+}

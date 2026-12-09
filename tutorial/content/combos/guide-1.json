@@ -1,0 +1,2888 @@
+[
+  {
+    "id": "group-select",
+    "keys": [
+      {
+        "control": "GROUP_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo (MAIN, SOUND, SAMPLE)",
+    "action": "Escolhe um dos 4 grupos, [A] a [D]. Cada grupo tem 99 patterns e 12 sons (um por pad). No modo SOUND, escolha o grupo e depois um pad para carregar um sample nele.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.1-groups"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "group-select"
+    ]
+  },
+  {
+    "id": "pads-number-entry",
+    "keys": [
+      {
+        "control": "PAD_DIGIT",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_DOT",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      }
+    ],
+    "context": "Sempre que o aparelho pede um número (número do som, scene, pattern, andamento, códigos do sistema)",
+    "action": "Os 12 pads também funcionam como teclado numérico: [0-9], [.] e [ENTER].",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.2-pads"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      },
+      {
+        "page": "system",
+        "anchor": "12-how-to"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "pads-number-entry"
+    ]
+  },
+  {
+    "id": "minus-plus-general",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "[-] e [+] são controles centrais do aparelho: trocam de scene e de pattern, mudam o tamanho do pattern, vão para o passo ou compasso anterior e seguinte, percorrem os efeitos, deslocam notas, ajustam o andamento e escolhem sons. O que fazem depende do modo.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.3-minus-and-plus"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "minus-plus-general"
+    ]
+  },
+  {
+    "id": "shift-modifier-general",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      }
+    ],
+    "context": "Em qualquer modo, junto com quase qualquer botão",
+    "action": "[SHIFT] dá acesso a outras funções e menus. Por exemplo, [SOUND] abre o modo SOUND, mas [SHIFT] + [SOUND] abre o SOUND EDIT. Segure [SHIFT] e aperte o outro botão.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.4-shift"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "shift-modifier-general"
+    ]
+  },
+  {
+    "id": "fader-default-level",
+    "keys": [
+      {
+        "control": "FADER_SLIDER",
+        "intent": "slide"
+      }
+    ],
+    "context": "Em qualquer modo (função padrão do fader)",
+    "action": "Move o [SLIDER] para ajustar o volume (level) do grupo atual. É o que o fader faz se você não escolher outra função.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.5-fader"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "fader-default-level"
+    ]
+  },
+  {
+    "id": "fader-hold-select-function",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [FADER] e aperte um [PAD] para escolher o que o [SLIDER] controla no grupo atual. As opções estão impressas acima dos pads.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.5-fader"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "fader-hold-select-function"
+    ]
+  },
+  {
+    "id": "shift-knob-fine-adjust",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn",
+        "or": [
+          "KNOB_Y"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y]: os knobs reagem mais devagar e você ajusta com precisão.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.6-x-and-y"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "shift-knob-fine-adjust"
+    ]
+  },
+  {
+    "id": "knobs-general",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn",
+        "or": [
+          "KNOB_Y"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Os knobs [X] e [Y] controlam os parâmetros da página atual, desde o nível dos FX até andamento, swing e velocidade do compressor. O que cada um faz muda conforme o modo.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.6-x-and-y"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "knobs-general"
+    ]
+  },
+  {
+    "id": "sample-enter",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Entra no modo SAMPLE: todos os botões acendem e os LEDs piscam para avisar que você está no sampler.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-enter"
+    ]
+  },
+  {
+    "id": "sample-hold-pad-record",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Segure um [PAD] para gravar um sample nele. Quando você solta, a gravação para. Depois de gravado, o pad para de piscar e fica aceso.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-hold-pad-record"
+    ]
+  },
+  {
+    "id": "sample-audition-pad",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE, depois de gravar",
+    "action": "Aperte de novo o pad gravado para ouvir o sample.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-audition-pad"
+    ]
+  },
+  {
+    "id": "sample-source-select",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-source-select"
+    ]
+  },
+  {
+    "id": "sample-input-level",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Gire o [X] para ajustar o nível de entrada (o volume do som que está entrando).",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-input-level"
+    ]
+  },
+  {
+    "id": "sample-threshold",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Gire o [Y] para ajustar o limiar (threshold): a gravação só começa quando o som que entra passa desse volume. Assim você grava só quando faz o barulho certo.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-threshold"
+    ]
+  },
+  {
+    "id": "sample-retake",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE, logo depois de gravar um pad",
+    "action": "Gravou algo que não ficou bom? Aperte [SAMPLE] de novo para regravar o sample.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-retake"
+    ]
+  },
+  {
+    "id": "sample-hands-free-start",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Sampling de mãos livres: segure [SHIFT] e aperte um [PAD]. O KO II segura o pad por você e a gravação continua até você parar (veja sample-stop-hands-free). Com a fonte RSP, dá para trocar de grupo depois de ativar, para samplear sons de outro grupo.",
+    "category": "sample",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "hands-free-sampling"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-hands-free-start"
+    ]
+  },
+  {
+    "id": "sample-resample-pattern",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "PLAY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE, com a fonte resample (RSP)",
+    "action": "Ative o sampling de mãos livres ([SHIFT] + [PAD]) e aperte [PLAY]: o KO II samplea o comprimento do pattern selecionado. Dica do guia: entre no SAMPLE com o pattern já tocando para começar a samplear.",
+    "category": "sample",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-resample-pattern"
+    ]
+  },
+  {
+    "id": "sample-resample-bars",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo SAMPLE, com o sampling de mãos livres ativado (antes de apertar [PLAY])",
+    "action": "Escolhe quantos compassos serão resampleados. Ao apertar [PLAY], o aparelho samplea esse número de compassos uma vez. Depois que a gravação começa, não dá mais para mudar o tamanho.",
+    "category": "sample",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "hands-free-sampling"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-resample-bars"
+    ]
+  },
+  {
+    "id": "sample-stop-hands-free",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE, enquanto um sample de mãos livres está gravando",
+    "action": "Para o sampling de mãos livres.",
+    "category": "sample",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "hands-free-sampling"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-stop-hands-free"
+    ]
+  },
+  {
+    "id": "sample-exit",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Sai do modo SAMPLE e volta ao [MAIN].",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-exit"
+    ]
+  },
+  {
+    "id": "sample-delete-permanent",
+    "keys": [
+      {
+        "control": "ERASE",
+        "intent": "hold"
+      },
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      }
+    ],
+    "context": "Com um sample selecionado",
+    "action": "Segure [ERASE] e [SOUND] até SND piscar no visor: o sample selecionado é apagado de vez da memória do aparelho. Os samples são guardados automaticamente e só saem assim.",
+    "category": "apagar-desfazer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-delete-permanent"
+    ]
+  },
+  {
+    "id": "sample-explicit-destination",
+    "keys": [
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_DIGIT",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      },
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "Antes de samplear",
+    "action": "Escolhe em qual vaga (slot) o sample vai ficar: segure [SOUND], digite o número nos pads (por exemplo 3, 0, 3), aperte [ENTER] e depois [SAMPLE]. Sem isso, o sample vai para a próxima vaga livre.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-explicit-destination"
+    ]
+  },
+  {
+    "id": "sample-usb-source",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      },
+      {
+        "control": "PLUS",
+        "intent": "press",
+        "or": [
+          "MINUS"
+        ]
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SAMPLE, com o KO II ligado por USB-C a um computador ou celular (host de áudio USB)",
+    "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar usb, e aperte um [PAD] para samplear o áudio que vem do computador ou do celular. No computador, escolha o KO II como saída de áudio antes.",
+    "category": "sample",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "usb-audio"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-usb-source"
+    ]
+  },
+  {
+    "id": "sample-mono-record",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "No modo SAMPLE",
+    "action": "Grava um sample mono de até 40 segundos: aperte [SAMPLE], escolha uma fonte mono com [-] e [+] e segure um [PAD].",
+    "category": "sample",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sample-mono-record"
+    ]
+  },
+  {
+    "id": "sample-rate-setting",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "ERASE",
+        "intent": "press"
+      },
+      {
+        "control": "PLUS",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "Nas configurações do sistema",
+    "action": "Define a taxa de gravação: segure [SHIFT] e aperte [ERASE] para abrir as configurações, aperte [+] até smp, [ENTER] (aparece rec), [ENTER] de novo e use [-] e [+] para escolher lo (26.250 Hz, bem lo-fi), mid (32.000 Hz) ou hi (46.875 Hz, o padrão). Os códigos diretos são 500, 501 e 502.",
+    "category": "sistema",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "choose-your-sample-rate"
+      },
+      {
+        "page": "system",
+        "anchor": "12-how-to"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "O guia escreve essas taxas como 'khz' (26,250khz), mas os valores são 26.250 Hz, 32.000 Hz e 46.875 Hz (46,875 kHz).",
+    "inventoryIds": [
+      "sample-rate-setting"
+    ]
+  },
+  {
+    "id": "resample-chord-workflow",
+    "keys": [
+      {
+        "control": "SOUND",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "MAIN",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "KEYS",
+        "intent": "press"
+      },
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      },
+      {
+        "control": "PLUS",
+        "intent": "press"
+      },
+      {
+        "control": "GROUP_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "GROUP_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "Receita do guia para resamplear um acorde",
+    "action": "Receita completa: aperte [SOUND], escolha um pad e um som; volte ao [MAIN], escolha o pad e aperte [KEYS]; aperte [SAMPLE] e [+] até o resample. Aperte o [GROUP] de destino, segure [SHIFT] e aperte um [PAD] para iniciar o sampling de mãos livres. Volte ao grupo do som, toque o acorde nos pads e aperte [SAMPLE] para parar. O acorde fica no pad do outro grupo.",
+    "category": "sample",
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "resample-chord-workflow"
+    ]
+  },
+  {
+    "id": "tempo-match-listen",
+    "keys": [
+      {
+        "control": "SAMPLE",
+        "intent": "hold"
+      },
+      {
+        "control": "TEMPO",
+        "intent": "hold"
+      }
+    ],
+    "context": "Em qualquer modo, com áudio entrando pelo line in ou pelo microfone",
+    "action": "Segure [SAMPLE] e [TEMPO] para o aparelho escutar o áudio que entra. Ele descobre o andamento, mostra no visor e ajusta o andamento do projeto para combinar.",
+    "category": "tempo",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "tempo-match-listen"
+    ]
+  },
+  {
+    "id": "chop-enter",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "Com o sample escolhido em um pad",
+    "action": "[SHIFT] + [SAMPLE] é CHOP: entra no modo de fatiar o sample pelos pads. Você pode usar o auto-chop (o aparelho fatia sozinho) ou o live chop (você fatia na mão).",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-enter"
+    ]
+  },
+  {
+    "id": "chop-auto-select-group",
+    "keys": [
+      {
+        "control": "GROUP_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo CHOP (auto-chop)",
+    "action": "Escolha o grupo [A] a [D] que vai receber as fatias. Atenção: isso apaga o que estava nos pads desse grupo, então escolha um grupo vazio ou um em que você aceite sobrescrever.",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-auto-select-group"
+    ]
+  },
+  {
+    "id": "chop-slices",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo CHOP (auto-chop)",
+    "action": "Escolhe o número de fatias. O aparelho detecta os pontos de corte pelo ritmo e preenche os pads de baixo à esquerda até em cima à direita.",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-slices"
+    ]
+  },
+  {
+    "id": "chop-mode-switch",
+    "keys": [
+      {
+        "control": "GROUP_ANY",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo CHOP (auto-chop)",
+    "action": "Segure o botão do mesmo grupo e aperte [-] ou [+] para alternar entre auto-chop de tamanho igual (EQU, fatias perfeitamente iguais, bom para loops com tempo exato) e de ataque (corta nas partes mais fortes, bom para sons percussivos). Depois de escolher EQU, solte o grupo e use [-] e [+] para o número de fatias.",
+    "category": "chop",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em functions 10.3 o guia diz só 'segure o mesmo grupo e use -/+ para alternar'. Em whats-new ele detalha: segure o grupo, escolha EQU com -/+, solte e use -/+ para o número de fatias. Seguimos a descrição mais detalhada; as duas são compatíveis.",
+    "inventoryIds": [
+      "chop-mode-switch"
+    ]
+  },
+  {
+    "id": "chop-live",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo CHOP, enquanto o sample toca",
+    "action": "Live chop: aperte pads enquanto o sample toca. O ponto de corte de cada pad vem do tempo entre um toque e o seguinte. Continue apertando pads para fatiar o sample pelos pads.",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-live"
+    ]
+  },
+  {
+    "id": "chop-in-out-points",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      },
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo CHOP, com um pad escolhido",
+    "action": "Se o corte não ficou bom, escolha o pad e gire o [X] e o [Y] para ajustar com precisão o ponto de início e o de fim da fatia.",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-in-out-points"
+    ]
+  },
+  {
+    "id": "chop-in-out-fine",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn",
+        "or": [
+          "KNOB_Y"
+        ]
+      }
+    ],
+    "context": "No modo CHOP, com um pad escolhido",
+    "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y] para um ajuste mais fino dos pontos de início e fim.",
+    "category": "chop",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-in-out-fine"
+    ]
+  },
+  {
+    "id": "chop-between-groups",
+    "keys": [
+      {
+        "control": "GROUP_A",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "GROUP_B",
+        "intent": "press"
+      },
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "SAMPLE",
+        "intent": "press"
+      }
+    ],
+    "context": "Antes de entrar no CHOP",
+    "action": "Fatia um sample de um grupo para outro. Exemplo do guia: aperte [A], escolha o som apertando um [PAD], aperte [B] e faça o CHOP ([SHIFT] + [SAMPLE]).",
+    "category": "chop",
+    "os": "2.0.1",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "chop-between-groups"
+    ]
+  },
+  {
+    "id": "timing-enter",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Abre a página TIMING, onde você escolhe o intervalo de nota, o swing e se a gravação é quantizada ou em tempo livre.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-enter"
+    ]
+  },
+  {
+    "id": "timing-note-interval",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "press"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "Na página TIMING",
+    "action": "Gire o [X] para escolher o intervalo de nota (quantos passos cabem em um compasso): 1/1, 1/2, 1/4, 1/8, 1/8T, 1/16, 1/16T ou 1/32. O T indica tercina. O valor padrão é 1/16. Os intervalos 1/1, 1/2 e 1/4 chegaram com o OS 2.0.",
+    "category": "sequencer",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.7-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "larger-note-intervals"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em get-started 7.2 o guia lista só os intervalos de 1/8 a 1/32; buttons-and-combos 4.7 e whats-new incluem também 1/1, 1/2 e 1/4.",
+    "inventoryIds": [
+      "timing-note-interval"
+    ]
+  },
+  {
+    "id": "timing-swing",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "press"
+      },
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "Na página TIMING (só vale para 1/8 e 1/16)",
+    "action": "Gire o [Y] para ajustar o swing (balanço) do ritmo.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-swing"
+    ]
+  },
+  {
+    "id": "timing-quantize-free",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "press"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "Na página TIMING",
+    "action": "[-] liga o modo quantizado: tudo o que você grava encaixa no intervalo de nota escolhido. [+] liga o tempo livre: a gravação fica exatamente como você tocou.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-quantize-free"
+    ]
+  },
+  {
+    "id": "note-repeat",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando ou gravando",
+    "action": "Segure [TIMING] e aperte um [PAD]: o som se repete no intervalo de nota escolhido, ótimo para fazer chimbais. Fica sensível à pressão se a velocidade estiver ativada.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "note-repeat"
+    ]
+  },
+  {
+    "id": "note-repeat-latch",
+    "keys": [
+      {
+        "control": "TIMING",
+        "intent": "press"
+      },
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Note repeat travado: aperte [TIMING], depois segure [SHIFT] e aperte um [PAD]. O pad continua repetindo sozinho. Para soltar, repita a mesma combinação no mesmo pad. Com o intervalo 1/1, dá para tocar um loop sampleado.",
+    "category": "sequencer",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "larger-note-intervals"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "Em whats-new o guia diz só 'segure SHIFT dentro de TIMING para travar o note repeat'. Seguimos functions 10.4.1, mais detalhado: aperte TIMING, depois segure SHIFT e aperte o pad.",
+    "inventoryIds": [
+      "note-repeat-latch"
+    ]
+  },
+  {
+    "id": "arpeggio",
+    "keys": [
+      {
+        "control": "KEYS",
+        "intent": "press"
+      },
+      {
+        "control": "TIMING",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo KEYS, com som do tipo oneshot ou legato",
+    "action": "Aperte [KEYS], segure [TIMING] e aperte vários pads: as notas são tocadas como arpejo, na ordem em que você apertou. Se o som estiver em key, o arpejo não funciona; troque o modo de tocar no SOUND EDIT.",
+    "category": "keys",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "arpeggio"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "arpeggio"
+    ]
+  },
+  {
+    "id": "timing-correct-enter",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "TIMING",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Abre o TIMING CORRECT, que quantiza pads ou notas individuais sem estragar o balanço do resto.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.7-offset-notes"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-enter"
+    ]
+  },
+  {
+    "id": "timing-correct-quantize-pad",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No TIMING CORRECT, com o aparelho parado",
+    "action": "Aperte um [PAD] para quantizar todos os passos gravados nele.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-quantize-pad"
+    ]
+  },
+  {
+    "id": "timing-correct-live-quantize",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "No TIMING CORRECT, tocando",
+    "action": "Segure um [PAD] durante a reprodução para quantizar as notas tocadas enquanto você segura. O visor mostra quantas notas foram corrigidas.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-live-quantize"
+    ]
+  },
+  {
+    "id": "timing-correct-offset-all",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No TIMING CORRECT",
+    "action": "Segure um [PAD] e aperte [-] ou [+] para empurrar todas as notas desse pad para trás ou para frente, um tick (o menor passo de tempo do sequenciador) por vez.",
+    "category": "sequencer",
+    "os": "2.5 ou 2.6",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.7-offset-notes"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-offset-all"
+    ]
+  },
+  {
+    "id": "timing-correct-interval",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No TIMING CORRECT",
+    "action": "Gire o [X] para escolher o intervalo de nota ao qual as notas serão corrigidas.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-interval"
+    ]
+  },
+  {
+    "id": "timing-correct-swing",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No TIMING CORRECT, com o intervalo em 8 ou 16",
+    "action": "Gire o [Y] para ajustar o swing.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "timing-correct-swing"
+    ]
+  },
+  {
+    "id": "loop-enter",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "TEMPO",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Cria um loop (repetição de um trecho). Dica do guia: se você segurar [SHIFT] e [TEMPO], o loop começa quando você segura os dois botões e termina quando solta, e assim define o comprimento.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "loop-enter"
+    ]
+  },
+  {
+    "id": "loop-slide",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo LOOP",
+    "action": "Gire o [X] para deslizar a posição do loop para frente e para trás. O movimento é travado no andamento e o visor mostra a posição.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "loop-slide"
+    ]
+  },
+  {
+    "id": "loop-length",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo LOOP",
+    "action": "Gire o [Y] para definir o comprimento do loop.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "loop-length"
+    ]
+  },
+  {
+    "id": "loop-exit-direct",
+    "keys": [
+      {
+        "control": "TEMPO",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo LOOP",
+    "action": "Sai do loop imediatamente.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "loop-exit-direct"
+    ]
+  },
+  {
+    "id": "loop-exit-bar",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo LOOP",
+    "action": "Sai do loop no próximo compasso.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "loop-exit-bar"
+    ]
+  },
+  {
+    "id": "sound-enter",
+    "keys": [
+      {
+        "control": "SOUND",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Entra no modo SOUND: aqui você escolhe qual sample fica em cada pad, apaga o que não precisa e ajusta volume (AMP) e afinação (PTC).",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-enter"
+    ]
+  },
+  {
+    "id": "sound-change-sample",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo SOUND, com um pad escolhido",
+    "action": "Troca o som do pad selecionado. O visor mostra o número do sample.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-change-sample"
+    ]
+  },
+  {
+    "id": "sound-enter-number",
+    "keys": [
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_DIGIT",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [SOUND] e digite nos pads o número do som que você quer.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-enter-number"
+    ]
+  },
+  {
+    "id": "sound-preview-name",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Segure um [PAD] para ver o nome do sample. O nome só existe se o sample foi importado ou renomeado com o EP Sample Tool. Nomes longos rolam no visor.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-preview-name"
+    ]
+  },
+  {
+    "id": "sound-amp",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Gire o [X] para ajustar a amplitude (volume, AMP) do som.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-amp"
+    ]
+  },
+  {
+    "id": "sound-pitch",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Gire o [Y] para ajustar a afinação (PTC) do som.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-pitch"
+    ]
+  },
+  {
+    "id": "sound-jump-tens",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Segure [SHIFT] e aperte [-] ou [+] para pular os números de sample de dez em dez, em vez de um a um.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-jump-tens"
+    ]
+  },
+  {
+    "id": "sound-edit-enter",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "SOUND",
+        "intent": "press"
+      }
+    ],
+    "context": "Com o som que você quer editar já selecionado",
+    "action": "Entra no SOUND EDIT, que tem 6 páginas de edição. As edições valem só para o som dentro do projeto atual e não alteram o sample original.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.4-shift"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-edit-enter"
+    ]
+  },
+  {
+    "id": "sound-edit-change-page",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No SOUND EDIT",
+    "action": "Troca de página de edição: sound, trim, envelope, time, midi e mute group.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-edit-change-page"
+    ]
+  },
+  {
+    "id": "sound-edit-save",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      }
+    ],
+    "context": "No SOUND EDIT",
+    "action": "Segure [SHIFT] e [SOUND] por dois segundos para salvar as edições feitas no som atual. Funciona também durante a reprodução.",
+    "category": "som",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-edit-save"
+    ]
+  },
+  {
+    "id": "sound-edit-play-mode",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página sound",
+    "action": "Gire o [X] para escolher o modo de tocar: oneshot (toca o sample inteiro, uma nota por vez), key (polifônico, várias notas do mesmo sample ao mesmo tempo, bom para tocar o sample como teclado) ou legato (uma nota por vez; ao mudar de nota segurando, continua do ponto em que estava).",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "arpeggio"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-edit-play-mode"
+    ]
+  },
+  {
+    "id": "sound-edit-pan",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página sound",
+    "action": "Gire o [Y] para ajustar o pan: se o som sai pelo lado esquerdo, pelo direito ou pelo centro.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-edit-pan"
+    ]
+  },
+  {
+    "id": "trim-start",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página trim",
+    "action": "Gire o [X] para mudar o ponto de início do sample.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "trim-start"
+    ]
+  },
+  {
+    "id": "trim-length",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página trim",
+    "action": "Gire o [Y] para mudar o comprimento do sample. Enquanto você segura um pad, a página TRI mostra a posição em segundos.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "trim-length"
+    ]
+  },
+  {
+    "id": "trim-crop",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      }
+    ],
+    "context": "No SOUND EDIT, página trim",
+    "action": "Segure [SHIFT] e [SOUND] na página trim para gravar os pontos de corte no próprio sample. Atenção: isso sobrescreve o arquivo e não dá para desfazer.",
+    "category": "som",
+    "os": "2.5 ou 2.6",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "O mesmo gesto (segurar SHIFT + SOUND) salva as edições nas outras páginas do SOUND EDIT (2 segundos), mas na página trim corta o arquivo de forma permanente. O guia não diz por quanto tempo segurar para o corte.",
+    "inventoryIds": [
+      "trim-crop"
+    ]
+  },
+  {
+    "id": "trim-fine-adjust",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn",
+        "or": [
+          "KNOB_Y"
+        ]
+      }
+    ],
+    "context": "No SOUND EDIT, página trim",
+    "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y] para ajustar os pontos de trim com mais precisão: o aparelho dá zoom numa janela de 1 segundo.",
+    "category": "som",
+    "os": "2.5 ou 2.6",
+    "sources": [
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "trim-fine-adjust"
+    ]
+  },
+  {
+    "id": "envelope-attack",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página envelope",
+    "action": "Gire o [X] para ajustar o attack: o som pode entrar aos poucos (fade in) ou tocar exatamente como foi gravado.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "envelope-attack"
+    ]
+  },
+  {
+    "id": "envelope-release",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página envelope",
+    "action": "Gire o [Y] para ajustar o release: o som continua tocando depois que você solta o pad, ou é cortado na hora.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "envelope-release"
+    ]
+  },
+  {
+    "id": "time-stretch-mode",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página time (tim)",
+    "action": "Gire o [X] para escolher o modo de esticar o tempo: BPM (estica o sample para o andamento do projeto; você precisa informar o BPM do sample), BAR (estica para caber no número de compassos escolhido) ou REV (toca o sample de trás para frente). O modo REV chegou no OS 2.5.",
+    "category": "som",
+    "os": "2.5",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "time-stretch-mode"
+    ]
+  },
+  {
+    "id": "time-sample-tempo",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página time (tim)",
+    "action": "Gire o [Y] para definir o andamento do sample (BPM) ou o comprimento dele em compassos (BAR).",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "time-sample-tempo"
+    ]
+  },
+  {
+    "id": "midi-channel-knob",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página midi",
+    "action": "Gire o [X] para escolher o canal MIDI pelo qual o pad envia e recebe notas. Serve para tocar melodias num sintetizador externo ou tocar o som do pad a partir de um teclado.",
+    "category": "midi-sync",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "midi-channel-knob"
+    ]
+  },
+  {
+    "id": "midi-root-note-knob",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No SOUND EDIT, página midi",
+    "action": "Gire o [Y] para escolher a nota raiz MIDI, para que ela combine com a nota raiz do sample.",
+    "category": "midi-sync",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "midi-root-note-knob"
+    ]
+  },
+  {
+    "id": "midi-pad-empty-000",
+    "keys": [
+      {
+        "control": "SOUND",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_0",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_0",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_0",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo, com o pad escolhido",
+    "action": "Segure [SOUND] e digite 000 no valor do pad: ele vira um pad vazio, que pode guardar MIDI sem roubar vozes de som.",
+    "category": "midi-sync",
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "midi-pad-empty-000"
+    ]
+  },
+  {
+    "id": "mute-group-add-pad",
+    "keys": [
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      }
+    ],
+    "context": "No SOUND EDIT, página mute group (sem nenhum pad selecionado, todos os pads piscam)",
+    "action": "Aperte um [PAD] para colocá-lo no mute group; ele acende. Num mute group, só o último som apertado toca e corta os anteriores.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "mute-group-add-pad"
+    ]
+  },
+  {
+    "id": "sound-copy-paste",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_C",
+        "intent": "press"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_D",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Copia o som de um pad para outro: com o pad de origem selecionado, [SHIFT] + [C] copia; escolha o pad de destino e [SHIFT] + [D] cola.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "sound-copy-paste"
+    ]
+  },
+  {
+    "id": "sound-copy-paste-group",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_C",
+        "intent": "double"
+      },
+      {
+        "control": "GROUP_ANY",
+        "intent": "press"
+      },
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_D",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo SOUND",
+    "action": "Copia todos os sons de um grupo: aperte [SHIFT] + [C] duas vezes, escolha o grupo de destino e aperte [SHIFT] + [D] para colar.",
+    "category": "som",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "O título dessa parte em play-and-record 9.5 é 'per-pad pattern copy and paste', mas o texto fala de copiar todos os sons de um grupo.",
+    "inventoryIds": [
+      "sound-copy-paste-group"
+    ]
+  },
+  {
+    "id": "main-enter",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Entra no modo MAIN, a página inicial do aparelho: daqui você controla projetos, scenes e patterns, grava e toca. Aperte de qualquer lugar para voltar.",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.8-live-input-fx"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-enter"
+    ]
+  },
+  {
+    "id": "main-step-navigate",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo MAIN, com o aparelho parado",
+    "action": "Avança e volta pelos passos do pattern. O KO II sequencia passo a passo. Desde o OS 2.0, [-] e [+] andam de passo em passo mesmo depois do compasso 10; aí o visor mostra os passos no formato TIC.",
+    "category": "sequencer",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-step-navigate"
+    ]
+  },
+  {
+    "id": "main-select-scene-step",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [MAIN] e aperte [-] ou [+] para escolher a scene, de 01 a 99.",
+    "category": "cena",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-select-scene-step"
+    ]
+  },
+  {
+    "id": "main-select-scene-number",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_DIGIT",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [MAIN] e digite o número da scene nos pads. Desde o OS 2.0 vale qualquer scene de 1 a 99; um dígito só também funciona. Segundo o cheat sheet, toque os pads rapidamente: segurar um pad de [1] a [9] troca de projeto.",
+    "category": "cena",
+    "os": "2.0",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.2"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-select-scene-number"
+    ],
+    "conflictNote": "O guia não explica como o aparelho diferencia as duas coisas: em modes 8.3 e get-started 7.1 segurar [MAIN] e um pad de 1 a 9 troca de projeto, e em modes 8.3 (dica) e whats-new 2.0.2 segurar [MAIN] e digitar o número vai para a scene. A diferença (toque rápido = scene; segurar o pad cerca de 1 segundo = projeto) vem do cheat sheet. O desenho de get-started 7.1 mostra o pad segurado, o que combina com ele."
+  },
+  {
+    "id": "main-select-pattern",
+    "keys": [
+      {
+        "control": "GROUP_ANY",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads, para escolher o pattern. Se segurar vários grupos, muda o pattern de todos de uma vez.",
+    "category": "pattern",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-select-pattern"
+    ]
+  },
+  {
+    "id": "main-new-pattern",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_A",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Procura o próximo pattern vazio, para começar um novo.",
+    "category": "pattern",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-new-pattern"
+    ]
+  },
+  {
+    "id": "undo",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_B",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Desfaz a última ação. O guarda-chuva no visor acende quando existe algo para desfazer.",
+    "category": "apagar-desfazer",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "undo"
+    ]
+  },
+  {
+    "id": "copy-bar",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_C",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Copia o compasso atual. Aperte uma vez para copiar o compasso (BAR).",
+    "category": "apagar-desfazer",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "copy-bar"
+    ]
+  },
+  {
+    "id": "copy-pattern",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_C",
+        "intent": "double"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Copia o pattern inteiro: aperte [SHIFT] + [C] duas vezes.",
+    "category": "apagar-desfazer",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "copy-pattern"
+    ]
+  },
+  {
+    "id": "paste",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "GROUP_D",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Cola o que foi copiado.",
+    "category": "apagar-desfazer",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "paste"
+    ]
+  },
+  {
+    "id": "shift-bar-navigate",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Segure [SHIFT] e aperte [-] ou [+] para navegar de compasso em compasso.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "shift-bar-navigate"
+    ]
+  },
+  {
+    "id": "shift-minus-first-step",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "MINUS",
+        "intent": "hold"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Segure [SHIFT] e [-] até o visor mostrar 1.1.1: você vai para o primeiro passo do pattern.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "shift-minus-first-step"
+    ]
+  },
+  {
+    "id": "commit",
+    "keys": [
+      {
+        "control": "SHIFT",
+        "intent": "hold"
+      },
+      {
+        "control": "MAIN",
+        "intent": "press"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Dá commit: duplica a scene atual, para você guardar a ideia e seguir para a próxima sem sobrescrever o que já fez.",
+    "category": "cena",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "commit"
+    ]
+  },
+  {
+    "id": "project-change",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_1",
+        "intent": "hold",
+        "or": [
+          "PAD_2",
+          "PAD_3",
+          "PAD_4",
+          "PAD_5",
+          "PAD_6",
+          "PAD_7",
+          "PAD_8",
+          "PAD_9"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Segure [MAIN] e um dos pads de [1] a [9] para trocar de projeto. Segundo o cheat sheet, é preciso segurar o pad (cerca de 1 segundo); um toque rápido vai para a scene com esse número. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 estão vazios.",
+    "category": "projeto",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "project-change"
+    ],
+    "conflictNote": "O guia não explica como o aparelho diferencia as duas coisas: em modes 8.3 e get-started 7.1 segurar [MAIN] e um pad de 1 a 9 troca de projeto, e em modes 8.3 (dica) e whats-new 2.0.2 segurar [MAIN] e digitar o número vai para a scene. A diferença (toque rápido = scene; segurar o pad cerca de 1 segundo = projeto) vem do cheat sheet. O desenho de get-started 7.1 mostra o pad segurado, o que combina com ele."
+  },
+  {
+    "id": "main-input-gain",
+    "keys": [
+      {
+        "control": "KNOB_X",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Gire o [X] para ajustar o volume de entrada (ganho do que entra pelo line in).",
+    "category": "basico",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.8-live-input-fx"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-input-gain"
+    ]
+  },
+  {
+    "id": "main-fx-send",
+    "keys": [
+      {
+        "control": "KNOB_Y",
+        "intent": "turn"
+      }
+    ],
+    "context": "No modo MAIN",
+    "action": "Gire o [Y] para ajustar o nível de envio para o FX interno. Serve para passar o que entra pelo line in pelos efeitos do aparelho.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.8-live-input-fx"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "main-fx-send"
+    ]
+  }
+]

@@ -1,0 +1,960 @@
+{
+  "id": "primeiro-beat",
+  "order": 1,
+  "title": "Seu primeiro beat",
+  "level": 1,
+  "goal": "Você vai ligar o K.O. II, colocar bumbo, caixa e chimbal nos pads e gravar um beat de 1 compasso que toca em loop.",
+  "minutes": 30,
+  "prerequisites": [
+    "Um K.O. II (EP-133) e 4 pilhas AAA ou um cabo USB-C.",
+    "Fones de ouvido com plugue de 3,5 mm (recomendado)."
+  ],
+  "sources": [
+    {
+      "page": "get-started",
+      "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+      "page": "power-on",
+      "anchor": "power-on"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.1-sound"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.3-main"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.4-tempo"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.4-timing"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.1-live-record"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.2-step-sequence"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.6-erase-undo"
+    }
+  ],
+  "steps": [
+    {
+      "id": "energia",
+      "text": "Dê energia ao aparelho: levante a tampa de cima e coloque 4 pilhas AAA novas, ou ligue um cabo USB-C na entrada [USB]. Qualquer uma das duas opções serve.",
+      "controls": [
+        {
+          "control": "USB",
+          "intent": "plug"
+        }
+      ],
+      "tip": "No USB, use um carregador comum de 5 V com pelo menos 1 A.",
+      "sources": [
+        {
+          "page": "power-on",
+          "anchor": "open-lid"
+        },
+        {
+          "page": "power-on",
+          "anchor": "insert-batteries"
+        },
+        {
+          "page": "power-on",
+          "anchor": "usb"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ligar",
+      "text": "Deslize a chave laranja [POWER], no canto de cima à direita, para ligar.",
+      "controls": [
+        {
+          "control": "POWER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "text": "O visor de LED acende na hora."
+      },
+      "sources": [
+        {
+          "page": "power-on",
+          "anchor": "switch-on"
+        },
+        {
+          "page": "power-on",
+          "anchor": "on"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fones",
+      "text": "Ligue seus fones de ouvido na saída [OUTPUT], na borda de cima do aparelho. É por ela que o som sai para fones, caixa de som ou mesa de som.",
+      "controls": [
+        {
+          "control": "OUTPUT",
+          "intent": "plug"
+        }
+      ],
+      "tip": "Sem fones? O desenho do guia mostra uma grade ao lado do visor [SPEAKER], que parece ser um alto-falante, mas o texto do guia não fala dele. Se não ouvir nada por ali, use fones.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "output"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "output-example"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "volume",
+      "text": "Gire o knob [VOLUME] (no canto de cima à esquerda dos botões) até mais ou menos o meio. O guia não explica este knob; pelo nome impresso, ele deve controlar o volume do que você ouve.",
+      "controls": [
+        {
+          "control": "VOLUME",
+          "intent": "turn"
+        }
+      ],
+      "warning": "Com fones, comece baixo e aumente aos poucos, depois de ouvir os primeiros sons.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "front",
+          "note": "O knob VOLUME aparece só impresso no desenho do painel; nenhuma página descreve sua função."
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "projeto-vazio",
+      "text": "Segure [MAIN] e segure também o pad [6] por cerca de 1 segundo; depois solte os dois. Isso abre o projeto 6. Não toque o pad rápido: com [MAIN] segurado, um toque rápido num número troca de scene, não de projeto. Um projeto é como uma música: guarda os sons dos pads e os beats que você gravar.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_6",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "Se você apertar um pad agora, não ouve nada: os pads deste projeto ainda não têm som."
+      },
+      "tip": "De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios. Usamos um vazio porque nada do que já existe atrapalha e você vai saber exatamente qual som está em cada pad. Se o projeto 6 já tiver sons, use o 7, o 8 ou o 9.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "workflow",
+          "anchor": "workflow"
+        }
+      ],
+      "provenance": "cheatsheet",
+      "conflictNote": "O guia diz que segurar MAIN e apertar os pads 1 a 9 troca de projeto (modes 8.3, get-started 7.1), e também que segurar MAIN e digitar um número troca de scene (modes 8.3, whats-new OS 2.0 e 2.0.2), sem explicar a diferença. A diferença (segurar o pad cerca de 1 segundo = projeto; toque rápido = scene) vem do cheat sheet."
+    },
+    {
+      "id": "modo-sound",
+      "text": "Aperte [SOUND]. Você entra no modo SOUND, onde escolhe qual sample (um pedaço de áudio gravado, como uma batida de bumbo) cada pad toca.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A palavra SOUND acende no visor.",
+        "icons": [
+          "icon.mode-sound"
+        ]
+      },
+      "tip": "O K.O. II tem três modos principais: SOUND (escolher sons), MAIN (tocar e gravar) e TEMPO (andamento).",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupo-a",
+      "text": "Aperte o grupo [A]. Os 4 botões cinza A, B, C e D são os grupos: cada grupo tem seus próprios 12 sons nos pads. O guia sugere usar o grupo A para a bateria.",
+      "controls": [
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O grupo A fica ativo.",
+        "icons": [
+          "icon.group-a"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.1-groups"
+        },
+        {
+          "page": "workflow",
+          "anchor": "workflow"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-pad-1",
+      "text": "Aperte o pad [1]. Agora ele é o pad selecionado: o som que você escolher vai para ele.",
+      "controls": [
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "tip": "Os 12 pads tocam sons e também servem de teclado numérico. Eles estão dispostos como num telefone: 7 8 9 em cima, depois 4 5 6, 1 2 3 e, embaixo, . 0 ENTER.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.2-pads"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "carregar-bumbo",
+      "text": "Segure [SOUND], aperte o pad [1] e solte [SOUND]. Enquanto [SOUND] está segurado, os pads viram números: você escolheu o sample número 1. Os bumbos (kick) ficam nos números 1 a 99.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o número do sample que está no pad."
+      },
+      "tip": "Quer experimentar outro bumbo? Aperte [-] ou [+] para trocar o som do pad selecionado um a um.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-pad-2",
+      "text": "Aperte o pad [2]. Agora é ele que vai receber o próximo som.",
+      "controls": [
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "carregar-caixa",
+      "text": "Segure [SOUND], digite 1, 0, 0 nos pads [1] e [0] e solte [SOUND]. O pad 2 recebe o sample 100: as caixas (snare) ficam nos números 100 a 199.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_0",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o número do sample que está no pad."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-pad-3",
+      "text": "Aperte o pad [3]. Ele vai receber o último som.",
+      "controls": [
+        {
+          "control": "PAD_3",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "carregar-chimbal",
+      "text": "Segure [SOUND], digite 2, 0, 0 nos pads [2] e [0] e solte [SOUND]. O pad 3 recebe o sample 200: os chimbais (hi-hat) ficam nos números 200 a 299.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_0",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o número do sample que está no pad."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-main",
+      "text": "Aperte [MAIN]. Você está no modo MAIN, a \"página inicial\" onde se toca e grava.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra a posição no beat com três números: compasso, tempo e passo (por exemplo 1.1.1). O passo é uma pequena divisão do tempo; de fábrica, cada compasso tem 16 passos.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "testar-pads",
+      "text": "Aperte os pads [1], [2] e [3], um de cada vez. Você ouve o bumbo, a caixa e o chimbal que acabou de colocar.",
+      "controls": [
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_3",
+          "intent": "press"
+        }
+      ],
+      "tip": "Não ouviu nada? Aperte o grupo [A] e tente de novo; confira também os fones e o [VOLUME].",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-timing",
+      "text": "Aperte [TIMING]. Aqui você escolhe como as notas gravadas se encaixam no tempo.",
+      "controls": [
+        {
+          "control": "TIMING",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "quantizar",
+      "text": "Aperte [-] para escolher a gravação quantizada. Quantizado quer dizer que cada batida que você tocar é puxada para o passo mais próximo, mesmo se você errar um pouquinho o tempo.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone Q (quantizado) acende no visor.",
+        "icons": [
+          "icon.quantize"
+        ]
+      },
+      "tip": "O guia não diz qual opção vem ligada de fábrica, por isso escolhemos aqui. [+] seria o tempo livre, que grava exatamente como você tocou.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-tempo",
+      "text": "Aperte [TEMPO]. Você entra no modo TEMPO, onde fica o andamento do beat, medido em BPM (batidas por minuto): quanto maior o número, mais rápido.",
+      "controls": [
+        {
+          "control": "TEMPO",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A palavra TEMPO acende e o visor mostra o andamento atual em BPM.",
+        "icons": [
+          "icon.mode-tempo"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.4-tempo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajustar-bpm",
+      "text": "Gire o knob [X] para escolher o andamento. O número no visor muda; com o knob dá para ir de 60 a 180 BPM.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "tip": "Para o primeiro beat, um andamento tranquilo, perto de 90 a 100 BPM, facilita tocar no tempo. Esta é só uma sugestão nossa.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.4-tempo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "volume-metronomo",
+      "text": "Gire o knob [Y] para deixar o volume do metrônomo bem audível. O metrônomo é o clique que marca cada tempo; de fábrica, ele só toca enquanto você grava.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.4-tempo"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.3-turn-on-metronome-while-playing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main",
+      "text": "Aperte [MAIN] para voltar ao modo MAIN. É dali que você grava.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A palavra MAIN acende no visor.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "armar-gravacao",
+      "text": "Aperte e solte [RECORD]. O K.O. II fica \"armado\": pronto para gravar, esperando o play. O que você gravar entra no pattern do grupo A, que é a sequência de notas desse grupo; um pattern novo tem 1 compasso (4 tempos).",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone de gravação (bolinha vermelha) pisca no visor.",
+        "icons": [
+          "icon.record"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "workflow",
+          "anchor": "workflow"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "contagem",
+      "text": "Aperte [PLAY]. Você ouve 4 cliques de contagem (1, 2, 3, 4) e então a gravação começa.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "No visor acendem a bolinha de gravação e o símbolo de play, e a posição (compasso.tempo.passo) começa a andar.",
+        "icons": [
+          "icon.record",
+          "icon.play"
+        ]
+      },
+      "tip": "Para começar a gravar sem a contagem, aperte [RECORD] e [PLAY] juntos.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tocar-bumbo",
+      "text": "Toque o pad [1] (bumbo) junto com cada clique do metrônomo: 1, 2, 3, 4. Depois do 4º tempo o pattern volta ao começo e você ouve o bumbo que gravou, enquanto a gravação continua.",
+      "controls": [
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o bumbo repetindo a cada compasso. O guia não descreve esse loop em detalhes: é o que esperamos de um pattern de 1 compasso."
+      },
+      "tip": "Errou uma batida? Continue tocando: daqui a pouco você aprende a apagar.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "tocar-caixa",
+      "text": "Na volta seguinte, toque o pad [2] (caixa) só no 2º e no 4º clique. Esse desenho se chama back beat.",
+      "controls": [
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A caixa se soma ao bumbo. Pelo que o guia mostra sobre gravar por cima (overdub), as notas novas entram junto com as que já estavam; isso é uma dedução nossa."
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "tocar-chimbal",
+      "text": "Na volta seguinte, toque o pad [3] (chimbal) no meio de cada intervalo entre dois cliques. Com a gravação quantizada, cada batida se ajusta ao passo mais próximo.",
+      "controls": [
+        {
+          "control": "PAD_3",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Agora o beat tem bumbo, caixa e chimbal (dedução nossa, como no passo anterior)."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "parar-gravacao",
+      "text": "Aperte [PLAY]. A gravação para e o beat pausa.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Se apertasse [RECORD] em vez de [PLAY], o beat continuaria tocando, mas sem gravar.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir",
+      "text": "Aperte [PLAY] para ouvir seu beat. Ele toca sem gravar; deixe tocando para o próximo passo.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O símbolo de play acende e você ouve bumbo, caixa e chimbal.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "apagar-erro",
+      "text": "Se alguma batida ficou errada, segure [ERASE] e segure também o pad dela enquanto o beat toca. As notas desse pad que passarem enquanto você segura são apagadas; solte os dois quando o trecho errado passar.",
+      "controls": [
+        {
+          "control": "ERASE",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "A palavra ERASE acende no visor enquanto você segura.",
+        "icons": [
+          "icon.erase",
+          "icon.play"
+        ]
+      },
+      "warning": "Isso apaga notas gravadas. Se apagar demais, o passo seguinte mostra como desfazer.",
+      "tip": "Para apagar de uma vez todas as notas de um pad, com o beat parado: segure [ERASE] e o pad até TRK piscar no visor.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "parar",
+      "text": "Aperte [PLAY] para parar o beat.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "desfazer",
+      "text": "Se apagou algo sem querer, segure [SHIFT] e aperte [B] para desfazer. Se não apagou nada, pule este passo.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O guarda-chuva no visor acende quando há algo para desfazer.",
+        "icons": [
+          "icon.umbrella"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ir-ao-inicio",
+      "text": "Com o beat parado, segure [SHIFT] e segure [-] até o visor mostrar 1.1.1. Você está no primeiro passo do pattern; agora dá para colocar notas passo a passo, sem tocar no tempo.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "MINUS",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "display": "1.1.1",
+        "text": "O visor mostra 1.1.1: compasso 1, tempo 1, passo 1."
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "andar-passos",
+      "text": "Aperte [+] dez vezes, até o visor mostrar 1.3.3. Cada toque avança um passo (1.1.2, 1.1.3, 1.1.4, 1.2.1…); 1.3.3 fica entre o 3º e o 4º tempo.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "1.3.3",
+        "text": "O visor mostra 1.3.3."
+      },
+      "tip": "Passou do ponto? Aperte [-] para voltar um passo.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-no-passo",
+      "text": "Segure [RECORD] e aperte o pad [1]. Um bumbo extra é gravado neste passo.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O pad 1 acende: sinal de que este passo tem uma nota dele."
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-final",
+      "text": "Aperte [PLAY] e ouça. O bumbo agora tem uma batida a mais, no meio do caminho entre o 3º e o 4º tempo: este é o seu primeiro beat!",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O beat toca com o bumbo extra. Aperte PLAY de novo quando quiser parar.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "resumo",
+      "text": "Recapitulando: você ligou o aparelho, abriu um projeto vazio, colocou bumbo, caixa e chimbal nos pads do grupo A pelo número do sample, ajustou andamento e metrônomo, gravou ao vivo com contagem, apagou erros, desfez e colocou uma nota passo a passo. Pelo que o guia indica, as mudanças vão sendo salvas no aparelho sozinhas. Na próxima lição, \"Samplear do microfone ou da entrada\", você aprende a gravar seus próprios sons.",
+      "controls": [],
+      "tip": "Quer um pattern mais longo? Com o beat parado, aperte e solte [RECORD] (armar) e depois aperte [+]; o visor mostra o comprimento (Ln.1 = 1 compasso, Ln.2 = 2). Com o beat tocando, segure [RECORD] e aperte [+]. E para guardar este beat como uma scene e criar uma cópia para variar, existe o commit ([SHIFT] + [MAIN]), que fica para a lição de scenes.",
+      "conflictNote": "Em get-started 7.1 e 7.2 o guia diz para segurar RECORD e apertar PLUS. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD e depois MINUS ou PLUS (o desenho mostra os botões sem 'segure'); tocando, segure RECORD e aperte MINUS ou PLUS. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "workflow",
+          "anchor": "6.1-commit"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

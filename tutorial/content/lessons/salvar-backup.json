@@ -1,0 +1,755 @@
+{
+  "id": "salvar-backup",
+  "order": 7,
+  "title": "Salvar, organizar e fazer backup",
+  "level": 1,
+  "goal": "No fim você vai saber o que o K.O. II guarda em cada projeto, como salvar edições de som sem estragar o sample, como apagar sons com segurança, como levar samples para o computador e como proteger seu trabalho com o lock mode.",
+  "minutes": 25,
+  "prerequisites": [
+    "Ter feito a lição do primeiro beat e saber em qual projeto (1 a 9) você o gravou.",
+    "Para a parte de USB: um cabo USB-C e um computador com navegador (opcional)."
+  ],
+  "sources": [
+    {
+      "page": "workflow",
+      "anchor": "workflow"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.2-sound-edit"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.2.2-trim"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.6-erase-undo"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.1-sample"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.2-sample-tool"
+    },
+    {
+      "page": "system",
+      "anchor": "14.3-lock-mode"
+    },
+    {
+      "page": "erase-drive",
+      "anchor": "15-factory-reset"
+    }
+  ],
+  "steps": [
+    {
+      "id": "o-que-e-um-projeto",
+      "text": "Antes de apertar qualquer coisa, entenda onde seu trabalho mora. O K.O. II tem 9 projetos; pense em cada projeto como uma música. Cada projeto tem 4 grupos (A–D) de 12 sons, até 99 patterns por grupo e até 99 scenes, e as configurações dos pads são guardadas por projeto.",
+      "controls": [],
+      "tip": "De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
+      "sources": [
+        {
+          "page": "workflow",
+          "anchor": "workflow"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-ao-projeto",
+      "text": "Segure [MAIN] e segure também o pad numérico [0-9] do projeto onde você fez seu primeiro beat (pads 1 a 9) por cerca de 1 segundo; depois solte os dois. O aparelho passa para esse projeto. Um toque rápido no pad trocaria de scene, não de projeto.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_DIGIT",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-main"
+        ],
+        "text": "O ícone MAIN fica aceso e você está no projeto escolhido. Aperte [PLAY] se quiser ouvir o beat de novo."
+      },
+      "tip": "MAIN é a \"página inicial\" do K.O. II: é dali que você troca de projeto, de scene e de pattern.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "cheatsheet",
+      "conflictNote": "O guia diz que segurar MAIN e apertar os pads 1 a 9 troca de projeto (modes 8.3, get-started 7.1), e também que segurar MAIN e digitar um número troca de scene (modes 8.3, whats-new OS 2.0 e 2.0.2), sem explicar a diferença. A diferença (segurar o pad cerca de 1 segundo = projeto; toque rápido = scene) vem do cheat sheet."
+    },
+    {
+      "id": "salvamento-automatico",
+      "text": "Repare que não existe um botão \"salvar projeto\". O guia não tem uma seção sobre salvar projetos e não diz quando eles são gravados; as notas de versão dizem apenas que as mudanças são salvas no disco também durante a reprodução, e o mapa de ícones mostra o FLOPPY, que acende quando dados estão sendo salvos. Por isso deduzimos que o projeto se salva sozinho.",
+      "controls": [],
+      "tip": "Dedução nossa: antes de desligar, espere o ícone FLOPPY apagar. O guia não diz se desligar no meio de um salvamento perde algo.",
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Notas da OS 2.0: 'changes are now saved to disk also during sample playback'."
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Ícones FLOPPY! (lit when data is being saved) e AUTO-SAVE (lit when auto-saving)."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "Correção: 'improved handling of disk full when saving settings and pattern data'."
+        }
+      ],
+      "provenance": "inferred",
+      "conflictNote": "O mapa de ícones do guia ainda mostra um ícone AUTO-SAVE (uma cabeça com cérebro, 'aceso ao salvar automaticamente'), mas as notas da OS 2.0 dizem que o ícone do cérebro não é mais necessário para indicar mudanças não salvas. Por isso usamos o FLOPPY como referência."
+    },
+    {
+      "id": "commit-guarda-ideia",
+      "text": "Segure [SHIFT] e aperte [MAIN] para dar commit. A scene atual é duplicada: a versão de agora fica guardada e você continua mexendo numa cópia.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você passa para a nova scene, que começa igual à anterior."
+      },
+      "tip": "O commit é o jeito de \"salvar uma ideia\" dentro do projeto antes de experimentar variações.",
+      "sources": [
+        {
+          "page": "workflow",
+          "anchor": "6.1-commit"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sound",
+      "text": "Aperte [SOUND]. Você entra no modo SOUND, onde escolhe qual sample toca em cada pad e onde apaga o que não precisa mais.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-sound"
+        ],
+        "text": "O ícone SOUND acende."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-pad-editar",
+      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Se o pad for de outro grupo, aperte antes o grupo ([A] a [D]) e depois o pad.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sound-edit",
+      "text": "Segure [SHIFT] e aperte [SOUND]. Você entra na edição de som (sound edit), que tem 6 páginas: sound, trim, envelope, time, midi e mute group.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "SND",
+        "icons": [
+          "icon.mode-sound"
+        ],
+        "text": "O visor mostra SND: você está na primeira página, sound."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "mudar-pan",
+      "text": "Gire o knob [Y] para mudar o pan. O som passa a tocar mais para a esquerda, mais para a direita ou no centro.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "Toque o pad: com fones, você percebe o som mudar de lado."
+      },
+      "tip": "Pan é a posição do som entre o lado esquerdo e o direito.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.1-sound-mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "salvar-edicao",
+      "text": "Segure [SHIFT] e [SOUND] juntos por dois segundos. Isso salva as edições no som atual.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-sound"
+        ],
+        "text": "As edições ficam salvas. Elas valem só para este projeto e não alteram o arquivo do sample."
+      },
+      "tip": "Esse gesto funciona também com o beat tocando.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ir-para-trim",
+      "text": "Aperte [+] uma vez para ir à página trim. Trim serve para escolher onde o som começa e onde termina.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "TRI",
+        "icons": [
+          "icon.mode-sound",
+          "icon.sound-edit-trim"
+        ],
+        "text": "O visor mostra TRI e o ícone TRIM acende."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "ajustar-inicio",
+      "text": "Gire o knob [X] para mover o ponto onde o som começa. Toque o pad para ouvir a diferença.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "tip": "Segure [SHIFT] enquanto gira para um ajuste mais fino.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajustar-comprimento",
+      "text": "Gire o knob [Y] para ajustar o comprimento do som. Toque o pad de novo para conferir.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "crop-cuidado",
+      "text": "Atenção: aqui na página trim, segurar [SHIFT] e [SOUND] não é um \"salvar\" comum. Esse gesto corta (crop) o arquivo do sample nos pontos escolhidos, sobrescreve o arquivo e não pode ser desfeito. Só faça se tiver certeza.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        }
+      ],
+      "warning": "O crop é permanente: o trecho cortado some do arquivo e não há como desfazer. Na dúvida, não segure [SHIFT] e [SOUND] na página trim.",
+      "tip": "Dedução nossa: para salvar outras edições sem cortar nada, volte antes para uma página diferente de trim.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.2.2-trim"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main",
+      "text": "Aperte [MAIN] para voltar à página inicial.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-main"
+        ],
+        "text": "O ícone MAIN acende de novo."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "memoria-e-biblioteca",
+      "text": "Agora, a memória. Cada sample que você grava vai sozinho para a biblioteca de sons, na próxima vaga livre. O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro, e um sample só sai dali se você apagá-lo no modo SOUND.",
+      "controls": [],
+      "tip": "Se faltar espaço para gravar 20 segundos, aparece o aviso \"disk low\" ao apertar [SAMPLE]. Gravar com taxa de amostragem mais baixa (configuração smp > rec: lo, mid ou hi) ocupa menos espaço.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.8-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.2"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "choose-your-sample-rate"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sound-para-apagar",
+      "text": "Aperte [SOUND] para voltar ao modo SOUND. É só nele que dá para apagar samples.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "icons": [
+          "icon.mode-sound"
+        ],
+        "text": "O ícone SOUND acende."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-pad-apagar",
+      "text": "Aperte o [PAD] que tem o sample que você quer apagar. Esse sample passa a ser o selecionado.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "warning": "Pratique só com um sample que você mesmo gravou e não quer mais. Se não tiver nenhum, apenas leia o próximo passo sem fazê-lo.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "apagar-sample",
+      "text": "Segure [ERASE] e [SOUND] até SND piscar no visor. O sample selecionado é removido de vez da memória do aparelho.",
+      "controls": [
+        {
+          "control": "ERASE",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "display": "SND",
+        "icons": [
+          "icon.erase"
+        ],
+        "text": "SND pisca e o ícone ERASE acende. Depois de apagar um som, o ícone FLOPPY pisca."
+      },
+      "warning": "Isso é permanente e o guia não fala em desfazer. O sample some da memória do aparelho, não só deste pad; o guia não diz o que acontece em outros projetos que usem o mesmo sample, então trate como se eles também perdessem o som.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "FLOPPY: 'after erasing a sound, the floppy icon will blink'."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "conectar-usb",
+      "text": "Ligue um cabo USB-C na porta [USB] do K.O. II e no computador. Pela USB você transfere samples nos dois sentidos e atualiza o firmware.",
+      "controls": [
+        {
+          "control": "USB",
+          "intent": "plug"
+        }
+      ],
+      "tip": "Pela mesma USB o K.O. II também funciona como dispositivo MIDI e como placa de áudio.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "sync-connections",
+          "note": "Seções usb-c, firmware e file transfer."
+        },
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-sample-tool",
+      "text": "No computador, abra o navegador e vá para teenage.engineering/apps/ep-sample-tool. Esse é o EP Sample Tool, a ferramenta da Teenage Engineering para transferir samples entre o computador e o K.O. II.",
+      "controls": [],
+      "expect": {
+        "text": "A página do EP Sample Tool abre. A ilustração do guia mostra uma lista com a biblioteca de samples ao lado do aparelho e um sample sendo arrastado para um pad."
+      },
+      "tip": "A página de apps diz que a ferramenta é só para computador (desktop only), não para celular.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "apps",
+          "anchor": "ep-sample-tool"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "sync-connections",
+          "note": "File transfer: converte qualquer combinação de taxa e resolução com um resampler de alta qualidade e envia direto ao aparelho."
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "o-que-a-ferramenta-faz",
+      "text": "Use o EP Sample Tool para mandar arquivos de áudio do computador para o K.O. II e para trazer seus samples de volta ao computador. Arquivos com taxa de amostragem menor que 46875 Hz mantêm essa taxa e ocupam menos espaço.",
+      "controls": [],
+      "tip": "Um sample só tem nome se for importado ou renomeado pelo EP Sample Tool. No modo SOUND, segure o pad para ver o nome.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.8-sample"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "backup-projetos",
+      "text": "Backup de projetos: o guia não descreve nenhum jeito de copiar projetos (patterns, scenes, configurações) para o computador nem de restaurá-los. Dedução nossa: confira no próprio EP Sample Tool se existe uma opção de backup e, se existir, use-a antes de atualizar ou formatar.",
+      "controls": [],
+      "tip": "O que o guia garante: samples podem ir para o computador pelo EP Sample Tool, e os sons de fábrica, se apagados, só voltam por ele.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "erase-drive",
+          "anchor": "15-factory-reset"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "gravar-audio-no-computador",
+      "text": "Outra forma de guardar sua música: com o K.O. II ligado ao computador pela [USB], ele funciona como placa de áudio e você pode gravar o som dele direto no computador, num programa de gravação.",
+      "controls": [
+        {
+          "control": "USB",
+          "intent": "plug"
+        }
+      ],
+      "tip": "Dedução nossa: no computador, escolha o K.O. II como entrada de áudio do programa de gravação.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "output-example"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "usb-audio"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "atualizar-firmware",
+      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB. O guia diz apenas para manter o K.O. II atualizado usando o update utility, um app web da Teenage Engineering listado na página de apps, e não descreve as etapas.",
+      "controls": [],
+      "tip": "Dedução nossa: tire seus samples para o computador antes de atualizar, por precaução.",
+      "sources": [
+        {
+          "page": "power-on",
+          "anchor": "update-device"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "sync-connections"
+        },
+        {
+          "page": "apps",
+          "anchor": "update-utility"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "desligar-para-lock",
+      "text": "Agora o lock mode, que protege seu trabalho num show ou quando outra pessoa for tocar. Primeiro, deslize a chave [POWER] para desligar o aparelho.",
+      "controls": [
+        {
+          "control": "POWER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "text": "O visor apaga."
+      },
+      "tip": "Antes de desligar, espere o ícone FLOPPY apagar (dedução nossa).",
+      "sources": [
+        {
+          "page": "power-on",
+          "anchor": "switch-on"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "ligar-em-lock",
+      "text": "Segure [MAIN] e ligue o aparelho com a chave [POWER]. O K.O. II liga travado (lock mode).",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "power-on"
+        },
+        {
+          "control": "POWER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "display": "LOK",
+        "text": "LOK aparece no visor por cerca de 1 segundo."
+      },
+      "tip": "O guia diz que o lock mode impede mudanças em projetos, patterns, scenes, pads e configurações, e que qualquer mudança feita no aparelho é desfeita quando ele é reiniciado.",
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.3-lock-mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sair-do-lock",
+      "text": "Para sair do lock mode, desligue com [POWER] e ligue de novo sem segurar nenhum botão. O guia não descreve a saída; isso é dedução nossa.",
+      "controls": [
+        {
+          "control": "POWER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "text": "O aparelho liga normalmente, sem mostrar LOK."
+      },
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.3-lock-mode"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "nao-formatar",
+      "text": "O que NÃO fazer: segurar [SHIFT] e [ERASE] enquanto liga o aparelho com [POWER]. Isso formata o K.O. II: FMT aparece no visor por uns 10 segundos e o aparelho volta sem nada, nem os seus trabalhos, nem os sons de fábrica.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "power-on"
+        },
+        {
+          "control": "ERASE",
+          "intent": "power-on"
+        },
+        {
+          "control": "POWER",
+          "intent": "slide"
+        }
+      ],
+      "warning": "Não faça isso a não ser que queira apagar TUDO. Os sons de fábrica só voltam pelo EP Sample Tool. Fora o caso de querer começar do zero, o guia só indica formatar quando o visor mostra um erro de sistema de arquivos (E.05, E.10, E.11 ou E.12).",
+      "tip": "Com o aparelho já ligado, [SHIFT] + [ERASE] só abre as configurações do sistema; o perigo é fazer isso no momento de ligar.",
+      "sources": [
+        {
+          "page": "erase-drive",
+          "anchor": "15-factory-reset"
+        },
+        {
+          "page": "system",
+          "anchor": "14.4-error-codes"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "recapitulando",
+      "text": "Recapitulando: cada um dos 9 projetos guarda seus grupos, patterns, scenes e configurações de pads; o commit guarda uma ideia antes de você experimentar; segurar SHIFT e SOUND por 2 segundos salva edições de som, mas na página trim corta o arquivo de vez; ERASE e SOUND apagam um sample para sempre; o EP Sample Tool leva samples para o computador e de volta; segurar MAIN ao ligar trava o aparelho; e segurar SHIFT e ERASE ao ligar apaga tudo. Esta é a última lição: agora é voltar a criar música, sabendo onde ela fica guardada.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "workflow",
+          "anchor": "workflow"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit"
+        },
+        {
+          "page": "system",
+          "anchor": "14.3-lock-mode"
+        },
+        {
+          "page": "erase-drive",
+          "anchor": "15-factory-reset"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+import { useEffect } from "react";
+import { Card, Keys, Rich, Trace } from "../ui/bits";
+import { useApp } from "../ui/context";
+import { ComboRow } from "./Explorar";
+
+export function Modos({ focus }: { focus?: string }) {
+  const { content, setPanel, hover } = useApp();
+  const mode = content.modes.find((m) => m.id === focus) ?? content.modes[0];
+
+  useEffect(() => setPanel({ highlights: [] }), [setPanel]);
+
+  if (!mode) return <Card>Nenhum modo cadastrado.</Card>;
+  const combo = (id: string) => content.combos.find((c) => c.id === id);
+
+  return (
+    <div className="grid gap-4 xl:grid-cols-[220px_1fr]">
+      <nav aria-label="Modos" className="xl:sticky xl:top-20 xl:self-start">
+        <ul className="space-y-1 rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
+          {content.modes.map((m) => (
+            <li key={m.id}>
+              <a
+                href={`#/modos/${m.id}`}
+                onMouseEnter={() => hover(m.enter.length ? m.enter : null)}
+                onMouseLeave={() => hover(null)}
+                className={`block rounded px-2 py-1 ${m.id === mode.id ? "bg-te-ink text-white" : "hover:bg-te-ink/5"}`}
+              >
+                {m.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <div className="space-y-4">
+        <Card>
+          <h2 className="text-2xl font-semibold">{mode.name}</h2>
+          {mode.enter.length > 0 && (
+            <p className="mt-2 text-sm">
+              Para entrar: <Keys keys={mode.enter} />
+            </p>
+          )}
+          <p className="mt-2 leading-relaxed">
+            <Rich text={mode.summary} />
+          </p>
+          <Trace item={mode} className="mt-3" />
+        </Card>
+        {mode.items.map((it, i) => (
+          <Card key={i}>
+            <h3 className="font-semibold">
+              <Rich text={it.title} />
+            </h3>
+            <p className="mt-1 text-sm leading-relaxed">
+              <Rich text={it.text} />
+            </p>
+            {it.comboIds.length > 0 && (
+              <ul className="mt-2 space-y-2">
+                {it.comboIds.map((id) => {
+                  const c = combo(id);
+                  return c ? <ComboRow key={id} combo={c} /> : null;
+                })}
+              </ul>
+            )}
+          </Card>
+        ))}
+      </div>
+    </div>
+  );
+}

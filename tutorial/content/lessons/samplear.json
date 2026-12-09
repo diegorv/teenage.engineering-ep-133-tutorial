@@ -1,0 +1,771 @@
+{
+  "id": "samplear",
+  "order": 2,
+  "title": "Samplear do microfone ou da entrada",
+  "level": 1,
+  "goal": "Gravar seus próprios samples pelo microfone embutido e pela entrada [INPUT], ouvi-los e tocá-los no seu beat.",
+  "minutes": 20,
+  "prerequisites": [
+    "Lição do primeiro beat (um projeto aberto, de preferência com o grupo D vazio).",
+    "Para a segunda parte (opcional): um celular e um cabo P2 estéreo (3,5 mm) dos dois lados."
+  ],
+  "sources": [
+    {
+      "page": "functions",
+      "anchor": "10.1-sample"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+      "page": "hardware-overview",
+      "anchor": "input"
+    },
+    {
+      "page": "hardware-overview",
+      "anchor": "input-example"
+    },
+    {
+      "page": "hardware-overview",
+      "anchor": "input-example-ii"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "mono-samples"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "hands-free-sampling"
+    }
+  ],
+  "steps": [
+    {
+      "id": "o-que-e-sample",
+      "text": "Antes de começar: um sample é uma gravação curta de áudio que você usa como som na sua música. Samplear é gravar esse áudio direto num pad, pelo microfone embutido ou por um cabo ligado na entrada de áudio.",
+      "controls": [],
+      "tip": "Nesta lição você grava primeiro a sua voz pelo microfone. Depois, se tiver um cabo, grava uma música do celular.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "inputs-outputs"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "achar-microfone",
+      "text": "Ache o microfone embutido [MIC]: é um furinho no canto inferior esquerdo da grade de furos que fica no canto superior direito da frente do aparelho. É ali que você vai cantar ou falar.",
+      "controls": [
+        {
+          "control": "MIC",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você sabe onde fica o microfone. O texto do guia não diz onde ele está; a posição vem da ilustração, que marca esse ponto com um círculo."
+      },
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "input-example",
+          "note": "image 655cd58be77e331eee90493b circles the mic hole (MIC)"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.8-sample",
+          "note": "same image"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "escolher-grupo-d",
+      "text": "Aperte [D] para escolher o grupo D. O guia sugere deixar esse grupo vazio, reservado para loops e samples.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O grupo D fica ativo.",
+        "icons": [
+          "icon.group-d"
+        ]
+      },
+      "tip": "Se o grupo D já tiver sons, grave num pad que ainda não toca nada. O guia não explica o que acontece com o som antigo de um pad quando você grava por cima.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "steps 3 and 11"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sample",
+      "text": "Aperte [SAMPLE] para entrar no modo de sample. Os pads começam a piscar: é o aviso de que eles podem receber uma gravação.",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os pads piscam e o ícone de sample (uma onda sonora vermelha) acende. Na ilustração do guia o visor mostra MIC, o microfone embutido.",
+        "display": "MIC",
+        "icons": [
+          "icon.sample-mode"
+        ]
+      },
+      "tip": "Se aparecer um aviso de disco baixo (disk low), falta espaço para gravar 20 segundos.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "enter sample mode; image 6557336f465b920b145a1bfe shows MIC"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "steps 11-12"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.2",
+          "note": "disk low warning"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-fonte-mic",
+      "text": "Se o visor não mostrar MIC, aperte [-] ou [+] até aparecer MIC. Esses botões escolhem a fonte, ou seja, de onde vem o som: microfone, entrada de linha (in, L.IN, R.IN), resample (rsp) ou USB (usb).",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra MIC: a fonte é o microfone embutido.",
+        "display": "MIC",
+        "icons": [
+          "icon.sample-mode",
+          "icon.mic"
+        ]
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "stereo/mono/l/r source list"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "MIC icon: lit when the microphone is in use"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajustar-ganho",
+      "text": "Fale perto do microfone e gire o [X] para ajustar o nível de entrada (o ganho, marcado GAIN no painel). É ele que decide se a gravação fica fraca ou forte.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O anel de nível do knob X aparece no visor enquanto você gira."
+      },
+      "tip": "Se o ícone CLIP acender, o som está alto demais e vai distorcer: diminua o [X]. O guia não ensina outro jeito de medir o nível.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "input level; image 6557336f465b920b145a1bfa shows the X level ring"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "front",
+          "note": "GAIN printed next to knob X and SAMPLE"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "CLIP: lit when the input clips"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ajustar-limiar",
+      "text": "Gire o [Y] para ajustar o limiar (threshold). Com o limiar, a gravação só começa quando o som fica alto o bastante, então o sample não começa com silêncio.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O anel de nível do knob Y aparece no visor enquanto você gira."
+      },
+      "tip": "Se você segurar um pad e nada for gravado, o limiar pode estar alto demais: gire o [Y] para o outro lado. (Dedução nossa; o guia não fala disso.)",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "threshold; image 65573370465b920b145a1c19"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-mic",
+      "text": "Segure um [PAD] vazio do grupo D e cante, fale ou bata palmas perto do microfone. A gravação dura enquanto você segurar o pad.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "O K.O. II grava enquanto o pad está apertado."
+      },
+      "tip": "Um sample estéreo pode ter até 20 segundos e um mono até 40 segundos (OS 2.5).",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "sample: press and hold a pad"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 12"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "mono-samples"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "soltar-pad",
+      "text": "Solte o [PAD] para parar a gravação. O pad agora tem o seu sample.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O pad para de piscar e fica aceso: é o sinal de que ele recebeu uma gravação."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 12"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-sample",
+      "text": "Aperte o mesmo [PAD] de novo. Você ouve o que acabou de gravar.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve a sua gravação."
+      },
+      "tip": "Ainda no modo de sample, você pode segurar outros pads que piscam para gravar mais samples.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "pro-tip: audition; add more samples"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "regravar-sample",
+      "text": "Não gostou? Aperte [SAMPLE] mais uma vez. O guia chama isso de regravar (re-take): uma segunda chance para a gravação.",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "re-take sample; image 65573370465b920b145a1c17 shows TAP SAMPLE then HOLD a pad"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "regravar-segurar",
+      "text": "Segure de novo o [PAD], grave e solte. A gravação nova fica no pad.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "Aperte o pad mais uma vez para conferir a gravação nova."
+      },
+      "tip": "O texto do guia não detalha esse passo. A ilustração mostra [SAMPLE] tocado e depois um pad segurado.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "re-take sample image 65573370465b920b145a1c17"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "maos-livres",
+      "text": "Segure [SHIFT] e aperte um [PAD] vazio. Isso é a gravação com mãos livres (hands-free): o K.O. II segura o pad por você, e suas mãos ficam livres para tocar um instrumento.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A gravação começa sem você precisar segurar o pad."
+      },
+      "tip": "O guia lembra de ajustar o ganho [X] e o limiar [Y] antes: com o limiar, a gravação só começa quando você tocar.",
+      "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "hands free sampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "hands-free-sampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "fix: hands-free sampling was allowed on already recorded pads"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "parar-maos-livres",
+      "text": "Aperte [SAMPLE] para parar a gravação com mãos livres. Depois, aperte o pad para ouvir.",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A gravação para e o pad fica com o novo sample."
+      },
+      "tip": "Segundo as notas do OS 2.0.1, ela também para sozinha depois de 20 segundos. Essas notas são de antes do sample mono de 40 segundos (OS 2.5), e o guia não diz qual limite vale em mono.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "stop sampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "hands-free-sampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "fix: hands-free sampling did not stop automatically after 20 seconds"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sair-sample",
+      "text": "Aperte [MAIN] para sair do modo de sample e voltar ao modo principal.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os pads param de piscar e você está de volta ao modo MAIN.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "exit sample mode"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 13"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tocar-no-main",
+      "text": "Aperte o [PAD] do seu sample. Agora ele é um som como qualquer outro, pronto para o seu beat.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o sample."
+      },
+      "tip": "Para pôr o sample no beat, use o que você aprendeu na lição do primeiro beat: aperte e solte [RECORD], depois aperte [PLAY], espere a contagem e toque o pad.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 13"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch",
+          "note": "steps 17-18"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-sound",
+      "text": "Aperte [SOUND] para entrar no modo de sons. Vamos ver onde o seu sample ficou guardado.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você está no modo SOUND.",
+        "icons": [
+          "icon.mode-sound"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ver-vaga",
+      "text": "Aperte o [PAD] do seu sample. O número no visor é a vaga (slot) dele na biblioteca de sons.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra um número: a vaga do sample. Todo sample gravado é guardado sozinho na próxima vaga livre, sem você precisar salvar."
+      },
+      "tip": "Não aperte [-] ou [+] agora: no modo SOUND eles trocam o som do pad. Para gravar numa vaga escolhida, o guia sugere: segure [SOUND], digite o número nos pads, aperte [ENTER] e então [SAMPLE].",
+      "warning": "Segurar [ERASE] e apertar [SOUND] apaga do aparelho, para sempre, o sample selecionado. Só use se quiser mesmo apagar.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "sound library; permanently delete sample"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 2: the screen shows the sample number"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound",
+          "note": "minus/plus change the sound on the pad"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main",
+      "text": "Aperte [MAIN] para voltar ao modo principal.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você está de volta ao modo MAIN.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ligar-celular",
+      "text": "Parte 2, com cabo: ligue o cabo P2 na saída de fone do celular e na entrada [INPUT], no topo do K.O. II. Assim o som do celular entra no aparelho.",
+      "controls": [
+        {
+          "control": "INPUT",
+          "intent": "plug"
+        }
+      ],
+      "expect": {
+        "text": "O celular está ligado à entrada estéreo de 3,5 mm."
+      },
+      "tip": "Celular sem saída de fone? Desde o OS 2.5 dá para ligar o K.O. II por USB e usar a fonte usb.",
+      "warning": "Toca-discos: use um amplificador RIAA ou um toca-discos com amplificador embutido. A entrada também aceita sintetizadores e gravadores de fita.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "input"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "input-example",
+          "note": "phone example"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "input-example-ii",
+          "note": "turntable needs an RIAA amplifier"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "usb-audio"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sample-linha",
+      "text": "Com o grupo D ainda escolhido, aperte [SAMPLE].",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os pads vazios do grupo D piscam de novo.",
+        "icons": [
+          "icon.sample-mode"
+        ]
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "enter sample mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-fonte-linha",
+      "text": "Aperte [-] ou [+] até o visor mostrar in, a entrada de linha. Na lista do guia, a primeira opção in é mono e a seguinte é estéreo.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra in e o ícone LINE-IN acende. Para música, escolha a opção estéreo: até 20 segundos (em mono são até 40).",
+        "icons": [
+          "icon.sample-mode",
+          "icon.line-in"
+        ]
+      },
+      "tip": "O guia não diz qual ícone confirma mono ou estéreo nessa hora. Achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "line in mono (in), line in stereo (in)"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "LINE-IN: lit when a line input is used"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "mono-samples"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "nivel-linha",
+      "text": "Dê play numa música no celular e gire o [X] para ajustar o nível de entrada. Procure um som forte, mas sem acender o ícone CLIP.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O anel de nível do knob X muda enquanto você gira.",
+        "icons": [
+          "icon.sample-mode"
+        ]
+      },
+      "tip": "Se o limiar [Y] estiver alto, a gravação só começa quando a música ficar forte.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "input level, threshold"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "CLIP: lit when the input clips"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-linha",
+      "text": "Segure um [PAD] vazio do grupo D durante o trecho que você quer e solte no fim.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "O pad para de piscar e fica aceso: o trecho da música foi gravado nele."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "sample; add more samples"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-linha",
+      "text": "Pause a música no celular e aperte o mesmo [PAD]. Você ouve o trecho que gravou.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o trecho gravado."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "pro-tip: audition"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sair-sample-linha",
+      "text": "Aperte [MAIN] para sair do modo de sample.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os pads param de piscar e você volta ao modo MAIN.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample",
+          "note": "exit sample mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "resumo",
+      "text": "Pronto! Você aprendeu a entrar no modo de sample, escolher a fonte, ajustar o ganho e o limiar, gravar segurando um pad ou com mãos livres, regravar, ouvir o resultado e achar a vaga do sample no modo SOUND. Os samples ficam guardados sozinhos. Na próxima lição, \"Fatiar um sample (chop)\", você vai cortar um sample em vários pads.",
+      "controls": [],
+      "tip": "Mais adiante: a fonte rsp (resample) grava o som do próprio K.O. II, por exemplo um acorde ou o pattern inteiro. É um recurso avançado, com lição própria.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

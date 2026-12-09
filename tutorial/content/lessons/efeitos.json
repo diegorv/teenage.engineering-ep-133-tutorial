@@ -1,0 +1,831 @@
+{
+  "id": "efeitos",
+  "order": 6,
+  "title": "Efeitos e punch-in FX",
+  "level": 2,
+  "goal": "Você vai colocar um efeito no seu beat, ajustar quanto cada grupo recebe, regular o compressor de saída e tocar punch-in FX ao vivo.",
+  "minutes": 25,
+  "prerequisites": [
+    "Ter feito a lição \"Seu primeiro beat\": um projeto com um beat gravado que toca em loop.",
+    "De preferência, bateria no grupo A e um baixo no grupo B (o layout que o guia recomenda)."
+  ],
+  "sources": [
+    {
+      "page": "effects",
+      "anchor": "11-effects"
+    },
+    {
+      "page": "effects",
+      "anchor": "11.1-delay"
+    },
+    {
+      "page": "effects",
+      "anchor": "11.2-reverb"
+    },
+    {
+      "page": "effects",
+      "anchor": "11.7-punch-in-fx"
+    },
+    {
+      "page": "effects",
+      "anchor": "11.9-output"
+    },
+    {
+      "page": "effects",
+      "anchor": "11.9.1-sidechain"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.4-fader"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "everything-else"
+    }
+  ],
+  "steps": [
+    {
+      "id": "como-funciona",
+      "text": "Antes de começar: um efeito muda o som depois que ele sai do pad, como um eco ou uma sala grande. O K.O. II tem 6 efeitos (delay, reverb, distortion, chorus, filter e compressor), mas só um fica ativo de cada vez: o efeito mestre.",
+      "controls": [],
+      "expect": {
+        "text": "Nada muda ainda. Cada grupo decide quanto do seu som manda para esse efeito, e a mistura toda ainda passa por um compressor mestre no final."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "1.-hardware-overview"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-main",
+      "text": "Aperte [MAIN]. Você entra no modo principal, onde o seu beat fica.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra a posição no pattern (compasso.tempo.passo).",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.8-live-input-fx"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-grupo-a",
+      "text": "Aperte [A] para escolher o grupo A (a bateria). O fader do efeito age sempre no grupo atual, então escolha primeiro o grupo que vai receber o efeito.",
+      "controls": [
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O grupo A fica selecionado.",
+        "icons": [
+          "icon.group-a"
+        ]
+      },
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.1-groups"
+        },
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "dar-play",
+      "text": "Aperte [PLAY]. O beat começa a tocar em loop; deixe tocando durante toda a lição para ouvir cada mudança.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o seu beat repetindo.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em get-started 7.1 (passo 14) o guia abre o FX sem dar play e só no passo 15 manda apertar PLAY. Seguimos a seção de efeitos, que diz para apertar FX com o beat tocando."
+    },
+    {
+      "id": "abrir-fx",
+      "text": "Aperte [FX]. Você abre o menu de efeitos.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "OFF",
+        "icons": [
+          "icon.fx-mode"
+        ],
+        "text": "O visor mostra OFF: ainda não há efeito escolhido."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "escolher-delay",
+      "text": "Aperte [+] até o visor mostrar DLY. Esse é o delay, um eco que repete o som várias vezes.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "DLY",
+        "text": "O visor mostra DLY. Se o fader estiver embaixo, você ainda não ouve diferença."
+      },
+      "tip": "[−] volta pela lista. Você anda pelos efeitos com [−] e [+].",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.1-delay"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "subir-fader",
+      "text": "Deslize o fader [SLIDER] para cima. Ele define quanto do grupo atual (A) vai para o efeito.",
+      "controls": [
+        {
+          "control": "FADER_SLIDER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve ecos na bateria. Com o fader embaixo, o grupo fica sem efeito."
+      },
+      "tip": "Nas versões recentes do sistema, reverb, delay e chorus guardam mais do som original mesmo com bastante efeito.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "delay-length",
+      "text": "Gire o knob [X]. Ele muda o length do delay: o tempo entre uma repetição e outra.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "display": "LEN",
+        "text": "Os ecos ficam mais próximos ou mais espaçados."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.1-delay"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "delay-feedback",
+      "text": "Gire o knob [Y]. Ele muda o feedback: quantas vezes o eco se repete.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "display": "FDB",
+        "text": "Com o knob alto, o eco demora mais para sumir."
+      },
+      "tip": "Segure [SHIFT] enquanto gira [X] ou [Y] para ajustes mais finos.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.1-delay"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.6-x-and-y"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-reverb",
+      "text": "Aperte [+] até o visor mostrar RVB. Esse é o reverb, que simula o som de um lugar, de um quartinho a uma catedral.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "RVB",
+        "text": "A bateria agora soa como se estivesse numa sala."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.2-reverb"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "reverb-length",
+      "text": "Gire o knob [X]. Ele muda o length do reverb, ou seja, o tamanho da sala.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "Para um lado a sala fica pequena; para o outro, o som se espalha como numa igreja."
+      },
+      "tip": "O knob [Y] muda a color do reverb: deixa o reverb mais escuro ou mais brilhante.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.2-reverb"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "outros-efeitos",
+      "text": "Continue apertando [+] para ouvir os outros efeitos e gire [X] e [Y] em cada um. Distortion: [X] drive, [Y] color. Chorus: [X] modulation, [Y] feedback. Filter: [X] cutoff, [Y] resonance. Compressor: [X] drive, [Y] speed.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        },
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        },
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o nome curto de cada efeito. Pare no que você mais gostou."
+      },
+      "tip": "No filter, gire [X] para a esquerda para cortar os agudos e para a direita para cortar os graves. Suba [Y] e gire [X] de novo para ouvir uma varredura.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.3-distortion"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.3-chorus"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.5-filter"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.6-compressor"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "solo-grupo",
+      "text": "Segure [FX] e aperte [A]. Isso faz solo do grupo A: só ele toca, para você ouvir o efeito sem o resto.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Só a bateria toca. O visor mostra a letra do grupo."
+      },
+      "tip": "Segure [FX] e aperte vários grupos para fazer solo de mais de um ao mesmo tempo.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-grupo-b",
+      "text": "Segure [FX] e aperte [B]. Além do solo, isso deixa o grupo B como grupo atual.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Enquanto você segura, só o grupo B toca. Agora o fader age no grupo B."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fader-grupo-b",
+      "text": "Solte os botões e deslize o fader [SLIDER] para definir quanto do grupo B vai para o efeito. Cada grupo tem a sua própria quantidade; o efeito é o mesmo para todos.",
+      "controls": [
+        {
+          "control": "FADER_SLIDER",
+          "intent": "slide"
+        }
+      ],
+      "expect": {
+        "text": "O baixo ganha ou perde efeito, e a bateria continua como você deixou."
+      },
+      "tip": "Um truque comum é deixar o baixo com pouco ou nenhum efeito para ele continuar firme.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fader-fx-send",
+      "text": "Segure [FADER] e aperte [6], o pad com \"→FX\" impresso acima. Pela etiqueta, o fader passa a controlar o envio do grupo para o efeito (dedução nossa: o guia não descreve essa opção).",
+      "controls": [
+        {
+          "control": "FADER",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_6",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O fader agora deve agir como envio para o efeito, também fora do menu FX."
+      },
+      "tip": "Movimentos do fader podem ser gravados no beat: segure [RECORD] e mova o fader.",
+      "sources": [
+        {
+          "page": "hardware-overview",
+          "anchor": "front"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.5-fader"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.4-fader"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "fader-level",
+      "text": "Segure [FADER] e aperte [7], o pad com \"LEVEL\" impresso acima. O fader volta a controlar o volume do grupo, que é a função padrão.",
+      "controls": [
+        {
+          "control": "FADER",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_7",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "LEV",
+        "text": "O visor mostra LEV (level)."
+      },
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.5-fader"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.4-fader"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "abrir-output",
+      "text": "Segure [SHIFT] e aperte [FX]. Você abre o output: o compressor mestre, que deixa as partes altas mais baixas e sobe o volume geral, dando mais punch à mistura.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "FX",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "OUT",
+        "icons": [
+          "icon.compressor"
+        ],
+        "text": "O visor mostra OUT."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9-output"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.6-compressor"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "output-drive",
+      "text": "Gire o knob [X]. Ele muda o drive: quanto mais alto, mais forte a compressão.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O beat inteiro fica mais apertado e mais alto."
+      },
+      "warning": "O compressor mestre afeta tudo o que sai do aparelho. Abaixe o volume do fone antes de subir muito o drive.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9-output"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "output-speed",
+      "text": "Gire o knob [Y]. Ele muda o speed: a rapidez com que o compressor reage ao som.",
+      "controls": [
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O ataque das batidas muda. O guia sugere girar até o máximo para ouvir a diferença."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9-output"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-sidechain",
+      "text": "Aperte [+]. Você passa para o sidechain, que abaixa o volume de um grupo (por exemplo o baixo) cada vez que outro som (o bumbo) toca.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor muda para a página do sidechain."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9.1-sidechain"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-sidechain"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sidechain-fonte",
+      "text": "Segure [A] e aperte o [PAD] do seu bumbo. Esse som vira a fonte: é ele que dispara o sidechain.",
+      "controls": [
+        {
+          "control": "GROUP_A",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O bumbo fica marcado como fonte do sidechain."
+      },
+      "tip": "O sidechain usa as notas do bumbo, não o som dele. Ele funciona até com um pad sem som.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9.1-sidechain"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sidechain-destino",
+      "text": "Segure [SHIFT] e aperte [B]. O grupo B (o baixo) vira destino: o volume dele vai abaixar quando o bumbo tocar.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o baixo abaixar a cada batida do bumbo."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9.1-sidechain"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sidechain-length",
+      "text": "Gire o knob [X]. Ele muda o length: quanto tempo o baixo fica abaixado.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O baixo volta mais rápido ou mais devagar depois de cada bumbo."
+      },
+      "tip": "O knob [Y] muda o shape, o formato dessa abaixada.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9.1-sidechain"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main",
+      "text": "Aperte [MAIN] para voltar ao modo principal. Se o beat tiver parado, aperte [PLAY] de novo antes do próximo passo.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        },
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor volta a mostrar a posição no pattern.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "punch-in-beat-repeat",
+      "text": "Segure [FX] e aperte [1]. Enquanto [FX] está segurado, os pads viram punch-in FX: efeitos rápidos que você \"aperta\" por cima do beat para tocar ao vivo. O pad 1 é o beat repeat, que repete um pedacinho do beat.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve um pedaço do beat se repetir enquanto segura o pad."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "punch-in-pressao",
+      "text": "Segure [FX] e aperte [1] de leve, depois com mais força. Os punch-in FX são sensíveis à pressão.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O efeito muda conforme a força com que você aperta o pad."
+      },
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "punch-in-tape-stop",
+      "text": "Segure [FX] e aperte [2]. Segundo o cheat sheet da comunidade, não confirmado pelo guia, o pad 2 é o tape stop: o beat desacelera como uma fita parando.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O beat perde velocidade enquanto você segura o pad."
+      },
+      "tip": "O guia cita um punch-in de tape stop nas notas de versão, mas não diz em qual pad ele fica.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1"
+        }
+      ],
+      "provenance": "cheatsheet"
+    },
+    {
+      "id": "punch-in-combinar",
+      "text": "Segure [FX] e aperte [1] e [2] ao mesmo tempo. Os punch-in FX podem ser combinados.",
+      "controls": [
+        {
+          "control": "FX",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_2",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os dois efeitos soam juntos. Ao soltar, o beat volta ao normal."
+      },
+      "tip": "Segure [FX] e experimente os outros [PAD]. O guia não diz o nome de cada um: descubra de ouvido.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "recap",
+      "text": "Pronto! Você aprendeu que existe um só efeito mestre: FX abre o menu, − e + escolhem o efeito, os knobs X e Y ajustam, e o fader define quanto cada grupo recebe. SHIFT + FX abre o compressor de saída e, com +, o sidechain. Segurar FX e apertar os pads toca punch-in FX ao vivo. A próxima lição, \"Salvar, organizar e fazer backup\", mostra onde o seu trabalho fica guardado e como fazer backup.",
+      "controls": [],
+      "tip": "Com algo ligado na entrada de linha, no modo MAIN o knob [X] ajusta o volume da entrada e o [Y] manda essa entrada para o efeito.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.8-live-input-fx"
+        },
+        {
+          "page": "effects",
+          "anchor": "11.9-output"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

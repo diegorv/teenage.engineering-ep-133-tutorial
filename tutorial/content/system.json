@@ -1,0 +1,1391 @@
+{
+  "settings": [
+    {
+      "code": "100",
+      "group": "mid clk",
+      "value": "off",
+      "meaning": "Clock MIDI desligado (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "101",
+      "group": "mid clk",
+      "value": "in",
+      "meaning": "Clock MIDI de entrada: o K.O. II só recebe o clock (andamento) de outro aparelho.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "102",
+      "group": "mid clk",
+      "value": "out",
+      "meaning": "Clock MIDI de saída: o K.O. II só envia o clock para outro aparelho.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "110",
+      "group": "mid chn",
+      "value": "all",
+      "meaning": "Recebe em todos os canais MIDI e envia no canal 1.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "111",
+      "group": "mid chn",
+      "value": "ch.1",
+      "meaning": "Recebe e envia no canal MIDI 1.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "112",
+      "group": "mid chn",
+      "value": "ch.2",
+      "meaning": "Recebe e envia no canal MIDI 2.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "113",
+      "group": "mid chn",
+      "value": "ch.3",
+      "meaning": "Recebe e envia no canal MIDI 3.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "114",
+      "group": "mid chn",
+      "value": "ch.4",
+      "meaning": "Recebe e envia no canal MIDI 4.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "115",
+      "group": "mid chn",
+      "value": "ch.5",
+      "meaning": "Recebe e envia no canal MIDI 5.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "116",
+      "group": "mid chn",
+      "value": "ch.6",
+      "meaning": "Recebe e envia no canal MIDI 6.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "117",
+      "group": "mid chn",
+      "value": "ch.7",
+      "meaning": "Recebe e envia no canal MIDI 7.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "118",
+      "group": "mid chn",
+      "value": "ch.8",
+      "meaning": "Recebe e envia no canal MIDI 8.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "119",
+      "group": "mid chn",
+      "value": "ch.9",
+      "meaning": "Recebe e envia no canal MIDI 9.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "120",
+      "group": "mid chn",
+      "value": "ch10",
+      "meaning": "Recebe e envia no canal MIDI 10.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "121",
+      "group": "mid chn",
+      "value": "ch.11",
+      "meaning": "Recebe e envia no canal MIDI 11.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "122",
+      "group": "mid chn",
+      "value": "ch.12",
+      "meaning": "Recebe e envia no canal MIDI 12.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "123",
+      "group": "mid chn",
+      "value": "ch.13",
+      "meaning": "Recebe e envia no canal MIDI 13.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "124",
+      "group": "mid chn",
+      "value": "ch.14",
+      "meaning": "Recebe e envia no canal MIDI 14.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "125",
+      "group": "mid chn",
+      "value": "ch.15",
+      "meaning": "Recebe e envia no canal MIDI 15.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "126",
+      "group": "mid chn",
+      "value": "ch.16",
+      "meaning": "Recebe e envia no canal MIDI 16.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "127",
+      "group": "mid chn",
+      "value": "off",
+      "meaning": "Só envia e recebe notas MIDI se o pad tiver um canal definido no SOUND EDIT.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Nota do OS 2.0.1: 'system setting MID -> CHN -> OFF (127)'."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "130",
+      "group": "mid thr",
+      "value": "off",
+      "meaning": "MIDI thru desligado.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-thru"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "131",
+      "group": "mid thr",
+      "value": "on",
+      "meaning": "MIDI thru ligado: repassa o que chega na entrada MIDI para a saída (MIDI out e USB).",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-thru"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "140",
+      "group": "mid rst",
+      "value": "off",
+      "meaning": "Não reinicia os controladores MIDI quando o sequenciador para (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.2",
+          "note": "Nota do OS 2.0.2, que inverte 140 e 141."
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em whats-new (OS 2.0.2) o guia diz 'system setting 140 (on) and 141 (off)', ou seja, o contrário. Seguimos a página system: 140 = off (padrão) e 141 = on."
+    },
+    {
+      "code": "141",
+      "group": "mid rst",
+      "value": "on",
+      "meaning": "Reinicia todos os controladores MIDI (reset all controllers) quando o sequenciador para.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.2",
+          "note": "Nota do OS 2.0.2, que inverte 140 e 141."
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em whats-new (OS 2.0.2) o guia diz 'system setting 140 (on) and 141 (off)', ou seja, o contrário. Seguimos a página system: 140 = off (padrão) e 141 = on."
+    },
+    {
+      "code": "200",
+      "group": "syn in",
+      "value": "8",
+      "meaning": "Entrada de sync na taxa de 1/8 de nota.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "201",
+      "group": "syn in",
+      "value": "16",
+      "meaning": "Entrada de sync na taxa de 1/16 de nota (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "202",
+      "group": "syn in",
+      "value": "24",
+      "meaning": "Entrada de sync com 24 pulsos por semínima (24 ppqn, o sync24 de máquinas antigas).",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "210",
+      "group": "syn out",
+      "value": "8",
+      "meaning": "Saída de sync na taxa de 1/8 de nota.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "211",
+      "group": "syn out",
+      "value": "16",
+      "meaning": "Saída de sync na taxa de 1/16 de nota (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "212",
+      "group": "syn out",
+      "value": "24",
+      "meaning": "Saída de sync com 24 pulsos por semínima (24 ppqn).",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "300",
+      "group": "pad vel",
+      "value": "off",
+      "meaning": "Sensibilidade de toque (velocity) dos pads desligada (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "301",
+      "group": "pad vel",
+      "value": "hi",
+      "meaning": "Velocity ligada, em nível alto: para tocar com toque leve.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "302",
+      "group": "pad vel",
+      "value": "lo",
+      "meaning": "Velocity ligada, em nível baixo: para quem toca com mais força.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "310",
+      "group": "pad aud",
+      "value": "on",
+      "meaning": "Audição do sample (sample audition) ligada.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "311",
+      "group": "pad aud",
+      "value": "off",
+      "meaning": "Audição do sample (sample audition) desligada.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "320",
+      "group": "pad led",
+      "value": "lo",
+      "meaning": "Brilho dos LEDs baixo.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "321",
+      "group": "pad led",
+      "value": "mid",
+      "meaning": "Brilho dos LEDs médio.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "322",
+      "group": "pad led",
+      "value": "high",
+      "meaning": "Brilho dos LEDs alto.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "330",
+      "group": "pad pot",
+      "value": "sca",
+      "meaning": "Modo de takeover dos knobs e do fader: scaling (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "331",
+      "group": "pad pot",
+      "value": "cat",
+      "meaning": "Modo de takeover dos knobs e do fader: catch.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "400",
+      "group": "seq met",
+      "value": "on",
+      "meaning": "Metrônomo ligado ao gravar e ao tocar (record + play).",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "401",
+      "group": "seq met",
+      "value": "rec",
+      "meaning": "Metrônomo ligado só ao gravar (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "402",
+      "group": "seq met",
+      "value": "cnt",
+      "meaning": "Metrônomo ligado só na contagem regressiva antes de gravar (count-in).",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "410",
+      "group": "seq scn",
+      "value": "tic",
+      "meaning": "A scene muda na hora (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "411",
+      "group": "seq scn",
+      "value": "bar",
+      "meaning": "A scene muda só quando o compasso atual termina.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "412",
+      "group": "seq scn",
+      "value": "ptn",
+      "meaning": "A scene muda só quando o pattern atual termina.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Nota do changelog: 'system setting 412: SEQ/SCN/PTN'."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "420",
+      "group": "seq lop",
+      "value": "off",
+      "meaning": "Loop da song desligado.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "421",
+      "group": "seq lop",
+      "value": "on",
+      "meaning": "Loop da song ligado.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "430",
+      "group": "seq ply",
+      "value": "bar",
+      "meaning": "Ao dar play, toca a partir do compasso atual.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "431",
+      "group": "seq ply",
+      "value": "ptn",
+      "meaning": "Ao dar play, toca a partir do início do pattern.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "500",
+      "group": "smp rec",
+      "value": "lo",
+      "meaning": "Taxa de gravação baixa: 26.250 Hz, bem lo-fi. O guia escreve 'khz', mas o valor é em Hz.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "choose-your-sample-rate"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "501",
+      "group": "smp rec",
+      "value": "mid",
+      "meaning": "Taxa de gravação média: 32.000 Hz, dá um pouco de caráter. O guia escreve 'khz', mas o valor é em Hz.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "choose-your-sample-rate"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "502",
+      "group": "smp rec",
+      "value": "high",
+      "meaning": "Taxa de gravação alta: 46.875 Hz, a qualidade nativa do K.O. II (padrão). O guia escreve 'khz', mas o valor é em Hz.",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "choose-your-sample-rate"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "510",
+      "group": "smp usb",
+      "value": "rec",
+      "meaning": "Entrada de áudio USB só para o sampler (padrão).",
+      "isDefault": true,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "usb-audio"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "code": "511",
+      "group": "smp usb",
+      "value": "mon",
+      "meaning": "Entrada de áudio USB para o sampler e também para monitorar ao vivo.",
+      "isDefault": false,
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi', a página não dá âncora própria por configuração."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "usb-audio"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ],
+  "effects": [
+    {
+      "id": "delay",
+      "name": "delay",
+      "display": "DLY",
+      "summary": "Delay é um eco: repete o som original várias vezes, como se você estivesse num vale ou num aquário.",
+      "x": "Gire [X] para ajustar o comprimento (length): o tempo entre as repetições.",
+      "y": "Gire [Y] para ajustar o feedback: quantas vezes o som se repete.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.1-delay"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "reverb",
+      "name": "reverb",
+      "summary": "Reverb faz o som parecer estar numa igreja enorme ou numa sala minúscula. Emula o som de um espaço, de uma salinha a uma catedral.",
+      "x": "Gire [X] para ajustar o comprimento (length): o tamanho da sala.",
+      "y": "Gire [Y] para ajustar a cor (color): filtra graves ou agudos e deixa o reverb mais escuro ou mais claro.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.2-reverb"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "distortion",
+      "name": "distortion",
+      "display": "DST",
+      "summary": "Distortion corta (clipa) as partes mais altas da onda do som e cria um som quente e sujo. Serve para detonar o seu beat.",
+      "x": "Gire [X] para ajustar o drive: o quanto os sons são saturados.",
+      "y": "Gire [Y] para ajustar a cor (color): filtra e faz ressoar graves ou agudos, deixando a distorção ainda mais maluca.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.3-distortion"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "chorus",
+      "name": "chorus",
+      "summary": "Chorus multiplica o áudio e o deixa mais rico: engrossa acordes e dá um balanço ondulado na bateria.",
+      "x": "Gire [X] para ajustar a modulação (modulation): a velocidade com que o som é movido de um lado para o outro.",
+      "y": "Gire [Y] para ajustar o feedback: o quanto o efeito aparece, realimentando o sinal nele mesmo. No máximo, ele 'ressoa'.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.3-chorus",
+          "note": "No HTML o id do chorus é 11.3-chorus; o sumário o numera como 11.4."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "filter",
+      "name": "filter",
+      "display": "FIL",
+      "summary": "O filter remove frequências graves ou agudas (ou as reforça) e muda o caráter do som; bom para deixar o som mais suave.",
+      "x": "Gire [X] para ajustar o corte (cutoff): a faixa de frequências cortadas. Para a esquerda corta os agudos, para a direita corta os graves.",
+      "y": "Gire [Y] para ajustar a ressonância (resonance): realça o filtro e cria varreduras legais. Tente aumentá-la e depois mexer no corte com [X].",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.5-filter"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "compressor",
+      "name": "compressor",
+      "display": "CMP",
+      "summary": "O compressor empurra para baixo as partes altas do áudio e sobe o volume geral, reduzindo a dinâmica e dando mais punch. Bom para a bateria.",
+      "x": "Gire [X] para ajustar o drive: o quanto o áudio que entra no compressor está alto.",
+      "y": "Gire [Y] para ajustar a velocidade (speed): a rapidez com que o compressor esmaga o som. Com drive e speed no alto o efeito é bem forte.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.6-compressor"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "output-compressor",
+      "name": "output (compressor master)",
+      "display": "OUT",
+      "summary": "Página de saída: o compressor mestre age sobre a soma de toda a mistura. Abra com [SHIFT] + [FX]. Não é um dos 6 efeitos que você escolhe com [-] e [+].",
+      "x": "Gire [X] para ajustar o drive: compressão mais evidente.",
+      "y": "Gire [Y] para ajustar a velocidade (speed): a rapidez com que o compressor reage ao sinal de entrada.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9-output"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "sidechain",
+      "name": "sidechain",
+      "display": "S.C.h",
+      "summary": "Sidechain 'abaixa' (ducking) o volume de certos sons quando outro som entra, por exemplo o baixo quando o bumbo toca. Usa notas como gatilho, então funciona até sem som. Abra com [SHIFT] + [FX] e depois [+]. Escolha a fonte segurando um grupo e tocando num som; escolha o destino segurando [SHIFT] e apertando um grupo.",
+      "x": "Gire [X] para ajustar o comprimento (length) do duck, a duração da abaixada de volume.",
+      "y": "Gire [Y] para ajustar o formato (shape) do duck.",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.9.1-sidechain"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-sidechain"
+        }
+      ],
+      "provenance": "guide-image"
+    },
+    {
+      "id": "punch-in-fx",
+      "name": "punch-in fx 2.0",
+      "summary": "Segurar [FX] transforma os pads em punch-in FX: um jeito rápido de criar variações no beat e de tocar ao vivo com o que você fez. Segure [FX] e aperte os pads. Os punch-in FX respondem à pressão e podem ser combinados.",
+      "x": "O guia não diz o que [X] faz nos punch-in FX. (Um changelog sem versão cita ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
+      "y": "O guia não diz o que [Y] faz nos punch-in FX. (Um changelog sem versão cita ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.7-punch-in-fx"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Linha do changelog sem versão: 'Hold FX during latched resampling (SHIFT+pad) to tweak FX X/Y live.'"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "live-input-fx",
+      "name": "live input fx",
+      "summary": "Ligue algo na entrada [INPUT] e aumente o nível de envio ao FX interno para processar esse som com os efeitos da máquina. Entre no modo [MAIN] primeiro.",
+      "x": "No modo [MAIN], gire [X] para ajustar o volume de entrada (input gain).",
+      "y": "No modo [MAIN], gire [Y] para ajustar o nível de envio ao FX interno (send level).",
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11.8-live-input-fx"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ],
+  "topics": [
+    {
+      "id": "fx-basics",
+      "title": "Como usar os efeitos (FX)",
+      "body": "O botão [FX] guarda seis efeitos: delay, reverb, distortion, chorus, filter e compressor. Cada grupo pode enviar para um efeito mestre, e a soma da mistura passa por um compressor mestre. A entrada de linha ([INPUT]) também pode enviar som para o efeito escolhido.\n1. Aperte [FX] enquanto toca.\n2. Use [-] e [+] para escolher o efeito.\n3. Mova o [FADER] para ajustar a quantidade de efeito no grupo atual.\n4. Gire [X] e [Y] para mexer nos parâmetros do efeito (veja cada efeito na lista).\nSolo: com a música tocando, segure [FX] e aperte um grupo ([A], [B], [C] ou [D]) para ouvir só aquele grupo. Segure [FX] e vários grupos para ouvir vários ao mesmo tempo.",
+      "comboIds": [
+        "fx-enter",
+        "fx-choose",
+        "fx-level",
+        "fx-solo-group",
+        "punch-in-fx",
+        "output-settings"
+      ],
+      "sources": [
+        {
+          "page": "effects",
+          "anchor": "11-effects"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "system-open-navigate",
+      "title": "Como abrir e navegar nas configurações do sistema",
+      "body": "As configurações do sistema (ícone SYSTEM) controlam coisas como a sensibilidade dos pads e o comportamento das portas MIDI e sync.\n1. Para abrir, segure [SHIFT] e aperte [ERASE] (com o aparelho já ligado).\n2. Use [-] e [+] para andar pelas configurações e aperte [ENTER] (o pad ENTER) para escolher.\n3. Para voltar à página anterior, segure [SHIFT] e aperte [ENTER].\n4. Para sair, aperte [MAIN].\nAtalho para quem já tem prática: dentro das configurações você pode digitar o código de 3 dígitos nos pads [0-9] e apertar [ENTER]. Exemplo: 301 e [ENTER] liga a velocity dos pads em nível alto. Os códigos de todas as opções estão na lista de configurações.\nCuidado: [SHIFT] + [ERASE] com o aparelho já ligado abre as configurações. Segurar essas mesmas teclas ao LIGAR o aparelho formata a memória e apaga tudo (veja o tópico de formatação).",
+      "comboIds": [
+        "system-settings-open",
+        "system-settings-navigate",
+        "system-settings-back",
+        "system-code-entry",
+        "system-settings-exit"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.1-enable-velocity-sensitivity",
+          "note": "Passo de sair com MAIN."
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "system-menu-map",
+      "title": "Mapa das configurações do sistema",
+      "body": "O menu tem cinco páginas principais, cada uma com subpáginas (o texto entre aspas é o que aparece no visor):\n- mid (MIDI): clk (clock), chn (canal), thr (thru), rst (reset de controladores). Códigos 100 a 141.\n- syn (sync): in (entrada), out (saída). Códigos 200 a 212.\n- pad: vel (velocity), aud (audição de sample), led (brilho), pot (takeover de knobs e fader). Códigos 300 a 331.\n- seq (sequenciador): met (metrônomo), scn (troca de scene), lop (loop da song), ply (onde o play começa). Códigos 400 a 431.\n- smp (sample): rec (taxa de gravação), usb (modo de entrada de áudio USB). Códigos 500 a 511.\nDez opções têm um padrão marcado no guia; seis configurações (mid chn, mid thr, pad aud, pad led, seq lop, seq ply) não têm padrão marcado.",
+      "comboIds": [
+        "system-settings-open",
+        "system-code-entry",
+        "velocity-enable-path",
+        "metronome-setting-path",
+        "sample-rate-setting"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.1-enable-velocity-sensitivity"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.3-turn-on-metronome-while-playing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "power-on-basics",
+      "title": "Ligar o aparelho: pilhas e USB",
+      "body": "1. Levante a tampa de cima para ver o compartimento das pilhas.\n2. Coloque 4 pilhas AAA novas.\n3. Deslize a chave laranja de [POWER], no canto superior direito, para ligar.\n4. Quando ligado, o visor acende na hora.\nVocê também pode alimentar o aparelho por um cabo USB-C comum (5 V, mínimo 1 A). O guia recomenda um carregador de qualidade compatível com 'USB-IF'.\nSe a carga das pilhas ficar crítica, o aparelho desliga ou reinicia e o visor mostra BAT.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "power-on",
+          "anchor": "open-lid"
+        },
+        {
+          "page": "power-on",
+          "anchor": "insert-batteries"
+        },
+        {
+          "page": "power-on",
+          "anchor": "switch-on"
+        },
+        {
+          "page": "power-on",
+          "anchor": "on"
+        },
+        {
+          "page": "power-on",
+          "anchor": "usb"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "Item do changelog: 'display BAT when powering down due to critically low battery'."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "lock-mode",
+      "title": "Modo lock (travar o aparelho)",
+      "body": "O modo lock impede qualquer mudança em projetos, patterns, scenes, pads e configurações.\nPara travar, segure [MAIN] ao ligar o aparelho. O visor mostra 'lok' por cerca de 1 segundo.\nQualquer mudança feita enquanto estiver travado é desfeita quando você reinicia o aparelho.",
+      "comboIds": [
+        "lock-mode"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.3-lock-mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "factory-reset-format",
+      "title": "Formatar a memória (apaga TUDO)",
+      "body": "ATENÇÃO: isso APAGA TUDO. Remove todo o seu trabalho (samples e patterns) E todos os sons de fábrica. Depois de removidos, os sons de fábrica só podem ser recuperados com o EP Sample Tool.\nSó faça se quiser recomeçar do zero, ou se o visor mostrar um erro de sistema de arquivos (veja o tópico de códigos de erro).\n1. Desligue o aparelho.\n2. Segure [SHIFT] + [ERASE].\n3. Ligue o aparelho sem soltar as teclas.\n4. O visor mostra FMT por cerca de 10 segundos, depois o aparelho liga normalmente, com todo o conteúdo removido.",
+      "comboIds": [
+        "format-drive"
+      ],
+      "sources": [
+        {
+          "page": "erase-drive",
+          "anchor": "15-factory-reset"
+        },
+        {
+          "page": "system",
+          "anchor": "14.4-error-codes"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "error-codes",
+      "title": "Códigos de erro E.01 a E.12",
+      "body": "Se o visor mostrar um código de erro, veja a tabela:\n- E.01: erro de SRAM. A unidade precisa de reparo.\n- E.02: erro de flash. A unidade precisa de reparo.\n- E.03: erro de codec. A unidade precisa de reparo.\n- E.05: erro de sample_fs (sistema de arquivos dos samples). A flash precisa ser formatada.\n- E.10: LFS INVALID. A flash precisa ser formatada.\n- E.11: LFS CORRUPT. A flash precisa ser formatada.\n- E.12: OTHER LFS ERROR (outro erro de LFS). A flash precisa ser formatada.\nO guia não lista E.04 e E.06 a E.09. Se o erro for de sistema de arquivos (E.05, E.10, E.11, E.12), desligue o aparelho, segure [SHIFT] + [ERASE] e ligue de novo. Isso formata a memória, APAGA todos os sons e ajuda o aparelho a ligar de novo, removendo os arquivos que causavam o problema. Mantenha o OS atualizado, porque a Teenage Engineering sempre corrige bugs que podem causar esses erros.",
+      "comboIds": [
+        "format-drive"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.4-error-codes"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "midi-cc-map",
+      "title": "Mapa de MIDI CC",
+      "body": "Alguns parâmetros do K.O. II podem ser controlados por um controlador externo, com mensagens MIDI de Control Change (MIDI CC):\n- CC 1 (valores 1 a 127): vibrato.\n- CC 12 (1 a 127): parâmetro de FX, o mesmo do knob [X].\n- CC 13 (1 a 127): parâmetro de FX, o mesmo do knob [Y].\n- CC 64 (1 a 127): pedal de sustain para as vozes de teclas (key) e legato.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.5-midi-cc-map"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "midi-note-map",
+      "title": "Mapa de notas MIDI",
+      "body": "Com um teclado ou pad MIDI externo, você pode usar esta tabela para tocar pads específicos em cada grupo. No modo [KEYS] o mapa vira um teclado cromático.\n- Grupo A: notas 36 a 47 (C2 a B2).\n- Grupo B: notas 48 a 59 (C3 a B3).\n- Grupo C: notas 60 a 71 (C4 a B4).\n- Grupo D: notas 72 a 83 (C5 a B5).\nDentro de cada grupo, as notas sobem na ordem dos pads: [.], [0], [ENTER], [1], [2], [3], [4], [5], [6], [7], [8], [9]. Exemplo: nota 36 (C2) = pad [.] do grupo A; nota 47 (B2) = pad [9] do grupo A.\nConfira se está usando o canal MIDI certo: ele é definido na página MIDI do sound edit e também nas configurações do sistema (mid chn). Para chegar a todos os sons de 1 a 999, use bank select.",
+      "comboIds": [
+        "midi-channel-knob",
+        "system-code-entry"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.2-midi-note-map"
+        },
+        {
+          "page": "system",
+          "anchor": "14.-midi-implementation-chart",
+          "note": "Nota sobre bank select no quadro de implementação MIDI."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "midi-settings",
+      "title": "Configurações de MIDI (mid)",
+      "body": "Na página mid das configurações do sistema:\n- clk (clock): off (padrão), in (só recebe o clock) ou out (só envia o clock). Códigos 100 a 102.\n- chn (canal): all recebe em todos os canais e envia no canal 1; ch.1 a ch.16 recebem e enviam naquele canal; off só envia MIDI se o pad tiver um canal definido no SOUND EDIT. Códigos 110 a 127.\n- thr (thru): liga ou desliga o repasse do que entra para a saída (MIDI out e USB). Códigos 130 e 131. Caminho: [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on, [ENTER].\n- rst (reset): se os controladores MIDI são reiniciados quando o sequenciador para. Códigos 140 (off, padrão) e 141 (on).\nPara enviar notas a um aparelho externo, defina o canal MIDI do pad na página MIDI do sound edit: [X] muda o canal e [Y] muda a nota raiz.",
+      "comboIds": [
+        "midi-clock-setting-path",
+        "midi-thru-enable",
+        "midi-channel-knob",
+        "system-code-entry"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-thru"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em whats-new (OS 2.0.2) o guia diz 'system setting 140 (on) and 141 (off)'. Seguimos a página system: 140 = off (padrão) e 141 = on."
+    },
+    {
+      "id": "sync-settings",
+      "title": "Configurações de sync (syn)",
+      "body": "O K.O. II tem entrada e saída de sync para tocar junto com outros aparelhos (Pocket Operators, baterias eletrônicas antigas, outro K.O. II). Na página syn:\n- in (entrada): 8 (1/8 de nota), 16 (1/16 de nota, padrão) ou 24 (24 pulsos por semínima, sync24). Códigos 200 a 202.\n- out (saída): as mesmas três taxas, com 16 como padrão. Códigos 210 a 212.\nExemplos do guia: para sincronizar um Pocket Operator, use a taxa 8 (saída para ele, ou entrada vinda dele); para uma bateria eletrônica antiga com sync24, use 24 (cabo 3,5 mm para DIN sync; um cabo MIDI não funciona). Depois, aperte [PLAY] nos dois aparelhos.\nEspecificações técnicas do sync: saída e entrada com sync de 8ª, 16ª ou 24 ppqn na ponta (tip) e start/stop no anel (ring); 3,3 V; entrada com nível máximo de 10 V.",
+      "comboIds": [
+        "sync-setting-path",
+        "system-code-entry"
+      ],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "midi"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.5-sync-a-pocket-operator-to-koii"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.6-sync-koii-to-a-pocket-operator "
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "1.3-sync-connections"
+        },
+        {
+          "page": "tech-specs",
+          "anchor": null,
+          "note": "A seção de especificações técnicas não tem id."
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em tech-specs o anel (ring) do sync é start/stop, mas em hardware-overview o guia diz que a saída 'dual 8th note' envia clock na ponta e no anel. Mostramos a especificação técnica."
+    },
+    {
+      "id": "usb-audio",
+      "title": "Áudio USB",
+      "body": "O K.O. II funciona com qualquer aparelho USB class compliant (computador, celular) por um cabo USB-C. Ele aceita áudio estéreo de entrada, como fonte de sample e como fonte de áudio, e envia áudio USB de saída, para gravar direto na sua DAW.\nPara gravar um sample vindo do computador:\n1. Conecte o K.O. II por USB-C.\n2. No aparelho conectado, escolha o K.O. II como saída de áudio.\n3. Aperte [SAMPLE].\n4. Aperte [+] para escolher USB como fonte.\n5. Aperte um pad para samplear o som que vem do computador.\nConfiguração smp usb: 510 'rec' (padrão, só sampler) ou 511 'mon' (sampler + monitoramento ao vivo).\nA porta USB-C também faz o K.O. II funcionar como dispositivo MIDI com clock e transporte, e serve para transferir samples e atualizar o firmware.",
+      "comboIds": [
+        "sample-source-select",
+        "sample-usb-source",
+        "system-code-entry"
+      ],
+      "sources": [
+        {
+          "page": "whats-new",
+          "anchor": "usb-audio"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.11-record-a-sample-using-usb-audio"
+        },
+        {
+          "page": "system",
+          "anchor": "midi"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "1.3-sync-connections",
+          "note": "Descrição da porta USB-C (o mesmo bloco de conexões)."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "firmware-and-apps",
+      "title": "Atualização, EP Sample Tool e aplicativos",
+      "body": "Atualização: para manter o K.O. II com o firmware mais recente, use o update utility (um app web da Teenage Engineering). Manter o OS atualizado é recomendado, porque bugs são corrigidos o tempo todo.\nEP Sample Tool: serve para enviar arquivos de áudio do computador para o K.O. II, e para trazê-los de volta, por USB-C. Ele converte qualquer combinação de formato e taxa de amostragem com um resampler de alta qualidade. Se o arquivo tiver taxa menor que 46875 Hz, a taxa é preservada (bom para economizar espaço e obter som lo-fi). Também é o jeito de recuperar os sons de fábrica depois de formatar a memória. O guia lista o EP Sample Tool como app web, e o cartão da página também diz 'desktop only'.\nBackup: o guia não descreve nenhum procedimento de backup do aparelho.",
+      "comboIds": [
+        "format-drive"
+      ],
+      "sources": [
+        {
+          "page": "apps",
+          "anchor": "ep-sample-tool"
+        },
+        {
+          "page": "apps",
+          "anchor": "update-utility"
+        },
+        {
+          "page": "power-on",
+          "anchor": "update-device"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "1.3-sync-connections",
+          "note": "Texto sobre file transfer e firmware via USB."
+        },
+        {
+          "page": "erase-drive",
+          "anchor": "15-factory-reset"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tech-specs",
+      "title": "Especificações técnicas",
+      "body": "- Entrada de linha estéreo: 24 bits, SNR 96 dBA, impedância 6,5 kOhm, ganho analógico de 0 a 12 dB, nível máximo 8 dBu (2,0 Vrms).\n- Saída estéreo de fones/linha: 24 bits, SNR 98 dBA, nível máximo 5 dBu (1,4 Vrms).\n- Entrada MIDI: pinagem padrão MMA (tipo A), opto-acoplada.\n- Saída MIDI: pinagem padrão MMA (tipo A), 3,3 V.\n- Saída de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V.\n- Entrada de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V; nível máximo 10 V.\n- Resolução do clock e do sequenciador: 96 ticks (ppqn).",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "tech-specs",
+          "anchor": null,
+          "note": "A página de especificações técnicas não tem ids."
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

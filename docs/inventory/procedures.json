@@ -1,0 +1,5622 @@
+{
+ "procedures": [
+  {
+   "id": "GS-7.1",
+   "title": "make a beat from scratch!",
+   "page": "get-started",
+   "anchor": "7.1-make-a-beat-from-scratch",
+   "goal": "Build a full beat (drums, bass, melody, a sampled sound, FX) by live-recording, committing each layer into scenes.",
+   "prerequisites": [
+    "Device powered on (see power-on).",
+    "An empty project (6-9 out of the box) loaded by the first step; no other prerequisite is stated."
+   ],
+   "notes": [
+    "Pro-tips: none labelled in this section.",
+    "Step 5 and 8 and 10 repeat 'commit' as a 'quickly build up structure' habit; commit semantics are explained only in workflow 6.1 and step 16.",
+    "The guide never mentions headphones/speaker, volume or tempo in this flow."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Load a new project: hold (MAIN) and press one of pads 1-9 to select an empty project. Out of the box, projects 1-5 contain sounds and projects 6-9 are completely empty.",
+     "controls": [
+      "MAIN",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6553e57eea765e755d4d84ba"
+     ],
+     "guideTitle": "new project"
+    },
+    {
+     "n": 2,
+     "text": "Press a few pads in the empty project: they have no sound. Press (SOUND) to enter sound mode, select a group (GROUPA) and then a pad, and use (MINUS) and (PLUS) to scroll through the available sounds. The screen shows a number: the sample number for that pad. Fill the remaining pads with sounds you like.",
+     "controls": [
+      "SOUND",
+      "GROUPA",
+      "MINUS",
+      "PLUS",
+      "GROUPD",
+      "PAD"
+     ],
+     "gesture": "sequence+turn",
+     "expectedScreen": "A number = sample number of the selected pad (stated in text; digit format not shown in the step image)",
+     "imageIds": [
+      "6553e57eea765e755d4d84bc"
+     ],
+     "actions": [
+      {
+       "text": "Press (SOUND) to enter sound mode.",
+       "gesture": "press",
+       "controls": [
+        "SOUND"
+       ]
+      },
+      {
+       "text": "Select a group (GROUPA)-(GROUPD), then a pad.",
+       "gesture": "press",
+       "controls": [
+        "GROUPA",
+        "GROUPD"
+       ]
+      },
+      {
+       "text": "Use (MINUS) / (PLUS) to scroll through sounds.",
+       "gesture": "press",
+       "controls": [
+        "MINUS",
+        "PLUS"
+       ]
+      }
+     ],
+     "guideTitle": "load some sounds"
+    },
+    {
+     "n": 3,
+     "text": "Groups: the recommended layout is group (GROUPA) for drums, (GROUPB) for bass, (GROUPC) for melodies and (GROUPD) for loops and samples (leave D empty for later). The layout is optional.",
+     "controls": [
+      "GROUPA",
+      "GROUPB",
+      "GROUPC",
+      "GROUPD"
+     ],
+     "gesture": "press (group keys)",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529ce394417b679e2b168"
+     ],
+     "guideTitle": "groups"
+    },
+    {
+     "n": 4,
+     "text": "Press (MAIN) to go to main mode. The screen changes to show the current 'step'; a step is a division of time that shows where you are in the beat.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": "3-field counter; the illustration labels the fields BAR, BEAT, STEP",
+     "imageIds": [
+      "655529cd394417b679e2b14f"
+     ],
+     "guideTitle": "main"
+    },
+    {
+     "n": 5,
+     "text": "Record a beat: tap (RECORD) then (PLAY). You hear a four-beat count-in, then recording starts; hit the pads to play the beat. To finish, press (PLAY) to stop, or press (RECORD) to keep the beat going but stop recording. When the drums are done press (SHIFT)+(MAIN) to commit.",
+     "controls": [
+      "RECORD",
+      "PLAY",
+      "SHIFT",
+      "MAIN",
+      "PAD"
+     ],
+     "gesture": "sequence",
+     "expectedScreen": "Four-beat count-in (illustration shows 1! 2! 3! 4!)",
+     "imageIds": [
+      "655529cd394417b679e2b147"
+     ],
+     "actions": [
+      {
+       "text": "Tap (RECORD), then (PLAY).",
+       "gesture": "tap, then press",
+       "controls": [
+        "RECORD",
+        "PLAY"
+       ]
+      },
+      {
+       "text": "Hit the pads once recording starts after the 4-beat count-in.",
+       "gesture": "play-pads",
+       "controls": []
+      },
+      {
+       "text": "Press (PLAY) to stop, or (RECORD) to keep playing and stop recording.",
+       "gesture": "press",
+       "controls": [
+        "PLAY",
+        "RECORD"
+       ]
+      },
+      {
+       "text": "Press (SHIFT)+(MAIN) to commit.",
+       "gesture": "combo",
+       "controls": [
+        "SHIFT",
+        "MAIN"
+       ]
+      }
+     ],
+     "guideTitle": "record a beat"
+    },
+    {
+     "n": 6,
+     "text": "Pattern length: new patterns default to 1 bar (shown as 'ln.1'). For a longer pattern hold (RECORD) then press (PLUS).",
+     "controls": [
+      "RECORD",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "'ln.1' (text; matches the 'Ln.1' display in the play-and-record pattern-length image, glyph reading unverified)",
+     "imageIds": [
+      "655529cd394417b679e2b141"
+     ],
+     "guideTitle": "pattern length"
+    },
+    {
+     "n": 7,
+     "text": "Add a bassline: press group (GROUPB) to play bass sounds; select one you like, then press (KEYS) to play that sound across the pads like a keyboard. The scale can be changed in system settings.",
+     "controls": [
+      "GROUPB",
+      "KEYS"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529cd394417b679e2b151"
+     ],
+     "guideTitle": "add a bassline"
+    },
+    {
+     "n": 8,
+     "text": "Record a bassline: press (PLAY) to hear the beat and practise your bassline over it. When happy, press (PLAY) to pause, tap (RECORD) and (PLAY) for another 4-beat count-in and record. If the line is longer than the pattern, lengthen it by holding (RECORD) and pressing (PLUS). When done press (SHIFT)+(MAIN) to commit.",
+     "controls": [
+      "PLAY",
+      "RECORD",
+      "PLUS",
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "sequence",
+     "expectedScreen": "Four-beat count-in (illustration shows 1! 2! 3! 4!)",
+     "imageIds": [
+      "655529cb394417b679e2b136"
+     ],
+     "actions": [
+      {
+       "text": "Press (PLAY) and practise over the beat.",
+       "gesture": "press",
+       "controls": [
+        "PLAY"
+       ]
+      },
+      {
+       "text": "Press (PLAY) to pause.",
+       "gesture": "press",
+       "controls": [
+        "PLAY"
+       ]
+      },
+      {
+       "text": "Tap (RECORD) then (PLAY) for the count-in; record the bassline.",
+       "gesture": "tap, then press",
+       "controls": [
+        "RECORD",
+        "PLAY"
+       ]
+      },
+      {
+       "text": "If longer than the pattern: hold (RECORD) and press (PLUS).",
+       "gesture": "hold+press",
+       "controls": [
+        "RECORD",
+        "PLUS"
+       ]
+      },
+      {
+       "text": "Press (SHIFT)+(MAIN) to commit.",
+       "gesture": "combo",
+       "controls": [
+        "SHIFT",
+        "MAIN"
+       ]
+      }
+     ],
+     "guideTitle": "record a bassline"
+    },
+    {
+     "n": 9,
+     "text": "Add a melody: press group (GROUPC) to play melodic sounds; select one, then press (KEYS) to play it across the pads like a keyboard.",
+     "controls": [
+      "GROUPC",
+      "KEYS"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529cd394417b679e2b145"
+     ],
+     "guideTitle": "add a melody"
+    },
+    {
+     "n": 10,
+     "text": "Record your melody: same as recording the bassline: practise over the beat with (PLAY), pause with (PLAY), tap (RECORD) then (PLAY) for the count-in and record. Lengthen the pattern by holding (RECORD) and pressing (PLUS) if needed. Commit with (SHIFT)+(MAIN).",
+     "controls": [
+      "PLAY",
+      "RECORD",
+      "PLUS",
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "sequence",
+     "expectedScreen": "Four-beat count-in (illustration shows 1! 2! 3! 4!)",
+     "imageIds": [
+      "655529cb394417b679e2b136"
+     ],
+     "guideTitle": "record your melody"
+    },
+    {
+     "n": 11,
+     "text": "Let's sample: sampling records your own sounds. Group (GROUPD) should be empty if you followed step 3. Press group (GROUPD) then (SAMPLE) to enter sample mode.",
+     "controls": [
+      "GROUPD",
+      "SAMPLE"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": "Pads flash (stated in next step; the step image shows group D then SAMPLE)",
+     "imageIds": [
+      "65553371394417b679e2b35c"
+     ],
+     "guideTitle": "let's sample!"
+    },
+    {
+     "n": 12,
+     "text": "Record sample: the pads flash to show they can be sampled to. Press and hold a pad and sing, shout or play into the mic or line in. As soon as you let go sampling stops; press the pad again to hear the sample.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "hold pad, release",
+     "expectedScreen": "Pad LEDs flashing",
+     "imageIds": [
+      "65553371394417b679e2b373"
+     ],
+     "guideTitle": "record sample"
+    },
+    {
+     "n": 13,
+     "text": "Add it to the beat: press (MAIN) to return to main mode and play your sample(s) into the beat with the same techniques as before.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553371394417b679e2b35a"
+     ],
+     "guideTitle": "add it to beat"
+    },
+    {
+     "n": 14,
+     "text": "Add some FX: press (FX) to open the fx menu; each group can be sent to one master fx. Turn the fader up and use (MINUS)/(PLUS) to switch between the available fx.",
+     "controls": [
+      "FX",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press+move+press",
+     "expectedScreen": "Illustration shows the fader set to MAX; for FX the display shows the effect name (e.g. 'FX OFF', 'FX DLY' in the effects-section images; glyph reading unverified)",
+     "imageIds": [
+      "65553371394417b679e2b35e"
+     ],
+     "guideTitle": "add some fx"
+    },
+    {
+     "n": 15,
+     "text": "Punch-in FX: press (PLAY), hold (FX) and press the pads; this adds punch-in fx to perform with your beat.",
+     "controls": [
+      "PLAY",
+      "FX"
+     ],
+     "gesture": "press, then hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553371394417b679e2b365"
+     ],
+     "guideTitle": "punch-in fx"
+    },
+    {
+     "n": 16,
+     "text": "Commit your beat: press (SHIFT)+(MAIN). This saves the current patterns as a scene and creates a new scene (duplicating the current scene) so you can add variations without overwriting the previous section. Commit as often as you like to build the song structure.",
+     "controls": [
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553371394417b679e2b379",
+      "655dd4e04703ea0572fa4501"
+     ],
+     "guideTitle": "commit your beat"
+    }
+   ]
+  },
+  {
+   "id": "GS-7.2",
+   "title": "sequencing a beat from scratch!",
+   "page": "get-started",
+   "anchor": "7.2-sequencing-a-beat-from-scratch",
+   "goal": "Build the same beat step by step (step sequencing) instead of live recording: place kick/snare on exact steps, set note interval and swing, use note repeat for hats.",
+   "prerequisites": [
+    "Device powered on.",
+    "An empty project loaded (step 1)."
+   ],
+   "notes": [
+    "Note interval + swing apply before recording, not after (see timing section).",
+    "Unnumbered tail items in the page: 'commit your beat!' (SHIFT)+(MAIN) and 'extra! don't forget to add punch-in-fx' (PLAY, then hold (FX) + pads).",
+    "Step 5 title in the source is 'go to step ((1))' (token artifact for 'step 1')."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Load a new project (title also says 'and press play' but no play step follows): hold (MAIN) and press one of pads 1-9 to select an empty project. (Projects 6-9 are empty out of the box.)",
+     "controls": [
+      "MAIN",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6553e57eea765e755d4d84ba"
+     ],
+     "guideTitle": "new project"
+    },
+    {
+     "n": 2,
+     "text": "Load some sounds: press (SOUND), select group (GROUPA) and a pad, use (MINUS)/(PLUS) to scroll sounds; the screen shows the sample number of that pad. Fill the remaining pads.",
+     "controls": [
+      "SOUND",
+      "GROUPA",
+      "MINUS",
+      "PLUS",
+      "PAD"
+     ],
+     "gesture": "sequence+press",
+     "expectedScreen": "A number = sample number of the selected pad",
+     "imageIds": [
+      "6553e57eea765e755d4d84bc"
+     ],
+     "guideTitle": "load some sounds"
+    },
+    {
+     "n": 3,
+     "text": "Groups: A drums, B bass, C melodies, D loops and samples (keep empty for later). Optional.",
+     "controls": [],
+     "gesture": "press (group keys)",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529ce394417b679e2b168"
+     ],
+     "guideTitle": "groups"
+    },
+    {
+     "n": 4,
+     "text": "Press (MAIN) to enter main mode; the screen shows the current step (a division of time).",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": "3-field counter; illustration labels BAR, BEAT, STEP",
+     "imageIds": [
+      "655529cd394417b679e2b14f"
+     ],
+     "guideTitle": "main"
+    },
+    {
+     "n": 5,
+     "text": "Go to step 1: hold (SHIFT) and (MINUS) until the display shows 1.1.1, the first step of the pattern.",
+     "controls": [
+      "SHIFT",
+      "MINUS"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": "'1.1.1' (stated in text and shown in the image display)",
+     "imageIds": [
+      "6555391a394417b679e2b584"
+     ],
+     "guideTitle": "go to step ((1))"
+    },
+    {
+     "n": 6,
+     "text": "Record to a step: hold (RECORD) and press a pad to record that pad to the current step.",
+     "controls": [
+      "RECORD",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b538"
+     ],
+     "guideTitle": "record to a step"
+    },
+    {
+     "n": 7,
+     "text": "Navigating the sequencer: press (MINUS) and (PLUS) to move backwards and forwards through the pattern steps.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b52f"
+     ],
+     "guideTitle": "navigating the sequencer"
+    },
+    {
+     "n": 8,
+     "text": "Add some drums: put a kick on 1.1.1 / 1.2.1 / 1.3.1 / 1.4.1 ('four on the floor'), then a snare on 1.2.1 and 1.4.1 ('back beat').",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "hold+press, repeated per step",
+     "expectedScreen": null,
+     "imageIds": [
+      "66bc8b272b114574aecd8665"
+     ],
+     "guideTitle": "add some drums!"
+    },
+    {
+     "n": 9,
+     "text": "Change the note interval (steps per bar): press (TIMING) and turn (KNOBX). Default is 1/16; the text lists 1/8, 1/8T, 1/16, 1/16T and 1/32. A higher interval lets you sequence in more detail; a lower one is quick.",
+     "controls": [
+      "TIMING",
+      "KNOBX"
+     ],
+     "gesture": "press+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b53a"
+     ],
+     "guideTitle": "change the note interval"
+    },
+    {
+     "n": 10,
+     "text": "Change the swing: press (TIMING) and turn (KNOBY). Note interval and swing apply before recording, not after.",
+     "controls": [
+      "TIMING",
+      "KNOBY"
+     ],
+     "gesture": "press+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b533"
+     ],
+     "guideTitle": "change the swing"
+    },
+    {
+     "n": 11,
+     "text": "Note repeat: hold (TIMING) and press a pad to repeat that pad at the chosen note interval (e.g. hi-hats). To record with a four-beat count-in tap (RECORD) then (PLAY).",
+     "controls": [
+      "TIMING",
+      "RECORD",
+      "PLAY",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b548"
+     ],
+     "guideTitle": "note repeat"
+    },
+    {
+     "n": 12,
+     "text": "Pattern length: new patterns default to 1 bar ('len:1' in this text). Hold (RECORD) and press (PLUS) for longer.",
+     "controls": [
+      "RECORD",
+      "PLUS",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553918394417b679e2b531"
+     ],
+     "guideTitle": "pattern length"
+    },
+    {
+     "n": 13,
+     "text": "Add a bassline: press group (GROUPB) to play bass sounds; select one then press (KEYS) to play it across the pads like a keyboard (scale in system settings).",
+     "controls": [
+      "GROUPB",
+      "KEYS"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529cd394417b679e2b151"
+     ],
+     "guideTitle": "add a bassline"
+    },
+    {
+     "n": 14,
+     "text": "Record a bassline: press (PLAY) to practise over the beat; press (PLAY) to pause; then hold (RECORD) and press a pad to record it to a step, or tap (RECORD) and (PLAY) for a four-beat count-in and record live. Lengthen the pattern with (RECORD)+(PLUS) if needed.",
+     "controls": [
+      "PLAY",
+      "RECORD",
+      "PLUS",
+      "PAD"
+     ],
+     "gesture": "sequence",
+     "expectedScreen": null,
+     "imageIds": [
+      "6555391a394417b679e2b5a4"
+     ],
+     "guideTitle": "record a bassline"
+    },
+    {
+     "n": 15,
+     "text": "Add a melody: press group (GROUPC) for melodic sounds; select one then press (KEYS).",
+     "controls": [
+      "GROUPC",
+      "KEYS"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655529cd394417b679e2b145"
+     ],
+     "guideTitle": "add a melody"
+    },
+    {
+     "n": 16,
+     "text": "Record your melody: same as the bassline: practise with (PLAY), pause, then hold (RECORD) + pad per step or tap (RECORD) then (PLAY) for count-in recording.",
+     "controls": [
+      "PLAY",
+      "RECORD",
+      "PAD"
+     ],
+     "gesture": "sequence",
+     "expectedScreen": null,
+     "imageIds": [
+      "6555391a394417b679e2b5a4"
+     ],
+     "guideTitle": "record your melody"
+    },
+    {
+     "n": 17,
+     "text": "Let's sample: group (GROUPD) should be empty; press (GROUPD) then (SAMPLE) to enter sample mode. Pads flash; press and hold one and sing/shout into the mic or line in; stopping when you let go; press the pad to hear it.",
+     "controls": [
+      "GROUPD",
+      "SAMPLE",
+      "PAD"
+     ],
+     "gesture": "press+press, hold pad",
+     "expectedScreen": "Pad LEDs flashing",
+     "imageIds": [
+      "65553919394417b679e2b563"
+     ],
+     "guideTitle": "let's sample!"
+    },
+    {
+     "n": 18,
+     "text": "Add it to your beat: press (MAIN) to return to main mode and play/sequence the sample into the beat with the earlier techniques.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553919394417b679e2b55f"
+     ],
+     "guideTitle": "add it to your beat"
+    },
+    {
+     "n": 19,
+     "text": "Add some FX: press (FX) to open the fx menu (each group can send to one master fx); turn the fader up and use (MINUS)/(PLUS) to switch fx.",
+     "controls": [
+      "FX",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press+move+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553919394417b679e2b55d",
+      "6555391a394417b679e2b57f",
+      "65553371394417b679e2b365",
+      "655dd4e04703ea0572fa4501",
+      "655a6b040bfd382a42dda03f",
+      "655a6b490bfd382a42dda052",
+      "655a6b490bfd382a42dda050"
+     ],
+     "guideTitle": "add some fx"
+    },
+    {
+     "n": 20,
+     "text": "Commit your beat (unnumbered in the guide): press (SHIFT)+(MAIN). This saves the current patterns as a scene and creates a new one (duplicating the scene) to add variations without overwriting the previous section. Commit as often as you like.",
+     "controls": [
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6555391a394417b679e2b57f"
+     ],
+     "unnumberedInGuide": true
+    },
+    {
+     "n": 21,
+     "text": "Extra: add punch-in FX (unnumbered in the guide): press (PLAY), hold (FX) and press the pads.",
+     "controls": [
+      "PLAY",
+      "FX"
+     ],
+     "gesture": "press, then hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65553371394417b679e2b365"
+     ],
+     "unnumberedInGuide": true
+    }
+   ]
+  },
+  {
+   "id": "PWR-2",
+   "title": "power on",
+   "page": "power-on",
+   "anchor": "power-on",
+   "goal": "Power the device with AAA batteries (or USB-C) and switch it on.",
+   "prerequisites": [
+    "4x fresh AAA batteries, or a USB-C cable (5V / min 1A) with a quality USB-IF compliant charger."
+   ],
+   "notes": [
+    "USB: the unit can be powered by a standard USB-C cable instead of batteries.",
+    "Update: firmware updates via the update utility.",
+    "Step anchors in the CMS data: open-lid, insert-batteries, switch-on, on, usb, update-device."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Lift off the top lid to reveal the battery compartment.",
+     "controls": [],
+     "gesture": "lift",
+     "expectedScreen": null,
+     "imageIds": [
+      "69787b70e4a9051b28a3c194"
+     ],
+     "guideTitle": "open lid"
+    },
+    {
+     "n": 2,
+     "text": "Insert 4 fresh AAA batteries.",
+     "controls": [],
+     "gesture": "insert",
+     "expectedScreen": null,
+     "imageIds": [
+      "69787b703072e61b2806c90f"
+     ],
+     "guideTitle": "insert batteries"
+    },
+    {
+     "n": 3,
+     "text": "Slide the orange power switch (top right) to power on the unit.",
+     "controls": [],
+     "gesture": "slide",
+     "expectedScreen": null,
+     "imageIds": [
+      "69787b706455ad1b274e928a"
+     ],
+     "guideTitle": "switch on"
+    },
+    {
+     "n": 4,
+     "text": "When switched on the LED screen lights up immediately.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": "LED screen lights up (no content described)",
+     "imageIds": [
+      "69787b70caaf0c1f2f69a1b6",
+      "69787b703d782a1f2f91aa59",
+      "654b6feb08da743f4b55ec95",
+      "655a6b040bfd382a42dda03f",
+      "655a6b490bfd382a42dda052",
+      "655a6b490bfd382a42dda050"
+     ],
+     "guideTitle": "on"
+    }
+   ]
+  },
+  {
+   "id": "ED-15",
+   "title": "erase drive (factory reset)",
+   "page": "erase-drive",
+   "anchor": "15-factory-reset",
+   "kind": "recipe",
+   "goal": "Format the device, removing all samples, patterns and factory sounds.",
+   "prerequisites": [
+    "Device powered OFF."
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "With the device off, hold (SHIFT)+(ERASE) while powering on to format the device.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "hold+hold while powering on",
+     "expectedScreen": null,
+     "imageIds": [
+      "655928363b3fb091108d48f2"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "'FMT' shows on the screen for about 10 seconds, then the unit starts as usual with all content removed.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": "FMT for about 10 seconds (text)",
+     "imageIds": [
+      "655928353b3fb091108d48ed"
+     ]
+    }
+   ],
+   "notes": [
+    "WARNING (guide): removes all work and all factory sounds; factory sounds can only be recovered with the EP sample tool.",
+    "Also used to recover from file-system error codes E.05/E.10/E.11/E.12 (system 14.4)."
+   ]
+  },
+  {
+   "id": "HT-12.1",
+   "title": "enable velocity sensitivity",
+   "page": "how-to",
+   "anchor": "12.1-enable-velocity-sensitivity",
+   "goal": "Turn on pad velocity so harder hits sound louder.",
+   "prerequisites": [
+    "Any mode (system settings reachable from anywhere; inferred)."
+   ],
+   "notes": [
+    "System code shortcut (system page): 300 = off, 301 = hi (play with a soft touch), 302 = lo (vigorous play) entered with the numpad + ENTER inside system settings.",
+    "Source calls the third option 'low' while the code table says 'lo'."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(ERASE) to open system settings.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a24a3b3fb091108d3c8b"
+     ],
+     "guideTitle": "open system settings"
+    },
+    {
+     "n": 2,
+     "text": "Use (MINUS)/(PLUS) to navigate to the pad settings, then press (ENTER) on the pads.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Image shows a 3-char display reading approximately 'PAD' (14-segment glyph reading, unverified)",
+     "imageIds": [
+      "6558a24a3b3fb091108d3c9a"
+     ],
+     "guideTitle": "navigate to pad settings"
+    },
+    {
+     "n": 3,
+     "text": "Use (MINUS)/(PLUS) to navigate to 'vel', then press (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display reads 'VEL' (image)",
+     "imageIds": [
+      "6558a24a3b3fb091108d3c8d"
+     ],
+     "guideTitle": "navigate to velocity settings"
+    },
+    {
+     "n": 4,
+     "text": "Use (MINUS)/(PLUS) to choose: off (no velocity sensitivity), hi (for playing with less force), low (for playing with more force); then press (ENTER) to confirm.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display shows the chosen value, e.g. 'HI' (image)",
+     "imageIds": [
+      "6558a24a3b3fb091108d3c98"
+     ],
+     "guideTitle": "select velocity mode"
+    },
+    {
+     "n": 5,
+     "text": "Press (MAIN) to return to main and exit system settings.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a24a3b3fb091108d3c89"
+     ],
+     "guideTitle": "return to main"
+    },
+    {
+     "n": 6,
+     "text": "Hit the pads to hear the velocity sensitivity.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a24a3b3fb091108d3ca2"
+     ],
+     "guideTitle": "hit the pads!"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.2",
+   "title": "change the scale in keys mode",
+   "page": "how-to",
+   "anchor": "12.2-change-the-scale-in-keys-mode",
+   "goal": "Play one sample as a keyboard and change octave, root, key and scale.",
+   "prerequisites": [
+    "Main mode; a pad with a sample selected."
+   ],
+   "notes": [
+    "whats-new 2.5/2.6: new scales Blues (BLU), Harmonic Minor (H.MI), Melodic Minor (M.MI); scale and key are saved per project. The guide text does not list the other scales."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Make sure you are in main mode: press (MAIN) (works from any page).",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a40d3b3fb091108d3d0f"
+     ],
+     "guideTitle": "main"
+    },
+    {
+     "n": 2,
+     "text": "Choose the pad whose sample you want to play across a scale.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "press pad",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a24a3b3fb091108d3ca2"
+     ],
+     "guideTitle": "choose a sample"
+    },
+    {
+     "n": 3,
+     "text": "Press (KEYS) to enter keys mode: the pads become a keyboard with the chosen sample transposed across a scale.",
+     "controls": [
+      "KEYS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Pads become a keyboard (keys icon appears in the play-and-record keys image)",
+     "imageIds": [
+      "6558a40c3b3fb091108d3ce7"
+     ],
+     "guideTitle": "enter keys mode"
+    },
+    {
+     "n": 4,
+     "text": "Hold (KEYS) and press (MINUS) or (PLUS) to change octave.",
+     "controls": [
+      "KEYS",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a40c3b3fb091108d3ce9"
+     ],
+     "guideTitle": "change octave"
+    },
+    {
+     "n": 5,
+     "text": "Hold (KEYS) and press a pad to transpose the scale (root note).",
+     "controls": [
+      "KEYS",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a40d3b3fb091108d3d11"
+     ],
+     "guideTitle": "transpose"
+    },
+    {
+     "n": 6,
+     "text": "Hold (KEYS) and rotate (KNOBX) to change the key.",
+     "controls": [
+      "KEYS",
+      "KNOBX"
+     ],
+     "gesture": "hold+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6aa7a40bff15fd0d637c9f6e"
+     ],
+     "guideTitle": "change key"
+    },
+    {
+     "n": 7,
+     "text": "Hold (KEYS) and rotate (KNOBY) to change the scale.",
+     "controls": [
+      "KEYS",
+      "KNOBY"
+     ],
+     "gesture": "hold+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6aa7a50f079f8c0d64f1bcb5"
+     ],
+     "guideTitle": "change scale"
+    },
+    {
+     "n": 8,
+     "text": "Play the pads to hear the chosen key and scale.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "6aa7a5586b74910d641f8fe0"
+     ],
+     "guideTitle": "play the pads"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.3",
+   "title": "turn on the metronome while playing",
+   "page": "how-to",
+   "anchor": "12.3-turn-on-metronome-while-playing",
+   "goal": "Hear the metronome while playing (not only when recording) and set its volume.",
+   "prerequisites": [
+    "Any mode (inferred)."
+   ],
+   "notes": [
+    "System codes: 400 on, 401 rec (default), 402 cnt.",
+    "Tempo page: modes 8.4 says (KNOBY) = record metronome volume."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(ERASE) to open system settings.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a6813b3fb091108d3d8c"
+     ],
+     "guideTitle": "open system settings"
+    },
+    {
+     "n": 2,
+     "text": "Use (MINUS)/(PLUS) to navigate to the sequencer settings, then press (ENTER) on the pads.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display approx 'SEQ' (image, glyph reading unverified)",
+     "imageIds": [
+      "6558a6813b3fb091108d3da5"
+     ],
+     "guideTitle": "navigate to sequencer settings"
+    },
+    {
+     "n": 3,
+     "text": "Use (MINUS)/(PLUS) to navigate to 'met', then press (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display 'MET' (image)",
+     "imageIds": [
+      "6558a6813b3fb091108d3d8e"
+     ],
+     "guideTitle": "navigate to metronome settings"
+    },
+    {
+     "n": 4,
+     "text": "Use (MINUS)/(PLUS) to choose: on = metronome at record+play; rec = at record only (default); cnt = at count-in only; then press (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display shows the chosen value, e.g. 'ON' (image)",
+     "imageIds": [
+      "6558a6813b3fb091108d3dab"
+     ],
+     "guideTitle": "select metronome mode"
+    },
+    {
+     "n": 5,
+     "text": "Press (MAIN) to return to main and exit system settings.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a6803b3fb091108d3d83"
+     ],
+     "guideTitle": "return to main"
+    },
+    {
+     "n": 6,
+     "text": "Press (TEMPO) to open tempo mode.",
+     "controls": [
+      "TEMPO"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a6813b3fb091108d3d88"
+     ],
+     "guideTitle": "tempo"
+    },
+    {
+     "n": 7,
+     "text": "Turn (KNOBY) to turn up the metronome volume.",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a6813b3fb091108d3d8a"
+     ],
+     "guideTitle": "turn up metronome volume"
+    },
+    {
+     "n": 8,
+     "text": "Press (PLAY) to hear the metronome.",
+     "controls": [
+      "PLAY"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558a6813b3fb091108d3d90"
+     ],
+     "guideTitle": "press play"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.4",
+   "title": "sync two K.O.II units",
+   "page": "how-to",
+   "anchor": "12.4-sync-two-koii-units",
+   "goal": "Link two K.O.II units in sync with a 3.5 mm cable.",
+   "prerequisites": [
+    "Two K.O.II devices, one 3.5 mm to 3.5 mm cable, both sync in and out set to 1/16 (default)."
+   ],
+   "notes": [
+    "Default sync in/out is 1/16 per system page (codes 201, 211)."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "You need two K.O.II devices and a 3.5 mm to 3.5 mm cable.",
+     "controls": [],
+     "gesture": "setup",
+     "expectedScreen": null,
+     "imageIds": [
+      "655dfc2bb10c4bc096123daa"
+     ],
+     "guideTitle": "get started"
+    },
+    {
+     "n": 2,
+     "text": "Make sure both devices are set to 1/16 sync both in and out, then plug the cable from sync out on one into sync in on the other.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "655dfc21b10c4bc096123cbc"
+     ],
+     "guideTitle": "connect via sync"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.5",
+   "title": "sync a pocket operator to K.O.II",
+   "page": "how-to",
+   "anchor": "12.5-sync-a-pocket-operator-to-koii",
+   "goal": "Make a Pocket Operator follow K.O.II tempo (K.O.II as master).",
+   "prerequisites": [
+    "3.5 mm cable; a Pocket Operator."
+   ],
+   "notes": [],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Plug one end of a 3.5 mm cable into the K.O.II sync output, the other into the input jack on the left side of the pocket operator.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e62"
+     ],
+     "guideTitle": "connect K.O.II to the pocket operator"
+    },
+    {
+     "n": 2,
+     "text": "On the pocket operator press the function button under the rightmost knob and the bpm button until the screen shows SY2.",
+     "controls": [],
+     "gesture": "press (on PO)",
+     "expectedScreen": "PO screen shows SY2",
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e3e"
+     ],
+     "guideTitle": "set your pocket operator to sync 2"
+    },
+    {
+     "n": 3,
+     "text": "On K.O.II enter system settings: (SHIFT)+(ERASE).",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e40"
+     ],
+     "guideTitle": "enter system settings"
+    },
+    {
+     "n": 4,
+     "text": "Use (MINUS)/(PLUS) to navigate to the sync settings, then press (ENTER) on the pads.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e48"
+     ],
+     "guideTitle": "navigate to sync"
+    },
+    {
+     "n": 5,
+     "text": "Navigate to 'OUT' with (MINUS)/(PLUS), then (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4e"
+     ],
+     "guideTitle": "navigate to sync > out"
+    },
+    {
+     "n": 6,
+     "text": "Navigate to '8' with (MINUS)/(PLUS), then (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4c"
+     ],
+     "guideTitle": "navigate to sync > out > 8"
+    },
+    {
+     "n": 7,
+     "text": "K.O.II now sends a 1/8 clock pulse on its sync-out jack.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e04470ef9e99c4401a3b7"
+     ],
+     "guideTitle": "sync 8"
+    },
+    {
+     "n": 8,
+     "text": "Press play on the pocket operator and (PLAY) on K.O.II; both run at the same BPM.",
+     "controls": [
+      "PLAY"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4a"
+     ],
+     "guideTitle": "press play"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.6",
+   "title": "sync K.O.II to a pocket operator",
+   "page": "how-to",
+   "anchor": "12.6-sync-koii-to-a-pocket-operator ",
+   "goal": "Make K.O.II follow a Pocket Operator tempo.",
+   "prerequisites": [
+    "3.5 mm stereo (TRS) to 2x 3.5 mm mono (TS) cable; a Pocket Operator."
+   ],
+   "notes": [
+    "Pro-tip: this setup lets you apply K.O.II internal effects to the PO audio."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Connect the stereo end to the PO output, the right channel (ring, red on TE cables) into the K.O.II input jack and the left channel (tip, brown or white) into the K.O.II sync input.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558b0f93b3fb091108d3fba"
+     ],
+     "guideTitle": "connect your pocket operator to K.O.II"
+    },
+    {
+     "n": 2,
+     "text": "On the PO press the function button under the rightmost knob and the bpm button until the screen shows SY1 (sends sync pulse on left/tip).",
+     "controls": [],
+     "gesture": "press (on PO)",
+     "expectedScreen": "PO screen shows SY1",
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e3e"
+     ],
+     "guideTitle": "set your pocket operator to sync 1"
+    },
+    {
+     "n": 3,
+     "text": "On K.O.II press (SHIFT)+(ERASE) for system settings.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e40"
+     ],
+     "guideTitle": "enter system settings"
+    },
+    {
+     "n": 4,
+     "text": "Navigate to the sync settings with (MINUS)/(PLUS), then (ENTER).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "ENTER",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e48"
+     ],
+     "guideTitle": "navigate to sync"
+    },
+    {
+     "n": 5,
+     "text": "Navigate to 'in', then (ENTER).",
+     "controls": [
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ad273b3fb091108d3ebd"
+     ],
+     "guideTitle": "navigate to sync > in"
+    },
+    {
+     "n": 6,
+     "text": "Navigate to '8', then (ENTER).",
+     "controls": [
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4c"
+     ],
+     "guideTitle": "navigate to sync > in > 8"
+    },
+    {
+     "n": 7,
+     "text": "K.O.II now listens for a 1/8 clock pulse on its sync-in jack.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e04470ef9e99c4401a3b9"
+     ],
+     "guideTitle": "sync 8"
+    },
+    {
+     "n": 8,
+     "text": "Press play on the PO and (PLAY) on K.O.II; both sync to the same BPM.",
+     "controls": [
+      "PLAY"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4a"
+     ],
+     "guideTitle": "press play"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.7",
+   "title": "connect your K.O.II to the drum machine",
+   "page": "how-to",
+   "anchor": "12.7-sync-koii-to-a-vintage-drum-machine",
+   "goal": "Sync K.O.II to a vintage drum machine (sync24), in or out.",
+   "prerequisites": [
+    "3.5 mm cable (DIN-sync devices need an adaptor or special cable)."
+   ],
+   "notes": [
+    "Some vintage drum machines use DIN-sync and need an adaptor. A MIDI cable will not work for sync24 (hardware-overview 1.2)."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Plug a 3.5 mm cable into the sync out of the drum machine and the other end into the K.O.II sync input.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558b13d3b3fb091108d3fca"
+     ],
+     "guideTitle": "connect your K.O.II to the drum machine"
+    },
+    {
+     "n": 2,
+     "text": "Press (SHIFT)+(ERASE) for system settings.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e40"
+     ],
+     "guideTitle": "enter system settings"
+    },
+    {
+     "n": 3,
+     "text": "Navigate to sync settings, then press (ENTER) on the pads.",
+     "controls": [
+      "ENTER",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e48"
+     ],
+     "guideTitle": "navigate to sync"
+    },
+    {
+     "n": 4,
+     "text": "Navigate to 'in', then (ENTER).",
+     "controls": [
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ad273b3fb091108d3ebd"
+     ],
+     "guideTitle": "navigate to sync > in"
+    },
+    {
+     "n": 5,
+     "text": "Navigate to '24', then (ENTER).",
+     "controls": [
+      "ENTER"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ae263b3fb091108d3ee7"
+     ],
+     "guideTitle": "navigate to sync > in > 24"
+    },
+    {
+     "n": 6,
+     "text": "K.O.II now listens for a sync24 clock pulse on its sync-in jack.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e04380ef9e99c4401a263"
+     ],
+     "guideTitle": "sync 24"
+    },
+    {
+     "n": 7,
+     "text": "Press play on the drum machine and (PLAY) on K.O.II at the same time.",
+     "controls": [
+      "PLAY"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e4a"
+     ],
+     "guideTitle": "press play!"
+    },
+    {
+     "n": 8,
+     "text": "For sync out: same steps, but connect K.O.II sync out to the drum machine's sync in and choose sync > out > 24.",
+     "controls": [],
+     "gesture": "connect+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558ab2f3b3fb091108d3e62"
+     ],
+     "guideTitle": "sync out to the drum machine"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.8",
+   "title": "control K.O.II with a midi keyboard",
+   "page": "how-to",
+   "anchor": "12.8-control-koii-with-a-midi-keyboard",
+   "goal": "Play K.O.II pads from an external MIDI keyboard.",
+   "prerequisites": [
+    "A MIDI keyboard; TRS-to-DIN adapter cable or TRS cable, or a USB MIDI host for USB keyboards."
+   ],
+   "notes": [],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Depending on the keyboard you may need a 3.5 mm stereo (TRS) to MIDI DIN cable; some keyboards have TRS MIDI. USB MIDI keyboards need a MIDI host (computer over USB-C or a MIDI host box) between K.O.II and the keyboard.",
+     "controls": [],
+     "gesture": "setup",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e045a0ef9e99c4401a557"
+     ],
+     "guideTitle": "get started!"
+    },
+    {
+     "n": 2,
+     "text": "Connect the keyboard; K.O.II detects notes and lights the MIDI or USB icon on the screen.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": "MIDI or USB icon lights on the screen (text)",
+     "imageIds": [
+      "6558aefa3b3fb091108d3f12"
+     ],
+     "guideTitle": "connect your midi keyboard"
+    },
+    {
+     "n": 3,
+     "text": "Notes played on the keyboard trigger the pads. To play melody and drums together set the keyboard to the pad's MIDI channel.",
+     "controls": [],
+     "gesture": "play",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e04eb0ef9e99c4401b356"
+     ],
+     "guideTitle": "play the pads with the keyboard!"
+    },
+    {
+     "n": 4,
+     "text": "To play one pad transposed across the keyboard press (KEYS).",
+     "controls": [
+      "KEYS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558aefa3b3fb091108d3f14"
+     ],
+     "guideTitle": "play one pad across the keyboard!"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.9",
+   "title": "sequence external midi with K.O.II",
+   "page": "how-to",
+   "anchor": "12.9-sequence-external-midi-with-k.o.ii ",
+   "goal": "Make a pad send MIDI notes to an external device.",
+   "prerequisites": [
+    "A MIDI device (TRS cable/adapter, or USB-C for USB MIDI)."
+   ],
+   "notes": [
+    "Pro-tip: holding (SOUND) and setting a pad's value to '000' creates an empty pad that can hold MIDI without stealing any voices (guide wording; stated at step 4).",
+    "Step titles 3 and 4 in the source are both 'set a pad as a midi channel'."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Depending on the device you may need a TRS to MIDI DIN cable; TRS MIDI devices take a 3.5 mm TRS cable; USB MIDI devices a USB-C cable.",
+     "controls": [],
+     "gesture": "setup",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e045a0ef9e99c4401a557"
+     ],
+     "guideTitle": "get started!"
+    },
+    {
+     "n": 2,
+     "text": "Connect the device; K.O.II can now send MIDI notes to it.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b9329346fb2571f2991f0"
+     ],
+     "guideTitle": "connect your midi device"
+    },
+    {
+     "n": 3,
+     "text": "Press (SHIFT)+(SOUND) to enter sound edit mode.",
+     "controls": [
+      "SHIFT",
+      "SOUND"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93284fb07e571ffbc188"
+     ],
+     "guideTitle": "set a pad as a midi channel"
+    },
+    {
+     "n": 4,
+     "text": "Select a pad, then use (MINUS)/(PLUS) to navigate to the pad's MIDI settings.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93285e4758589ec5efc2"
+     ],
+     "guideTitle": "set a pad as a midi channel"
+    },
+    {
+     "n": 5,
+     "text": "Use (KNOBX) to change the MIDI channel the pad sends to.",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93282d91d2571f2e3b59"
+     ],
+     "guideTitle": "change midi channel"
+    },
+    {
+     "n": 6,
+     "text": "Use (KNOBY) to change the root note of the MIDI notes (to match the sample's root note).",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b9328683d0054ad8b8bbf"
+     ],
+     "guideTitle": "change midi root note"
+    },
+    {
+     "n": 7,
+     "text": "Done: notes you play or sequence on that pad send MIDI to the chosen channel.",
+     "controls": [],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e04eb0ef9e99c4401b356"
+     ],
+     "guideTitle": "done!"
+    },
+    {
+     "n": 8,
+     "text": "Bonus: send/receive MIDI clock: (SHIFT)+(ERASE) for system settings, then MIDI > Clock and choose off, in or out.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b9328eb2751589e08304e"
+     ],
+     "guideTitle": "bonus: send or receive midi clock"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.10",
+   "title": "resample a chord",
+   "page": "how-to",
+   "anchor": "12.10-resample-a-chord",
+   "goal": "Record a chord played in keys mode into another group's pad using the resample source.",
+   "prerequisites": [
+    "A sample on a pad; main mode."
+   ],
+   "notes": [],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SOUND), press a pad and select a sound from the sound library.",
+     "controls": [
+      "SOUND",
+      "PAD"
+     ],
+     "gesture": "press+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721cc78bea47501baf04"
+     ],
+     "guideTitle": "select a sound to sample"
+    },
+    {
+     "n": 2,
+     "text": "Press (MAIN) to return to main; select the pad and press (KEYS) to activate keys mode.",
+     "controls": [
+      "MAIN",
+      "KEYS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721c2194e647024835cf"
+     ],
+     "guideTitle": "enable KEYS mode"
+    },
+    {
+     "n": 3,
+     "text": "Press (SAMPLE) to enter the sampler.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721c579f7347525184c7"
+     ],
+     "guideTitle": "press SAMPLE"
+    },
+    {
+     "n": 4,
+     "text": "Press (PLUS) to select resampling as the sound source.",
+     "controls": [
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Source shows resample ('rsp' in functions 10.1 list; display reading not verified for this step)",
+     "imageIds": [
+      "67e2721c6f11e447026947de"
+     ],
+     "guideTitle": "select resampling"
+    },
+    {
+     "n": 5,
+     "text": "Press a group pad to choose which group to sample to.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721c380c85474f758200"
+     ],
+     "guideTitle": "select a group"
+    },
+    {
+     "n": 6,
+     "text": "Press (SHIFT) and a pad to start hands-free sampling on that pad.",
+     "controls": [
+      "SHIFT",
+      "PAD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721cff5a93474f632aa4"
+     ],
+     "guideTitle": "start hands free sampling"
+    },
+    {
+     "n": 7,
+     "text": "Go back to the group with the sample you wish to resample.",
+     "controls": [],
+     "gesture": "press (group key)",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721c58bd4a4751e9b869"
+     ],
+     "guideTitle": "reopen the group with the sample"
+    },
+    {
+     "n": 8,
+     "text": "Play the chord you want to record on the pads.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721c5477ff4702aced1b"
+     ],
+     "guideTitle": "play the chord"
+    },
+    {
+     "n": 9,
+     "text": "Press (SAMPLE) to stop the recording.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721cecb3f84702697d3e"
+     ],
+     "guideTitle": "stop recording"
+    },
+    {
+     "n": 10,
+     "text": "You now have a chord resampled onto another group's pad.",
+     "controls": [],
+     "gesture": "observe",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2721bf27fc947026a426b"
+     ],
+     "guideTitle": "done!"
+    }
+   ]
+  },
+  {
+   "id": "HT-12.11",
+   "title": "record a sample using usb audio",
+   "page": "how-to",
+   "anchor": "12.11-record-a-sample-using-usb-audio",
+   "goal": "Sample audio coming from a computer or phone over USB-C.",
+   "prerequisites": [
+    "Class-compliant USB audio host (computer/smartphone) + USB-C cable; OS 2.5+ (usb audio introduced in 2.5)."
+   ],
+   "notes": [
+    "System setting 510/511: usb audio input mode 'sampler only' (default) or 'sampler + live monitoring'."
+   ],
+   "kind": "numbered",
+   "steps": [
+    {
+     "n": 1,
+     "text": "Connect K.O.II to a class-compliant USB audio host (computer or smartphone) with a USB-C cable.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93e64c1e3154ad9e0eec"
+     ],
+     "guideTitle": "connect your ko2 to a computer"
+    },
+    {
+     "n": 2,
+     "text": "On the host select ko2 as the audio output device.",
+     "controls": [],
+     "gesture": "setup (on host)",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93e6fefd5d5ae1a57bd0"
+     ],
+     "guideTitle": "select ko2 as the audio device"
+    },
+    {
+     "n": 3,
+     "text": "Press (SAMPLE) to enter the sampler.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93e6c6351f571f328b82"
+     ],
+     "guideTitle": "press SAMPLE"
+    },
+    {
+     "n": 4,
+     "text": "Press (PLUS) to select usb as the sound source.",
+     "controls": [
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Source shows usb (functions 10.1 lists 'usb mono (usb)' / 'usb stereo (usb)')",
+     "imageIds": [
+      "6a3b93e60f43da589ef97249"
+     ],
+     "guideTitle": "select usb as the source"
+    },
+    {
+     "n": 5,
+     "text": "Press a pad to sample the sound coming from the computer.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "press pad",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93e6c7ed0d542ae12142"
+     ],
+     "guideTitle": "start sampling"
+    },
+    {
+     "n": 6,
+     "text": "Play back the sample and use it in beats.",
+     "controls": [
+      "PAD"
+     ],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3b93e62c7f2e54ad975fc4",
+      "655a6b040bfd382a42dda03f",
+      "655a6b490bfd382a42dda052",
+      "655a6b490bfd382a42dda050"
+     ],
+     "guideTitle": "done!"
+    }
+   ]
+  },
+  {
+   "id": "PR-9.1.1",
+   "title": "record with count in",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Record a live take with a four-beat count-in.",
+   "prerequisites": [
+    "K.O.II not playing (stated)",
+    "Main mode (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "While K.O.II is not playing, press and release (RECORD), then press (PLAY): you hear a four-beat count-in and recording starts.",
+     "controls": [
+      "RECORD",
+      "PLAY"
+     ],
+     "gesture": "tap, then press",
+     "expectedScreen": "Four-beat count-in (image shows 1! 2! 3! 4!); top bar shows MAIN label, record dot, play icon and a bar.beat.step counter",
+     "imageIds": [
+      "655686b810a83aaf4eeed116"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Hit the pads to record your beat.",
+     "controls": [],
+     "gesture": "play-pads",
+     "expectedScreen": null,
+     "imageIds": []
+    }
+   ],
+   "notes": [],
+   "subsection": "record with count in"
+  },
+  {
+   "id": "PR-9.1.2",
+   "title": "stop recording",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "End a take either by pausing everything or by keeping the beat going.",
+   "prerequisites": [
+    "Recording in progress"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (PLAY) to stop recording and pause the beat; or press (RECORD) to keep the beat going but stop recording.",
+     "controls": [
+      "PLAY",
+      "RECORD"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Image labels: PLAY = STOP!, RECORD = LISTEN",
+     "imageIds": [
+      "655686b810a83aaf4eeed118"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "stop recording"
+  },
+  {
+   "id": "PR-9.1.3",
+   "title": "record without count in",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Start recording immediately.",
+   "prerequisites": [
+    "Not playing (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (RECORD) and (PLAY) together.",
+     "controls": [
+      "RECORD",
+      "PLAY"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556876710a83aaf4eeed16d"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "record without count in"
+  },
+  {
+   "id": "PR-9.1.4",
+   "title": "record from pattern start",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Start recording at the first bar of the pattern instead of the current bar.",
+   "prerequisites": [
+    "Main mode (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (RECORD) to enter record arm, then (SHIFT)+(PLAY).",
+     "controls": [
+      "RECORD",
+      "SHIFT",
+      "PLAY"
+     ],
+     "gesture": "tap, then combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65f43eb15a576277d12175ea"
+     ]
+    }
+   ],
+   "notes": [
+    "System setting 430/431 'seq ply': play from current bar (default) or from pattern start."
+   ],
+   "subsection": "record from pattern start"
+  },
+  {
+   "id": "PR-9.1.5",
+   "title": "pattern length",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Make the pattern longer than the default 1 bar (up to 99 bars per group).",
+   "prerequisites": [
+    "Main mode (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press/hold (RECORD) then press (MINUS) or (PLUS). Default length is 1 bar; max is 99 bars per group.",
+     "controls": [
+      "RECORD",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "Display shows pattern length, 'LN.1' by default (image shows 'Ln.1'-like glyphs; unverified)",
+     "imageIds": [
+      "655686b810a83aaf4eeed11c"
+     ]
+    }
+   ],
+   "notes": [
+    "Get-started 7.1 says 'hold (record) then press (plus)'; this section says 'press (RECORD) then (minus) or (plus)'. The image shows RECORD + MINUS/PLUS as a combination."
+   ],
+   "subsection": "pattern length"
+  },
+  {
+   "id": "PR-9.1.6",
+   "title": "duplicate pattern length",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Double the pattern length, copying the existing notes into the new half.",
+   "prerequisites": [
+    "Main mode (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (RECORD) to enter record arm, then hold (SHIFT) and press (PLUS): the notes are duplicated and the length doubles.",
+     "controls": [
+      "RECORD",
+      "SHIFT",
+      "PLUS"
+     ],
+     "gesture": "tap, then hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65f43fe35a576277d121760c"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "duplicate pattern length"
+  },
+  {
+   "id": "PR-9.1.7",
+   "title": "change pattern length while playing",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Change pattern length on the fly.",
+   "prerequisites": [
+    "Playing"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "While playing hold (RECORD) and press (MINUS) or (PLUS).",
+     "controls": [
+      "RECORD",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655686b810a83aaf4eeed121"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "change pattern length while playing"
+  },
+  {
+   "id": "PR-9.1.8",
+   "title": "overdub",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Add notes on top of an existing pattern.",
+   "prerequisites": [
+    "A recorded pattern"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (PLAY) to start the pattern, then hold (RECORD) and hit the pads to record notes into the beat.",
+     "controls": [
+      "PLAY",
+      "RECORD"
+     ],
+     "gesture": "press, then hold+press",
+     "expectedScreen": "Top bar shows record dot, play icon and a metronome-style icon (image)",
+     "imageIds": [
+      "655686b810a83aaf4eeed12f"
+     ]
+    }
+   ],
+   "notes": [
+    "Mistakes can be erased: see 9.6 erase / undo."
+   ],
+   "subsection": "overdub"
+  },
+  {
+   "id": "PR-9.1.9",
+   "title": "overwrite record",
+   "page": "play-and-record",
+   "anchor": "9.1-live-record",
+   "kind": "recipe",
+   "goal": "Replace an existing recording with a new one.",
+   "prerequisites": [
+    "A recorded pattern"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (RECORD), (ERASE) and (PLUS): the existing recording is deleted and overwritten by the new one.",
+     "controls": [
+      "RECORD",
+      "ERASE",
+      "PLUS"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65f440c65a576277d1217628"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "overwrite record"
+  },
+  {
+   "id": "PR-9.2.1",
+   "title": "step: move through steps",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Move the playhead step by step.",
+   "prerequisites": [
+    "K.O.II not playing (stated)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Use (MINUS) and (PLUS) to step through the steps of the pattern.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Step counter changes (text; 3-field counter)",
+     "imageIds": [
+      "6556891610a83aaf4eeed19a"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "step"
+  },
+  {
+   "id": "PR-9.2.2",
+   "title": "record to a step",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Place a pad on the current step.",
+   "prerequisites": [
+    "Stopped, at the desired step"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (RECORD) and press a pad to record that pad to the step. The pad lights when it is recorded to a step.",
+     "controls": [
+      "RECORD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "Pad LED lights for steps with a recorded note (text)",
+     "imageIds": [
+      "6556891710a83aaf4eeed1c3"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "record to a step"
+  },
+  {
+   "id": "PR-9.2.3",
+   "title": "erase note (stopped)",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Remove an unwanted note/sound from the step grid.",
+   "prerequisites": [
+    "Stopped (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) then press the pad corresponding to the unwanted note or sound.",
+     "controls": [
+      "ERASE"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1a1"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase note"
+  },
+  {
+   "id": "PR-9.2.4",
+   "title": "erase note while playing",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Remove notes while the pattern runs.",
+   "prerequisites": [
+    "Playing"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) while playing, then press the pad of the unwanted note or sound.",
+     "controls": [
+      "ERASE"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed19f"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase note while playing"
+  },
+  {
+   "id": "PR-9.2.5",
+   "title": "free nudge",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Shift a recorded note in ticks (free time).",
+   "prerequisites": [
+    "Free time mode (not quantize)",
+    "Stopped (per 9.7)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) and the pad, then press (MINUS) or (PLUS) to nudge the recorded note in ticks.",
+     "controls": [
+      "SHIFT",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1a5"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: a tick is the smallest increment: 96 ppqn = 96 ticks per beat; step resolution 24 ticks, same as OP-Z."
+   ],
+   "subsection": "free nudge"
+  },
+  {
+   "id": "PR-9.2.6",
+   "title": "quantised nudge",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Shift a recorded note in whole steps.",
+   "prerequisites": [
+    "Quantize mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) and the pad, then press (MINUS) or (PLUS) to nudge the note in steps.",
+     "controls": [
+      "SHIFT",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1a3"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "quantised nudge"
+  },
+  {
+   "id": "PR-9.2.7",
+   "title": "note velocity",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Change velocity of all notes in a chosen step.",
+   "prerequisites": [
+    "A step selected (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) and turn (KNOBX).",
+     "controls": [
+      "SHIFT",
+      "KNOBX"
+     ],
+     "gesture": "hold+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1b4"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "note velocity"
+  },
+  {
+   "id": "PR-9.2.8",
+   "title": "note duration",
+   "page": "play-and-record",
+   "anchor": "9.2-step-sequence",
+   "kind": "recipe",
+   "goal": "Change duration of all notes in a chosen step (max one bar, min one tick).",
+   "prerequisites": [
+    "A step selected (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) and turn (KNOBY).",
+     "controls": [
+      "SHIFT",
+      "KNOBY"
+     ],
+     "gesture": "hold+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1bd"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "note duration"
+  },
+  {
+   "id": "PR-9.3.1",
+   "title": "active keys",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Play one sample chromatically across the 12 pads.",
+   "prerequisites": [
+    "Main mode, a pad selected"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Select the pad then press (KEYS): the selected pad is chromatically transposed across the 12 pads.",
+     "controls": [
+      "KEYS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Keys (piano) icon on the top bar (image)",
+     "imageIds": [
+      "65568b1710a83aaf4eeed22c"
+     ]
+    }
+   ],
+   "notes": [
+    "KEYS can also be played from a connected MIDI keyboard."
+   ],
+   "subsection": "active keys"
+  },
+  {
+   "id": "PR-9.3.2",
+   "title": "octave",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Change octave in keys mode.",
+   "prerequisites": [
+    "Keys mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (KEYS) and press (MINUS) or (PLUS). Beyond the highest octave, notes of the same octave repeat so you can keep playing.",
+     "controls": [
+      "KEYS",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568b1710a83aaf4eeed22e"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "octave"
+  },
+  {
+   "id": "PR-9.3.3",
+   "title": "root note",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Transpose the keyboard.",
+   "prerequisites": [
+    "Keys mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (KEYS) and press a pad to transpose the scale.",
+     "controls": [
+      "KEYS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568b1710a83aaf4eeed233"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "root note"
+  },
+  {
+   "id": "PR-9.3.4",
+   "title": "record note (keys, step)",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Record a keys note to a step.",
+   "prerequisites": [
+    "Keys mode, stopped"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (RECORD) and press the pad you want to play on that step.",
+     "controls": [
+      "RECORD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556891710a83aaf4eeed1c3"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "record note"
+  },
+  {
+   "id": "PR-9.3.5",
+   "title": "erase note (keys)",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Remove a keys note.",
+   "prerequisites": [
+    "Keys mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) then press the pad of the unwanted note or sound.",
+     "controls": [
+      "ERASE"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568b1710a83aaf4eeed237"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase note"
+  },
+  {
+   "id": "PR-9.3.6",
+   "title": "live record notes (keys)",
+   "page": "play-and-record",
+   "anchor": "9.3-keys",
+   "kind": "recipe",
+   "goal": "Live-record keys notes.",
+   "prerequisites": [
+    "Keys mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (RECORD) then (PLAY) and punch out notes into your pattern.",
+     "controls": [
+      "RECORD",
+      "PLAY"
+     ],
+     "gesture": "tap, then press, then play-pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568b1710a83aaf4eeed239"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "live record notes"
+  },
+  {
+   "id": "PR-9.4.1",
+   "title": "fader parameter",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Choose what the fader controls for the current group.",
+   "prerequisites": [
+    "A group selected"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (FADER) and press a pad to change the fader parameter. Assignments are printed above the pads.",
+     "controls": [
+      "FADER"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "Display shows the parameter name, e.g. 'LEV' (level) in the image (glyph reading unverified)",
+     "imageIds": [
+      "65568c3610a83aaf4eeed290"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: hold (FADER) to see recorded fader automations; assignments with automation blink.",
+    "Default: fader controls group volume (level) (buttons-and-combos 4.5)."
+   ],
+   "subsection": "fader parameter"
+  },
+  {
+   "id": "PR-9.4.2",
+   "title": "rec fader movement",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Record fader moves into the beat.",
+   "prerequisites": [
+    "Playing/recording"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (RECORD) and move the fader to record its movement into your beat.",
+     "controls": [
+      "RECORD"
+     ],
+     "gesture": "hold+move",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568c3610a83aaf4eeed28e"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: when step sequencing, hold (RECORD) and move the fader to record the fader position to the current step. This is latching, not momentary."
+   ],
+   "subsection": "rec fader movement"
+  },
+  {
+   "id": "PR-9.4.3",
+   "title": "reset virtual fader",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Reset the fader's virtual position to default for all assignments in the group.",
+   "prerequisites": [
+    "A group selected"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(FADER): RES shows on screen. Press the combo again to undo: SET shows.",
+     "controls": [
+      "SHIFT",
+      "FADER"
+     ],
+     "gesture": "combo",
+     "expectedScreen": "RES then SET (image shows 'RES SET')",
+     "imageIds": [
+      "65568c3610a83aaf4eeed292"
+     ]
+    }
+   ],
+   "notes": [
+    "whats-new 2.6: SHIFT+FADER disabled during playback."
+   ],
+   "subsection": "reset virtual fader"
+  },
+  {
+   "id": "PR-9.4.4",
+   "title": "erase fader automation (hold 2s)",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Reset all fader levels for the selected group and pattern.",
+   "prerequisites": [
+    "K.O.II not playing (stated)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and (FADER) for 2 seconds: FDR blinks followed by DEL.",
+     "controls": [
+      "ERASE",
+      "FADER"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": "FDR blinks then DEL",
+     "imageIds": [
+      "65568c3610a83aaf4eeed295"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase fader automation"
+  },
+  {
+   "id": "PR-9.4.5",
+   "title": "precise fader adjustments",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Fine-adjust the fader.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) while moving the fader.",
+     "controls": [
+      "SHIFT"
+     ],
+     "gesture": "hold+move",
+     "expectedScreen": null,
+     "imageIds": [
+      "65568c3610a83aaf4eeed297"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "precise fader adjustments"
+  },
+  {
+   "id": "PR-9.4.6",
+   "title": "group project volume",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Change a group's project volume.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold a group pad and move the fader.",
+     "controls": [],
+     "gesture": "hold+move",
+     "expectedScreen": null,
+     "imageIds": [
+      "6565e24fdbc59af3332d4803"
+     ]
+    }
+   ],
+   "notes": [
+    "Independent of the fader 'level' assignment (pattern volume). Project volume cannot be automated; applies to all patterns and scenes in the project."
+   ],
+   "subsection": "group project volume"
+  },
+  {
+   "id": "PR-9.4.7",
+   "title": "per-pad pattern copy and paste",
+   "page": "play-and-record",
+   "anchor": "9.4-fader",
+   "kind": "recipe",
+   "goal": "Copy one pad's notes to another pad.",
+   "prerequisites": [
+    "Main mode (inferred)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold the pad, then press (SHIFT)+(GROUPC) to copy that pad's pattern.",
+     "controls": [
+      "SHIFT",
+      "GROUPC"
+     ],
+     "gesture": "hold+combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38e9aa1d1c9b0f7642e795"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Hold another pad and press (SHIFT)+(GROUPD) to paste.",
+     "controls": [
+      "SHIFT",
+      "GROUPD"
+     ],
+     "gesture": "hold+combo",
+     "expectedScreen": null,
+     "imageIds": []
+    }
+   ],
+   "notes": [
+    "Added in OS 2.6 (whats-new)."
+   ],
+   "subsection": "per-pad pattern copy and paste"
+  },
+  {
+   "id": "PR-9.5.1",
+   "title": "copy",
+   "page": "play-and-record",
+   "anchor": "9.5-copy-paste",
+   "kind": "recipe",
+   "goal": "Copy the current bar or whole pattern.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(GROUPC) to copy: once for BAR, twice for the pattern. The current bar is copied.",
+     "controls": [
+      "SHIFT",
+      "GROUPC"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "655693d510a83aaf4eeed3cd"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: navigate bars with (SHIFT)+(MINUS)/(PLUS)."
+   ],
+   "subsection": "copy"
+  },
+  {
+   "id": "PR-9.5.2",
+   "title": "paste",
+   "page": "play-and-record",
+   "anchor": "9.5-copy-paste",
+   "kind": "recipe",
+   "goal": "Paste a copied bar/pattern.",
+   "prerequisites": [
+    "Something copied"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(GROUPD) to paste.",
+     "controls": [
+      "SHIFT",
+      "GROUPD"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "655693d510a83aaf4eeed3cb"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "paste"
+  },
+  {
+   "id": "PR-9.5.3",
+   "title": "copy sounds",
+   "page": "play-and-record",
+   "anchor": "9.5-copy-paste",
+   "kind": "recipe",
+   "goal": "Copy a sound from one pad to another.",
+   "prerequisites": [
+    "Sound mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "In sound mode press (SHIFT)+(GROUPC) to copy the sound from the selected pad.",
+     "controls": [
+      "SHIFT",
+      "GROUPC"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "655693d510a83aaf4eeed3c9"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Select the destination pad and press (SHIFT)+(GROUPD) to paste.",
+     "controls": [
+      "SHIFT",
+      "GROUPD"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": []
+    }
+   ],
+   "notes": [],
+   "subsection": "copy sounds"
+  },
+  {
+   "id": "PR-9.5.4",
+   "title": "copy all sounds in a group",
+   "page": "play-and-record",
+   "anchor": "9.5-copy-paste",
+   "kind": "recipe",
+   "goal": "Copy every sound of a group to another group.",
+   "prerequisites": [
+    "Sound mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "In sound mode press (SHIFT)+(GROUPC) twice to copy all sounds in the group.",
+     "controls": [
+      "SHIFT",
+      "GROUPC"
+     ],
+     "gesture": "combo x2",
+     "expectedScreen": null,
+     "imageIds": [
+      "655c525ee77e331eee9017ae"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Select the destination group and press (SHIFT)+(GROUPD) to paste.",
+     "controls": [
+      "SHIFT",
+      "GROUPD"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": []
+    }
+   ],
+   "notes": [
+    "The guide heading for this block is 'per-pad pattern copy and paste' but the text describes copying all sounds in a group (heading appears mislabeled)."
+   ],
+   "subsection": "per-pad pattern copy and paste (second occurrence)"
+  },
+  {
+   "id": "PR-9.6.1",
+   "title": "playback erase",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Remove notes while the pattern plays.",
+   "prerequisites": [
+    "Playing"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and the pad to clear: removes notes/pads played as the pattern runs.",
+     "controls": [
+      "ERASE"
+     ],
+     "gesture": "hold+hold pad",
+     "expectedScreen": "'ERASE' label lit on the top bar (image)",
+     "imageIds": [
+      "6556961810a83aaf4eeed446"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: hold multiple pads while pressing erase to erase them all at once, even keys-mode notes."
+   ],
+   "subsection": "playback erase"
+  },
+  {
+   "id": "PR-9.6.2",
+   "title": "erase note (all notes of a pad)",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Erase all notes recorded to a pad in the pattern.",
+   "prerequisites": [
+    "K.O.II not playing (stated)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and a pad until TRK blinks on the screen.",
+     "controls": [
+      "ERASE"
+     ],
+     "gesture": "hold+hold pad",
+     "expectedScreen": "TRK blinks (image shows 'TRK DEL')",
+     "imageIds": [
+      "6556961810a83aaf4eeed448"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase note"
+  },
+  {
+   "id": "PR-9.6.3",
+   "title": "erase pattern",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Erase the current pattern.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and the group pads (GROUPA)-(GROUPD) until PTN blinks.",
+     "controls": [
+      "ERASE",
+      "GROUPA",
+      "GROUPD"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": "PTN blinks (image shows 'PTN DEL')",
+     "imageIds": [
+      "6556961810a83aaf4eeed456"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase pattern"
+  },
+  {
+   "id": "PR-9.6.4",
+   "title": "erase scene",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Delete or clear the current scene.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and (MAIN) for two seconds: if the scene is empty and not in the song list it is deleted (DEL blinks); otherwise it is cleared (CLR shows).",
+     "controls": [
+      "ERASE",
+      "MAIN"
+     ],
+     "gesture": "hold+hold 2s",
+     "expectedScreen": "DEL or CLR (image shows 'SCN DEL')",
+     "imageIds": [
+      "6556961810a83aaf4eeed44a"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase scene"
+  },
+  {
+   "id": "PR-9.6.5",
+   "title": "erase sound",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Permanently remove the selected sample from device memory.",
+   "prerequisites": [
+    "Sound mode, sample selected"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and (SOUND) until SND blinks.",
+     "controls": [
+      "ERASE",
+      "SOUND"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": "SND blinks (image 'SND DEL')",
+     "imageIds": [
+      "6556961810a83aaf4eeed44e"
+     ]
+    }
+   ],
+   "notes": [
+    "Permanent."
+   ],
+   "subsection": "erase sound"
+  },
+  {
+   "id": "PR-9.6.6",
+   "title": "system settings (open)",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Open and navigate system settings.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(ERASE). Use (MINUS)/(PLUS) and ENTER to navigate the settings tree, then ENTER to set your option; or type the numeric codes with the numpad and ENTER.",
+     "controls": [
+      "SHIFT",
+      "ERASE",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "combo, then press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556961810a83aaf4eeed44c"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "system settings"
+  },
+  {
+   "id": "PR-9.6.7",
+   "title": "undo",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Undo the last action.",
+   "prerequisites": [
+    "Umbrella icon lit means undo is possible"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(GROUPB).",
+     "controls": [
+      "SHIFT",
+      "GROUPB"
+     ],
+     "gesture": "combo",
+     "expectedScreen": "Umbrella icon lights when undo is possible",
+     "imageIds": [
+      "6556961810a83aaf4eeed468"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "undo"
+  },
+  {
+   "id": "PR-9.6.8",
+   "title": "erase fader automation (all assignments)",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Erase all fader automation for the group.",
+   "prerequisites": [
+    "K.O.II not playing (stated)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and (FADER) until FDR blinks: erases automation for all assignments and sets fader positions to current positions (FDR then DEL).",
+     "controls": [
+      "ERASE",
+      "FADER"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": "FDR then DEL",
+     "imageIds": [
+      "6a38ed2bd281ab0f764b60d5"
+     ]
+    }
+   ],
+   "notes": [
+    "Section 9.4 describes a 2-second hold for a similar action; text differs slightly."
+   ],
+   "subsection": "erase fader automation (second occurrence)"
+  },
+  {
+   "id": "PR-9.6.9",
+   "title": "erase fader movements live",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Delete fader movements while playing.",
+   "prerequisites": [
+    "Playing"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE) and (FADER): deletes fader movements for all assignments and sets positions to what they were when pressed.",
+     "controls": [
+      "ERASE",
+      "FADER"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38ed2b030fb90f759aa82b"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase fader movements live"
+  },
+  {
+   "id": "PR-9.6.10",
+   "title": "erase individual fader automation",
+   "page": "play-and-record",
+   "anchor": "9.6-erase-undo",
+   "kind": "recipe",
+   "goal": "Erase automation for one fader assignment.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE)+(FADER) and the pad of that assignment.",
+     "controls": [
+      "ERASE",
+      "FADER"
+     ],
+     "gesture": "hold+hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a4391358dc3653de671ed54"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "erase individual fader automation"
+  },
+  {
+   "id": "PR-9.7.1",
+   "title": "note offset",
+   "page": "play-and-record",
+   "anchor": "9.7-offset-notes",
+   "kind": "recipe",
+   "goal": "Nudge a pad's notes in time.",
+   "prerequisites": [
+    "K.O.II not playing (stated)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SHIFT) and the pad, then press (MINUS) or (PLUS). In quantize mode notes move by the note interval; in free time they move off-grid.",
+     "controls": [
+      "SHIFT",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655699eb10a83aaf4eeed556"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "note offset"
+  },
+  {
+   "id": "PR-9.7.2",
+   "title": "offset all notes",
+   "page": "play-and-record",
+   "anchor": "9.7-offset-notes",
+   "kind": "recipe",
+   "goal": "Nudge all notes of a pad.",
+   "prerequisites": [
+    "Timing correct entered"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(TIMING) to enter timing correct.",
+     "controls": [
+      "SHIFT",
+      "TIMING"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": []
+    },
+    {
+     "n": 2,
+     "text": "Hold the pad and press (MINUS) or (PLUS) to move all notes on it back or forward.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38eddb4c32090f772fea1b"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "offset all notes"
+  },
+  {
+   "id": "FN-10.1.1",
+   "title": "enter sample mode",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Get ready to record a sound.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SAMPLE). All buttons light; LEDs blink to show you are in sample mode.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Top bar shows a sample icon and source text starting 'MIC' (image shows a 'MIC' + second field; glyphs unverified)",
+     "imageIds": [
+      "6557336f465b920b145a1bfe"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "enter sample mode"
+  },
+  {
+   "id": "FN-10.1.2",
+   "title": "record a sample",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Record to a pad.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press and hold a pad to start recording. Once recorded the pad stops blinking and lights up. Release to stop.",
+     "controls": [],
+     "gesture": "hold pad",
+     "expectedScreen": "Pad LED goes from blinking to lit",
+     "imageIds": [
+      "6557336f465b920b145a1bfc"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Audition by pressing the pad again; you can continue capturing to additional pads.",
+     "controls": [],
+     "gesture": "press pad",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557336f465b920b145a1bf6"
+     ]
+    }
+   ],
+   "notes": [
+    "Mono samples up to 40 s, stereo up to 20 s (whats-new 2.5; 'disk low' warning if under 20 s free)."
+   ],
+   "subsection": "sample / add more samples"
+  },
+  {
+   "id": "FN-10.1.3",
+   "title": "choose sample source",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Pick mic, line in, resample or usb.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (MINUS) or (PLUS) to choose: mic; line in mono (in); line in stereo (in); resample mono (rsp); resample stereo (rsp); line in left mono (L.IN); line in right mono (R.IN); usb mono (usb); usb stereo (usb).",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Source label shown in top bar (image: 'MIC' etc.)",
+     "imageIds": [
+      "6557336f465b920b145a1bf8"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "stereo/mono/l/r"
+  },
+  {
+   "id": "FN-10.1.4",
+   "title": "input level",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Set the recording level.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Turn (KNOBX).",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": "Display 'LVL' (image, glyph reading unverified)",
+     "imageIds": [
+      "6557336f465b920b145a1bfa"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "input level"
+  },
+  {
+   "id": "FN-10.1.5",
+   "title": "threshold",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Start recording only when sound exceeds a level.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Turn (KNOBY) to set threshold: recording starts only when you make enough noise.",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": "Display 'THR' (image, unverified)",
+     "imageIds": [
+      "65573370465b920b145a1c19"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "threshold"
+  },
+  {
+   "id": "FN-10.1.6",
+   "title": "re-take sample",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Redo a take.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SAMPLE) again and retake.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65573370465b920b145a1c17"
+     ]
+    }
+   ],
+   "notes": [
+    "Wording ambiguous: guide says 'pressing sample again and retaking it'; the image shows SAMPLE tapped then a pad held. Exact pad behaviour not described."
+   ],
+   "subsection": "re-take sample",
+   "unverified": true
+  },
+  {
+   "id": "FN-10.1.7",
+   "title": "hands free sampling",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Let K.O.II hold the pad for you.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT) and a pad: K.O.II holds the pad for you; sample (sing/play).",
+     "controls": [
+      "SHIFT"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "67dbe4dff7e99a22dd4f7fbd"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Press (SAMPLE) while a sample is being recorded to stop.",
+     "controls": [
+      "SAMPLE"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67dbe4dfdded5c22dedc746a"
+     ]
+    }
+   ],
+   "notes": [
+    "Combine with resample source to sample chords and individual sounds. Hands-free stops automatically after 20 s (whats-new 2.0.1)."
+   ],
+   "subsection": "hands free sampling / stop sampling"
+  },
+  {
+   "id": "FN-10.1.8",
+   "title": "resample pattern",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Record the pattern's output into a pad.",
+   "prerequisites": [
+    "Sample mode, resample source selected (RSP)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Engage hands-free by holding (SHIFT) and pressing a pad, then press (PLAY): K.O.II samples the length of the currently selected pattern.",
+     "controls": [
+      "SHIFT",
+      "PLAY"
+     ],
+     "gesture": "combo, then press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67dbe4dfacaf0e22dc5ac74d"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "To sample a number of bars press (MINUS)/(PLUS) while hands-free is engaged, then press (PLAY).",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "PLAY"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67dbe4dfacaf0e22dc5ac74d"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: jump straight to sampling while the pattern plays to resample it. whats-new 2.0: 'hit (sample) then press (plus) until RSP shows'."
+   ],
+   "subsection": "resample pattern / bars"
+  },
+  {
+   "id": "FN-10.1.9",
+   "title": "exit sample mode",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Leave sample mode.",
+   "prerequisites": [
+    "Sample mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (MAIN).",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65573370465b920b145a1c15"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "exit sample mode"
+  },
+  {
+   "id": "FN-10.1.10",
+   "title": "permanently delete sample",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Delete the selected sample.",
+   "prerequisites": [
+    "Sound mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (ERASE)+(SOUND) to delete the currently selected sample from the device. (Samples are stored automatically otherwise.)",
+     "controls": [
+      "ERASE",
+      "SOUND"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": null,
+     "imageIds": [
+      "65648cc5bbc8c729e64fa427"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "permanently delete sample"
+  },
+  {
+   "id": "FN-10.1.11",
+   "title": "choose destination slot before sampling",
+   "page": "functions",
+   "anchor": "10.1-sample",
+   "kind": "recipe",
+   "goal": "Sample into a chosen sound number.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SOUND), type a number on the pads (e.g. 3-0-3), press (ENTER), then hit (SAMPLE).",
+     "controls": [
+      "SOUND",
+      "ENTER",
+      "SAMPLE"
+     ],
+     "gesture": "hold+type, press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655736c3465b920b145a1d33"
+     ]
+    }
+   ],
+   "notes": [
+    "Otherwise new samples go to the next free slot and are auto-assigned in order."
+   ],
+   "subsection": "sound library"
+  },
+  {
+   "id": "FN-10.2",
+   "title": "sample tool (transfer audio files)",
+   "page": "functions",
+   "anchor": "10.2-sample-tool",
+   "kind": "recipe",
+   "goal": "Transfer audio files to/from a computer.",
+   "prerequisites": [
+    "USB-C cable, computer with browser"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Connect K.O.II via USB-C and go to teenage.engineering/apps/ep-sample-tool.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "65573d82465b920b145a1eaf"
+     ]
+    }
+   ],
+   "notes": [
+    "Samples with sample-rate lower than 46875 are preserved when transferred (lo-fi, saves space; ~100 min of 11.025 kHz/16-bit mono in 128 MB). The guide does not describe the tool's UI."
+   ],
+   "subsection": "sample tool"
+  },
+  {
+   "id": "FN-10.3.1",
+   "title": "auto-chop",
+   "page": "functions",
+   "anchor": "10.3-chop",
+   "kind": "recipe",
+   "goal": "Slice a sample automatically across pads.",
+   "prerequisites": [
+    "A sample selected on a pad (inferred from whats-new 2.5); a destination group empty or okay to overwrite"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(SAMPLE) to enter CHOP mode.",
+     "controls": [
+      "SHIFT",
+      "SAMPLE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": "Display shows 'Cho' (image)",
+     "imageIds": [
+      "65578537465b920b145a4ca0"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Press a group (GROUPA)-(GROUPD) to choose the group to auto-chop into (this resets that group's pad assignments).",
+     "controls": [
+      "GROUPA",
+      "GROUPD"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65699de1deae028891b1d65e"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Use (MINUS)/(PLUS) to choose the number of slices; slices fill from bottom-left to top-right.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Slice count shown on display (image shows a number then scissors icon; glyph unverified)",
+     "imageIds": [
+      "67ebe7cc9ee2f36709680d29"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Hold the same group pad and use (MINUS)/(PLUS) to switch between equal-length and attack mode.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655780b8465b920b145a4a5f"
+     ]
+    }
+   ],
+   "notes": [
+    "Equal length: even slices, good for loops with exact timing. Attack mode: slices at loudest parts, good for percussion.",
+    "whats-new 2.5: select sample on pads, SHIFT+SAMPLE, hold a group pad, MINUS/PLUS to 'EQU', release, MINUS/PLUS for number of slices, go back to MAIN.",
+    "whats-new 2.0.1: chop a sample from one group into another (select sound on group A, press group B, chop)."
+   ],
+   "subsection": "auto-chop"
+  },
+  {
+   "id": "FN-10.3.2",
+   "title": "equal length / attack mode",
+   "page": "functions",
+   "anchor": "10.3-chop",
+   "kind": "recipe",
+   "goal": "Pick auto-chop type.",
+   "prerequisites": [
+    "Chop mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Equal length: slices the audio into even slices.",
+     "controls": [],
+     "gesture": "-",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578537465b920b145a4ca2"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Attack mode: slices at the loudest parts.",
+     "controls": [],
+     "gesture": "-",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38f0012ff4b90f77ccdcf7"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "equal length / attack mode chop"
+  },
+  {
+   "id": "FN-10.3.3",
+   "title": "live chop",
+   "page": "functions",
+   "anchor": "10.3-chop",
+   "kind": "recipe",
+   "goal": "Place chop points by hand while the sample plays.",
+   "prerequisites": [
+    "Chop mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "In CHOP mode press a pad to chop; the break is assigned according to the time between pad presses. Keep pressing pads as the sample plays.",
+     "controls": [],
+     "gesture": "press pads in time",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38f05efab4bc0f77191515"
+     ]
+    }
+   ],
+   "notes": [
+    "Guide does not say how/when the sample starts playing in chop mode."
+   ],
+   "subsection": "live chop",
+   "unverified": true
+  },
+  {
+   "id": "FN-10.3.4",
+   "title": "refine in and out points",
+   "page": "functions",
+   "anchor": "10.3-chop",
+   "kind": "recipe",
+   "goal": "Fine-tune each chop's start/end.",
+   "prerequisites": [
+    "Chop done"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Select the pad and turn (KNOBX) and (KNOBY) to set precise start and end points.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "press+turn",
+     "expectedScreen": "Waveform with IN and OUT markers (image)",
+     "imageIds": [
+      "65578537465b920b145a4caa"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: hold (SHIFT) while turning for finer control."
+   ],
+   "subsection": "in and outputs"
+  },
+  {
+   "id": "FN-10.4.1",
+   "title": "set note interval and swing",
+   "page": "functions",
+   "anchor": "10.4-timing",
+   "kind": "recipe",
+   "goal": "Choose the step interval and swing before recording.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (TIMING).",
+     "controls": [
+      "TIMING"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578b2d465b920b145a4eb2"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Turn (KNOBX) for the note interval.",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578b2d465b920b145a4eb4"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Turn (KNOBY) for swing (only applies to 1/8 and 1/16 note intervals).",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578b2d465b920b145a4eb8"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Press (MINUS) for quantize or (PLUS) for free time. Quantize snaps what you record to the interval; free time records exactly as played.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578b2d465b920b145a4eb6"
+     ]
+    }
+   ],
+   "notes": [
+    "Intervals 1,2,4,8,16,32 steps per bar; 8T=12, 16T=24."
+   ],
+   "subsection": "timing"
+  },
+  {
+   "id": "FN-10.4.2",
+   "title": "note repeat",
+   "page": "functions",
+   "anchor": "10.4-timing",
+   "kind": "recipe",
+   "goal": "Auto-repeat a pad at the note interval (hi-hats).",
+   "prerequisites": [
+    "Note interval set"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (TIMING) and press a pad.",
+     "controls": [
+      "TIMING"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578e37465b920b145a4f50"
+     ]
+    }
+   ],
+   "notes": [
+    "Pressure sensitive when velocity is enabled."
+   ],
+   "subsection": "note repeat"
+  },
+  {
+   "id": "FN-10.4.3",
+   "title": "held note repeat",
+   "page": "functions",
+   "anchor": "10.4-timing",
+   "kind": "recipe",
+   "goal": "Latch note repeat.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (TIMING), then hold (SHIFT) and press a pad. Repeat the same combo on the same pad to disengage.",
+     "controls": [
+      "TIMING",
+      "SHIFT"
+     ],
+     "gesture": "tap, then hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e264838c534c39534cdfab"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: note repeat 1 can play back a sampled loop."
+   ],
+   "subsection": "held note repeat"
+  },
+  {
+   "id": "FN-10.4.4",
+   "title": "arpeggio",
+   "page": "functions",
+   "anchor": "10.4-timing",
+   "kind": "recipe",
+   "goal": "Arpeggiate pads.",
+   "prerequisites": [
+    "A oneshot or legato sound"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (KEYS), then hold (TIMING) and press multiple pads: notes arpeggiate in the order pressed.",
+     "controls": [
+      "KEYS",
+      "TIMING"
+     ],
+     "gesture": "press, hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a38f1f35b06040f7662dabc"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "arpeggio"
+  },
+  {
+   "id": "FN-10.4.5",
+   "title": "timing correct",
+   "page": "functions",
+   "anchor": "10.4.2-timing-correct",
+   "kind": "recipe",
+   "goal": "Quantize individual pads/notes after recording.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(TIMING) to open timing correct.",
+     "controls": [
+      "SHIFT",
+      "TIMING"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578f1d465b920b145a4f7c"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "When stopped, press a pad to quantize all steps recorded to it.",
+     "controls": [],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578f1d465b920b145a4f7a"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "While playing, hold a pad to quantize the notes played while held (count of corrected notes shown on display).",
+     "controls": [],
+     "gesture": "hold",
+     "expectedScreen": null,
+     "imageIds": [
+      "65578f1d465b920b145a4f7e"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Turn (KNOBX) for the interval to correct to; turn (KNOBY) for swing (interval 8 or 16).",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "65579067465b920b145a4fc0"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "timing correct"
+  },
+  {
+   "id": "FN-10.5",
+   "title": "loop",
+   "page": "functions",
+   "anchor": "10.5-loop",
+   "kind": "recipe",
+   "goal": "Loop a section while performing.",
+   "prerequisites": [
+    "Playing"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(TEMPO) to create a loop (hold to set loop length: starts when pressed, ends on release).",
+     "controls": [
+      "SHIFT",
+      "TEMPO"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65648cc3bbc8c729e64fa41b"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Turn (KNOBX) to slide loop position (tempo locked); (KNOBY) to set loop length.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "655791b0465b920b145a5001"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Press (TEMPO) to exit immediately or (MAIN) to exit on the next bar.",
+     "controls": [
+      "TEMPO",
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "655791b0465b920b145a4fff"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "loop"
+  },
+  {
+   "id": "MD-8.1.1",
+   "title": "load/change a sound on a pad",
+   "page": "modes",
+   "anchor": "8.1-sound",
+   "kind": "recipe",
+   "goal": "Assign a library sample to a pad.",
+   "prerequisites": [
+    "Sound mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Select a group (GROUPA)-(GROUPD) then a pad.",
+     "controls": [
+      "GROUPA",
+      "GROUPD"
+     ],
+     "gesture": "press",
+     "expectedScreen": "A number = sample number (see GS-7.1 step 2)",
+     "imageIds": [
+      "65566c2e10a83aaf4eeecaf3"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Press (MINUS) or (PLUS) to change the sound on that pad; alternatively hold (SOUND) and enter the sound number on the pads.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "SOUND"
+     ],
+     "gesture": "press / hold+type",
+     "expectedScreen": null,
+     "imageIds": [
+      "677e7d480940712017f28aff"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Hold (SHIFT) and press (MINUS)/(PLUS) to jump in tens.",
+     "controls": [
+      "SHIFT",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65566fa010a83aaf4eeecb83"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: hold a pad in sound mode to preview the sample's name (only imported or renamed samples have one).",
+    "Default sample map: kicks 1-99, snares 100-199, hi-hats 200-299, percussion 300-399, bass 400-499, melodic 500-599. Over 300 samples ship with the device.",
+    "(KNOBX) = amplitude (AMP), (KNOBY) = pitch (PTC) in sound mode."
+   ],
+   "subsection": "load sample / change sound / enter sound"
+  },
+  {
+   "id": "MD-8.2.1",
+   "title": "enter sound edit, change page and save",
+   "page": "modes",
+   "anchor": "8.2-sound-edit",
+   "kind": "recipe",
+   "goal": "Edit a pad's sound parameters (6 pages).",
+   "prerequisites": [
+    "Sound mode, pad selected"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(SOUND) to enter sound edit.",
+     "controls": [
+      "SHIFT",
+      "SOUND"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556708410a83aaf4eeecbc6"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Use (MINUS)/(PLUS) to change the sound edit page: sound, trim, envelope, time, midi, mute group.",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "68a428dcce714f497ea4a952"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Hold (SHIFT)+(SOUND) for two seconds to save edits to the current sound.",
+     "controls": [
+      "SHIFT",
+      "SOUND"
+     ],
+     "gesture": "hold+hold 2s",
+     "expectedScreen": null,
+     "imageIds": [
+      "68a42834d66c33497caefced"
+     ]
+    }
+   ],
+   "notes": [
+    "Edits affect the sound within the selected project only and do not write back to the sample itself (modes 8.1)."
+   ],
+   "subsection": "sound edit"
+  },
+  {
+   "id": "MD-8.2.2",
+   "title": "sound page: play mode and pan",
+   "page": "modes",
+   "anchor": "8.2.1-sound-mode",
+   "kind": "recipe",
+   "goal": "Set play mode and pan.",
+   "prerequisites": [
+    "Sound edit > sound page"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "(KNOBX) selects play mode (oneshot, key, legato); (KNOBY) sets pan.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556721210a83aaf4eeecc16"
+     ]
+    }
+   ],
+   "notes": [
+    "oneshot: monophonic, plays whole sample; key: polyphonic; legato: monophonic, continues from same point."
+   ],
+   "subsection": "sound mode"
+  },
+  {
+   "id": "MD-8.2.3",
+   "title": "trim a sample",
+   "page": "modes",
+   "anchor": "8.2.2-trim",
+   "kind": "recipe",
+   "goal": "Set start and end points.",
+   "prerequisites": [
+    "Sound edit > trim page"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Turn (KNOBX) for the start point and (KNOBY) for the length.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556751c10a83aaf4eeecce0"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Hold (SHIFT)+(SOUND) while in the trim page to save the trim points to the sample (overwrites the file; cannot be undone).",
+     "controls": [
+      "SHIFT",
+      "SOUND"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a2fbe48066adb286dc79386"
+     ]
+    }
+   ],
+   "notes": [
+    "Holding SHIFT while turning gives finer control (zooms to 1 s window, whats-new)."
+   ],
+   "subsection": "trim"
+  },
+  {
+   "id": "MD-8.2.4",
+   "title": "envelope",
+   "page": "modes",
+   "anchor": "8.2.3-envelope",
+   "kind": "recipe",
+   "goal": "Attack/release.",
+   "prerequisites": [
+    "Sound edit > envelope page"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "(KNOBX) = attack, (KNOBY) = release.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "655673f610a83aaf4eeeccaa"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "envelope"
+  },
+  {
+   "id": "MD-8.2.5",
+   "title": "time stretch / reverse",
+   "page": "modes",
+   "anchor": "8.2.4-time",
+   "kind": "recipe",
+   "goal": "Match sample BPM to the project or reverse it.",
+   "prerequisites": [
+    "Sound edit > time page"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "(KNOBX) selects time stretch mode: BPM, BAR or reverse.",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a2fbe827d6a3d284f0b8ed8"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "(KNOBY) sets the sample tempo (BPM) or sample length (BAR).",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556772510a83aaf4eeecd73"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: to detect the tempo of incoming audio hold (SAMPLE) and (TEMPO).",
+    "BPM mode requires you to set the sample BPM; BAR mode fits the sample to N bars.",
+    "whats-new 2.5 reverse path: SHIFT+SOUND, (PLUS) until 'tim', turn (KNOBX) until 'rev'."
+   ],
+   "subsection": "time"
+  },
+  {
+   "id": "MD-8.2.6",
+   "title": "mute group",
+   "page": "modes",
+   "anchor": "8.2.6-mute-group",
+   "kind": "recipe",
+   "goal": "Make pads cut each other off (e.g. open/closed hi-hat).",
+   "prerequisites": [
+    "Sound edit > mute group page"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "If no pad is selected all pads flash; press a pad to add it to the mute group. A pad in a mute group lights up.",
+     "controls": [],
+     "gesture": "press pads",
+     "expectedScreen": null,
+     "imageIds": [
+      "655678c310a83aaf4eeecde8"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "mute group"
+  },
+  {
+   "id": "MD-8.3.1",
+   "title": "select scene",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Switch scenes.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (MAIN) and use (MINUS)/(PLUS) to select scene 01-99; or hold (MAIN) and type the number on the numpad.",
+     "controls": [
+      "MAIN",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "Top bar shows MAIN label and a scene number on the display (image)",
+     "imageIds": [
+      "65567fb710a83aaf4eeecf2f"
+     ]
+    }
+   ],
+   "notes": [
+    "System settings 410/411/412 control when scene changes take effect: immediately (default), at bar end, at pattern end."
+   ],
+   "subsection": "select scene"
+  },
+  {
+   "id": "MD-8.3.2",
+   "title": "select pattern",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Change the pattern of a group.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold a group (GROUPA)-(GROUPD) and press (MINUS)/(PLUS), or type the number with the pads.",
+     "controls": [
+      "GROUPA",
+      "GROUPD",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "65567fb710a83aaf4eeecf31"
+     ]
+    }
+   ],
+   "notes": [
+    "Pro-tip: hold multiple groups to change all their patterns at once."
+   ],
+   "subsection": "select pattern"
+  },
+  {
+   "id": "MD-8.3.3",
+   "title": "new pattern",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Jump to the next empty pattern.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(GROUPA).",
+     "controls": [
+      "SHIFT",
+      "GROUPA"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "659ea80cf9781fcc9bf7db7c"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "new pattern"
+  },
+  {
+   "id": "MD-8.3.4",
+   "title": "undo / copy / paste (main)",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Undo or copy-paste in main.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Undo: (SHIFT)+(GROUPB); umbrella lights when possible.",
+     "controls": [
+      "SHIFT",
+      "GROUPB"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65567fb710a83aaf4eeecf3b"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Copy: (SHIFT)+(GROUPC) (once = BAR, twice = pattern).",
+     "controls": [
+      "SHIFT",
+      "GROUPC"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65567fb710a83aaf4eeecf3d"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Paste: (SHIFT)+(GROUPD).",
+     "controls": [
+      "SHIFT",
+      "GROUPD"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "65567fb810a83aaf4eeecf4f"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "undo / copy / paste"
+  },
+  {
+   "id": "MD-8.3.5",
+   "title": "commit",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Duplicate the current scene to save an idea and move on.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(MAIN).",
+     "controls": [
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "combo",
+     "expectedScreen": "Image shows scene number display (e.g. '5.02' after commit from '5.01'; glyph reading unverified)",
+     "imageIds": [
+      "65567fb810a83aaf4eeecf55"
+     ]
+    }
+   ],
+   "notes": [
+    "Workflow 6.1: commit creates an arrangement of patterns as a scene and starts a new one using the previous scene as a basis; commit before punching in new sounds."
+   ],
+   "subsection": "commit"
+  },
+  {
+   "id": "MD-8.3.6",
+   "title": "change project",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Switch project 1-9.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (MAIN) and press pads 1-9.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": "Display shows project number (image 'P.01'-like; unverified)",
+     "imageIds": [
+      "65567fb810a83aaf4eeecf57"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "change project"
+  },
+  {
+   "id": "MD-8.3.7",
+   "title": "input gain and fx send level",
+   "page": "modes",
+   "anchor": "8.3-main",
+   "kind": "recipe",
+   "goal": "Adjust live input volume and internal fx send.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Turn (KNOBX) for input volume; turn (KNOBY) for internal fx send level.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a3103c1d265283fec950035"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "input gain / send level"
+  },
+  {
+   "id": "MD-8.3.8",
+   "title": "song mode: build and play a song",
+   "page": "modes",
+   "anchor": "8.3.1-song-mode",
+   "kind": "recipe",
+   "goal": "Chain scenes into a song (up to 99 scenes).",
+   "prerequisites": [
+    "At least one scene"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (MAIN) then press the (ENTER) pad to enter the song list editor; the screen shows the song position.",
+     "controls": [
+      "MAIN",
+      "ENTER"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964cfd6b9c0ea7cf4889"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "(PLUS)/(MINUS) go to next/previous song position.",
+     "controls": [
+      "PLUS",
+      "MINUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964debab4b0e10be4694"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Hold (SHIFT) and press (GROUPA) to add a new scene to the song list.",
+     "controls": [
+      "SHIFT",
+      "GROUPA"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964b6117b60ea72e2fbe"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Hold (SHIFT) and press (MINUS)/(PLUS) to change which scene plays at this position.",
+     "controls": [
+      "SHIFT",
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964d4388dc0dda08d948"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Hold (SHIFT)+(GROUPC) to cut the scene; (SHIFT)+(GROUPD) to insert.",
+     "controls": [
+      "SHIFT",
+      "GROUPC",
+      "GROUPD"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964d3f6ec40561085932"
+     ]
+    },
+    {
+     "n": 6,
+     "text": "Press (PLAY) to play from the selected position; (SHIFT)+(PLAY) to play from the start.",
+     "controls": [
+      "PLAY",
+      "SHIFT"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6b0d964c7676720dda5ab3cd"
+     ]
+    }
+   ],
+   "notes": [
+    "System setting 420/421: song loop off/on. Song stops at the end (whats-new 2.0.1)."
+   ],
+   "subsection": "song mode"
+  },
+  {
+   "id": "MD-8.4.1",
+   "title": "set tempo",
+   "page": "modes",
+   "anchor": "8.4-tempo",
+   "kind": "recipe",
+   "goal": "Change BPM.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (TEMPO) to enter tempo mode (tap (TEMPO) repeatedly to tap tempo).",
+     "controls": [
+      "TEMPO"
+     ],
+     "gesture": "press / tap",
+     "expectedScreen": "Display shows BPM (image shows '120' with TEMPO label)",
+     "imageIds": [
+      "6556812810a83aaf4eeecfcf"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Turn (KNOBX) for BPM (knob range 60-180).",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556812810a83aaf4eeecfcb"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Or hold (TEMPO) and type a value on the numpad (40-399; use '.' for decimals, e.g. 120.51).",
+     "controls": [
+      "TEMPO"
+     ],
+     "gesture": "hold+type",
+     "expectedScreen": null,
+     "imageIds": [
+      "6556812810a83aaf4eeecfd1"
+     ]
+    }
+   ],
+   "notes": [
+    "(KNOBY) in tempo mode controls record metronome volume."
+   ],
+   "subsection": "tempo"
+  },
+  {
+   "id": "MD-8.4.2",
+   "title": "time signature",
+   "page": "modes",
+   "anchor": "8.4.1-time-signature",
+   "kind": "recipe",
+   "goal": "Change the scene's time signature.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (MAIN) and (TEMPO), then use (KNOBX) and (KNOBY) to adjust.",
+     "controls": [
+      "MAIN",
+      "TEMPO",
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "press, turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "655681c310a83aaf4eeed009"
+     ]
+    }
+   ],
+   "notes": [
+    "Guide says 'press main and tempo' (combination or sequence not specified)."
+   ],
+   "subsection": "time signature",
+   "unverified": true
+  },
+  {
+   "id": "MD-8.4.3",
+   "title": "tempo match",
+   "page": "modes",
+   "anchor": "8.4.2-tempo-match",
+   "kind": "recipe",
+   "goal": "Detect tempo of incoming audio.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (SAMPLE) and (TEMPO) to start listening; play audio into line-in or the mic. K.O.II finds the tempo, shows it and sets the project tempo.",
+     "controls": [
+      "SAMPLE",
+      "TEMPO"
+     ],
+     "gesture": "hold+hold",
+     "expectedScreen": null,
+     "imageIds": [
+      "655682fa10a83aaf4eeed043"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "tempo match"
+  },
+  {
+   "id": "FX-11.1",
+   "title": "enter fx, choose effect, set level",
+   "page": "effects",
+   "anchor": "11-effects",
+   "kind": "recipe",
+   "goal": "Add a master effect and send a group to it.",
+   "prerequisites": [
+    "Playing (the guide says 'press FX while playing')"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (FX) while playing.",
+     "controls": [
+      "FX"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display 'FX OFF' (image)",
+     "imageIds": [
+      "6557cdb1465b920b145a53df"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Use (MINUS)/(PLUS) to navigate through the fx (delay, reverb, distortion, chorus, filter, compressor).",
+     "controls": [
+      "MINUS",
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": "Display e.g. 'FX DLY' (image; glyph reading unverified)",
+     "imageIds": [
+      "6557cdb1465b920b145a53e1"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Move the fader to adjust the amount of fx on the current group.",
+     "controls": [],
+     "gesture": "move",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557cdb1465b920b145a53dd"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Hold (FX) and press a group pad to solo that group while playing (several groups possible).",
+     "controls": [
+      "FX"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557cdb1465b920b145a53db"
+     ]
+    }
+   ],
+   "notes": [
+    "Each group can send to one master fx; the mix goes through a master compressor.",
+    "Per-effect (KNOBX)/(KNOBY): delay length/feedback; reverb length/color; distortion drive/color; chorus modulation/feedback; filter cutoff/resonance; compressor drive/speed."
+   ],
+   "subsection": "effects intro"
+  },
+  {
+   "id": "FX-11.7",
+   "title": "punch-in fx",
+   "page": "effects",
+   "anchor": "11.7-punch-in-fx",
+   "kind": "recipe",
+   "goal": "Perform variations by holding FX and hitting pads.",
+   "prerequisites": [
+    "Playing (get-started step: press PLAY first)"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (FX) and press the pads to trigger punch-in FX. They are pressure sensitive and can be combined.",
+     "controls": [
+      "FX"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557d8eb465b920b145a565f"
+     ]
+    }
+   ],
+   "notes": [
+    "The guide text does not name the punch-in effect assigned to each pad (see illustration only)."
+   ],
+   "subsection": "punch-in fx"
+  },
+  {
+   "id": "FX-11.8",
+   "title": "live input fx",
+   "page": "effects",
+   "anchor": "11.8-live-input-fx",
+   "kind": "recipe",
+   "goal": "Process the line-in through the internal FX.",
+   "prerequisites": [
+    "Source plugged into the input jack"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (MAIN) to enter main mode.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557d962465b920b145a5689"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Turn (KNOBX) to adjust input volume.",
+     "controls": [
+      "KNOBX"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557d962465b920b145a568d"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Turn (KNOBY) to adjust the internal fx send level.",
+     "controls": [
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "6557d962465b920b145a568b"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "live input fx"
+  },
+  {
+   "id": "FX-11.9",
+   "title": "output (master compressor) and sidechain",
+   "page": "effects",
+   "anchor": "11.9-output",
+   "kind": "recipe",
+   "goal": "Adjust master compressor and set up sidechain.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(FX) to enter output settings; (KNOBX) = drive, (KNOBY) = speed.",
+     "controls": [
+      "SHIFT",
+      "FX",
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "combo+turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "655e07b40ef9e99c4401dbbc"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Press (PLUS) to open the sidechain page.",
+     "controls": [
+      "PLUS"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e266051859743953e5b096"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Hold a group pad and select a sound to add it as the sidechain source.",
+     "controls": [],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e2660579103f3c66ec2693"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Hold (SHIFT) and press a group pad to add it as destination.",
+     "controls": [
+      "SHIFT"
+     ],
+     "gesture": "hold+press",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e266051ed87f3953642f8e"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "(KNOBX) = duck length; (KNOBY) = duck shape.",
+     "controls": [
+      "KNOBX",
+      "KNOBY"
+     ],
+     "gesture": "turn",
+     "expectedScreen": null,
+     "imageIds": [
+      "67e266045afb173953ba5237"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "output / sidechain"
+  },
+  {
+   "id": "WF-6.1",
+   "title": "commit (workflow)",
+   "page": "workflow",
+   "anchor": "6.1-commit",
+   "kind": "recipe",
+   "goal": "Create an arrangement of patterns, commit it as a scene and start a new one based on it.",
+   "prerequisites": [
+    "Main mode"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Use commit (SHIFT)+(MAIN) to save the arrangement as a scene and start a new scene based on the previous one. Commit before punching in new sounds.",
+     "controls": [
+      "SHIFT",
+      "MAIN"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6553d60cea765e755d4d8213"
+     ]
+    }
+   ],
+   "notes": [
+    "Concept page, no numbered steps. Illustration id 6553d60cea765e755d4d8213."
+   ],
+   "subsection": "commit"
+  },
+  {
+   "id": "SY-14.1",
+   "title": "navigate system settings",
+   "page": "system",
+   "anchor": null,
+   "kind": "recipe",
+   "goal": "Open and use the system settings tree.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Press (SHIFT)+(ERASE) to access system settings.",
+     "controls": [
+      "SHIFT",
+      "ERASE"
+     ],
+     "gesture": "combo",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558b9803b3fb091108d408b"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Press (MINUS)/(PLUS) to navigate; press ENTER to select. To go back press (SHIFT)+ENTER. Alternatively, type the 3-digit code (e.g. 301 then ENTER) once in settings.",
+     "controls": [
+      "MINUS",
+      "PLUS",
+      "SHIFT"
+     ],
+     "gesture": "press",
+     "expectedScreen": null,
+     "imageIds": [
+      "6558b9803b3fb091108d408d"
+     ]
+    }
+   ],
+   "notes": [
+    "Codes table: 1xx midi (clk 100-102, chn 110-127, thru 130/131, rst 140/141); 2xx sync (in 200-202, out 210-212); 3xx pad (vel 300-302, aud 310/311, led 320-322, pot 330/331); 4xx seq (met 400-402, scn 410-412, lop 420/421, ply 430/431); 5xx smp (rec 500-502 = 26.25/32/46.875 kHz, usb 510/511)."
+   ],
+   "subsection": "system settings",
+   "anchorNote": "section has no id in CMS data (page top)"
+  },
+  {
+   "id": "SY-14.3",
+   "title": "lock mode",
+   "page": "system",
+   "anchor": "14.3-lock-mode",
+   "kind": "recipe",
+   "goal": "Prevent changes to projects, patterns, scenes, pads and settings.",
+   "prerequisites": [
+    "Device off"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Hold (MAIN) at start up: 'LOK' displays for about 1 second. Changes made while locked reset when the device is restarted.",
+     "controls": [
+      "MAIN"
+     ],
+     "gesture": "hold while powering on",
+     "expectedScreen": "LOK for about 1 second",
+     "imageIds": [
+      "6565e430dbc59af3332d528d"
+     ]
+    }
+   ],
+   "notes": [],
+   "subsection": "lock mode"
+  },
+  {
+   "id": "HW-1.1",
+   "title": "connect audio in and out (examples)",
+   "page": "hardware-overview",
+   "anchor": "inputs-outputs",
+   "kind": "recipe",
+   "goal": "Connect line in sources, headphones, speakers, computer.",
+   "prerequisites": [
+    "-"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "text": "Sample from your phone: connect it with a 3.5 mm cable into the 3.5 mm input.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "655cd58be77e331eee90493b"
+     ]
+    },
+    {
+     "n": 2,
+     "text": "Turntable: sample your favorite record; use an RIAA amplifier or a turntable with built-in amp.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "655cd58be77e331eee904932"
+     ]
+    },
+    {
+     "n": 3,
+     "text": "Headphones into the output to monitor your beats.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "655cd58be77e331eee90492a"
+     ]
+    },
+    {
+     "n": 4,
+     "text": "Speaker into the output.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "655cd58be77e331eee904928"
+     ]
+    },
+    {
+     "n": 5,
+     "text": "Computer over USB to play back and record K.O.II's sound.",
+     "controls": [],
+     "gesture": "connect",
+     "expectedScreen": null,
+     "imageIds": [
+      "6a391bc6daadbf37798d1817"
+     ]
+    }
+   ],
+   "notes": [
+    "Hardware page 'input' says: stereo 3.5 mm input for external instruments, vinyl players, tape recorders, phone audio. These are examples, not numbered procedures in the strict sense. Anchors in data: input-example, input-example-ii, output-example."
+   ],
+   "subsection": "inputs/outputs"
+  }
+ ],
+ "lessonMapping": [
+  {
+   "lesson": "1. first beat",
+   "feeds": [
+    "PWR-2",
+    "GS-7.1",
+    "GS-7.2",
+    "PR-9.1.1",
+    "PR-9.1.2",
+    "PR-9.1.3",
+    "PR-9.1.5",
+    "PR-9.2.1",
+    "PR-9.2.2",
+    "PR-9.2.3",
+    "PR-9.2.4",
+    "FN-10.4.1",
+    "FN-10.4.2",
+    "PR-9.6.1",
+    "PR-9.6.2",
+    "PR-9.6.7",
+    "MD-8.1.1",
+    "MD-8.4.1",
+    "HT-12.3",
+    "MD-8.3.5",
+    "WF-6.1",
+    "HW-1.1"
+   ],
+   "core": [
+    "GS-7.1 steps 1-5 (live record drums) or GS-7.2 steps 1-8 (step-sequence four-on-the-floor kick + backbeat snare)"
+   ],
+   "guideCovers": "Project select, loading sounds per pad/group, entering MAIN, record with count-in, stop, pattern length, step-by-step placing (7.2), erase/undo (play-and-record 9.6, not linked from get-started), commit.",
+   "missingForBeginner": [
+    "No listening setup: headphones/speaker are only in hardware-overview examples; no master volume control is documented anywhere in the guide (only group 'level' via fader and AMP per sound).",
+    "No description of what the device shows after power-on (default mode, which LED/icon marks SOUND/MAIN/TEMPO, default tempo/time signature). Default tempo is not stated (an image of the tempo screen shows '120' but the text never says it is the default; unverified).",
+    "Pad layout is never explained: pads are a 3x4 numpad (7 8 9 / 4 5 6 / 1 2 3 / . 0 ENTER) per the illustrations; the text calls them 'pads 1-9' without saying which physical pad is which or that a group holds 12 pads (workflow says 12 samples per group).",
+    "Never says what the pads of a newly selected empty project do/sound like, nor how to audition a sound in SOUND mode vs hear it in MAIN (system code 310/311 'sample audition' is the only hint).",
+    "Recording behaviour is implicit: after count-in the pattern loops (1 bar by default) and keeps recording; whether takes layer (overdub) or replace is only stated in play-and-record 'overdub'/'overwrite record'. get-started never tells you how to fix a wrong note (ERASE / UNDO) or how to restart.",
+    "Quantize vs free time default is not stated (10.4 says TIMING toggles them; 7.2 only states default note interval 1/16). A beginner cannot know whether live hits snap to the grid.",
+    "Step 5 packs 4 actions (tap RECORD, PLAY, hit pads, stop, commit) in one step; 'commit' is introduced before the user knows what a scene is (explained in workflow 6.1 / modes 8.3).",
+    "Almost all step illustrations are button diagrams; only a few show display content (BAR/BEAT/STEP in 7.1 step 4; '1.1.1' in 7.2 step 5; 'LN.1' in play-and-record). No expected on-screen state after most steps, so the tutorial UI must supply its own (unverified glyphs).",
+    "7.1 vs 7.2 inconsistencies: pattern length shown as 'ln.1' vs 'len:1'; 7.2 note intervals list omits 1/1, 1/2, 1/4 that buttons-and-combos 4.7 lists; 7.2 step 1 says 'and press play' with no play step; 7.2 step 13 uses '(play)' as a verb.",
+    "No explanation of where the count-in comes from (metronome setting 'rec' default) or how to turn it off in the first-beat flow (record without count-in is in 9.1)."
+   ]
+  },
+  {
+   "lesson": "2. sample from mic or line in",
+   "feeds": [
+    "GS-7.1 (steps 11-13)",
+    "GS-7.2 (step 17)",
+    "FN-10.1.1",
+    "FN-10.1.2",
+    "FN-10.1.3",
+    "FN-10.1.4",
+    "FN-10.1.5",
+    "FN-10.1.6",
+    "FN-10.1.7",
+    "FN-10.1.9",
+    "FN-10.1.10",
+    "FN-10.1.11",
+    "HW-1.1",
+    "MD-8.4.3"
+   ],
+   "guideCovers": "Enter sample mode, hold pad to record, release to stop, audition, choose source (mic/line in), input level (KNOBX), threshold (KNOBY), retake, hands-free, delete, exit with MAIN.",
+   "missingForBeginner": [
+    "Where the built-in microphone physically is is not stated in text (only in hardware-overview front/back/top illustrations, no captions).",
+    "Which source is active on entering sample mode is only inferable from an image showing 'MIC' (unverified); text never says the default is mic.",
+    "No level meter/clipping guidance: guide says turn KNOBX for input level but not how to judge it; feedback risk when speaker + mic is not mentioned.",
+    "Max recording times are only in whats-new (20 s stereo, 40 s mono); not in the sampling section itself.",
+    "'Re-take sample' wording is ambiguous (press SAMPLE again... then what?).",
+    "Line-in procedure is only examples in hardware-overview (cable into 3.5 mm input); no step list for selecting 'line in' source and checking levels; no mention of cable/phone volume or CM-15 mic setup.",
+    "How to preview/trim the recording right after sampling is in modes 8.2.2 (trim) but not linked from the sampling section.",
+    "Sample overwrite behaviour: recording on a pad that already has a sample is not described (whats-new 2.0.1 only says hands-free on already recorded pads was disallowed)."
+   ]
+  },
+  {
+   "lesson": "3. chop a sample",
+   "feeds": [
+    "FN-10.3.1",
+    "FN-10.3.2",
+    "FN-10.3.3",
+    "FN-10.3.4",
+    "FN-10.1.2",
+    "MD-8.2.3",
+    "MD-8.2.5",
+    "FN-10.1.8"
+   ],
+   "guideCovers": "Enter chop with SHIFT+SAMPLE, auto-chop (equal length / attack mode), live chop, refine IN/OUT points with KNOBX/KNOBY (+SHIFT for fine).",
+   "missingForBeginner": [
+    "No end-to-end sequence: which sample is being chopped (selected pad? last sampled?) is not stated in 10.3; only whats-new 2.5 says 'select a sample on the pads, press SHIFT+SAMPLE'.",
+    "How to confirm/leave chop is not in 10.3 (whats-new says go back to MAIN).",
+    "Where chopped slices land is only 'bottom left to top right' (bottom-left pad is not named).",
+    "Max number of slices is not stated (a group has 12 pads per workflow).",
+    "Live chop: how playback of the sample starts in chop mode and what the display shows is not described.",
+    "Chop is destructive for existing pad assignments in the target group; recovery (undo) is not mentioned for chop.",
+    "How to play/sequence the chops afterwards is not covered (the 'play pads in random order' idea in text only)."
+   ]
+  },
+  {
+   "lesson": "4. record and edit a pattern",
+   "feeds": [
+    "GS-7.1 (steps 5-10)",
+    "GS-7.2",
+    "PR-9.1.1",
+    "PR-9.1.2",
+    "PR-9.1.4",
+    "PR-9.1.5",
+    "PR-9.1.6",
+    "PR-9.1.7",
+    "PR-9.1.8",
+    "PR-9.1.9",
+    "PR-9.2.1",
+    "PR-9.2.2",
+    "PR-9.2.3",
+    "PR-9.2.4",
+    "PR-9.2.5",
+    "PR-9.2.6",
+    "PR-9.2.7",
+    "PR-9.2.8",
+    "PR-9.3.1",
+    "PR-9.3.2",
+    "PR-9.3.3",
+    "PR-9.3.4",
+    "PR-9.3.5",
+    "PR-9.3.6",
+    "HT-12.2",
+    "PR-9.5.1",
+    "PR-9.5.2",
+    "PR-9.6.1",
+    "PR-9.6.2",
+    "PR-9.6.3",
+    "PR-9.6.7",
+    "PR-9.7.1",
+    "PR-9.7.2",
+    "FN-10.4.1",
+    "FN-10.4.2",
+    "FN-10.4.3",
+    "FN-10.4.4",
+    "FN-10.4.5",
+    "MD-8.3.2",
+    "MD-8.3.3",
+    "HT-12.1",
+    "PR-9.4.1",
+    "PR-9.4.2"
+   ],
+   "guideCovers": "Record, overdub, overwrite, pattern length, step sequence, keys mode, erase/undo, nudge, velocity/duration, quantize/timing correct, copy/paste.",
+   "missingForBeginner": [
+    "No beginner-order narrative; play-and-record is a reference list of one-line gestures with 'press' vs 'hold' semantics defined only in guide-conventions.",
+    "No definition of bar/beat/step vs display counter beyond the BAR/BEAT/STEP image; 'step' vs 'tick' vs note interval relationship needs the 10.4 table.",
+    "Does the pattern loop when length 1 bar and how many takes layer is not stated plainly.",
+    "How to see what is recorded (pad LEDs light only in step view per 9.2) is not explained for live recording.",
+    "'Press' vs 'hold' ambiguity in places (pattern length: 'press RECORD then MINUS/PLUS' vs get-started 'hold RECORD then press PLUS').",
+    "Free vs quantize mode default unknown."
+   ]
+  },
+  {
+   "lesson": "5. use scenes",
+   "feeds": [
+    "WF-6.1",
+    "MD-8.3.1",
+    "MD-8.3.2",
+    "MD-8.3.3",
+    "MD-8.3.5",
+    "PR-9.6.4",
+    "MD-8.3.8",
+    "GS-7.1 (step 16)",
+    "MD-8.3.6"
+   ],
+   "guideCovers": "Definition of project/group/pattern/scene/song position (workflow), commit (SHIFT+MAIN), select scene (hold MAIN + MINUS/PLUS or digits), new pattern (SHIFT+GROUPA), erase scene, song list editor (hold MAIN + ENTER pad; SHIFT+GROUPA add; SHIFT+MINUS/PLUS change scene; PLAY).",
+   "missingForBeginner": [
+    "Whether a committed scene shares or copies its patterns is not stated; i.e. how to make an actual variation without altering the earlier scene (likely: switch to a new pattern with SHIFT+GROUPA, unverified).",
+    "How to know which scene/pattern you are in: display digits are only visible in images (unverified glyph reading), no text description.",
+    "How scene switching sounds in time (system 410-412: immediate by default) is only in the settings table.",
+    "No step-by-step 'build an A/B section song' procedure; song mode steps are a feature list (modes 8.3.1) with an unclear default for first use (song list starts with one scene).",
+    "Scene numbering (01-99) vs song position (1-99) is easily confused; workflow page text is conceptual only."
+   ]
+  },
+  {
+   "lesson": "6. effects and punch-in FX",
+   "feeds": [
+    "FX-11.1",
+    "FX-11.7",
+    "FX-11.8",
+    "FX-11.9",
+    "GS-7.1 (steps 14-15)",
+    "GS-7.2 (step 19 + extra)",
+    "PR-9.4.1",
+    "PR-9.4.2",
+    "PR-9.4.6"
+   ],
+   "guideCovers": "Press FX, choose effect with MINUS/PLUS, set amount with the fader, solo groups with FX+group pad, per-effect KNOBX/KNOBY meanings, punch-in FX (hold FX + pads, pressure sensitive, combinable), live input FX, master compressor/sidechain.",
+   "missingForBeginner": [
+    "Punch-in FX assignments (what each pad does) are only in an illustration (illustration only; not decoded in this task); text names none.",
+    "How the per-group send works is vague: 'move the FADER to adjust the amount of fx on the current group' - which group, and whether fader must first be in FX mode; whether the effect is global (one master FX at a time) is stated only as 'each group can send to one master fx'.",
+    "Default value/behaviour of FX when first entering ('FX OFF' only in an image).",
+    "'Press FX while playing' is stated in effects; get-started says press FX then turn the fader up - not whether FX must be playing.",
+    "Per-effect knob results are described with metaphors; no numbers or recommended starting values."
+   ]
+  },
+  {
+   "lesson": "7. save and back up",
+   "feeds": [
+    "MD-8.2.1",
+    "MD-8.2.3",
+    "PR-9.6.5",
+    "FN-10.1.10",
+    "ED-15",
+    "SY-14.3",
+    "SY-14.1",
+    "FN-10.2",
+    "HW-1.1"
+   ],
+   "guideCovers": "Only fragments: samples are stored automatically (10.1); sound edits saved with hold SHIFT+SOUND 2 s; crop saves trims destructively; erase sound; lock mode; factory reset; sample tool transfer over USB; USB audio out to record the beat on a computer.",
+   "missingForBeginner": [
+    "The guide never states that projects/patterns/scenes are auto-saved, when they are written, or whether powering off loses work (OS 2.6 notes mention 'saving settings and pattern data' on disk-full, which implies persistence; unverified).",
+    "No project backup/restore procedure in the guide. The EP Sample Tool app mirrored at mirror/offline/apps/ep-sample-tool contains Backup/Restore code (project .ppak files) - this is outside the guide text and its UI was NOT verified.",
+    "No export-song/stems procedure except audio out over USB (hardware-overview example 5) or 'sample tool'.",
+    "Firmware update flow is only referenced (update utility).",
+    "Battery power-loss behaviour (OS 2.6 'BAT' message) is only in release notes."
+   ]
+  },
+  {
+   "lesson": "8. tempo, metronome and count-in (suggested)",
+   "feeds": [
+    "MD-8.4.1",
+    "MD-8.4.2",
+    "MD-8.4.3",
+    "HT-12.3",
+    "PR-9.1.1",
+    "PR-9.1.3"
+   ],
+   "guideCovers": "TEMPO mode, KNOBX BPM, typed BPM (40-399), tap tempo, time signature, metronome settings and volume, tempo match from audio.",
+   "missingForBeginner": [
+    "Default tempo not stated; time signature default not stated; time signature step ambiguity (combo vs sequence)."
+   ]
+  },
+  {
+   "lesson": "9. play melodies with keys mode and scales (suggested)",
+   "feeds": [
+    "HT-12.2",
+    "PR-9.3.1",
+    "PR-9.3.2",
+    "PR-9.3.3",
+    "PR-9.3.4",
+    "PR-9.3.6",
+    "FN-10.4.4",
+    "HT-12.8"
+   ],
+   "guideCovers": "KEYS, octave, root note, key (KNOBX), scale (KNOBY), arpeggio, live recording notes.",
+   "missingForBeginner": [
+    "The list of scales is not in the guide text (whats-new names Blues/Harmonic minor/Melodic minor only); there is no explanation of which sounds work well (play mode key vs oneshot affects polyphony: modes 8.2.1)."
+   ]
+  },
+  {
+   "lesson": "10. shape a sound: trim, pitch, envelope, reverse, time (suggested)",
+   "feeds": [
+    "MD-8.1.1",
+    "MD-8.2.1",
+    "MD-8.2.2",
+    "MD-8.2.3",
+    "MD-8.2.4",
+    "MD-8.2.5",
+    "MD-8.2.6"
+   ],
+   "guideCovers": "Sound mode AMP/PTC knobs, sound edit pages, save edits (hold SHIFT+SOUND 2 s), crop, reverse.",
+   "missingForBeginner": [
+    "Which sound-edit page is which on the display (labels only in images/abbreviations: 'tri', 'tim', 'rev' appear in whats-new)."
+   ]
+  },
+  {
+   "lesson": "11. fix mistakes: erase, undo, nudge, quantize (suggested)",
+   "feeds": [
+    "PR-9.6.1",
+    "PR-9.6.2",
+    "PR-9.6.3",
+    "PR-9.6.4",
+    "PR-9.6.7",
+    "PR-9.7.1",
+    "PR-9.2.5",
+    "PR-9.2.6",
+    "FN-10.4.5"
+   ],
+   "guideCovers": "All erase variants with on-screen confirmations (TRK, PTN, SCN DEL/CLR, SND), undo via SHIFT+GROUPB with umbrella icon, nudge, timing correct.",
+   "missingForBeginner": [
+    "Undo depth is not stated (one level vs many)."
+   ]
+  },
+  {
+   "lesson": "12. resample and hands-free (suggested, intermediate)",
+   "feeds": [
+    "HT-12.10",
+    "FN-10.1.7",
+    "FN-10.1.8",
+    "HT-12.11"
+   ],
+   "guideCovers": "Resample chord/pattern/bars, hands-free sampling, USB audio source.",
+   "missingForBeginner": [
+    "Order of operations in 12.10 (steps 5-7) is easy to misread; no worked example output."
+   ]
+  },
+  {
+   "lesson": "13. loop, mute groups, performance (suggested)",
+   "feeds": [
+    "FN-10.5",
+    "MD-8.2.6",
+    "FX-11.1",
+    "FX-11.7",
+    "PR-9.4.1"
+   ],
+   "guideCovers": "SHIFT+TEMPO loop, solo with FX+group, punch-in.",
+   "missingForBeginner": [
+    "-"
+   ]
+  },
+  {
+   "lesson": "(not suggested for beginners) sync and MIDI",
+   "feeds": [
+    "HT-12.4",
+    "HT-12.5",
+    "HT-12.6",
+    "HT-12.7",
+    "HT-12.8",
+    "HT-12.9",
+    "SY-14.1"
+   ],
+   "guideCovers": "Cable/system-setting procedures.",
+   "missingForBeginner": [
+    "Requires external gear; skip in first release."
+   ]
+  }
+ ],
+ "openQuestions": [
+  {
+   "q": "Do step illustrations contain real display text?",
+   "a": "No <text> elements exist in any of the 406 SVGs; display content is drawn as 14-segment glyph paths. I rendered selected SVGs to PNG and read a few visually (e.g. VEL, HI, MET, LVL, THR, FX OFF, FX DLY, TRK/PTN/SCN/SND DEL, RES SET, LN.1, 1.1.1). These readings are marked unverified; a human should confirm any value the tutorial shows on screen."
+  },
+  {
+   "q": "Is there a master volume knob/control?",
+   "a": "None described in the guide text. Group level is the default fader assignment; project group volume = hold group pad + fader; sound AMP = KNOBX in SOUND mode. A beginner flow must say how to set output loudness."
+  },
+  {
+   "q": "Are projects/patterns auto-saved?",
+   "a": "Not stated in the guide. Only samples ('stored automatically'), sound edits (hold SHIFT+SOUND 2 s) and crop are described. Treat as unverified: test on hardware or use the TE support site."
+  },
+  {
+   "q": "Is there a project backup procedure?",
+   "a": "Not in the guide. The mirrored EP Sample Tool app contains backup/restore code (.ppak) - needs checking in the app itself before a lesson is written."
+  },
+  {
+   "q": "Does commit duplicate patterns or only the scene arrangement?",
+   "a": "Guide: 'duplicate your current scene allowing variations without overwriting the previous section' - but it does not say whether patterns are copied; to vary a section the user may need a new pattern (SHIFT+GROUPA). Unverified."
+  },
+  {
+   "q": "Default quantize setting and default tempo?",
+   "a": "Not stated in text. 7.2: default note interval 1/16. Tempo UI image shows '120' (unverified as default)."
+  },
+  {
+   "q": "Which pad is 'pad 1'? Which pad is bottom-left?",
+   "a": "Guide illustrations show a numpad (7 8 9 / 4 5 6 / 1 2 3 / . 0 ENTER). Groups hold 12 samples. No text maps pad numbers to positions; MIDI note map (system 14.2) labels pads '.', 0, enter, 1-9 for notes 36-47. Auto-chop fills 'bottom left to top right'."
+  },
+  {
+   "q": "Duplicate/conflicting wording found",
+   "a": "(a) 7.1 'ln.1' vs 7.2 'len:1' (b) 7.2 note intervals omit 1/1,1/2,1/4 vs 4.7 (c) 9.1 'press RECORD then MINUS/PLUS' vs 7.1 'hold RECORD then PLUS' (d) 9.4 and 9.6 both describe erase-fader-automation with different holds (2 s vs until FDR blinks) (e) 9.5 third block headed 'per-pad pattern copy and paste' actually describes copying all sounds in a group (f) 12.9 steps 3 and 4 both titled 'set a pad as a midi channel' (g) 11.3 distortion text contains stray 'press (FX) while playing' (h) supreme.txt cover says '64 mb sampler' vs 128 MB everywhere else (i) whats-new contains a reversed-text joke ('selpmas esrever nac uoy won')."
+  },
+  {
+   "q": "Anchors",
+   "a": "Real anchors are section ids from mirror/data/*.json (e.g. 7.1-make-a-beat-from-scratch, 12.1-enable-velocity-sensitivity, 9.1-live-record, 10.3-chop, 11-effects). Two have trailing spaces in the CMS id: '12.6-sync-koii-to-a-pocket-operator ' and '12.9-sequence-external-midi-with-k.o.ii '. Individual steps and play-and-record/functions sub-headings do NOT have their own ids (except power-on steps: open-lid, insert-batteries, switch-on, on, usb, update-device, and hardware inputs: input-example, input-example-ii, output-example). The system-settings intro section has no id; SY-14.1 anchor is a placeholder. Several JSON ids ('1.3-sync-connections') are leftover copy artifacts, ignore."
+  },
+  {
+   "q": "Pages with numbered ((n)) procedures",
+   "a": "get-started (2 procedures: 35 numbered steps +2 unnumbered tail items), how-to (11 procedures, 76 steps), power-on (1 procedure, 4 steps), hardware-overview (input/output 'examples' ((1))-((6)), not a real procedure; captured as HW-1.1). Other pages (play-and-record, functions, modes, effects, workflow, system) have no numbered steps; each sub-heading with an illustration was captured as a short recipe."
+  }
+ ],
+ "meta": {
+  "source": "mirror/text + mirror/data (guide ver 2.6)",
+  "imageIdFormat": "CDN image id; file = mirror/offline/_cdn/_img/<id>_opt.svg",
+  "gestureVocabulary": "press, tap, hold, hold+press, combo, sequence, turn, move, type, play-pads, connect, observe"
+ }
+}

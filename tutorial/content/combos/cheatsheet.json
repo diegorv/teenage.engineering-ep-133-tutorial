@@ -1,0 +1,699 @@
+[
+  {
+    "id": "cs-punch-7",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_7",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [7]: mute slicer: corta o som em pedacinhos rápidos, como se ele fosse silenciado e liberado várias vezes. Segundo o cheat sheet, a pressão no pad aumenta a velocidade dos cortes. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-8",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_8",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [8]: octave down: o som desce uma oitava. Segundo o cheat sheet, apertar o pad com mais força faz o som voltar para perto do tom original. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-9",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_9",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [9]: bit redux: deixa o som sujo e áspero ao reduzir a resolução (bits) do áudio. Segundo o cheat sheet, mais pressão reduz mais. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-4",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_4",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [4]: lpf: filtro que corta os agudos e deixa o som abafado. Segundo o cheat sheet, mais pressão baixa mais a frequência de corte. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-5",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_5",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [5]: hpf: filtro que corta os graves e deixa o som fino. Segundo o cheat sheet, mais pressão sobe mais a frequência de corte. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-6",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_6",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [6]: master fx send: manda mais som para o efeito mestre escolhido em [FX]. Segundo o cheat sheet, mais pressão manda mais. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-1",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_1",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [1]: beat repeat: repete um pedacinho da batida. Segundo o cheat sheet, mais pressão deixa o trecho repetido mais curto. As notas de versão do guia também chamam [FX] + [1] de beat repeat. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-2",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_2",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [2]: tape stop: o som desacelera como uma fita sendo parada. Segundo o cheat sheet, mais pressão reduz mais a velocidade, e a freada também atinge o clock MIDI enviado, então aparelhos sincronizados acompanham. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-3",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_3",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [3]: lpf tremolo: filtro passa-baixa que abre e fecha em pulsos. Segundo o cheat sheet, mais pressão acelera o tremolo. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-dot",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_DOT",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [.]: pitch mod: varia o tom do som de forma aleatória. Segundo o cheat sheet, mais pressão aumenta a aleatoriedade. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-0",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_0",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [0]: pad random: efeito de aleatoriedade, sem parâmetro anotado no cheat sheet. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.2"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-punch-enter",
+    "keys": [
+      {
+        "control": "FX",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      }
+    ],
+    "context": "Tocando, com o beat rodando",
+    "action": "Segure [FX] e aperte o pad [ENTER]: stutter: gagueira, o som se repete em disparos curtos. O cheat sheet não anota parâmetro de pressão. O guia diz que cada pad é um punch-in FX, mas não lista qual é qual.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-level",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_7",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem LEVEL impresso acima dele: o volume do pattern do grupo. É a função padrão do fader. Esse nome vem do rótulo impresso na caixa.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.5-fader"
+      }
+    ],
+    "provenance": "guide-image",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-pitch",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_8",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem PITCH impresso acima dele: o fader muda o tom do som em semitons. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-time",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_9",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem TIME impresso acima dele: o fader muda a velocidade de reprodução ou o esticamento do som. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-lpf",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_4",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem LPF impresso acima dele: o fader controla um filtro passa-baixa, que corta agudos. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-hpf",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_5",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem HPF impresso acima dele: o fader controla um filtro passa-alta, que corta graves. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-fx",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_6",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem →FX impresso acima dele: o fader controla quanto do grupo é enviado ao efeito. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-atk",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_1",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem ATK impresso acima dele: o fader muda o ataque do envelope, a rapidez com que o som chega ao volume máximo. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-rel",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_2",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem REL impresso acima dele: o fader muda o release do envelope, o tempo que o som leva para sumir. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-pan",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_3",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem PAN impresso acima dele: o fader muda a posição do som entre o lado esquerdo e o direito. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-tune",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_DOT",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem TUNE impresso acima dele: o fader faz um ajuste fino da afinação. O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-vel",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_0",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem VEL impresso acima dele: o fader muda a resposta do pad à força do toque (velocity). O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fader-mod",
+    "keys": [
+      {
+        "control": "FADER",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ENTER",
+        "intent": "press"
+      }
+    ],
+    "context": "Em qualquer momento, para o grupo escolhido",
+    "action": "Segure [FADER] e aperte o pad que tem MOD impresso acima dele: o fader controla modulação (LFO). O guia só diz que as opções estão impressas acima dos pads; o significado de cada uma vem do cheat sheet e vale conferir no aparelho.",
+    "category": "fader",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-tempo-nudge",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "hold",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "Tocando",
+    "action": "Segure [-] ou [+] durante a reprodução para deixar o andamento temporariamente mais lento ou mais rápido. Ao soltar, ele volta ao BPM definido. O guia não descreve isso.",
+    "category": "tempo",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-fx-off",
+    "keys": [
+      {
+        "control": "MINUS",
+        "intent": "press",
+        "or": [
+          "PLUS"
+        ]
+      }
+    ],
+    "context": "No menu FX",
+    "action": "Navegue com [-] e [+] pelos efeitos até a posição OFF para desligar o efeito mestre compartilhado. O guia não menciona essa posição.",
+    "category": "fx",
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-step-long-note",
+    "keys": [
+      {
+        "control": "RECORD",
+        "intent": "hold"
+      },
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "Parado, gravando passo a passo",
+    "action": "Segure [RECORD] e continue segurando o pad para gravar uma nota mais longa. O guia não fala de duração de nota nesse gesto.",
+    "category": "sequencer",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  },
+  {
+    "id": "cs-time-signature-xy",
+    "keys": [
+      {
+        "control": "MAIN",
+        "intent": "press"
+      },
+      {
+        "control": "TEMPO",
+        "intent": "press"
+      },
+      {
+        "control": "KNOB_X",
+        "intent": "turn",
+        "or": [
+          "KNOB_Y"
+        ]
+      }
+    ],
+    "context": "Em qualquer modo",
+    "action": "Depois de apertar [MAIN] e [TEMPO], o cheat sheet diz que [X] muda quantos tempos há por compasso e [Y] muda o valor do tempo (por exemplo 4 em 4/4). O guia só diz para usar os dois knobs, sem dizer qual faz o quê.",
+    "category": "tempo",
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4.1-time-signature"
+      }
+    ],
+    "provenance": "cheatsheet",
+    "inventoryIds": []
+  }
+]

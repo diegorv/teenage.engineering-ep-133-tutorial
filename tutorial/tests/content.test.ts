@@ -1,0 +1,85 @@
+// Checks the real content against the mirrored guide and the inventory in docs/inventory.
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { GUIDE_PAGES, type Content } from "../src/content/schema";
+import { PANEL_IDS } from "../src/lib/panel";
+import { validateContent } from "../src/lib/validate";
+
+const ROOT = join(__dirname, "..", "..");
+const STATIC = join(ROOT, "mirror/offline/static/guides/ep-133");
+const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
+const CONTENT = join(__dirname, "..", "content");
+const load = (name: string) => read(join(CONTENT, `${name}.json`));
+/** Every JSON file in a folder; arrays are concatenated, objects merged. */
+const loadDir = (dir: string) =>
+  readdirSync(join(CONTENT, dir))
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => read(join(CONTENT, dir, f)));
+
+function mirrorAnchors(): Record<string, Set<string>> {
+  if (!existsSync(STATIC)) throw new Error(`mirror missing at ${STATIC}; regenerate it with the scripts in tools/`);
+  const out: Record<string, Set<string>> = {};
+  for (const page of GUIDE_PAGES) {
+    const file =
+      page === "apps"
+        ? join(ROOT, "mirror/offline/apps/index.html")
+        : page === "index"
+          ? join(STATIC, "index.html")
+          : join(STATIC, page, "index.html");
+    out[page] = new Set([...readFileSync(file, "utf8").matchAll(/\sid="([^"]*)"/g)].map((m) => m[1]));
+  }
+  return out;
+}
+
+const content: Content = {
+  controls: load("controls"),
+  combos: loadDir("combos").flat(),
+  modes: load("modes"),
+  concepts: load("concepts"),
+  screen: load("screen"),
+  system: load("system"),
+  lessons: loadDir("lessons"),
+  quiz: load("quiz"),
+};
+
+describe("content", () => {
+  it("is consistent and every source resolves in the mirror", () => {
+    expect(validateContent(content, mirrorAnchors())).toEqual([]);
+  });
+
+  it("describes every element of the panel", () => {
+    const ids = new Set(content.controls.map((c) => c.id));
+    expect(PANEL_IDS.filter((id) => !ids.has(id))).toEqual([]);
+  });
+
+  it("covers every combo found in the guide", () => {
+    const inventory: { id: string }[] = read(join(ROOT, "docs/inventory/combos.json")).combos;
+    const exceptions: Record<string, string> = Object.assign({}, ...loadDir("coverage-exceptions"));
+    const covered = new Set(content.combos.flatMap((c) => c.inventoryIds));
+    const missing = inventory.map((c) => c.id).filter((id) => !covered.has(id) && !exceptions[id]);
+    expect(missing).toEqual([]);
+    for (const [id, reason] of Object.entries(exceptions)) expect(reason, id).toMatch(/\S{10}/);
+  });
+
+  it("has all 66 screen icons", () => {
+    expect(content.screen.filter((s) => s.kind === "icon")).toHaveLength(66);
+  });
+
+  it("has the beginner lessons", () => {
+    const ids = content.lessons.map((l) => l.id);
+    for (const id of ["primeiro-beat", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "salvar-backup"]) {
+      expect(ids).toContain(id);
+    }
+  });
+
+  it("has a practice quiz", () => {
+    expect(content.quiz.length).toBeGreaterThanOrEqual(30);
+  });
+
+  it("only uses guide pages that exist in the mirror", () => {
+    // apps is mirrored at /apps, outside the guide folder
+    expect(readdirSync(STATIC).filter((f) => f !== "index.html").length + 2).toBe(GUIDE_PAGES.length);
+  });
+});

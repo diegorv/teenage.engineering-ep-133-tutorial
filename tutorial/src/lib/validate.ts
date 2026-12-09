@@ -1,0 +1,139 @@
+import { GUIDE_PAGES, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
+import { controlsInText } from "./chips";
+import { createRegistry, isWildcard } from "./registry";
+
+/** Returns human-readable problems; an empty list means the content is consistent. */
+export function validateContent(c: Content, anchors: Record<string, Set<string>>): string[] {
+  const errors: string[] = [];
+  let reg: ReturnType<typeof createRegistry>;
+  try {
+    reg = createRegistry(c.controls);
+  } catch (e) {
+    return [String(e)];
+  }
+  const resolve = reg.resolve;
+
+  const unique = (what: string, ids: string[]) => {
+    const seen = new Set<string>();
+    for (const id of ids) {
+      if (seen.has(id)) errors.push(`duplicate ${what} id: ${id}`);
+      seen.add(id);
+    }
+  };
+  const sources = (where: string, refs: SourceRef[]) => {
+    for (const r of refs) {
+      if (!(GUIDE_PAGES as readonly string[]).includes(r.page)) errors.push(`${where}: unknown page ${r.page}`);
+      else if (r.anchor !== null && !anchors[r.page]?.has(r.anchor)) errors.push(`${where}: anchor ${r.page}#${r.anchor} not found`);
+    }
+  };
+  const traceable = (where: string, t: Traceable) => {
+    if (!t.sources.length && (t.provenance === "guide" || t.provenance === "guide-image")) errors.push(`${where}: no source`);
+    sources(where, t.sources);
+  };
+  const rich = (where: string, ...texts: (string | undefined)[]) => {
+    for (const text of texts) {
+      if (!text) continue;
+      for (const m of text.matchAll(/\[([^\[\]]+)\]/g)) if (!resolve(m[1])) errors.push(`${where}: unknown control token [${m[1]}]`);
+    }
+  };
+  const keys = (where: string, ks: KeyStep[]) => {
+    for (const k of ks)
+      for (const r of [k.control, ...(k.or ?? [])]) if (!isWildcard(r) && !reg.get(r)) errors.push(`${where}: unknown control ${r}`);
+  };
+
+  const comboIds = new Set(c.combos.map((x) => x.id));
+  const conceptIds = new Set(c.concepts.map((x) => x.id));
+  const screenIds = new Set(c.screen.map((x) => x.id));
+  const combo = (where: string, id: string) => {
+    if (!comboIds.has(id)) errors.push(`${where}: unknown combo ${id}`);
+  };
+
+  unique("control", c.controls.map((x) => x.id));
+  for (const x of c.controls) {
+    const w = `control ${x.id}`;
+    traceable(w, x);
+    rich(w, x.summary);
+    for (const f of x.functions) {
+      rich(w, f.context, f.action);
+      if (f.comboId) combo(w, f.comboId);
+    }
+  }
+
+  unique("combo", c.combos.map((x) => x.id));
+  for (const x of c.combos) {
+    const w = `combo ${x.id}`;
+    traceable(w, x);
+    keys(w, x.keys);
+    rich(w, x.action, x.context);
+  }
+
+  unique("mode", c.modes.map((x) => x.id));
+  for (const x of c.modes) {
+    const w = `mode ${x.id}`;
+    traceable(w, x);
+    keys(w, x.enter);
+    rich(w, x.summary);
+    for (const it of x.items) {
+      rich(w, it.title, it.text);
+      it.comboIds.forEach((id) => combo(w, id));
+    }
+  }
+
+  unique("concept", c.concepts.map((x) => x.id));
+  for (const x of c.concepts) {
+    const w = `concept ${x.id}`;
+    traceable(w, x);
+    rich(w, x.summary, x.body);
+    for (const id of x.related) if (!conceptIds.has(id)) errors.push(`${w}: unknown related concept ${id}`);
+  }
+
+  unique("screen", c.screen.map((x) => x.id));
+  for (const x of c.screen) {
+    const w = `screen ${x.id}`;
+    traceable(w, x);
+    rich(w, x.meaning, x.when);
+  }
+
+  unique("setting", c.system.settings.map((x) => x.code));
+  for (const x of c.system.settings) {
+    traceable(`setting ${x.code}`, x);
+    rich(`setting ${x.code}`, x.meaning);
+  }
+  unique("effect", c.system.effects.map((x) => x.id));
+  for (const x of c.system.effects) {
+    traceable(`effect ${x.id}`, x);
+    rich(`effect ${x.id}`, x.summary, x.x, x.y);
+  }
+  unique("topic", c.system.topics.map((x) => x.id));
+  for (const x of c.system.topics) {
+    const w = `topic ${x.id}`;
+    traceable(w, x);
+    rich(w, x.body);
+    x.comboIds.forEach((id) => combo(w, id));
+  }
+
+  unique("lesson", c.lessons.map((x) => x.id));
+  for (const l of c.lessons) {
+    sources(`lesson ${l.id}`, l.sources);
+    rich(`lesson ${l.id}`, l.goal, ...l.prerequisites);
+    if (!l.steps.length) errors.push(`lesson ${l.id}: no steps`);
+    unique(`lesson ${l.id} step`, l.steps.map((s) => s.id));
+    for (const s of l.steps) {
+      const w = `lesson ${l.id}/${s.id}`;
+      traceable(w, s);
+      keys(w, s.controls);
+      rich(w, s.text, s.tip, s.warning, s.expect?.text);
+      const lit = new Set(s.controls.flatMap((k) => [k.control, ...(k.or ?? [])]));
+      for (const id of controlsInText(s.text, resolve)) if (!lit.has(id)) errors.push(`${w}: ${id} is named but not highlighted`);
+      for (const icon of s.expect?.icons ?? []) if (!screenIds.has(icon)) errors.push(`${w}: unknown screen item ${icon}`);
+    }
+  }
+
+  unique("quiz", c.quiz.map((x) => x.id));
+  for (const q of c.quiz) {
+    combo(`quiz ${q.id}`, q.comboId);
+    rich(`quiz ${q.id}`, q.question, q.explanation);
+  }
+
+  return errors;
+}

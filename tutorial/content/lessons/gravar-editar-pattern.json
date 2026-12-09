@@ -1,0 +1,892 @@
+{
+  "id": "gravar-editar-pattern",
+  "order": 4,
+  "title": "Gravar e editar um pattern",
+  "level": 2,
+  "goal": "Você vai gravar um pattern de bateria de 2 compassos ao vivo, corrigir e ajustar notas passo a passo, e ter uma cópia dele pronta para variar.",
+  "minutes": 30,
+  "prerequisites": [
+    "Ter feito a lição \"Seu primeiro beat\" (primeiro-beat).",
+    "Um projeto com sons de bateria carregados nos pads do grupo A: bumbo, caixa, chimbal e mais dois sons em pads livres, como palmas e prato (no modo SOUND, como na lição \"Seu primeiro beat\"; a percussão fica nos samples 300 a 399). Os passos de overdub e de gravar num passo usam esses sons extras.",
+    "Fones ou caixa de som ligados para ouvir o andamento e a contagem."
+  ],
+  "sources": [
+    {
+      "page": "play-and-record",
+      "anchor": "9.1-live-record"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.2-step-sequence"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.5-copy-paste"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.6-erase-undo"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.7-offset-notes"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.4-timing"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.4.1-note-repeat"
+    },
+    {
+      "page": "functions",
+      "anchor": "10.4.2-timing-correct"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.3-main"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+  ],
+  "steps": [
+    {
+      "id": "ir-para-main",
+      "text": "Aperte [MAIN]. O MAIN é a \"página inicial\" do K.O. II: é daqui que você grava e edita os patterns. Um pattern é a sequência de notas que um grupo toca em loop.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra a posição atual (compasso.tempo.passo), por exemplo 1.1.1.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-grupo-a",
+      "text": "Aperte [A]. Você escolhe o grupo A, onde estão os sons de bateria.",
+      "controls": [
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Os pads passam a tocar os sons do grupo A.",
+        "icons": [
+          "icon.group-a"
+        ]
+      },
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.1-groups"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "pattern-novo",
+      "text": "Segure [SHIFT] e aperte [A]. O K.O. II procura o próximo pattern vazio, então você começa do zero sem apagar o beat da lição anterior.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Se você der [PLAY] agora, o grupo A fica em silêncio: o pattern está vazio."
+      },
+      "tip": "Cada grupo guarda até 99 patterns. O guia não diz com todas as letras que o pattern novo é do grupo selecionado; por isso escolhemos o grupo A antes.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.1-groups"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-timing",
+      "text": "Aperte [TIMING]. Aqui você escolhe o intervalo de notas: em quantos passos cada compasso é dividido.",
+      "controls": [
+        {
+          "control": "TIMING",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o intervalo atual. O valor padrão é 16 (1/16, ou seja, 16 passos por compasso)."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "intervalo-de-notas",
+      "text": "Gire [X] para ver as opções e deixe em 16. As opções vão de 1 (1 passo por compasso) até 32 (32 passos); 8T e 16T são tercinas, com 12 e 24 passos por compasso.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O número no visor muda a cada clique do knob. Termine com 16 no visor."
+      },
+      "tip": "Intervalo maior (32) dá mais detalhe; intervalo menor (8, 4) deixa a gravação passo a passo mais rápida. O knob [Y] ajusta o swing, que só vale para 8 e 16. Intervalo e swing valem para o que você gravar depois, não para o que já está gravado.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        },
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.7-timing"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tempo-livre",
+      "text": "Aperte [+] para escolher tempo livre. Em tempo livre, o K.O. II grava as notas exatamente quando você toca; mais à frente você vai corrigir só o que ficou fora do lugar.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Acende o ícone FREE no visor.",
+        "icons": [
+          "icon.free-time"
+        ]
+      },
+      "tip": "[−] escolhe quantizado (ícone Q): tudo o que você gravar \"gruda\" no passo mais próximo. O guia não diz qual dos dois vem ligado de fábrica.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4-timing"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main-1",
+      "text": "Aperte [MAIN] para sair da página TIMING. Seus ajustes ficam valendo.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor volta a mostrar a posição, por exemplo 1.1.1.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main",
+          "note": "O guia não diz como sair do TIMING; usamos o MAIN, a 'tela inicial'."
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "armar-gravacao",
+      "text": "Com o K.O. II parado, aperte e solte [RECORD]. Isso \"arma\" a gravação: o aparelho fica pronto para gravar, mas ainda não começou.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone de gravação pisca: a gravação está armada.",
+        "icons": [
+          "icon.record"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tamanho-do-pattern",
+      "text": "Aperte [+] uma vez. O pattern passa de 1 para 2 compassos, e sobra espaço para variar o beat.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o tamanho do pattern: Ln.2 (2 compassos).",
+        "display": "Ln.2"
+      },
+      "tip": "[−] diminui o tamanho. Cada grupo aceita patterns de até 99 compassos. Com o pattern tocando, o gesto é outro: segure [RECORD] e aperte [−] ou [+].",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS com o aparelho parado. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD (armar) e depois MINUS/PLUS; segurar RECORD + MINUS/PLUS é o gesto para mudar o tamanho com o pattern tocando."
+    },
+    {
+      "id": "gravar-com-contagem",
+      "text": "Aperte [PLAY]. Você ouve uma contagem de 4 tempos e a gravação começa.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Depois da contagem, os ícones de gravação e de play ficam acesos e a posição no visor avança.",
+        "icons": [
+          "icon.record",
+          "icon.play"
+        ]
+      },
+      "tip": "Se quiser gravar sem contagem, da próxima vez aperte [RECORD] e [PLAY] juntos.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tocar-bumbo-caixa",
+      "text": "Toque os [PAD] do bumbo e da caixa no ritmo. O pattern fica em loop e tudo o que você toca é gravado; toque por uma ou duas voltas.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Na volta seguinte do loop, você ouve suas notas tocando sozinhas."
+      },
+      "tip": "Não se preocupe se uma batida sair atrasada: você vai corrigir isso com o timing correct.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "note-repeat",
+      "text": "Ainda gravando, segure [TIMING] e segure o [PAD] do chimbal por um compasso. É o note repeat: o pad se repete sozinho no intervalo escolhido (1/16) e as repetições são gravadas.",
+      "controls": [
+        {
+          "control": "TIMING",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "Você ouve o chimbal repetindo em 16 passos por compasso enquanto segura."
+      },
+      "tip": "Com a sensibilidade à força ligada (velocity, nas configurações do sistema), o note repeat responde à pressão no pad.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4.1-note-repeat"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.2",
+          "note": "Changelog 2.0.2: note repeats são gravados só para o grupo selecionado."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "parar-gravacao",
+      "text": "Aperte [RECORD]. A gravação para, mas o beat continua tocando.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone de gravação apaga; o play continua aceso.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "overdub",
+      "text": "Com o beat tocando, segure [RECORD] e toque outro [PAD] (por exemplo, palmas). Isso é overdub: você soma notas novas sem apagar as que já estão lá.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "As novas notas entram no loop junto com o bumbo, a caixa e o chimbal."
+      },
+      "tip": "Solte [RECORD] para parar de gravar.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "apagar-tocando",
+      "text": "Ainda tocando, segure [ERASE] e segure o [PAD] das palmas por uma volta. As notas desse pad são apagadas conforme o pattern passa por elas.",
+      "controls": [
+        {
+          "control": "ERASE",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
+        "icons": [
+          "icon.umbrella"
+        ]
+      },
+      "tip": "Dá para segurar vários pads ao mesmo tempo com [ERASE] para apagar todos de uma vez.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "parar",
+      "text": "Aperte [PLAY] para parar o beat.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O som para e o ícone de play apaga."
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "desfazer",
+      "text": "Segure [SHIFT] e aperte [B]. É o desfazer (undo): ele desfaz a última mudança, aqui o apagar das palmas.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Aperte [PLAY] para conferir: as palmas devem estar de volta. Pare de novo com [PLAY] antes do próximo passo."
+      },
+      "tip": "O guarda-chuva aceso no visor significa que existe algo para desfazer.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ir-para-inicio",
+      "text": "Com o beat parado, segure [SHIFT] e segure [−] até o visor mostrar 1.1.1. Assim você vai para o primeiro passo do pattern.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "MINUS",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra 1.1.1: compasso 1, tempo 1, passo 1.",
+        "display": "1.1.1"
+      },
+      "tip": "[SHIFT] com [−] ou [+] pula de compasso em compasso.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.5-copy-paste"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "andar-passos",
+      "text": "Aperte [+] para andar um passo para frente. Agora você está no modo passo a passo (step sequencer), editando o pattern com ele parado.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra 1.1.2. Os pads que têm nota gravada neste passo acendem.",
+        "display": "1.1.2"
+      },
+      "tip": "[−] volta um passo. Ande pelo pattern e veja onde estão suas notas.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-no-passo",
+      "text": "Segure [RECORD] e aperte o [PAD] de um som que você ainda não usou (um prato, por exemplo). Ele é gravado exatamente neste passo, sem precisar tocar no tempo.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O pad acende: há uma nota dele neste passo."
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "velocity-do-passo",
+      "text": "Segure [SHIFT] e gire [X]. Você muda a velocity (a força da batida) de todas as notas deste passo: mais força, som mais alto.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra VEL enquanto você gira.",
+        "display": "VEL"
+      },
+      "tip": "[SHIFT] com o knob [Y] muda a duração das notas do passo (o visor mostra DUR): de 1 tick até 1 compasso.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "empurrar-nota",
+      "text": "Segure [SHIFT] e o mesmo [PAD], depois aperte [+] algumas vezes. A nota desse pad anda um pouco para frente.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        },
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Ao tocar o pattern, o prato soa um pouquinho mais tarde."
+      },
+      "tip": "Em tempo livre, cada toque move a nota 1 tick (cada passo tem 24 ticks), por isso a mudança é sutil. Em quantizado, cada toque move a nota um passo inteiro.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.7-offset-notes"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "apagar-pad-inteiro",
+      "text": "Ainda parado, segure [ERASE] e segure o mesmo [PAD] até TRK piscar no visor. Todas as notas desse pad neste pattern são apagadas.",
+      "controls": [
+        {
+          "control": "ERASE",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "text": "TRK pisca no visor e o prato some do pattern.",
+        "display": "TRK",
+        "icons": [
+          "icon.erase"
+        ]
+      },
+      "warning": "Isso apaga o pad no pattern inteiro, não só neste passo. Para recuperar, use o desfazer logo em seguida: segure [SHIFT] e aperte [B].",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "desfazer-apagar-pad",
+      "text": "Segure [SHIFT] e aperte [B] para trazer as notas do prato de volta.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "As notas do prato voltam ao pattern."
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "abrir-timing-correct",
+      "text": "Segure [SHIFT] e aperte [TIMING]. Abre o timing correct, que corrige o tempo de um pad só, sem mexer no resto do beat.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "TIMING",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor muda para a página do timing correct."
+      },
+      "tip": "Os dois próximos passos só funcionam dentro do timing correct. Sem ele, segurar um pad e apertar [−] ou [+] não move todas as notas do pad.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4.2-timing-correct"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.7-offset-notes"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "quantizar-pad",
+      "text": "Com o beat parado, aperte o [PAD] do bumbo. Todas as notas do bumbo são puxadas para o passo mais próximo (quantizadas); caixa e chimbal continuam como você tocou.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Toque o pattern: o bumbo agora cai certinho no tempo."
+      },
+      "tip": "Neste modo, o knob [X] escolhe para qual intervalo as notas serão corrigidas, e o [Y] ajusta o swing quando o intervalo é 8 ou 16. Com o beat tocando, segurar um pad corrige só as notas que tocarem enquanto você segura.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4.2-timing-correct"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "deslocar-pad-inteiro",
+      "text": "Ainda no timing correct, segure o [PAD] da caixa e aperte [−] uma vez. Todas as notas da caixa andam 1 tick para trás.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "hold"
+        },
+        {
+          "control": "MINUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A caixa inteira fica levemente adiantada. Aperte [+] para devolver."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.4.2-timing-correct"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.7-offset-notes"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Notas da versão 2.5: per-pad time shift move todas as notas da trilha em 1 tick."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-main-2",
+      "text": "Aperte [MAIN] para sair do timing correct.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor volta a mostrar a posição no pattern.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main",
+          "note": "O guia não diz como sair do timing correct; usamos o MAIN, a 'tela inicial'."
+        }
+      ],
+      "provenance": "inferred"
+    },
+    {
+      "id": "copiar-pattern",
+      "text": "Segure [SHIFT] e aperte [C] duas vezes. Uma vez copia só o compasso atual (BAR); duas vezes copia o pattern inteiro (PTN).",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_C",
+          "intent": "double"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra PTN e o ícone de copiar acende.",
+        "display": "PTN",
+        "icons": [
+          "icon.copy"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.5-copy-paste"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "pattern-novo-para-copia",
+      "text": "Segure [SHIFT] e aperte [A] para ir a um pattern vazio do grupo A.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_A",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O grupo A agora está num pattern vazio."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "colar-pattern",
+      "text": "Segure [SHIFT] e aperte [D] para colar. O pattern copiado entra no pattern vazio.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone de colar acende. Aperte [PLAY]: você ouve o mesmo beat, agora numa cópia.",
+        "icons": [
+          "icon.paste"
+        ]
+      },
+      "tip": "Mude a cópia à vontade: o original continua guardado. Para voltar a ele, segure [A] e aperte [−].",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.5-copy-paste"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "resumo",
+      "text": "Pronto! Você gravou ao vivo com contagem, escolheu intervalo e tempo livre, mudou o tamanho do pattern, usou note repeat e overdub, apagou e desfez, editou passo a passo (velocity, duração, empurrar nota), corrigiu um pad com o timing correct e copiou o pattern. Na próxima lição, \"Scenes e song: montar uma música\", você junta patterns em scenes para montar a estrutura da música.",
+      "controls": [],
+      "tip": "Para apagar um pattern inteiro: segure [ERASE] e o botão do grupo até PTN piscar. Lembre de dar commit ([SHIFT] + [MAIN]) quando gostar do resultado.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

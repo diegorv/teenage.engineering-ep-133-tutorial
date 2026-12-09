@@ -1,0 +1,3775 @@
+{
+ "combos": [
+  {
+   "id": "group-select",
+   "keys": [
+    "GROUPA",
+    "GROUPB",
+    "GROUPC",
+    "GROUPD"
+   ],
+   "gesture": "press",
+   "context": "any (MAIN / SOUND / SAMPLE modes)",
+   "action": "Select one of 4 groups (each 99 patterns, 12 sounds); in SOUND mode select a group then a pad to load a sample onto it.",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.1-groups"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "pads-number-entry",
+   "keys": [
+    "PAD:0-9",
+    "PAD:.",
+    "PAD:ENTER"
+   ],
+   "gesture": "press",
+   "context": "any numeric entry (sound number, scene, pattern, BPM, system codes)",
+   "action": "The 12 pads also work as a number pad (0-9, '.', ENTER) when a value is being typed.",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    }
+   ]
+  },
+  {
+   "id": "minus-plus-general",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Central controls: switch scenes/patterns, adjust pattern length, step to next/previous step, move to next bar, browse effects, nudge notes, adjust tempo, choose sounds.",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.3-minus-and-plus"
+    }
+   ]
+  },
+  {
+   "id": "shift-modifier-general",
+   "keys": [
+    "SHIFT",
+    "any"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "SHIFT is the gateway to other functions/menus and works with almost every button (example: SOUND = SOUND mode, SHIFT+SOUND = SOUND EDIT).",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.4-shift"
+    }
+   ]
+  },
+  {
+   "id": "fader-default-level",
+   "keys": [
+    "FADER"
+   ],
+   "gesture": "move",
+   "context": "any (default assignment)",
+   "action": "By default the fader controls group volume (level).",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.5-fader"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ]
+  },
+  {
+   "id": "fader-hold-select-function",
+   "keys": [
+    "FADER",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold FADER, press pad (assignments printed above pads)",
+   "context": "any",
+   "action": "Hold FADER and choose a pad (options printed above the pads) to select what the fader controls for the current group.",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.5-fader"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ]
+  },
+  {
+   "id": "shift-knob-fine-adjust",
+   "keys": [
+    "SHIFT",
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "any",
+   "action": "Holding SHIFT while turning KNOBX or KNOBY makes the knobs react slower for precise adjustments.",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.6-x-and-y"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while turning"
+  },
+  {
+   "id": "knobs-general",
+   "keys": [
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "any",
+   "action": "Control the parameters of the current mode (FX levels, tempo, swing, compressor speed, etc.).",
+   "sources": [
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.6-x-and-y"
+    }
+   ]
+  },
+  {
+   "id": "sample-enter",
+   "keys": [
+    "SAMPLE"
+   ],
+   "gesture": "press",
+   "gestureDetail": "press SAMPLE; in how-to also called 'enter the sampler'",
+   "context": "any",
+   "action": "Enter sample mode (buttons light and LEDs blink).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.11-record-a-sample-using-usb-audio"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "mono-samples"
+    }
+   ]
+  },
+  {
+   "id": "sample-hold-pad-record",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "context": "SAMPLE mode",
+   "action": "Press and hold a pad to record a sample to it; release stops recording (non hands-free).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "mono-samples"
+    }
+   ]
+  },
+  {
+   "id": "sample-audition-pad",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "press",
+   "context": "SAMPLE mode (after recording)",
+   "action": "Push a recorded pad again to audition the sample.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "sample-source-select",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "gestureDetail": "how-to 12.10/12.11: PLUS selects resampling / usb as source; whats-new: press PLUS until RSP shows",
+   "context": "SAMPLE mode",
+   "action": "Choose sample source: mic, line in mono/stereo (in), resample mono/stereo (rsp), line in L (L.IN), line in R (R.IN), usb mono/stereo.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.11-record-a-sample-using-usb-audio"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "resampling"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "mono-samples"
+    }
+   ]
+  },
+  {
+   "id": "sample-input-level",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SAMPLE mode",
+   "action": "Input level.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    }
+   ]
+  },
+  {
+   "id": "sample-threshold",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SAMPLE mode",
+   "action": "Recording threshold (recording starts only when sound exceeds it).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    }
+   ]
+  },
+  {
+   "id": "sample-retake",
+   "keys": [
+    "SAMPLE"
+   ],
+   "gesture": "press",
+   "context": "SAMPLE mode (after recording a pad)",
+   "action": "Press SAMPLE again to retake the sample.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    }
+   ],
+   "unverified": true,
+   "note": "Guide text is 'record something that's not quite right? ... pressing sample again and retaking it'; exact gesture only in illustration."
+  },
+  {
+   "id": "sample-hands-free-start",
+   "keys": [
+    "SHIFT",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "SHIFT + pad; with RSP source can then switch groups to sample another group",
+   "context": "SAMPLE mode",
+   "action": "Hands-free sampling: KO II holds the pad for you; recording continues until stopped.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "hands-free-sampling"
+    }
+   ]
+  },
+  {
+   "id": "sample-resample-pattern",
+   "keys": [
+    "SHIFT",
+    "PAD:any",
+    "PLAY"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "hold SHIFT + pad, then press PLAY",
+   "context": "SAMPLE mode, resample source",
+   "action": "Engage hands-free sampling (SHIFT+pad) then press PLAY: samples the length of the currently selected pattern.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "resampling"
+    }
+   ]
+  },
+  {
+   "id": "sample-resample-bars",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "SAMPLE mode, hands-free engaged (before PLAY)",
+   "action": "Choose the number of bars to resample; samples that many bars once PLAY is pressed.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "hands-free-sampling"
+    }
+   ],
+   "note": "2.0.1 fix: changing fixed recording length with -/+ is prevented after recording has started."
+  },
+  {
+   "id": "sample-stop-hands-free",
+   "keys": [
+    "SAMPLE"
+   ],
+   "gesture": "press",
+   "context": "SAMPLE mode, while a hands-free sample is recording",
+   "action": "Stop hands-free sampling.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "hands-free-sampling"
+    }
+   ]
+  },
+  {
+   "id": "sample-exit",
+   "keys": [
+    "MAIN"
+   ],
+   "gesture": "press",
+   "context": "SAMPLE mode",
+   "action": "Exit sample mode.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "sample-delete-permanent",
+   "keys": [
+    "ERASE",
+    "SOUND"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold ERASE + SOUND (9.6: until SND blinks)",
+   "context": "any (selected sample)",
+   "action": "Hold ERASE+SOUND until SND blinks to permanently delete the currently selected sample from device memory.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "sample-explicit-destination",
+   "keys": [
+    "SOUND",
+    "PAD:0-9",
+    "PAD:ENTER",
+    "SAMPLE"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "hold SOUND, type digits, ENTER, then SAMPLE",
+   "context": "SOUND then SAMPLE",
+   "action": "Choose an explicit sample slot destination: hold SOUND, type a number on the pads (e.g. 3-0-3), press ENTER, then hit SAMPLE.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    }
+   ]
+  },
+  {
+   "id": "sample-usb-source",
+   "keys": [
+    "SAMPLE",
+    "PLUS",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "context": "SAMPLE mode with USB audio host connected",
+   "action": "Select USB as sound source with PLUS, then press a pad to sample audio coming from the computer/phone.",
+   "os": "2.5",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.11-record-a-sample-using-usb-audio"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "usb-audio"
+    }
+   ]
+  },
+  {
+   "id": "sample-mono-record",
+   "keys": [
+    "SAMPLE",
+    "MINUS",
+    "PLUS",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "context": "SAMPLE mode",
+   "action": "Record a mono sample (up to 40 s): press SAMPLE, choose a mono source with -/+, hold a pad.",
+   "os": "2.5",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "mono-samples"
+    }
+   ]
+  },
+  {
+   "id": "sample-rate-setting",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "PLUS",
+    "ENTER",
+    "MINUS"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "SHIFT+ERASE, PLUS to smp, ENTER, ENTER, then -/+",
+   "context": "system settings",
+   "action": "Open system settings, PLUS to 'smp', ENTER, 'rec', ENTER, then -/+ to choose lo/mid/hi recording rate.",
+   "os": "2.5",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "choose-your-sample-rate"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ],
+   "note": "Direct codes 500/501/502 (see system-code-entry)."
+  },
+  {
+   "id": "resample-chord-workflow",
+   "keys": [
+    "SOUND",
+    "PAD:any",
+    "MAIN",
+    "KEYS",
+    "SAMPLE",
+    "PLUS",
+    "PAD:any",
+    "SHIFT",
+    "SAMPLE"
+   ],
+   "gesture": "sequence",
+   "context": "how-to workflow",
+   "action": "Resample a chord: pick sound, KEYS mode, SAMPLE, PLUS to resampling, choose destination group pad, SHIFT+pad to start hands-free, play chord in the source group, press SAMPLE to stop.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    }
+   ],
+   "note": "Multi-step recipe; atomic steps are in the entries above."
+  },
+  {
+   "id": "tempo-match-listen",
+   "keys": [
+    "SAMPLE",
+    "TEMPO"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold SAMPLE and TEMPO; 8.2.4 says it finds tempo of incoming audio for sample BPM",
+   "context": "any",
+   "action": "Hold SAMPLE+TEMPO to listen to incoming audio (mic/line-in), detect its tempo, display it and set project tempo.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4.2-tempo-match"
+    },
+    {
+     "page": "modes",
+     "anchor": "8.2.4-time"
+    }
+   ]
+  },
+  {
+   "id": "chop-enter",
+   "keys": [
+    "SHIFT",
+    "SAMPLE"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "SHIFT+SAMPLE = CHOP: enter chop (auto-chop / live chop).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "auto-chop"
+    }
+   ]
+  },
+  {
+   "id": "chop-auto-select-group",
+   "keys": [
+    "GROUPA",
+    "GROUPB",
+    "GROUPC",
+    "GROUPD"
+   ],
+   "gesture": "press",
+   "context": "CHOP mode",
+   "action": "Select the group to auto-chop into (resets pad assignments of that group).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    }
+   ]
+  },
+  {
+   "id": "chop-slices",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "CHOP mode (auto-chop)",
+   "action": "Choose the number of slices; auto-detected chop points fill pads bottom-left to top-right.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "auto-chop"
+    }
+   ]
+  },
+  {
+   "id": "chop-mode-switch",
+   "keys": [
+    "GROUP:any",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold group pad, then -/+ (whats-new: select 'EQU', release group pad, then -/+ for slice count)",
+   "context": "CHOP mode",
+   "action": "Hold the same group pad and press -/+ to switch between equal-length and attack mode auto chop.",
+   "os": "2.5",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "auto-chop"
+    }
+   ],
+   "conflict": "whats-new describes: hold a group pad, -/+ to pick EQU, let go, then -/+ for number of slices; functions describes selecting group then -/+ for slices and holding group pad for mode. Compatible but worded differently.",
+   "note": "Any of GROUPA-GROUPD (the one selected)."
+  },
+  {
+   "id": "chop-live",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "press",
+   "context": "CHOP mode (while sample plays)",
+   "action": "Live chop: press pads while the sample plays; break assigned from timing between presses.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    }
+   ]
+  },
+  {
+   "id": "chop-in-out-points",
+   "keys": [
+    "PAD:any",
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "CHOP mode (pad selected)",
+   "action": "Select a pad and turn KNOBX/KNOBY to set precise start and end points of the chop.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    }
+   ]
+  },
+  {
+   "id": "chop-in-out-fine",
+   "keys": [
+    "SHIFT",
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "CHOP mode",
+   "action": "Hold SHIFT while turning KNOBX/KNOBY for finer in/out control.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.3-chop"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while turning"
+  },
+  {
+   "id": "chop-between-groups",
+   "keys": [
+    "GROUPA",
+    "PAD:any",
+    "GROUPB",
+    "SHIFT",
+    "SAMPLE"
+   ],
+   "gesture": "sequence",
+   "context": "SOUND/CHOP",
+   "action": "Chop a sample from one group into another: press GROUPA, select sound by pad, press GROUPB, CHOP.",
+   "os": "2.0.1",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "2.0.1"
+    }
+   ],
+   "unverified": true,
+   "note": "Whats-new example: 'Press (groupa), select a sound by pressing pad, press (groupB), CHOP!'"
+  },
+  {
+   "id": "timing-enter",
+   "keys": [
+    "TIMING"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Open TIMING page (note interval, swing, quantize/free).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "timing-note-interval",
+   "keys": [
+    "TIMING",
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "gestureDetail": "press TIMING then turn KNOBX",
+   "context": "TIMING",
+   "action": "Set note interval (1/1, 1/2, 1/4, 1/8, 1/8T, 1/16, 1/16T, 1/32).",
+   "os": "1/1, 1/2, 1/4 intervals added in 2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.7-timing"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "larger-note-intervals"
+    }
+   ]
+  },
+  {
+   "id": "timing-swing",
+   "keys": [
+    "TIMING",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "TIMING (only 1/8 and 1/16)",
+   "action": "Set swing.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "timing-quantize-free",
+   "keys": [
+    "TIMING",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "TIMING",
+   "action": "MINUS = quantize, PLUS = free time.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4-timing"
+    }
+   ]
+  },
+  {
+   "id": "note-repeat",
+   "keys": [
+    "TIMING",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "context": "any (playing/recording)",
+   "action": "Hold TIMING and press a pad to trigger note repeat at the chosen note interval (pressure sensitive if velocity enabled).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "note-repeat-latch",
+   "keys": [
+    "TIMING",
+    "SHIFT",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "press TIMING, then hold SHIFT + pad; same combo again to release",
+   "context": "any",
+   "action": "Held (latched) note repeat: press TIMING, then hold SHIFT and press a pad; repeating the combination on the same pad disengages it.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "larger-note-intervals"
+    }
+   ],
+   "conflict": "whats-new worded as 'hold SHIFT while in timing to latch the note repeat'; functions says press TIMING then hold SHIFT and press pad.",
+   "note": "Note repeat 1 (1/1) can play back a sampled loop."
+  },
+  {
+   "id": "arpeggio",
+   "keys": [
+    "KEYS",
+    "TIMING",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "KEYS, then hold TIMING + several pads",
+   "context": "KEYS mode, oneshot or legato sound",
+   "action": "Press KEYS to engage keys mode, then hold TIMING and press multiple pads: notes are arpeggiated in press order.",
+   "os": "2.5",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.1-note-repeat"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "arpeggio"
+    }
+   ]
+  },
+  {
+   "id": "timing-correct-enter",
+   "keys": [
+    "SHIFT",
+    "TIMING"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "Open TIMING CORRECT.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.7-offset-notes"
+    }
+   ]
+  },
+  {
+   "id": "timing-correct-quantize-pad",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "press",
+   "context": "TIMING CORRECT, stopped",
+   "action": "Quantize all steps recorded to that pad.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    }
+   ]
+  },
+  {
+   "id": "timing-correct-live-quantize",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "context": "TIMING CORRECT, playing",
+   "action": "Hold a pad during playback to quantize notes played while held (display shows number corrected).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    }
+   ]
+  },
+  {
+   "id": "timing-correct-offset-all",
+   "keys": [
+    "PAD:any",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "TIMING CORRECT",
+   "action": "Hold a pad and press -/+ to move all notes on that pad back/forward.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.7-offset-notes"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "note": "Whats-new: shifts all notes in that track by one tick ('per-pad time shift')."
+  },
+  {
+   "id": "timing-correct-interval",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "TIMING CORRECT",
+   "action": "Note interval to correct to.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    }
+   ]
+  },
+  {
+   "id": "timing-correct-swing",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "TIMING CORRECT (interval 8 or 16)",
+   "action": "Swing.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.4.2-timing-correct"
+    }
+   ]
+  },
+  {
+   "id": "loop-enter",
+   "keys": [
+    "SHIFT",
+    "TEMPO"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "press, or hold both to set length",
+   "context": "any (playing)",
+   "action": "Create a loop. Holding SHIFT+TEMPO sets the loop length: loop starts when both are held, ends when released.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    }
+   ]
+  },
+  {
+   "id": "loop-slide",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "LOOP",
+   "action": "Slide loop position (tempo locked).",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    }
+   ]
+  },
+  {
+   "id": "loop-length",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "LOOP",
+   "action": "Set loop length.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    }
+   ]
+  },
+  {
+   "id": "loop-exit-direct",
+   "keys": [
+    "TEMPO"
+   ],
+   "gesture": "press",
+   "context": "LOOP",
+   "action": "Exit loop immediately.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    }
+   ]
+  },
+  {
+   "id": "loop-exit-bar",
+   "keys": [
+    "MAIN"
+   ],
+   "gesture": "press",
+   "context": "LOOP",
+   "action": "Exit loop on the next bar.",
+   "sources": [
+    {
+     "page": "functions",
+     "anchor": "10.5-loop"
+    }
+   ]
+  },
+  {
+   "id": "sound-enter",
+   "keys": [
+    "SOUND"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Enter SOUND mode (assign samples to pads, delete, amplitude/pitch).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "sound-change-sample",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "SOUND mode (pad selected)",
+   "action": "Change the sound on the selected pad.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "sound-enter-number",
+   "keys": [
+    "SOUND",
+    "PAD:0-9"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold SOUND, press digit pads (ENTER pad to confirm in sample-destination pro-tip)",
+   "context": "any",
+   "action": "Hold SOUND and type the sample number on the pads.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    },
+    {
+     "page": "functions",
+     "anchor": "10.1-sample"
+    }
+   ]
+  },
+  {
+   "id": "sound-preview-name",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "context": "SOUND mode",
+   "action": "Hold a pad to preview the sample name (only if imported/renamed via EP Sample Tool).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    }
+   ]
+  },
+  {
+   "id": "sound-amp",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND mode",
+   "action": "Amplitude (AMP).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    }
+   ]
+  },
+  {
+   "id": "sound-pitch",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND mode",
+   "action": "Pitch (PTC).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    }
+   ]
+  },
+  {
+   "id": "sound-jump-tens",
+   "keys": [
+    "SHIFT",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "SOUND mode",
+   "action": "Jump through sample numbers in tens.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.1-sound"
+    }
+   ]
+  },
+  {
+   "id": "sound-edit-enter",
+   "keys": [
+    "SHIFT",
+    "SOUND"
+   ],
+   "gesture": "hold+press",
+   "context": "SOUND mode (sound selected)",
+   "action": "Enter SOUND EDIT (6 edit modes).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2-sound-edit"
+    },
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.4-shift"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "reverse"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    }
+   ]
+  },
+  {
+   "id": "sound-edit-change-page",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "SOUND EDIT",
+   "action": "Navigate through edit modes (sound, trim, envelope, time, midi, mute group).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2-sound-edit"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "reverse"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    }
+   ]
+  },
+  {
+   "id": "sound-edit-save",
+   "keys": [
+    "SHIFT",
+    "SOUND"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold ~2 seconds",
+   "context": "SOUND EDIT (works during playback since 2.0.1)",
+   "action": "Hold SHIFT+SOUND for two seconds to save sound edits.",
+   "os": "2.0 (2 s hold); works during playback in 2.0.1",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2-sound-edit"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "2.0.1"
+    }
+   ]
+  },
+  {
+   "id": "sound-edit-play-mode",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > sound",
+   "action": "Play mode: oneshot / key / legato.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.1-sound-mode"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "arpeggio"
+    }
+   ]
+  },
+  {
+   "id": "sound-edit-pan",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > sound",
+   "action": "Pan.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.1-sound-mode"
+    }
+   ]
+  },
+  {
+   "id": "trim-start",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > trim",
+   "action": "Start point of the sample.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    }
+   ]
+  },
+  {
+   "id": "trim-length",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > trim",
+   "action": "Length of the sample.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    }
+   ]
+  },
+  {
+   "id": "trim-crop",
+   "keys": [
+    "SHIFT",
+    "SOUND"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold SHIFT+SOUND in trim page",
+   "context": "SOUND EDIT > trim",
+   "action": "Save trim points to the sample file (overwrites, cannot be undone).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.2-trim"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "conflict": "Same combo (hold SHIFT+SOUND) saves sound edits on other edit pages and permanently crops the file on the trim page; no hold duration given for crop."
+  },
+  {
+   "id": "trim-fine-adjust",
+   "keys": [
+    "SHIFT",
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > trim",
+   "action": "Holding SHIFT finetunes trim points (zooms to a 1 second window).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while turning"
+  },
+  {
+   "id": "envelope-attack",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > envelope",
+   "action": "Attack.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.3-envelope"
+    }
+   ]
+  },
+  {
+   "id": "envelope-release",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > envelope",
+   "action": "Release.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.3-envelope"
+    }
+   ]
+  },
+  {
+   "id": "time-stretch-mode",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > time",
+   "action": "Time stretch mode: BPM, BAR or reverse (REV).",
+   "os": "reverse added in 2.5",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.4-time"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "reverse"
+    }
+   ]
+  },
+  {
+   "id": "time-sample-tempo",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > time",
+   "action": "Sample tempo (BPM) or sample length (BAR).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.4-time"
+    }
+   ]
+  },
+  {
+   "id": "midi-channel-knob",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > midi",
+   "action": "MIDI channel for the pad.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.5-midi"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    }
+   ]
+  },
+  {
+   "id": "midi-root-note-knob",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "SOUND EDIT > midi",
+   "action": "MIDI root note.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.5-midi"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    }
+   ]
+  },
+  {
+   "id": "midi-pad-empty-000",
+   "keys": [
+    "SOUND",
+    "PAD:0-9"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold SOUND and type 000 on the pads",
+   "context": "any",
+   "action": "Setting a pad's value to '000' while holding SOUND creates an empty pad that can hold MIDI without stealing voices.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    }
+   ]
+  },
+  {
+   "id": "mute-group-add-pad",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "press",
+   "context": "SOUND EDIT > mute group (no pad selected: all pads flash)",
+   "action": "Press a pad to add it to the mute group (it lights up).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.2.6-mute-group"
+    }
+   ]
+  },
+  {
+   "id": "sound-copy-paste",
+   "keys": [
+    "SHIFT",
+    "GROUPC",
+    "GROUPD",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "SHIFT+GROUPC, pick pad, SHIFT+GROUPD",
+   "context": "SOUND mode",
+   "action": "Copy a sound from one pad to another: SHIFT+GROUPC copies from selected pad, select target pad, SHIFT+GROUPD pastes.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ]
+  },
+  {
+   "id": "sound-copy-paste-group",
+   "keys": [
+    "SHIFT",
+    "GROUPC",
+    "GROUPD"
+   ],
+   "gesture": "double-press",
+   "gestureDetail": "SHIFT+GROUPC twice; choose group; SHIFT+GROUPD",
+   "context": "SOUND mode",
+   "action": "Press SHIFT+GROUPC twice to copy all sounds in a group, select target group, SHIFT+GROUPD pastes them.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ],
+   "note": "The 9.5 section heading for this item reads 'per-pad pattern copy and paste' although the text describes copying all sounds in a group (heading looks mislabelled)."
+  },
+  {
+   "id": "main-enter",
+   "keys": [
+    "MAIN"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Enter MAIN mode (home screen: projects, scenes, patterns, record, perform).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.1-enable-velocity-sensitivity"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.8-live-input-fx"
+    }
+   ]
+  },
+  {
+   "id": "main-step-navigate",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "MAIN mode, stopped",
+   "action": "Navigate through steps (steps shown even beyond bar 10 since 2.0).",
+   "os": "step display beyond bar 10: 2.0",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "main-select-scene-step",
+   "keys": [
+    "MAIN",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "Hold MAIN and press -/+ to select scene 01-99.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ]
+  },
+  {
+   "id": "main-select-scene-number",
+   "keys": [
+    "MAIN",
+    "PAD:0-9"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold MAIN, type digits",
+   "context": "any",
+   "action": "Hold MAIN and type the scene number on the numpad.",
+   "os": "2.0 (any scene 1-99); single digit 2.0.2",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "2.0.2"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "main-select-pattern",
+   "keys": [
+    "GROUPA",
+    "GROUPB",
+    "GROUPC",
+    "GROUPD",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "hold GROUP, then -/+ or type digits",
+   "context": "MAIN mode",
+   "action": "Hold a group (or several) and press -/+ or type a number on pads to select pattern; multiple groups adjust all their patterns.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ]
+  },
+  {
+   "id": "main-new-pattern",
+   "keys": [
+    "SHIFT",
+    "GROUPA"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Find next available empty pattern (new pattern).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    }
+   ]
+  },
+  {
+   "id": "undo",
+   "keys": [
+    "SHIFT",
+    "GROUPB"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Undo (umbrella lights when an undo is possible).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "copy-bar",
+   "keys": [
+    "SHIFT",
+    "GROUPC"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Copy the current bar (press once).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ]
+  },
+  {
+   "id": "copy-pattern",
+   "keys": [
+    "SHIFT",
+    "GROUPC"
+   ],
+   "gesture": "double-press",
+   "gestureDetail": "press once for BAR and twice for pattern",
+   "context": "MAIN mode",
+   "action": "Copy the pattern (press SHIFT+GROUPC twice).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ]
+  },
+  {
+   "id": "paste",
+   "keys": [
+    "SHIFT",
+    "GROUPD"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Paste.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ]
+  },
+  {
+   "id": "shift-bar-navigate",
+   "keys": [
+    "SHIFT",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Navigate through bars.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.5-copy-paste"
+    }
+   ]
+  },
+  {
+   "id": "shift-minus-first-step",
+   "keys": [
+    "SHIFT",
+    "MINUS"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold until display shows '1. 1 .1'",
+   "context": "MAIN mode",
+   "action": "Hold SHIFT+MINUS until display shows 1.1.1: jumps to first step of the pattern.",
+   "sources": [
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "commit",
+   "keys": [
+    "SHIFT",
+    "MAIN"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Commit: duplicate the current scene so ideas can be saved before the next.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "project-change",
+   "keys": [
+    "MAIN",
+    "PAD:1-9"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "Hold MAIN and select pads 1-9 to change project (projects 6-9 are empty out of the box).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "main-input-gain",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "MAIN mode",
+   "action": "Input volume (input gain).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.8-live-input-fx"
+    }
+   ]
+  },
+  {
+   "id": "main-fx-send",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "MAIN mode",
+   "action": "Internal FX send level.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3-main"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.8-live-input-fx"
+    }
+   ]
+  },
+  {
+   "id": "song-editor-enter",
+   "keys": [
+    "MAIN",
+    "PAD:ENTER"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Hold MAIN and press the ENTER pad to enter the song list editor.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-position-step",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "song list editor",
+   "action": "PLUS = next song position, MINUS = previous.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-add-scene",
+   "keys": [
+    "SHIFT",
+    "GROUPA"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "'hold SHIFT and press GROUPA'",
+   "context": "song list editor",
+   "action": "Add a new scene to the song list.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ],
+   "note": "Outside the song editor SHIFT+GROUPA is 'new pattern'."
+  },
+  {
+   "id": "song-change-scene",
+   "keys": [
+    "SHIFT",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "song list editor",
+   "action": "Change the scene assigned to the current song position.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-cut-scene",
+   "keys": [
+    "SHIFT",
+    "GROUPC"
+   ],
+   "gesture": "hold+press",
+   "context": "song list editor",
+   "action": "Cut current scene to the clipboard.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-insert-scene",
+   "keys": [
+    "SHIFT",
+    "GROUPD"
+   ],
+   "gesture": "hold+press",
+   "context": "song list editor",
+   "action": "Insert scene into the selected song position.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-play",
+   "keys": [
+    "PLAY"
+   ],
+   "gesture": "press",
+   "context": "song list editor",
+   "action": "Play the song from the current song position.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "song-play-from-start",
+   "keys": [
+    "SHIFT",
+    "PLAY"
+   ],
+   "gesture": "hold+press",
+   "context": "song list editor",
+   "action": "Play the song from the start.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.3.1-song-mode"
+    }
+   ]
+  },
+  {
+   "id": "tempo-enter",
+   "keys": [
+    "TEMPO"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Enter tempo mode.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    }
+   ]
+  },
+  {
+   "id": "tempo-tap",
+   "keys": [
+    "TEMPO"
+   ],
+   "gesture": "press",
+   "gestureDetail": "tap repeatedly",
+   "context": "any",
+   "action": "Tap TEMPO repeatedly to tap tempo.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    }
+   ]
+  },
+  {
+   "id": "tempo-bpm-knob",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "tempo mode",
+   "action": "BPM (knob range 60-180).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    }
+   ]
+  },
+  {
+   "id": "tempo-metronome-volume",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "tempo mode",
+   "action": "Record metronome volume.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    }
+   ]
+  },
+  {
+   "id": "tempo-type-bpm",
+   "keys": [
+    "TEMPO",
+    "PAD:0-9",
+    "PAD:."
+   ],
+   "gesture": "hold+press",
+   "context": "tempo",
+   "action": "Hold TEMPO and type BPM on the numpad (40-399; '.' for decimals e.g. 120.51).",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4-tempo"
+    }
+   ]
+  },
+  {
+   "id": "time-signature-enter",
+   "keys": [
+    "MAIN",
+    "TEMPO"
+   ],
+   "gesture": "press",
+   "gestureDetail": "'press MAIN and TEMPO'; hold vs sequential not specified",
+   "context": "any",
+   "action": "Change the time signature for the current scene.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4.1-time-signature"
+    }
+   ],
+   "unverified": true
+  },
+  {
+   "id": "time-signature-knobs",
+   "keys": [
+    "KNOBX",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "time signature",
+   "action": "Adjust the time signature.",
+   "sources": [
+    {
+     "page": "modes",
+     "anchor": "8.4.1-time-signature"
+    }
+   ]
+  },
+  {
+   "id": "record-count-in",
+   "keys": [
+    "RECORD",
+    "PLAY"
+   ],
+   "gesture": "sequence",
+   "context": "stopped",
+   "action": "Press and release RECORD (record arm) then PLAY: four-beat count-in then recording starts.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "record-stop-stop-playback",
+   "keys": [
+    "PLAY"
+   ],
+   "gesture": "press",
+   "context": "recording",
+   "action": "Stop recording and pause the beat.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "record-stop-keep-playing",
+   "keys": [
+    "RECORD"
+   ],
+   "gesture": "press",
+   "context": "recording",
+   "action": "Stop recording but keep the beat going.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "record-no-count-in",
+   "keys": [
+    "RECORD",
+    "PLAY"
+   ],
+   "gesture": "press",
+   "gestureDetail": "pressed together",
+   "context": "stopped",
+   "action": "Press RECORD and PLAY together to start recording without count-in.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "record-from-pattern-start",
+   "keys": [
+    "RECORD",
+    "SHIFT",
+    "PLAY"
+   ],
+   "gesture": "sequence",
+   "context": "record arm",
+   "action": "Press RECORD (arm), then SHIFT+PLAY to record from the pattern start instead of the current bar.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "pattern-length-set",
+   "keys": [
+    "RECORD",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "press/hold RECORD, then PLUS",
+   "context": "stopped",
+   "action": "Press RECORD then -/+ to lengthen the pattern (up to 99 bars). Get-started describes it as holding RECORD and pressing PLUS.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ],
+   "conflict": "9.1 says 'press (RECORD) then (minus) or (plus)'; get-started says 'hold (record) then press (plus)'."
+  },
+  {
+   "id": "pattern-length-duplicate",
+   "keys": [
+    "RECORD",
+    "SHIFT",
+    "PLUS"
+   ],
+   "gesture": "sequence",
+   "context": "record arm",
+   "action": "Press RECORD (arm) then hold SHIFT and PLUS: duplicates notes and doubles the pattern length.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "pattern-length-while-playing",
+   "keys": [
+    "RECORD",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "playing",
+   "action": "Change pattern length on the fly.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "overdub",
+   "keys": [
+    "PLAY",
+    "RECORD",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "context": "playing",
+   "action": "Press PLAY, then hold RECORD and hit pads to record notes over an existing pattern.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "overwrite-record",
+   "keys": [
+    "RECORD",
+    "ERASE",
+    "PLUS"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "'press RECORD, ERASE and PLUS' (order/hold not specified)",
+   "context": "record arm",
+   "action": "Overwrite an existing recording (deletes existing then records anew).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ],
+   "unverified": true
+  },
+  {
+   "id": "step-record-pad",
+   "keys": [
+    "RECORD",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "context": "stopped (step sequencing; also KEYS mode)",
+   "action": "Hold RECORD and press a pad to record it to the current step (pad lights when recorded).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "erase-note-step",
+   "keys": [
+    "ERASE",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "stopped: hold until TRK blinks to erase all notes on that pad in the pattern",
+   "context": "stopped (also KEYS mode)",
+   "action": "Hold ERASE then press the pad to remove its notes.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "erase-note-playing",
+   "keys": [
+    "ERASE",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "context": "playing",
+   "action": "Hold ERASE during playback and press a pad to clear notes played as the pattern runs; hold several pads to erase multiple at once (works with KEYS notes).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "nudge-free",
+   "keys": [
+    "SHIFT",
+    "PAD:any",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "stopped, free time",
+   "action": "Hold SHIFT and the pad then -/+ to nudge the recorded note in ticks (96 ppqn; step = 24 ticks).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.7-offset-notes"
+    }
+   ]
+  },
+  {
+   "id": "nudge-quantized",
+   "keys": [
+    "SHIFT",
+    "PAD:any",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "stopped, quantize mode",
+   "action": "Nudge the recorded note in steps.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.7-offset-notes"
+    }
+   ]
+  },
+  {
+   "id": "note-velocity-step",
+   "keys": [
+    "SHIFT",
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "MAIN mode, step selected",
+   "action": "Change velocity of all notes in the chosen step.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while turning"
+  },
+  {
+   "id": "note-duration-step",
+   "keys": [
+    "SHIFT",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "MAIN mode, step selected",
+   "action": "Change duration of all notes in the step (max one bar, min one tick).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.2-step-sequence"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while turning"
+  },
+  {
+   "id": "keys-enter",
+   "keys": [
+    "KEYS"
+   ],
+   "gesture": "press",
+   "context": "MAIN mode (pad selected)",
+   "action": "Chromatically transpose the selected pad across the 12 pads.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.10-resample-a-chord"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.8-control-koii-with-a-midi-keyboard"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "keys-octave",
+   "keys": [
+    "KEYS",
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "hold+press",
+   "context": "KEYS mode",
+   "action": "Select the octave.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    }
+   ]
+  },
+  {
+   "id": "keys-root-note",
+   "keys": [
+    "KEYS",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "context": "KEYS mode",
+   "action": "Hold KEYS and select a pad to transpose the scale.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    }
+   ]
+  },
+  {
+   "id": "keys-key",
+   "keys": [
+    "KEYS",
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "KEYS mode",
+   "action": "Change the key.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "gestureDetail": "hold KEYS while turning"
+  },
+  {
+   "id": "keys-scale",
+   "keys": [
+    "KEYS",
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "KEYS mode",
+   "action": "Change the scale (3 new scales: Blues, Harmonic Minor, Melodic Minor).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "conflict": "Get-started 7.1/7.2 say the pad scale is changed in system settings; how-to 12.2 and whats-new use hold KEYS + KNOBY.",
+   "gestureDetail": "hold KEYS while turning"
+  },
+  {
+   "id": "keys-live-record",
+   "keys": [
+    "RECORD",
+    "PLAY",
+    "PAD:any"
+   ],
+   "gesture": "sequence",
+   "context": "KEYS mode",
+   "action": "Live record notes: RECORD then PLAY, then play the pads.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.3-keys"
+    }
+   ]
+  },
+  {
+   "id": "fader-hold-show-automation",
+   "keys": [
+    "FADER"
+   ],
+   "gesture": "hold",
+   "context": "any",
+   "action": "Hold FADER to see recorded fader automations (assignments with automation blink).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ]
+  },
+  {
+   "id": "fader-record-movement",
+   "keys": [
+    "RECORD",
+    "FADER"
+   ],
+   "gesture": "move",
+   "gestureDetail": "step sequencing: hold RECORD and move fader records position to current step (latching, not momentary); hold RECORD while moving",
+   "context": "playing/recording",
+   "action": "Hold RECORD and move the fader to record its movement.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ]
+  },
+  {
+   "id": "fader-reset-virtual",
+   "keys": [
+    "SHIFT",
+    "FADER"
+   ],
+   "gesture": "hold+press",
+   "context": "not playing (disabled during playback)",
+   "action": "Reset virtual fader position of all assignments in current group (RES); pressing again undoes (SET).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading) (disabled during playback)",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "fader-erase-automation-2s",
+   "keys": [
+    "ERASE",
+    "FADER"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold 2 seconds",
+   "context": "stopped",
+   "action": "Hold ERASE+FADER for 2 seconds to reset all fader levels for the selected group and pattern (FDR blinks then DEL).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ],
+   "conflict": "9.4: hold 2 seconds, resets fader levels for selected group and pattern; 9.6: hold until FDR blinks, erases automation for all assignments and sets fader position to current. Scope wording differs."
+  },
+  {
+   "id": "fader-erase-automation-until-fdr",
+   "keys": [
+    "ERASE",
+    "FADER"
+   ],
+   "gesture": "hold",
+   "context": "stopped",
+   "action": "Hold ERASE+FADER until FDR blinks to erase automation for all assignments and set their fader position to the current one (FDR then DEL).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ],
+   "conflict": "See fader-erase-automation-2s; likely the same gesture described twice with different scope/timing."
+  },
+  {
+   "id": "fader-erase-live",
+   "keys": [
+    "ERASE",
+    "FADER"
+   ],
+   "gesture": "hold",
+   "context": "playing",
+   "action": "Delete fader movements for all assignments; positions reset to values when ERASE+FADER were pressed.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "fader-erase-individual",
+   "keys": [
+    "ERASE",
+    "FADER",
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "context": "any",
+   "action": "Erase fader automation for one assignment (hold ERASE+FADER and the assignment pad).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "fader-precise",
+   "keys": [
+    "SHIFT",
+    "FADER"
+   ],
+   "gesture": "move",
+   "context": "any",
+   "action": "Hold SHIFT while moving the fader for more precise adjustment.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ],
+   "gestureDetail": "hold SHIFT while moving"
+  },
+  {
+   "id": "group-project-volume",
+   "keys": [
+    "GROUPA",
+    "FADER"
+   ],
+   "gesture": "move",
+   "gestureDetail": "any of GROUPA-GROUPD; hold GROUPA while moving",
+   "context": "any",
+   "action": "Hold a group pad and move the fader to change the group's project volume (not automatable; independent of level).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    }
+   ]
+  },
+  {
+   "id": "pad-pattern-copy",
+   "keys": [
+    "PAD:any",
+    "SHIFT",
+    "GROUPC"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode (fader section)",
+   "action": "Hold a pad then press SHIFT+GROUPC to copy that pad's pattern/notes.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "conflict": "whats-new writes 'SHIFT+C' / 'SHIFT+D' for the combo; guide pages say SHIFT+GROUPC / SHIFT+GROUPD."
+  },
+  {
+   "id": "pad-pattern-paste",
+   "keys": [
+    "PAD:any",
+    "SHIFT",
+    "GROUPD"
+   ],
+   "gesture": "hold+press",
+   "context": "MAIN mode",
+   "action": "Hold another pad then press SHIFT+GROUPD to paste the pad's pattern.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.4-fader"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "erase-pattern",
+   "keys": [
+    "ERASE",
+    "GROUPA",
+    "GROUPB",
+    "GROUPC",
+    "GROUPD"
+   ],
+   "gesture": "hold",
+   "context": "stopped",
+   "action": "Hold ERASE and the group pad(s) until PTN blinks to erase the current pattern(s).",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "erase-scene",
+   "keys": [
+    "ERASE",
+    "MAIN"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold 2 seconds",
+   "context": "any",
+   "action": "Hold ERASE+MAIN for 2 s: empty scene not in song list is deleted (DEL), otherwise cleared (CLR).",
+   "os": "2.0.1 (update)",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "2.0.1"
+    }
+   ]
+  },
+  {
+   "id": "system-settings-open",
+   "keys": [
+    "SHIFT",
+    "ERASE"
+   ],
+   "gesture": "hold+press",
+   "context": "any (not at power-on)",
+   "action": "Open system settings.",
+   "sources": [
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.1-enable-velocity-sensitivity"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.5-sync-a-pocket-operator-to-koii"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.6-sync-koii-to-a-pocket-operator"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "midi-thru"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "choose-your-sample-rate"
+    }
+   ]
+  },
+  {
+   "id": "system-settings-navigate",
+   "keys": [
+    "MINUS",
+    "PLUS",
+    "ENTER"
+   ],
+   "gesture": "press",
+   "gestureDetail": "ENTER = pad ENTER (HT 12.1: 'press (enter) on the pads')",
+   "context": "system settings",
+   "action": "-/+ navigate, ENTER selects/sets option ('ENTER' is the pad).",
+   "sources": [
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.1-enable-velocity-sensitivity"
+    }
+   ]
+  },
+  {
+   "id": "system-settings-back",
+   "keys": [
+    "SHIFT",
+    "PAD:ENTER"
+   ],
+   "gesture": "hold+press",
+   "context": "system settings",
+   "action": "Go back to the previous page.",
+   "sources": [
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ]
+  },
+  {
+   "id": "system-code-entry",
+   "keys": [
+    "PAD:0-9",
+    "PAD:ENTER"
+   ],
+   "gesture": "press",
+   "context": "system settings",
+   "action": "Type a 3-digit code on the numpad then ENTER to jump to a setting (e.g. 301 = pad velocity hi; 400-402 metronome; 410-412 scene change; 500-502 sample rate).",
+   "sources": [
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.6-erase-undo"
+    }
+   ]
+  },
+  {
+   "id": "system-settings-exit",
+   "keys": [
+    "MAIN"
+   ],
+   "gesture": "press",
+   "context": "system settings",
+   "action": "Return to MAIN and exit system settings.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.1-enable-velocity-sensitivity"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    }
+   ]
+  },
+  {
+   "id": "midi-thru-enable",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "PLUS",
+    "ENTER",
+    "PLUS",
+    "ENTER",
+    "PLUS",
+    "ENTER"
+   ],
+   "gesture": "sequence",
+   "context": "system settings",
+   "action": "Enable MIDI thru: SHIFT+ERASE, PLUS to mid, ENTER, PLUS twice to thr, ENTER, PLUS to on, ENTER.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "midi-thru"
+    }
+   ],
+   "note": "Equivalent code 131 (system)."
+  },
+  {
+   "id": "lock-mode",
+   "keys": [
+    "MAIN"
+   ],
+   "gesture": "hold-on-power-on",
+   "context": "power-on",
+   "action": "Hold MAIN on start up to lock the device (lok shows ~1 s); changes reset on restart.",
+   "sources": [
+    {
+     "page": "system",
+     "anchor": "14.3-lock-mode"
+    }
+   ]
+  },
+  {
+   "id": "format-drive",
+   "keys": [
+    "SHIFT",
+    "ERASE"
+   ],
+   "gesture": "hold-on-power-on",
+   "gestureDetail": "power off, hold SHIFT+ERASE, turn on",
+   "context": "power-on",
+   "action": "Hold SHIFT+ERASE on start up to format the device (FMT for ~10 s); removes all samples, patterns and factory sounds.",
+   "sources": [
+    {
+     "page": "erase-drive",
+     "anchor": "15-factory-reset"
+    },
+    {
+     "page": "system",
+     "anchor": "14.4-error-codes"
+    }
+   ]
+  },
+  {
+   "id": "fx-enter",
+   "keys": [
+    "FX"
+   ],
+   "gesture": "press",
+   "context": "playing",
+   "action": "Enter FX.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "fx-choose",
+   "keys": [
+    "MINUS",
+    "PLUS"
+   ],
+   "gesture": "press",
+   "context": "FX",
+   "action": "Navigate through the FX.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "fx-level",
+   "keys": [
+    "FADER"
+   ],
+   "gesture": "move",
+   "context": "FX",
+   "action": "Adjust amount of FX on the current group (turn fader up).",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "fx-solo-group",
+   "keys": [
+    "FX",
+    "GROUPA"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "any of GROUPA-GROUPD",
+   "context": "playing",
+   "action": "Hold FX and press a group pad to solo that group (hold FX + multiple group pads to solo several); also selects that group as active edit group.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading) (active group selection)",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11-effects"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "fx-delay-length",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > delay",
+   "action": "Delay length.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.1-delay"
+    }
+   ]
+  },
+  {
+   "id": "fx-delay-feedback",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > delay",
+   "action": "Delay feedback.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.1-delay"
+    }
+   ]
+  },
+  {
+   "id": "fx-reverb-length",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > reverb",
+   "action": "Reverb length (room size).",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.2-reverb"
+    }
+   ]
+  },
+  {
+   "id": "fx-reverb-color",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > reverb",
+   "action": "Reverb color.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.2-reverb"
+    }
+   ]
+  },
+  {
+   "id": "fx-distortion-drive",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > distortion",
+   "action": "Drive.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.3-distortion"
+    }
+   ]
+  },
+  {
+   "id": "fx-distortion-color",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > distortion",
+   "action": "Color.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.3-distortion"
+    }
+   ]
+  },
+  {
+   "id": "fx-chorus-modulation",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > chorus",
+   "action": "Modulation rate.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.3-chorus"
+    }
+   ]
+  },
+  {
+   "id": "fx-chorus-feedback",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > chorus",
+   "action": "Feedback.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.3-chorus"
+    }
+   ]
+  },
+  {
+   "id": "fx-filter-cutoff",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > filter",
+   "action": "Cutoff (left cuts highs, right cuts lows).",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.5-filter"
+    }
+   ]
+  },
+  {
+   "id": "fx-filter-resonance",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > filter",
+   "action": "Resonance.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.5-filter"
+    }
+   ]
+  },
+  {
+   "id": "fx-compressor-drive",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "FX > compressor",
+   "action": "Drive.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.6-compressor"
+    }
+   ]
+  },
+  {
+   "id": "fx-compressor-speed",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "FX > compressor",
+   "action": "Speed.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.6-compressor"
+    }
+   ]
+  },
+  {
+   "id": "punch-in-fx",
+   "keys": [
+    "FX",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "context": "playing",
+   "action": "Holding FX turns the pads into punch-in FX; pressure sensitive and combinable.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.7-punch-in-fx"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "punch-in-fx-beat-repeat",
+   "keys": [
+    "FX",
+    "PAD:1"
+   ],
+   "gesture": "hold+press",
+   "context": "playing",
+   "action": "Beat repeat (FX+1) is a punch-in FX; other named pads include ENTER and 0 (tape-stop referenced).",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ],
+   "unverified": true,
+   "note": "Only inferred from changelog fixes ('Beat repeat (FX+1)', 'punch-in FX ENTER', 'pad 0'); the guide has no per-pad punch-in FX list in text."
+  },
+  {
+   "id": "fx-hold-during-latched-resample",
+   "keys": [
+    "FX",
+    "SHIFT",
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "context": "latched resampling",
+   "action": "Hold FX during latched resampling (SHIFT+pad) to tweak FX X/Y live.",
+   "os": "2.5 (listed in the unlabelled changelog under the 'os 2.5' heading)",
+   "sources": [
+    {
+     "page": "whats-new",
+     "anchor": "everything-else"
+    }
+   ]
+  },
+  {
+   "id": "output-settings",
+   "keys": [
+    "SHIFT",
+    "FX"
+   ],
+   "gesture": "hold+press",
+   "context": "any",
+   "action": "Open output settings (master compressor).",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    },
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "midi-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "output-drive",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "output settings",
+   "action": "Drive.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    }
+   ]
+  },
+  {
+   "id": "output-speed",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "output settings",
+   "action": "Speed.",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9-output"
+    }
+   ]
+  },
+  {
+   "id": "sidechain-open",
+   "keys": [
+    "SHIFT",
+    "FX",
+    "PLUS"
+   ],
+   "gesture": "sequence",
+   "context": "output settings",
+   "action": "Open sidechain settings: SHIFT+FX then PLUS.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "midi-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "sidechain-source",
+   "keys": [
+    "GROUPA",
+    "PAD:any"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "any of GROUPA-GROUPD",
+   "context": "sidechain",
+   "action": "Hold a group pad and select a sound to add it as sidechain source.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "midi-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "sidechain-destination",
+   "keys": [
+    "SHIFT",
+    "GROUPA"
+   ],
+   "gesture": "hold+press",
+   "gestureDetail": "any of GROUPA-GROUPD",
+   "context": "sidechain",
+   "action": "Hold SHIFT and press a group pad to add it as destination.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    },
+    {
+     "page": "whats-new",
+     "anchor": "midi-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "sidechain-length",
+   "keys": [
+    "KNOBX"
+   ],
+   "gesture": "turn",
+   "context": "sidechain",
+   "action": "Length of the duck.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "sidechain-shape",
+   "keys": [
+    "KNOBY"
+   ],
+   "gesture": "turn",
+   "context": "sidechain",
+   "action": "Shape of the duck.",
+   "os": "2.0",
+   "sources": [
+    {
+     "page": "effects",
+     "anchor": "11.9.1-sidechain"
+    }
+   ]
+  },
+  {
+   "id": "velocity-enable-path",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "MINUS",
+    "PLUS",
+    "ENTER",
+    "MAIN"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "SHIFT+ERASE, -/+ to pad, ENTER, -/+ to vel, ENTER, -/+ choose, ENTER, MAIN",
+   "context": "system settings",
+   "action": "Pad > vel > off/hi/low; same as code 300-302.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.1-enable-velocity-sensitivity"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ]
+  },
+  {
+   "id": "metronome-setting-path",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "MINUS",
+    "PLUS",
+    "ENTER"
+   ],
+   "gesture": "sequence",
+   "context": "system settings",
+   "action": "Sequencer > met > on/rec/cnt; same as codes 400-402. Then TEMPO + turn KNOBY for volume and PLAY.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.3-turn-on-metronome-while-playing"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ]
+  },
+  {
+   "id": "sync-setting-path",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "MINUS",
+    "PLUS",
+    "ENTER"
+   ],
+   "gesture": "sequence",
+   "context": "system settings",
+   "action": "Sync > in/out > 8/16/24; same as codes 200-212.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.5-sync-a-pocket-operator-to-koii"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.6-sync-koii-to-a-pocket-operator"
+    },
+    {
+     "page": "how-to",
+     "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ]
+  },
+  {
+   "id": "midi-clock-setting-path",
+   "keys": [
+    "SHIFT",
+    "ERASE",
+    "MINUS",
+    "PLUS",
+    "ENTER"
+   ],
+   "gesture": "sequence",
+   "context": "system settings",
+   "action": "MIDI > Clock > off/in/out; same as codes 100-102.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.9-sequence-external-midi-with-k.o.ii"
+    },
+    {
+     "page": "system",
+     "anchor": "12-how-to"
+    }
+   ]
+  },
+  {
+   "id": "keys-midi-keyboard-single-pad",
+   "keys": [
+    "KEYS"
+   ],
+   "gesture": "press",
+   "context": "with external MIDI keyboard",
+   "action": "Play one pad transposed across the keyboard.",
+   "sources": [
+    {
+     "page": "how-to",
+     "anchor": "12.8-control-koii-with-a-midi-keyboard"
+    }
+   ]
+  },
+  {
+   "id": "transport-play",
+   "keys": [
+    "PLAY"
+   ],
+   "gesture": "press",
+   "context": "any",
+   "action": "Start/pause the pattern (press PLAY again to pause).",
+   "sources": [
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+     "page": "play-and-record",
+     "anchor": "9.1-live-record"
+    }
+   ]
+  },
+  {
+   "id": "pad-play",
+   "keys": [
+    "PAD:any"
+   ],
+   "gesture": "press",
+   "context": "MAIN mode",
+   "action": "Play the pad's sound; pads are the 12 sound triggers.",
+   "sources": [
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "buttons-and-combos",
+     "anchor": "4.2-pads"
+    }
+   ]
+  },
+  {
+   "id": "group-then-sample",
+   "keys": [
+    "GROUPD",
+    "SAMPLE"
+   ],
+   "gesture": "sequence",
+   "gestureDetail": "press GROUPD, then SAMPLE",
+   "context": "MAIN mode",
+   "action": "Press a group (e.g. empty GROUPD) then SAMPLE to enter sample mode with that group as target.",
+   "sources": [
+    {
+     "page": "get-started",
+     "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+     "page": "get-started",
+     "anchor": "7.2-sequencing-a-beat-from-scratch"
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  "Illustrations: many steps (e.g. sample retake, hold-vs-press for MAIN+TEMPO, RECORD+ERASE+PLUS overwrite) may only be fully specified in the SVG illustrations, which were not inspected; those entries are flagged unverified.",
+  "whats-new tops out at 'os 2.5' but the guide index says 'ver 2.6'. The big changelog list (crop sample, per-pad copy/paste, keys key/scale knobs, fader reset, etc.) sits under the os 2.5 heading with no version label of its own; os fields use '2.5 (unlabelled...)'; it could belong to 2.6. Check against the device/release notes.",
+  "whats-new has two sections with id 'everything-else' (one under os 2.5, one under os 2.0). The anchor '#everything-else' resolves to the first; 2.0 list items (MAIN+numpad any scene, SHIFT+SOUND 2 s save, step navigation beyond bar 10, 412 setting) have no unique anchor.",
+  "System settings text (open/navigate/back/codes) sits under the system page's top section whose id is '12-how-to' (reused CMS id); no dedicated anchor exists. Source refs use that.",
+  "Anchors with trailing whitespace in the CMS ids (how-to 12.6 and 12.9) are recorded trimmed; verify the offline HTML fragment resolves.",
+  "Get-started 7.1/7.2 say the keys scale is changed in system settings; how-to 12.2 and whats-new say hold KEYS + KNOBY (scale) / KNOBX (key). Treat the latter as current (recorded as conflict on keys-scale).",
+  "Pattern-length: 9.1 says press RECORD then -/+; get-started says hold RECORD then press PLUS; 9.1 'change while playing' says hold RECORD + -/+. Unclear whether hold is required when stopped (conflict on pattern-length-set).",
+  "ERASE+FADER while stopped is described twice (9.4: hold 2 s, resets fader levels of selected group and pattern; 9.6: until FDR blinks, erases automation for all assignments). Possibly the same gesture; kept as two entries with conflict.",
+  "Section 9.5 has a heading 'per-pad pattern copy and paste' over text about copying all sounds in a group (SHIFT+GROUPC twice) in sound mode; looks mislabelled.",
+  "Hold SHIFT+SOUND is overloaded: 2 s = save sound edits; in the trim page = crop file (overwrites, no undo). Hold duration for crop not stated.",
+  "Group pads written as GROUPA..GROUPD and 'GROUP:any' / detail notes mean any of the four; the guide's 'SHIFT+C / SHIFT+D' in whats-new refers to GROUPC / GROUPD.",
+  "The guide does not list per-pad punch-in FX names in text (printed above pads); only FX+1 (beat repeat), ENTER and pad 0 are mentioned incidentally in changelog fixes.",
+  "Not included as combos: pure parameter descriptions with no control (MIDI CC map, MIDI note map), power switch slide (power-on page), USB/sync cabling steps. guide-conventions defines tap/hold/sequence notation only, no combos.",
+  "Pages with zero combos: workflow, power-on, screen, hardware-overview, index, apps, credits, tech-specs, software-licenses, warnings-warranty-fcc, supreme, guide-conventions."
+ ]
+}
