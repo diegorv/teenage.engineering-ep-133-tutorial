@@ -30,11 +30,6 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
-      },
-      {
-        "page": "guide-conventions",
-        "anchor": null,
-        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
       }
     ],
     "provenance": "guide-image"
@@ -239,11 +234,6 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
-      },
-      {
-        "page": "guide-conventions",
-        "anchor": null,
-        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
       }
     ],
     "provenance": "guide-image"
@@ -464,11 +454,6 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
-      },
-      {
-        "page": "guide-conventions",
-        "anchor": null,
-        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
       }
     ],
     "provenance": "guide-image"
@@ -844,11 +829,6 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
-      },
-      {
-        "page": "guide-conventions",
-        "anchor": null,
-        "note": "Nas ilustrações do guia o ícone do fader mostra três posições: para cima é máximo, para baixo é mínimo e no meio é o valor médio."
       }
     ],
     "provenance": "guide-image"
