@@ -280,8 +280,7 @@
         "anchor": "10.2-sample-tool"
       }
     ],
-    "provenance": "guide",
-    "conflictNote": "Em whats-new e na tabela de sistema o guia escreve 'khz' depois de 26,250, 32,000 e 46,875, mas em functions 10.2 a mesma taxa aparece como 46875 sem unidade e o valor 11.025 kHz mostra a unidade correta. Tratamos esses números como Hz."
+    "provenance": "guide"
   },
   {
     "id": "pattern",

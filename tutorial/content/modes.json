@@ -660,8 +660,7 @@
         "anchor": "7.1-make-a-beat-from-scratch"
       }
     ],
-    "provenance": "guide",
-    "conflictNote": "Em whats-new as taxas aparecem escritas como 'khz' (26,250khz, 32,000khz, 46,875khz), mas 10.2 trata 46875 como a taxa nativa, então os valores são em Hz: lo 26.250, mid 32.000 e hi 46.875."
+    "provenance": "guide"
   },
   {
     "id": "resample",

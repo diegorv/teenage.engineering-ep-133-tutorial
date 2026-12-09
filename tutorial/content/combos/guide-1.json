@@ -796,7 +796,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O guia escreve essas taxas como 'khz' (26,250khz), mas os valores são 26.250 Hz, 32.000 Hz e 46.875 Hz (46,875 kHz).",
     "inventoryIds": [
       "sample-rate-setting"
     ]

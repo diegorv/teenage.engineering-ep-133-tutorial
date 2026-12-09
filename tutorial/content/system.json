@@ -800,7 +800,7 @@
       "code": "500",
       "group": "smp rec",
       "value": "lo",
-      "meaning": "Taxa de gravação baixa: 26.250 Hz, bem lo-fi. O guia escreve 'khz', mas o valor é em Hz.",
+      "meaning": "Taxa de gravação baixa: 26.250 Hz, bem lo-fi.",
       "isDefault": false,
       "sources": [
         {
@@ -819,7 +819,7 @@
       "code": "501",
       "group": "smp rec",
       "value": "mid",
-      "meaning": "Taxa de gravação média: 32.000 Hz, dá um pouco de caráter. O guia escreve 'khz', mas o valor é em Hz.",
+      "meaning": "Taxa de gravação média: 32.000 Hz, dá um pouco de caráter.",
       "isDefault": false,
       "sources": [
         {
@@ -838,7 +838,7 @@
       "code": "502",
       "group": "smp rec",
       "value": "high",
-      "meaning": "Taxa de gravação alta: 46.875 Hz, a qualidade nativa do K.O. II (padrão). O guia escreve 'khz', mas o valor é em Hz.",
+      "meaning": "Taxa de gravação alta: 46.875 Hz, a qualidade nativa do K.O. II (padrão).",
       "isDefault": true,
       "sources": [
         {
