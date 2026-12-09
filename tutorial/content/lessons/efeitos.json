@@ -804,7 +804,7 @@
     },
     {
       "id": "recap",
-      "text": "Pronto! Você aprendeu que existe um só efeito mestre: FX abre o menu, − e + escolhem o efeito, os knobs X e Y ajustam, e o fader define quanto cada grupo recebe. SHIFT + FX abre o compressor de saída e, com +, o sidechain. Segurar FX e apertar os pads toca punch-in FX ao vivo. A próxima lição, \"Salvar, organizar e fazer backup\", mostra onde o seu trabalho fica guardado e como fazer backup.",
+      "text": "Pronto! Você aprendeu que existe um só efeito mestre: FX abre o menu, − e + escolhem o efeito, os knobs X e Y ajustam, e o fader define quanto cada grupo recebe. SHIFT + FX abre o compressor de saída e, com +, o sidechain. Segurar FX e apertar os pads toca punch-in FX ao vivo. A próxima lição, \"Resample: gravar o próprio K.O. II\", mostra como gravar um acorde ou o beat inteiro, com efeitos, num pad só.",
       "controls": [],
       "tip": "Com algo ligado na entrada de linha, no modo MAIN o knob [X] ajusta o volume da entrada e o [Y] manda essa entrada para o efeito.",
       "sources": [

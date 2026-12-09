@@ -1,0 +1,501 @@
+{
+  "id": "resample",
+  "order": 8,
+  "title": "Resample: gravar o próprio K.O. II",
+  "level": 2,
+  "goal": "Você vai transformar um acorde e depois o seu beat inteiro em samples novos, gravando o som que o próprio K.O. II toca.",
+  "minutes": 20,
+  "prerequisites": [
+    "Ter feito a lição \"Baixo e melodia no modo KEYS\": um som melódico no pad 1 do grupo C.",
+    "Ter feito a lição \"Samplear do microfone ou da entrada\" e ter pelo menos dois pads vazios no grupo D."
+  ],
+  "sources": [
+    {
+      "page": "functions",
+      "anchor": "10.1-sample"
+    },
+    {
+      "page": "how-to",
+      "anchor": "12.10-resample-a-chord"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "resampling"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "hands-free-sampling"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "2.0.1",
+      "note": "fix: hands-free sampling was allowed on already recorded pads"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "everything-else",
+      "note": "Lista de mudanças do OS 2.5: hold FX during latched resampling."
+    }
+  ],
+  "steps": [
+    {
+      "id": "o-que-e-resample",
+      "text": "Antes de começar: resample é gravar o som que o próprio K.O. II está tocando num pad novo. Serve para transformar um acorde (várias notas tocando juntas) num sample só, ou para gravar o beat inteiro, com efeitos, num único pad.",
+      "controls": [],
+      "tip": "O guia também sugere usar o resample para juntar vários samples num mais longo e para empilhar ou esticar trechos inteiros do beat.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-main",
+      "text": "Aperte [MAIN].",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "MAIN acende no visor.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-som",
+      "text": "Aperte o grupo [C] e depois o pad [1], o som melódico da lição de KEYS.",
+      "controls": [
+        {
+          "control": "GROUP_C",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-keys",
+      "text": "Aperte [KEYS] para tocar esse som como teclado.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone KEYS MODE acende no visor.",
+        "icons": [
+          "icon.keys-mode"
+        ]
+      },
+      "tip": "Se o ícone KEYS MODE já estava aceso, os pads já são um teclado; o guia não explica o que apertar [KEYS] de novo faz.",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "achar-acorde",
+      "text": "Aperte dois ou três [PAD] ao mesmo tempo até achar um acorde de que goste. Guarde quais pads são.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-sample",
+      "text": "Aperte [SAMPLE] para entrar no modo de sample.",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fonte-rsp",
+      "text": "Aperte [+] até o visor mostrar rsp. Essa é a fonte resample: em vez do microfone ou da entrada, o sample vem do som do próprio K.O. II.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "rsp",
+        "text": "O visor mostra rsp."
+      },
+      "tip": "Existem duas fontes rsp, mono e estéreo. O guia não diz como diferenciá-las no visor.",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupo-destino",
+      "text": "Aperte o grupo [D]. É nele que o sample novo vai ficar.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        }
+      ],
+      "tip": "O guia sugere deixar o grupo D para loops e samples.",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "maos-livres-acorde",
+      "text": "Segure [SHIFT] e aperte um [PAD] vazio do grupo D. A gravação com mãos livres começa: o K.O. II segura o pad por você.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "hands-free-sampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "fix: hands-free sampling was allowed on already recorded pads"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "voltar-grupo-c",
+      "text": "Aperte o grupo [C] para voltar ao grupo do som melódico. A gravação continua.",
+      "controls": [
+        {
+          "control": "GROUP_C",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tocar-acorde",
+      "text": "Toque o acorde: aperte juntos os [PAD] que você escolheu e deixe soar.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "parar-acorde",
+      "text": "Aperte [SAMPLE] para parar a gravação.",
+      "controls": [
+        {
+          "control": "SAMPLE",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-acorde",
+      "text": "Aperte o grupo [D] e depois o pad em que gravou. Você ouve o acorde inteiro saindo de um pad só.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Agora o acorde é um sample como outro qualquer: dá para gravá-lo no beat, fatiá-lo ou mudar o som dele no SOUND EDIT.",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fonte-rsp-de-novo",
+      "text": "Agora você vai gravar o beat inteiro num pad. Ainda no modo SAMPLE, confira que o visor mostra rsp. Se não mostrar, aperte [-] ou [+] até aparecer.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "expect": {
+        "display": "rsp",
+        "text": "O visor mostra rsp."
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "maos-livres-pattern",
+      "text": "Com o grupo [D] escolhido, segure [SHIFT] e aperte outro [PAD] vazio. A gravação com mãos livres fica armada, esperando o play.",
+      "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        },
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "fix: hands-free sampling was allowed on already recorded pads"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "compassos",
+      "text": "Opcional: aperte [-] ou [+] para escolher quantos compassos gravar. Se não mexer, o K.O. II grava o comprimento do pattern selecionado.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "tip": "Escolha antes de apertar [PLAY]. Depois que a gravação começa, o tamanho não muda mais.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-pattern",
+      "text": "Aperte [PLAY]. O beat toca e o K.O. II grava esse trecho uma vez no pad.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Com o OS 2.5 dá para segurar [FX] e girar [X] e [Y] durante essa gravação para mexer no efeito ao vivo. O efeito fica gravado no sample.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Lista de mudanças do OS 2.5: hold FX during latched resampling."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-pattern",
+      "text": "Quando a gravação terminar, aperte o pad em que gravou. Você ouve o beat inteiro saindo de um pad só.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "tip": "Para parar uma gravação com mãos livres antes da hora, aperte [SAMPLE].",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sair-sample",
+      "text": "Aperte [MAIN] para sair do modo SAMPLE.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "MAIN acende no visor.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "resumo",
+      "text": "Pronto! Você gravou um acorde e depois o beat inteiro em pads do grupo D, usando a fonte rsp e a gravação com mãos livres (SHIFT + pad). Na próxima lição, \"Salvar, organizar e fazer backup\", você vê onde o seu trabalho fica guardado.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "resampling"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

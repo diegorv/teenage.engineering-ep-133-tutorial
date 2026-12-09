@@ -754,7 +754,7 @@
       "id": "resumo",
       "text": "Pronto! Você aprendeu a entrar no modo de sample, escolher a fonte, ajustar o ganho e o limiar, gravar segurando um pad ou com mãos livres, regravar, ouvir o resultado e achar a vaga do sample no modo SOUND. Os samples ficam guardados sozinhos. Na próxima lição, \"Fatiar um sample (chop)\", você vai cortar um sample em vários pads.",
       "controls": [],
-      "tip": "Mais adiante: a fonte rsp (resample) grava o som do próprio K.O. II, por exemplo um acorde ou o pattern inteiro. É um recurso avançado, com lição própria.",
+      "tip": "Mais adiante: a fonte rsp (resample) grava o som do próprio K.O. II, por exemplo um acorde ou o pattern inteiro. Ele tem lição própria: \"Resample: gravar o próprio K.O. II\".",
       "sources": [
         {
           "page": "functions",

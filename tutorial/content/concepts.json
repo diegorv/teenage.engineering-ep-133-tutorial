@@ -1356,7 +1356,7 @@
     "term": "reamostrar",
     "termEn": "resample",
     "summary": "Resample grava a saída do próprio K.O. II em um novo sample, para você juntar sons em um só.",
-    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp; depois segure [SHIFT], aperte um pad e aperte [PLAY]. Para samplear um acorde, toque o acorde no modo [KEYS] enquanto o resample grava e aperte [SAMPLE] para parar.",
+    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp e aperte o grupo onde o sample novo vai ficar; depois segure [SHIFT], aperte um pad vazio e aperte [PLAY]. Para samplear um acorde, inicie a gravação, volte ao grupo do som, toque o acorde no modo [KEYS] e aperte [SAMPLE] para parar.",
     "numbers": [],
     "related": [
       "maos-livres",
