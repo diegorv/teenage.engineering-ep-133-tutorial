@@ -56,8 +56,8 @@
   {
     "id": "q-010",
     "question": "O aparelho está parado e você gravou notas erradas em um pad. Como você apaga todas as notas desse pad no pattern?",
-    "comboId": "erase-note-step",
-    "explanation": "Segure [ERASE] e aperte o [PAD] até TRK piscar no visor. Isso remove as notas gravadas nesse pad."
+    "comboId": "erase-note-track",
+    "explanation": "Segure [ERASE] e segure o [PAD] até TRK piscar no visor. Isso remove as notas gravadas nesse pad."
   },
   {
     "id": "q-011",

@@ -1524,7 +1524,7 @@
       },
       {
         "context": "com [ERASE]",
-        "action": "Segure [ERASE] e aperte um pad para remover as notas dele.",
+        "action": "Segure [ERASE] e aperte rápido um pad para apagar a nota dele. Segundo o cheat sheet, sai só a nota do passo atual.",
         "comboId": "erase-note-step"
       },
       {
@@ -2611,9 +2611,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [7]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [7] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [7] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -2766,9 +2771,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [8]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [8] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [8] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -2921,9 +2931,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [9]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [9] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [9] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3076,9 +3091,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [4]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [4] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [4] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3231,9 +3251,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [5]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [5] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [5] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3386,9 +3411,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [6]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [6] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [6] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3541,9 +3571,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [1]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [1] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [1] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3696,9 +3731,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [2]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [2] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [2] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -3851,9 +3891,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [3]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [3] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [3] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -4003,9 +4048,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [.]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [.] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [.] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -4166,9 +4216,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [0]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [0] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [0] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -4332,9 +4387,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com [ERASE], parado",
-        "action": "Parado, segure [ERASE] e aperte [ENTER]. Segure até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "context": "com [ERASE], parado (toque)",
+        "action": "Parado, segure [ERASE] e aperte [ENTER] rápido. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com [ERASE], parado (segurando)",
+        "action": "Parado, segure [ERASE] e segure [ENTER] até TRK piscar para apagar todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "segurando [TIMING]",
@@ -4844,9 +4904,14 @@
         "comboId": "erase-note-playing"
       },
       {
-        "context": "com um pad, parado",
-        "action": "Segure [ERASE] e um pad até TRK piscar: apaga todas as notas desse pad no pattern.",
+        "context": "com um pad, parado (toque)",
+        "action": "Segure [ERASE] e aperte rápido um pad. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual.",
         "comboId": "erase-note-step"
+      },
+      {
+        "context": "com um pad, parado (segurando)",
+        "action": "Segure [ERASE] e um pad até TRK piscar: apaga todas as notas desse pad no pattern.",
+        "comboId": "erase-note-track"
       },
       {
         "context": "com grupos",

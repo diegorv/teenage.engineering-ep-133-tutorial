@@ -1130,9 +1130,10 @@
       },
       {
         "title": "Apagar uma nota",
-        "text": "Segure [ERASE] e aperte o pad da nota que quer tirar.",
+        "text": "Segure [ERASE] e aperte rápido o pad da nota que quer tirar. Segundo o cheat sheet, isso apaga só a nota no passo atual. Se você segurar o pad até TRK piscar, apaga todas as notas dele no pattern.",
         "comboIds": [
-          "erase-note-step"
+          "erase-note-step",
+          "erase-note-track"
         ]
       },
       {
@@ -1210,7 +1211,7 @@
       },
       {
         "title": "Gravar notas",
-        "text": "Segure [RECORD] e aperte o pad para gravar a nota no passo. Ou aperte [RECORD], depois [PLAY], e toque as notas ao vivo. Para apagar, segure [ERASE] e aperte o pad da nota.",
+        "text": "Segure [RECORD] e aperte o pad para gravar a nota no passo. Ou aperte [RECORD], depois [PLAY], e toque as notas ao vivo. Para apagar uma nota, segure [ERASE] e aperte rápido o pad dela; segundo o cheat sheet, sai só a nota do passo atual.",
         "comboIds": [
           "step-record-pad",
           "keys-live-record",
@@ -1439,10 +1440,17 @@
     "summary": "[ERASE] apaga erros de gravação, falhas de fader, patterns, scenes, samples ou tudo o que você já gravou. Em geral você segura [ERASE] junto com o que quer apagar, e o visor pisca uma sigla.",
     "items": [
       {
+        "title": "Apagar a nota de um passo",
+        "text": "Com o aparelho parado, segure [ERASE] e aperte rápido o pad. Segundo o cheat sheet, sai só a nota desse pad no passo atual.",
+        "comboIds": [
+          "erase-note-step"
+        ]
+      },
+      {
         "title": "Apagar notas de um pad",
         "text": "Com o aparelho parado, segure [ERASE] e um pad até o visor piscar TRK, para apagar todas as notas desse pad no pattern.",
         "comboIds": [
-          "erase-note-step"
+          "erase-note-track"
         ]
       },
       {

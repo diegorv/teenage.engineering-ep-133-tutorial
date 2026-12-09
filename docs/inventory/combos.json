@@ -2397,7 +2397,6 @@
     "PAD:any"
    ],
    "gesture": "hold+press",
-   "gestureDetail": "stopped: hold until TRK blinks to erase all notes on that pad in the pattern",
    "context": "stopped (also KEYS mode)",
    "action": "Hold ERASE then press the pad to remove its notes.",
    "sources": [
@@ -2408,7 +2407,20 @@
     {
      "page": "play-and-record",
      "anchor": "9.3-keys"
-    },
+    }
+   ]
+  },
+  {
+   "id": "erase-note-track",
+   "keys": [
+    "ERASE",
+    "PAD:any"
+   ],
+   "gesture": "hold",
+   "gestureDetail": "hold until TRK blinks",
+   "context": "stopped",
+   "action": "Hold ERASE and a pad until TRK blinks to erase all notes recorded on that pad in the pattern.",
+   "sources": [
     {
      "page": "play-and-record",
      "anchor": "9.6-erase-undo"

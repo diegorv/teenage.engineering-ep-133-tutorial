@@ -736,11 +736,11 @@
       },
       {
         "control": "PAD_ANY",
-        "intent": "hold"
+        "intent": "press"
       }
     ],
     "context": "Parado (também no modo KEYS)",
-    "action": "Segure [ERASE] e o pad da nota ou do som que você quer tirar. Com o aparelho parado, segure até TRK piscar no visor: isso apaga todas as notas gravadas nesse pad no pattern.",
+    "action": "Segure [ERASE] e aperte rápido o pad da nota que você quer tirar. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual. Não segure o pad: se TRK piscar, todas as notas dele no pattern são apagadas.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -750,7 +750,29 @@
       {
         "page": "play-and-record",
         "anchor": "9.3-keys"
+      }
+    ],
+    "provenance": "guide",
+    "inventoryIds": [
+      "erase-note-step"
+    ]
+  },
+  {
+    "id": "erase-note-track",
+    "keys": [
+      {
+        "control": "ERASE",
+        "intent": "hold"
       },
+      {
+        "control": "PAD_ANY",
+        "intent": "hold"
+      }
+    ],
+    "context": "Parado",
+    "action": "Segure [ERASE] e segure o pad até TRK piscar no visor: isso apaga todas as notas gravadas nesse pad no pattern.",
+    "category": "apagar-desfazer",
+    "sources": [
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
@@ -758,7 +780,7 @@
     ],
     "provenance": "guide",
     "inventoryIds": [
-      "erase-note-step"
+      "erase-note-track"
     ]
   },
   {
