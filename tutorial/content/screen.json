@@ -1296,7 +1296,7 @@
     "id": "readout.position",
     "kind": "readout",
     "name": "Posição 1.1.1",
-    "meaning": "No modo MAIN o visor mostra o passo atual como três números separados por pontos, por exemplo 1.1.1. O guia só diz explicitamente que o primeiro número é o compasso (fala em \"bar 10\" e em \"10.1.2\"). Ler os outros dois como batida e passo é dedução nossa.",
+    "meaning": "No modo MAIN o visor mostra o passo atual como três números separados por pontos, por exemplo 1.1.1: o compasso (BAR), o tempo (BEAT) e o passo (STEP), como rotula o desenho do guia.",
     "when": "Aparece no modo [MAIN]. Para voltar ao primeiro passo do pattern, segure [SHIFT] e aperte [-] até o visor mostrar 1. 1 .1. No exemplo do guia, um bumbo em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 faz o \"four on the floor\" (bumbo em cada batida).",
     "sources": [
       {
@@ -1307,7 +1307,7 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch",
-        "note": "A tela mostra o \"step\" atual."
+        "note": "A tela mostra o \"step\" atual. O desenho do passo 4 (655529cd394417b679e2b14f) rotula os três campos do visor como BAR, BEAT e STEP."
       },
       {
         "page": "whats-new",
@@ -1315,7 +1315,7 @@
         "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Cita \"bar 10\" e uma posição como 10.1.2."
       }
     ],
-    "provenance": "inferred"
+    "provenance": "guide-image"
   },
   {
     "id": "readout.position-tic",
