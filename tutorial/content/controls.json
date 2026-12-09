@@ -596,7 +596,7 @@
     "functions": [
       {
         "context": "ícones",
-        "action": "Cada um dos 66 ícones representa uma função do aparelho. Os que estão acesos aparecem na barra de cima: grupo ativo, modo, fader, microfone, entrada de linha, pilhas e outros. A tabela completa está na página do visor do guia.",
+        "action": "Cada um dos 66 ícones representa uma função do aparelho e tem um lugar fixo no visor, em volta da área de letras e números: à esquerda, à direita e na fileira de baixo. O ícone acende quando a função dele está em uso, como o grupo ativo, o modo, o fader, o microfone, a entrada de linha e as pilhas. A tabela completa está na página do visor do guia.",
         "provenance": "guide-image"
       },
       {
