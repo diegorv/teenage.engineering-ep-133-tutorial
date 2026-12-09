@@ -67,6 +67,8 @@ export interface KeyStep {
   intent: Intent;
   /** Alternatives accepted at this position, e.g. MINUS or PLUS. Keys are otherwise a sequence. */
   or?: KeyRef[];
+  /** Pressed together with the previous key rather than after it. Not needed after a held key, which is implied. */
+  together?: boolean;
 }
 
 export type ControlKind = "button" | "pad" | "group" | "knob" | "fader" | "connector" | "screen" | "other";

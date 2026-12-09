@@ -1,7 +1,12 @@
-import type { Combo, PanelId } from "../content/schema";
+import type { Combo, KeyStep, PanelId } from "../content/schema";
 import type { Registry } from "./registry";
 
 const MODIFIER_INTENTS = new Set(["hold", "power-on"]);
+
+/** What goes between key i-1 and key i: "+" when pressed while the previous one is held or together with it, "→" when after it. */
+export function joiner(keys: KeyStep[], i: number): "+" | "→" {
+  return keys[i].together || MODIFIER_INTENTS.has(keys[i - 1].intent) ? "+" : "→";
+}
 
 /** For a held control, the other controls it combines with, and through which combos. */
 export function partnersOf(held: PanelId, combos: Combo[], reg: Registry): Map<PanelId, Combo[]> {

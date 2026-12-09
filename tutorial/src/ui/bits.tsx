@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { KeyStep, PanelId, Provenance, Traceable } from "../content/schema";
 import { parseRich } from "../lib/chips";
+import { joiner } from "../lib/combos";
 import { isWildcard } from "../lib/registry";
 import { useApp } from "./context";
 
@@ -47,13 +48,13 @@ const VERB: Record<KeyStep["intent"], string> = {
   plug: "conecte em",
 };
 
-/** "segure SHIFT + SOUND" */
+/** "segure SHIFT + SOUND", "RECORD → PLAY" */
 export function Keys({ keys }: { keys: KeyStep[] }) {
   return (
     <span className="inline-flex flex-wrap items-center gap-1">
       {keys.map((k, i) => (
         <span key={i} className="inline-flex items-center gap-1">
-          {i > 0 && <span className="text-te-ink/50">+</span>}
+          {i > 0 && <span className="text-te-ink/50">{joiner(keys, i)}</span>}
           {VERB[k.intent] && k.intent !== "double" && <span className="text-xs text-te-ink/60">{VERB[k.intent]}</span>}
           <Chip control={k.control} />
           {k.or?.map((alt) => (

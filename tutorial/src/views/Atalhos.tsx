@@ -51,6 +51,10 @@ export function Atalhos() {
           o cheat sheet da comunidade traz ({content.combos.filter((c) => c.provenance === "cheatsheet").length}, marcadas com ⚠ amarelo).
           Clique numa para acendê-la no painel.
         </p>
+        <p className="mt-1 text-sm text-te-ink/70">
+          Como ler, igual ao guia: <b>+</b> é combinação (aperte junto; com "segure", o primeiro fica apertado enquanto você
+          aperta o outro) e <b>→</b> é sequência (aperte e solte um, depois o outro).
+        </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <div className="min-w-[220px] flex-1">
             <SearchBox value={q} onChange={setQ} placeholder="Buscar (ex.: apagar, shift sound, scene)…" />

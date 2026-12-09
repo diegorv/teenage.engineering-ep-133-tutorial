@@ -40,4 +40,12 @@ describe("checkAnswer", () => {
     expect(checkAnswer(["MAIN"], keys("commit"), reg)).toBe("incomplete");
     expect(checkAnswer(["MAIN", "MAIN"], keys("commit"), reg)).toBe("correct");
   });
+
+  it("accepts keys pressed together in either order", () => {
+    const k: KeyStep[] = [{ control: "SHIFT", intent: "press" }, { control: "SOUND", intent: "press", together: true }];
+    expect(checkAnswer(["SHIFT", "SOUND"], k, reg)).toBe("correct");
+    expect(checkAnswer(["SOUND", "SHIFT"], k, reg)).toBe("correct");
+    expect(checkAnswer(["SOUND"], k, reg)).toBe("incomplete");
+    expect(checkAnswer(["SOUND", "SOUND"], k, reg)).toBe("wrong");
+  });
 });

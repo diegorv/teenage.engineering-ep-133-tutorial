@@ -349,7 +349,8 @@
       },
       {
         "control": "TEMPO",
-        "intent": "press"
+        "intent": "press",
+        "together": true
       }
     ],
     "context": "Em qualquer modo",
@@ -486,7 +487,8 @@
       },
       {
         "control": "PLAY",
-        "intent": "press"
+        "intent": "press",
+        "together": true
       }
     ],
     "context": "Com o aparelho parado",
@@ -673,7 +675,8 @@
       },
       {
         "control": "PLUS",
-        "intent": "press"
+        "intent": "press",
+        "together": true
       }
     ],
     "context": "No modo MAIN",

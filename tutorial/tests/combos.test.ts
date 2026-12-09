@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { Combo } from "../src/content/schema";
-import { combosForControl, partnersOf, searchCombos } from "../src/lib/combos";
+import type { Combo, KeyStep } from "../src/content/schema";
+import { combosForControl, joiner, partnersOf, searchCombos } from "../src/lib/combos";
 import { createRegistry } from "../src/lib/registry";
 import { combos, controls } from "./fixtures";
 
@@ -57,5 +57,17 @@ describe("searchCombos", () => {
 
   it("matches key labels", () => {
     expect(searchCombos("shift sound", combos, label).map((c) => c.id)).toEqual(["sound-edit"]);
+  });
+});
+
+describe("joiner", () => {
+  it("joins a key to a held key with + and otherwise with →", () => {
+    const k: KeyStep[] = [{ control: "RECORD", intent: "press" }, { control: "SHIFT", intent: "hold" }, { control: "PLUS", intent: "press" }];
+    expect([joiner(k, 1), joiner(k, 2)]).toEqual(["→", "+"]);
+  });
+
+  it("uses + for keys pressed together and for keys held at power-on", () => {
+    expect(joiner([{ control: "RECORD", intent: "press" }, { control: "PLAY", intent: "press", together: true }], 1)).toBe("+");
+    expect(joiner([{ control: "SHIFT", intent: "power-on" }, { control: "ERASE", intent: "power-on" }], 1)).toBe("+");
   });
 });
