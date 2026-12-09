@@ -1071,7 +1071,8 @@
     "provenance": "guide",
     "inventoryIds": [
       "chop-in-out-points"
-    ]
+    ],
+    "conflictNote": "No desenho 'in and outputs' (65578537465b920b145a4caa) o marcador IN tem a cor laranja do knob X, mas traz a letra Y; o marcador OUT é preto, sem letra. Seguimos o texto de functions 10.3: [X] ajusta o início e [Y] ajusta o fim."
   },
   {
     "id": "chop-in-out-fine",

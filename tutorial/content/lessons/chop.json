@@ -401,6 +401,21 @@
       "provenance": "guide"
     },
     {
+      "id": "outro-jeito-de-refinar",
+      "text": "Antes de ajustar uma fatia, saiba que o guia mostra dois caminhos. No primeiro, com o pad da fatia escolhido, você gira o knob X para o início e o knob Y para o fim; segurando SHIFT, o ajuste fica mais fino. O desenho do guia mostra esse ajuste com o visor em Cho, ou seja, no modo CHOP. Aqui você vai pelo segundo caminho, a página trim do SOUND EDIT, que o guia explica passo a passo.",
+      "controls": [],
+      "tip": "O guia não explica como escolher o pad no modo CHOP sem fazer um corte: no LIVE CHOP, apertar um pad enquanto o sample toca faz um corte novo. Se for testar o primeiro caminho, use um grupo que você possa refazer.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.3-chop",
+          "note": "in and outputs; o desenho 65578537465b920b145a4caa mostra Cho e os marcadores IN/OUT."
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "No desenho 'in and outputs' (65578537465b920b145a4caa) o marcador IN tem a cor laranja do knob X, mas traz a letra Y; o marcador OUT é preto, sem letra. Seguimos o texto de functions 10.3: [X] ajusta o início e [Y] ajusta o fim."
+    },
+    {
       "id": "selecionar-fatia",
       "text": "Aperte [.] para escolher a primeira fatia. Agora você vai ajustar onde ela começa e quanto ela dura.",
       "controls": [
@@ -618,7 +633,7 @@
     },
     {
       "id": "recap",
-      "text": "Resumo: escolha o sample apertando o pad dele. Entre no CHOP com SHIFT + SAMPLE. Aperte o grupo de destino. Segure esse grupo e use − / + para escolher o modo (EQU ou attack). Solte o grupo e use − / + para o número de fatias. Confirme com MAIN. As fatias começam no pad de baixo à esquerda. Para ajustar uma fatia, use a página trim do SOUND EDIT com os knobs X e Y, sem segurar SHIFT + SOUND ali. Próxima lição: \"Gravar e editar um pattern\", onde você pode usar as suas fatias.",
+      "text": "Resumo: escolha o sample apertando o pad dele. Entre no CHOP com SHIFT + SAMPLE. Aperte o grupo de destino. Segure esse grupo e use − / + para escolher o modo (EQU ou attack). Solte o grupo e use − / + para o número de fatias. Confirme com MAIN. As fatias começam no pad de baixo à esquerda. Para ajustar uma fatia, use a página trim do SOUND EDIT com os knobs X e Y, sem segurar SHIFT + SOUND ali. O guia também mostra um atalho: com o pad da fatia escolhido, gire X e Y (com SHIFT, o ajuste fica mais fino). Próxima lição: \"Gravar e editar um pattern\", onde você pode usar as suas fatias.",
       "controls": [],
       "sources": [
         {
