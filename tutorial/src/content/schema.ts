@@ -157,6 +157,8 @@ export interface ScreenItem extends Traceable {
   layer?: ScreenLayerId;
   /** Icons only: crop [x, y, width, height] of the guide's icon map (src/assets/icon-map.svg, 866×1033). */
   art?: [number, number, number, number];
+  /** Panel controls this item belongs to; clicking one in the Visor tab selects the item. */
+  controls?: PanelId[];
 }
 
 export interface SystemSetting extends Traceable {

@@ -67,6 +67,19 @@ describe("content", () => {
     expect(content.screen.filter((s) => s.kind === "icon")).toHaveLength(66);
   });
 
+  it("links the panel buttons to their screen icons", () => {
+    const iconsFor = (id: string) => content.screen.filter((s) => s.controls?.includes(id as never)).map((s) => s.id);
+    const expected: Record<string, string> = {
+      GROUP_A: "icon.group-a", GROUP_B: "icon.umbrella", GROUP_C: "icon.copy", GROUP_D: "icon.paste",
+      PLAY: "icon.play", RECORD: "icon.record", ERASE: "icon.mode-system", MAIN: "icon.mode-main",
+      SOUND: "icon.mode-sound", TEMPO: "icon.bpm", KEYS: "icon.keys-mode", FADER: "icon.fader",
+      SAMPLE: "icon.chop", FX: "icon.fx-mode", TIMING: "icon.quantize", KNOB_X: "icon.x-level-tl",
+      KNOB_Y: "icon.y-level-tl", USB: "icon.usb-midi", MIDI: "icon.midi-activity", SYNC: "icon.sync-activity",
+      MIC: "icon.mic", INPUT: "icon.line-in",
+    };
+    for (const [control, icon] of Object.entries(expected)) expect([control, iconsFor(control)]).toContainEqual(expect.arrayContaining([icon]));
+  });
+
   it("gives every screen icon a crop of the guide's icon map", () => {
     for (const s of content.screen.filter((i) => i.kind === "icon")) {
       const [x, y, w, h] = s.art ?? [-1, -1, 0, 0];

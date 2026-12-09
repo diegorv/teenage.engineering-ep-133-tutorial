@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
-import type { KeyStep, PanelId, Provenance, SourceRef, Traceable } from "../content/schema";
+import type { KeyStep, PanelId, Provenance, Traceable } from "../content/schema";
 import { parseRich } from "../lib/chips";
 import { isWildcard } from "../lib/registry";
-import { sourceUrl } from "../lib/sources";
 import { useApp } from "./context";
 
 const WILDCARD_LABEL = { PAD_ANY: "qualquer pad", PAD_DIGIT: "pad 0–9", GROUP_ANY: "qualquer grupo" } as const;
@@ -70,9 +69,10 @@ export function Keys({ keys }: { keys: KeyStep[] }) {
   );
 }
 
+/** Only provenances that warn the reader get a badge; guide sources stay in the data, not on screen. */
 const PROVENANCE: Record<Provenance, { label: string; cls: string; title: string } | null> = {
   guide: null,
-  "guide-image": { label: "ilustração do guia", cls: "bg-sky-100 text-sky-900", title: "Aparece só numa ilustração do guia, não no texto." },
+  "guide-image": null,
   cheatsheet: {
     label: "cheat sheet — não confirmado pelo guia",
     cls: "bg-amber-100 text-amber-900",
@@ -81,29 +81,11 @@ const PROVENANCE: Record<Provenance, { label: string; cls: string; title: string
   inferred: { label: "inferido", cls: "bg-violet-100 text-violet-900", title: "Dedução nossa; o guia não diz isso explicitamente." },
 };
 
-export function SourceLink({ source: r }: { source: SourceRef }) {
-  return (
-    <a
-      href={sourceUrl(r)}
-      target="_blank"
-      rel="noreferrer"
-      className="text-te-blue underline decoration-dotted underline-offset-2 hover:text-te-orange"
-      title={r.note ?? "Abrir no guia (espelho local, porta 8133)"}
-    >
-      {r.page}
-      {r.anchor ? ` § ${r.anchor.trim()}` : ""}
-    </a>
-  );
-}
-
 export function Trace({ item, className = "" }: { item: Traceable; className?: string }) {
   const p = PROVENANCE[item.provenance];
+  if (!p && !item.conflictNote) return null;
   return (
     <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-te-ink/70 ${className}`}>
-      {item.sources.length > 0 && <span>fonte:</span>}
-      {item.sources.map((s, i) => (
-        <SourceLink key={i} source={s} />
-      ))}
       {p && (
         <span className={`rounded px-1.5 py-[1px] font-medium ${p.cls}`} title={p.title}>
           {p.label}

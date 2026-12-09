@@ -23,6 +23,7 @@
     "meaning": "Mostra o valor do [FADER]: o nível mais alto. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível mais alto. O guia traz só a legenda \"HIGHEST\" e não explica em que situações isso aparece.",
     "art": [117, 5, 55.5, 56.7],
+    "controls": ["FADER", "FADER_SLIDER"],
     "layer": "meterA",
     "sources": [
       {
@@ -45,6 +46,7 @@
     "meaning": "Mostra que o grupo A está ativo. Um grupo é um conjunto de 12 pads com seus sons.",
     "when": "Acende quando o grupo A é o grupo ativo.",
     "art": [211.6, 5, 55.5, 55.5],
+    "controls": ["GROUP_A"],
     "layer": "groupA",
     "sources": [
       {
@@ -62,6 +64,7 @@
     "meaning": "Mostra que o aparelho está recebendo sinal de sync (relógio de outro aparelho).",
     "when": "Acende enquanto um sinal de sync está sendo recebido.",
     "art": [310, 10.6, 53.6, 38.8],
+    "controls": ["SYNC"],
     "layer": "syncIcon",
     "sources": [
       {
@@ -79,6 +82,7 @@
     "meaning": "Mostra que mensagens MIDI estão sendo enviadas ou recebidas.",
     "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende.",
     "art": [404, 4.4, 58, 56.1],
+    "controls": ["MIDI"],
     "layer": "midiIcon",
     "sources": [
       {
@@ -101,6 +105,7 @@
     "meaning": "Mostra que o USB está conectado e se há atividade USB MIDI.",
     "when": "Fica aceso quando o USB está conectado e pisca quando há atividade. Também acende ao receber notas de um teclado MIDI ligado por USB.",
     "art": [500.5, 4.4, 57.3, 58],
+    "controls": ["USB"],
     "sources": [
       {
         "page": "screen",
@@ -139,6 +144,7 @@
     "meaning": "Mostra que o visor está exibindo o andamento (BPM, batidas por minuto).",
     "when": "Acende quando o número do visor é o BPM.",
     "art": [19.9, 585.3, 57.3, 56.7],
+    "controls": ["TEMPO"],
     "layer": "bpmBadge",
     "sources": [
       {
@@ -156,6 +162,7 @@
     "meaning": "Mostra que o aparelho está sampleando, isto é, gravando um som.",
     "when": "Fica aceso enquanto você está sampleando.",
     "art": [115.8, 584.6, 57.3, 58],
+    "controls": ["SAMPLE"],
     "sources": [
       {
         "page": "screen",
@@ -221,6 +228,7 @@
     "meaning": "Mostra o valor do [FADER]: nível alto. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível alto. O guia traz só a legenda \"HIGH\" e não explica em que situações isso aparece.",
     "art": [117, 121.3, 55.5, 56.1],
+    "controls": ["FADER", "FADER_SLIDER"],
     "layer": "meterB",
     "sources": [
       {
@@ -243,6 +251,7 @@
     "meaning": "Mostra que o grupo B está ativo.",
     "when": "Acende quando o grupo B é o grupo ativo.",
     "art": [211.6, 120.7, 55.5, 55.5],
+    "controls": ["GROUP_B"],
     "layer": "groupB",
     "sources": [
       {
@@ -260,6 +269,7 @@
     "meaning": "Mostra que algo foi copiado.",
     "when": "Aparece quando um compasso, um pattern ou um som é copiado.",
     "art": [308.1, 120.1, 57.3, 57.3],
+    "controls": ["GROUP_C"],
     "sources": [
       {
         "page": "screen",
@@ -276,6 +286,7 @@
     "meaning": "Mostra que algo foi colado.",
     "when": "Aparece quando um compasso, um pattern ou um som é colado.",
     "art": [404, 120.1, 58, 57.3],
+    "controls": ["GROUP_D"],
     "sources": [
       {
         "page": "screen",
@@ -329,6 +340,7 @@
     "meaning": "Mostra o metrônomo.",
     "when": "Pisca no tempo do metrônomo.",
     "art": [26.1, 700.9, 43.7, 57.3],
+    "controls": ["TEMPO"],
     "layer": "metronomeIcon",
     "sources": [
       {
@@ -346,6 +358,7 @@
     "meaning": "Mostra que você está fatiando (chop) um sample.",
     "when": "Acende enquanto você fatia um sample.",
     "art": [115.8, 700.9, 58, 57.3],
+    "controls": ["SAMPLE"],
     "sources": [
       {
         "page": "screen",
@@ -362,6 +375,7 @@
     "meaning": "O guarda-chuva mostra que dá para desfazer (undo) a última ação.",
     "when": "Acende quando um undo é possível. Para desfazer, use [SHIFT] + [GROUP B].",
     "art": [214.1, 700.9, 53, 57.3],
+    "controls": ["GROUP_B"],
     "sources": [
       {
         "page": "screen",
@@ -404,6 +418,7 @@
     "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado cromático (uma nota por pad) com o som selecionado.",
     "when": "Acende quando os 12 pads estão em modo cromático, isto é, no modo [KEYS].",
     "art": [20.5, 237.6, 55.5, 55.5],
+    "controls": ["KEYS"],
     "layer": "keysIcon",
     "sources": [
       {
@@ -426,6 +441,7 @@
     "meaning": "Mostra o valor do [FADER]: nível baixo. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível baixo. O guia traz só a legenda \"LOW\" e não explica em que situações isso aparece.",
     "art": [116.4, 237.6, 55.5, 56.1],
+    "controls": ["FADER", "FADER_SLIDER"],
     "layer": "meterC",
     "sources": [
       {
@@ -448,6 +464,7 @@
     "meaning": "Mostra que o grupo C está ativo.",
     "when": "Acende quando o grupo C é o grupo ativo.",
     "art": [211.6, 237, 55.5, 55.5],
+    "controls": ["GROUP_C"],
     "layer": "groupC",
     "sources": [
       {
@@ -465,6 +482,7 @@
     "meaning": "Mostra a página SOUND do sound edit, onde se ajusta o modo de tocar (oneshot, key, legato) e o pan do sample.",
     "when": "Aparece no modo sound edit, na página SOUND do sample.",
     "art": [308.8, 237.6, 56.1, 56.1],
+    "controls": ["SOUND"],
     "sources": [
       {
         "page": "screen",
@@ -486,6 +504,7 @@
     "meaning": "Mostra a página TRIM do sound edit, onde se ajustam o início e o fim do sample.",
     "when": "Aparece no sound edit, na página TRIM do sample.",
     "art": [402.8, 237.6, 60.4, 56.1],
+    "controls": ["SOUND"],
     "sources": [
       {
         "page": "screen",
@@ -507,6 +526,7 @@
     "meaning": "Mostra a página ENVELOPE do sound edit, onde se ajustam o ataque e a liberação do som.",
     "when": "Aparece no sound edit, na página ENVELOPE do sample.",
     "art": [500.5, 237.6, 58.6, 56.1],
+    "controls": ["SOUND"],
     "sources": [
       {
         "page": "screen",
@@ -528,6 +548,7 @@
     "meaning": "Mostra a página TIME do sound edit, onde se ajusta o time stretch do sample.",
     "when": "Aparece no sound edit, na página TIME do sample.",
     "art": [597, 237.6, 58, 56.1],
+    "controls": ["SOUND"],
     "sources": [
       {
         "page": "screen",
@@ -549,6 +570,7 @@
     "meaning": "Mostra o estado de gravação do sequenciador.",
     "when": "Pisca quando o aparelho está armado para gravar e fica aceso enquanto grava.",
     "art": [694.7, 238.2, 53, 53.6],
+    "controls": ["RECORD"],
     "layer": "recIcon",
     "sources": [
       {
@@ -566,6 +588,7 @@
     "meaning": "Mostra que o sequenciador está tocando.",
     "when": "Fica aceso enquanto toca.",
     "art": [796.8, 240.7, 45, 49.9],
+    "controls": ["PLAY"],
     "layer": "playIcon",
     "sources": [
       {
@@ -583,6 +606,7 @@
     "meaning": "Mostra que o loop está ativo.",
     "when": "Fica aceso enquanto está em loop.",
     "art": [696.6, 8.1, 52.4, 45],
+    "controls": ["TEMPO"],
     "layer": "loopIcon",
     "sources": [
       {
@@ -616,6 +640,7 @@
     "meaning": "Barras vermelhas que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões das barras.",
     "when": "Acende quando o FX está ativo.",
     "art": [18, 827.7, 58, 35.7],
+    "controls": ["FX"],
     "sources": [
       {
         "page": "screen",
@@ -632,6 +657,7 @@
     "meaning": "As letras brancas FX mostram o modo FX.",
     "when": "Acende no modo FX.",
     "art": [116.4, 827.7, 53.6, 35.7],
+    "controls": ["FX"],
     "sources": [
       {
         "page": "screen",
@@ -648,6 +674,7 @@
     "meaning": "Barras vermelhas (segunda versão) que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões.",
     "when": "Acende quando o FX está ativo.",
     "art": [210.4, 827.7, 58, 35.7],
+    "controls": ["FX"],
     "sources": [
       {
         "page": "screen",
@@ -685,6 +712,7 @@
     "meaning": "Mostra que o microfone está em uso.",
     "when": "Acende enquanto o microfone é usado.",
     "art": [404, 816.6, 58, 58],
+    "controls": ["MIC"],
     "sources": [
       {
         "page": "screen",
@@ -701,6 +729,7 @@
     "meaning": "Mostra que uma entrada de linha está em uso.",
     "when": "Acende quando uma entrada de linha é usada.",
     "art": [500.5, 816.6, 57.3, 58],
+    "controls": ["INPUT"],
     "sources": [
       {
         "page": "screen",
@@ -717,6 +746,7 @@
     "meaning": "Mostra o modo quantizado: as notas gravadas se encaixam na grade de tempo.",
     "when": "Acende quando você está no modo quantizado.",
     "art": [697.2, 823.4, 46.2, 45.6],
+    "controls": ["TIMING"],
     "sources": [
       {
         "page": "screen",
@@ -738,6 +768,7 @@
     "meaning": "Mostra o modo de tempo livre: as notas não são encaixadas na grade.",
     "when": "Acende quando você está no modo de tempo livre.",
     "art": [790.6, 820.9, 51.2, 51.8],
+    "controls": ["TIMING"],
     "sources": [
       {
         "page": "screen",
@@ -754,6 +785,7 @@
     "meaning": "Mostra a automação do fader, ou seja, movimentos do [FADER] gravados no pattern.",
     "when": "Aparece em conexão com a automação do fader.",
     "art": [21.1, 349.6, 54.2, 58.6],
+    "controls": ["FADER"],
     "layer": "faderIcon",
     "sources": [
       {
@@ -776,6 +808,7 @@
     "meaning": "Mostra o valor do [FADER]: o nível mais baixo. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível mais baixo. O guia traz só a legenda \"LOWEST\" e não explica em que situações isso aparece.",
     "art": [117, 353.3, 55.5, 56.1],
+    "controls": ["FADER", "FADER_SLIDER"],
     "layer": "meterD",
     "sources": [
       {
@@ -798,6 +831,7 @@
     "meaning": "Mostra que o grupo D está ativo.",
     "when": "Acende quando o grupo D é o grupo ativo.",
     "art": [211.6, 352.7, 55.5, 55.5],
+    "controls": ["GROUP_D"],
     "layer": "groupD",
     "sources": [
       {
@@ -815,6 +849,7 @@
     "meaning": "Mostra que você está no modo SOUND.",
     "when": "Acende no modo [SOUND].",
     "art": [324.2, 361.3, 121.7, 40.6],
+    "controls": ["SOUND"],
     "layer": "modeSound",
     "sources": [
       {
@@ -853,6 +888,7 @@
     "meaning": "Mostra que você está no modo MAIN.",
     "when": "Acende no modo [MAIN].",
     "art": [612.5, 361.3, 121.7, 40.6],
+    "controls": ["MAIN"],
     "sources": [
       {
         "page": "screen",
@@ -869,6 +905,7 @@
     "meaning": "Mostra a busca por um pattern vazio.",
     "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]).",
     "art": [791.2, 362, 51.8, 39.4],
+    "controls": ["GROUP_A"],
     "sources": [
       {
         "page": "screen",
@@ -890,6 +927,7 @@
     "meaning": "Mostra que você está mudando o andamento, no modo TEMPO.",
     "when": "Acende quando você muda o andamento.",
     "art": [706.5, 129.4, 121.7, 40.6],
+    "controls": ["TEMPO"],
     "layer": "modeTempo",
     "sources": [
       {
@@ -907,6 +945,7 @@
     "meaning": "Mostra que algo está sendo apagado.",
     "when": "Acende enquanto algo está sendo apagado.",
     "art": [33.5, 941.6, 121.7, 40.6],
+    "controls": ["ERASE"],
     "sources": [
       {
         "page": "screen",
@@ -923,6 +962,7 @@
     "meaning": "Mostra que você está nas configurações do sistema.",
     "when": "Acende nas configurações do sistema.",
     "art": [225.9, 941.6, 121.7, 40.6],
+    "controls": ["ERASE"],
     "layer": "modeSystem",
     "sources": [
       {
@@ -940,6 +980,7 @@
     "meaning": "Mostra que o aparelho está conectado a um computador e transferindo dados.",
     "when": "Acende quando o aparelho está conectado e transferindo dados de ou para um computador. A legenda do mapa está cortada na borda da imagem; o texto foi completado a partir das palavras visíveis.",
     "art": [404, 934.1, 54.9, 55.5],
+    "controls": ["USB"],
     "sources": [
       {
         "page": "screen",
@@ -956,6 +997,7 @@
     "meaning": "Aviso de clipping: o sinal de entrada está alto demais e distorce.",
     "when": "Acende quando a entrada estoura (clipa). Abaixe o nível de entrada.",
     "art": [498.7, 936.6, 58, 49.9],
+    "controls": ["INPUT"],
     "sources": [
       {
         "page": "screen",
@@ -972,6 +1014,7 @@
     "meaning": "Mostra que o swing está ligado. Swing atrasa algumas notas para dar um balanço ao ritmo.",
     "when": "Acende quando o swing foi ativado.",
     "art": [707.7, 933.5, 124.1, 57.3],
+    "controls": ["TIMING"],
     "layer": "swingIcon",
     "sources": [
       {
@@ -1053,6 +1096,7 @@
     "meaning": "Segmento vermelho (superior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [405.9, 598.9, 66.6, 66.6],
+    "controls": ["KNOB_X"],
     "layer": "dialX",
     "sources": [
       {
@@ -1070,6 +1114,7 @@
     "meaning": "Segmento magenta (superior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [486.9, 598.9, 66.6, 66.6],
+    "controls": ["KNOB_X"],
     "layer": "dialX",
     "sources": [
       {
@@ -1087,6 +1132,7 @@
     "meaning": "Segmento laranja (inferior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [405.9, 679.3, 66.6, 67.2],
+    "controls": ["KNOB_X"],
     "layer": "dialX",
     "sources": [
       {
@@ -1104,6 +1150,7 @@
     "meaning": "Segmento azul (inferior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [486.9, 679.3, 66.6, 67.2],
+    "controls": ["KNOB_X"],
     "layer": "dialX",
     "sources": [
       {
@@ -1121,6 +1168,7 @@
     "meaning": "Segmento vermelho (superior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [694.7, 598.9, 67.2, 67.2],
+    "controls": ["KNOB_Y"],
     "layer": "dialY",
     "sources": [
       {
@@ -1138,6 +1186,7 @@
     "meaning": "Segmento magenta (superior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [775.8, 598.9, 67.2, 67.2],
+    "controls": ["KNOB_Y"],
     "layer": "dialY",
     "sources": [
       {
@@ -1155,6 +1204,7 @@
     "meaning": "Segmento laranja (inferior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [694.7, 679.9, 67.2, 67.2],
+    "controls": ["KNOB_Y"],
     "layer": "dialY",
     "sources": [
       {
@@ -1172,6 +1222,7 @@
     "meaning": "Segmento azul (inferior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [775.8, 679.9, 67.2, 67.2],
+    "controls": ["KNOB_Y"],
     "layer": "dialY",
     "sources": [
       {

@@ -1,12 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import iconMap from "../assets/icon-map.svg";
-import type { ScreenItem } from "../content/schema";
+import type { PanelId, ScreenItem } from "../content/schema";
 import { fold } from "../lib/combos";
-import { Card, Rich, SearchBox, Trace } from "../ui/bits";
+import { Card, Chip, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
 const KINDS: { kind: ScreenItem["kind"]; title: string; intro: string }[] = [
-  { kind: "icon", title: "Ícones", intro: "O visor tem 66 ícones. Passe o mouse para ver onde fica cada um (quando o desenho do painel tem esse ícone)." },
+  { kind: "icon", title: "Ícones", intro: "O visor tem 66 ícones. Passe o mouse para ver onde fica cada um (quando o desenho do painel tem esse ícone), ou clique num botão do painel para ver os ícones dele." },
   { kind: "readout", title: "Leituras", intro: "As áreas do visor que mostram números e níveis." },
   { kind: "message", title: "Mensagens", intro: "Textos que aparecem nos três caracteres do visor." },
 ];
@@ -14,19 +14,39 @@ const KINDS: { kind: ScreenItem["kind"]; title: string; intro: string }[] = [
 export function Visor() {
   const { content, setPanel, setPanelClick } = useApp();
   const [q, setQ] = useState("");
-  const [active, setActive] = useState<ScreenItem | null>(null);
+  const [active, setActive] = useState<ScreenItem[]>([]);
+  // A click on the panel: which control, and a counter so clicking it again scrolls again.
+  const [pick, setPick] = useState<{ control: PanelId; n: number } | null>(null);
+  const cards = useRef(new Map<string, HTMLLIElement>());
+
+  const hover = (s: ScreenItem) => {
+    setActive([s]);
+    setPick(null);
+  };
 
   useEffect(() => {
     setPanel({
-      highlights: active ? [] : [{ id: "SCREEN", intent: "press", label: "VISOR" }],
-      litLayers: active?.layer ? [active.layer] : [],
-      segmentText: active?.kind === "message" ? active.name : "",
+      highlights: pick
+        ? [{ id: pick.control, intent: "verified" }]
+        : active.length
+          ? []
+          : [{ id: "SCREEN", intent: "press", label: "VISOR" }],
+      litLayers: active.flatMap((s) => (s.layer ? [s.layer] : [])),
+      segmentText: active.length === 1 && active[0].kind === "message" ? active[0].name : "",
     });
-  }, [active, setPanel]);
+  }, [active, pick, setPanel]);
   useEffect(() => {
-    setPanelClick(() => {});
+    setPanelClick((control) => {
+      setQ("");
+      setActive(content.screen.filter((s) => s.controls?.includes(control)));
+      setPick((p) => ({ control, n: (p?.n ?? 0) + 1 }));
+    });
     return () => setPanelClick(null);
-  }, [setPanelClick]);
+  }, [content, setPanelClick]);
+  // Keyed on pick only: scroll once per click, not when hovering changes the selection.
+  useEffect(() => {
+    if (pick && active[0]) cards.current.get(active[0].id)?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [pick]);
 
   const terms = fold(q).split(/\s+/).filter(Boolean);
   const match = (s: ScreenItem) => terms.every((t) => fold([s.name, s.meaning, s.when].join(" ")).includes(t));
@@ -36,12 +56,24 @@ export function Visor() {
       <Card>
         <h2 className="text-xl font-semibold">Visor</h2>
         <p className="mt-1 text-sm text-te-ink/70">
-          O que significa cada ícone, leitura e mensagem do visor. Itens marcados “ilustração do guia” só aparecem no
-          mapa de ícones desenhado no guia.
+          O que significa cada ícone, leitura e mensagem do visor.
         </p>
         <div className="mt-3">
           <SearchBox value={q} onChange={setQ} placeholder="Buscar (ex.: BAT, metrônomo, FMT)…" />
         </div>
+        {pick && (
+          <p className="mt-2 text-sm" role="status">
+            {active.length ? (
+              <>
+                <Chip control={pick.control} />: {active.map((s) => s.name).join(", ")}.
+              </>
+            ) : (
+              <>
+                Nenhum ícone do visor é ligado a <Chip control={pick.control} />.
+              </>
+            )}
+          </p>
+        )}
       </Card>
       {KINDS.map(({ kind, title, intro }) => {
         const items = content.screen.filter((s) => s.kind === kind && match(s));
@@ -56,10 +88,14 @@ export function Visor() {
               {items.map((s) => (
                 <li
                   key={s.id}
-                  onMouseEnter={() => setActive(s)}
-                  onFocus={() => setActive(s)}
+                  ref={(el) => {
+                    if (el) cards.current.set(s.id, el);
+                    else cards.current.delete(s.id);
+                  }}
+                  onMouseEnter={() => hover(s)}
+                  onFocus={() => hover(s)}
                   tabIndex={0}
-                  className={`rounded-md border bg-white p-3 ${active?.id === s.id ? "border-te-orange" : "border-te-ink/10"}`}
+                  className={`rounded-md border bg-white p-3 ${active.some((a) => a.id === s.id) ? "border-te-orange" : "border-te-ink/10"}`}
                 >
                   <div className="flex items-center gap-3">
                     {s.art && (

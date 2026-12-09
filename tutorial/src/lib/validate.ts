@@ -1,3 +1,4 @@
+import { PANEL_IDS } from "./panel";
 import { GUIDE_PAGES, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
 import { controlsInText } from "./chips";
 import { createRegistry, isWildcard } from "./registry";
@@ -92,6 +93,7 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     const w = `screen ${x.id}`;
     traceable(w, x);
     rich(w, x.meaning, x.when);
+    for (const id of x.controls ?? []) if (!PANEL_IDS.includes(id)) errors.push(`${w}: unknown control ${id}`);
   }
 
   unique("setting", c.system.settings.map((x) => x.code));

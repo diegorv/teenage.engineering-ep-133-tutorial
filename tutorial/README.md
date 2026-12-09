@@ -15,9 +15,6 @@ npm run build          # → dist/index.html, a single file that opens from file
 open dist/index.html
 ```
 
-The "fonte" links open the matching section of the offline guide. They need the mirror server
-running from the repo root: `python3 -I tools/serve_offline.py`.
-
 During development, run `npm run dev`.
 
 ## Check
@@ -46,7 +43,6 @@ It writes screenshots to `.screenshots/`.
   - combo lookup and search;
   - quiz checking;
   - progress;
-  - source links;
   - content validation.
 - `src/views/`: one component per tab.
 - `src/vendor/loosand/`: the panel drawing from loosand/ep133-studio (MIT). The local changes are listed in its README.

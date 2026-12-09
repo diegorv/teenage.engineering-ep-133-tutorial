@@ -55,6 +55,14 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toEqual([]);
   });
 
+  it("reports unknown controls on screen items", () => {
+    const c = valid();
+    c.screen[0].controls = ["RECORD"];
+    expect(validateContent(c, anchors)).toEqual([]);
+    c.screen[0].controls = ["BANANA" as never];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/screen icon\.rec.*BANANA/));
+  });
+
   it("reports unknown control tokens in rich text", () => {
     const c = valid();
     c.concepts[0].body = "aperte [BANANA]";
