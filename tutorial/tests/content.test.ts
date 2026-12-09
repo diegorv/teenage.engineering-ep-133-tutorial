@@ -67,6 +67,13 @@ describe("content", () => {
     expect(content.screen.filter((s) => s.kind === "icon")).toHaveLength(66);
   });
 
+  it("gives every screen icon a crop of the guide's icon map", () => {
+    for (const s of content.screen.filter((i) => i.kind === "icon")) {
+      const [x, y, w, h] = s.art ?? [-1, -1, 0, 0];
+      expect([s.id, x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= 866 && y + h <= 1033]).toEqual([s.id, true]);
+    }
+  });
+
   it("has the beginner lessons", () => {
     const ids = content.lessons.map((l) => l.id);
     for (const id of ["primeiro-beat", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "salvar-backup"]) {

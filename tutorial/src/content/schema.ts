@@ -155,6 +155,8 @@ export interface ScreenItem extends Traceable {
   when: string;
   /** Layer of the drawn screen to light up, when one matches. */
   layer?: ScreenLayerId;
+  /** Icons only: crop [x, y, width, height] of the guide's icon map (src/assets/icon-map.svg, 866×1033). */
+  art?: [number, number, number, number];
 }
 
 export interface SystemSetting extends Traceable {

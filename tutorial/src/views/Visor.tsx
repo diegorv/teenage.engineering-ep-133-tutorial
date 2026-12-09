@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import iconMap from "../assets/icon-map.svg";
 import type { ScreenItem } from "../content/schema";
 import { fold } from "../lib/combos";
 import { Card, Rich, SearchBox, Trace } from "../ui/bits";
@@ -60,9 +61,16 @@ export function Visor() {
                   tabIndex={0}
                   className={`rounded-md border bg-white p-3 ${active?.id === s.id ? "border-te-orange" : "border-te-ink/10"}`}
                 >
-                  <p className={kind === "message" ? "font-[TenSegTeen] text-2xl tracking-wider" : "font-mono text-sm font-semibold"}>
-                    {s.name}
-                  </p>
+                  <div className="flex items-center gap-3">
+                    {s.art && (
+                      <svg viewBox={s.art.join(" ")} className="h-10 w-auto max-w-40 shrink-0 rounded bg-black" aria-hidden>
+                        <image href={iconMap} width={866} height={1033} />
+                      </svg>
+                    )}
+                    <p className={kind === "message" ? "font-[TenSegTeen] text-2xl tracking-wider" : "font-mono text-sm font-semibold"}>
+                      {s.name}
+                    </p>
+                  </div>
                   <p className="mt-1 text-sm">
                     <Rich text={s.meaning} />
                   </p>

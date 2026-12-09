@@ -57,3 +57,4 @@ It writes screenshots to `.screenshots/`.
 - **Panel drawing:** loosand/ep133-studio (MIT).
 - **Combos marked "cheat sheet":** EP-133 K.O. II Cheat Sheet by Joey Harrington (https://ep133.joeyh.org/), CC BY 4.0, reworded.
 - **Font:** TenSegTeen, SIL OFL 1.1 (`src/assets/fonts/OFL.txt`).
+- **Screen icons:** `src/assets/icon-map.svg` is the icon map from the guide's screen page (Teenage Engineering artwork). The Visor tab crops each icon from it using the `art` box in `content/screen.json`. Keep it local.
