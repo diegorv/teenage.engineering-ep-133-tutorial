@@ -630,15 +630,16 @@
       }
     ],
     "context": "No menu FX",
-    "action": "Navegue com [-] e [+] pelos efeitos até a posição OFF para desligar o efeito mestre compartilhado. O guia não menciona essa posição.",
+    "action": "Navegue com [-] e [+] pelos efeitos até a posição OFF. O desenho do guia mostra OFF no visor ao entrar no FX, mas o texto não explica essa posição. Segundo o cheat sheet, OFF desliga o efeito mestre compartilhado.",
     "category": "fx",
     "sources": [
       {
         "page": "effects",
-        "anchor": "11-effects"
+        "anchor": "11-effects",
+        "note": "O desenho 'enter fx' (6557cdb1465b920b145a53df) mostra FX OFF no visor."
       }
     ],
-    "provenance": "cheatsheet",
+    "provenance": "guide-image",
     "inventoryIds": []
   },
   {
