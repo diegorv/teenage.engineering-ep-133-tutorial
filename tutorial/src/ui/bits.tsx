@@ -92,9 +92,15 @@ export function Trace({ item, className = "" }: { item: Traceable; className?: s
         </span>
       )}
       {item.conflictNote && (
-        <span className="rounded bg-red-50 px-1.5 py-[1px] text-red-900" title={item.conflictNote}>
-          ⚠ o guia diverge: <Rich text={item.conflictNote} />
-        </span>
+        // Keyed by the note so a different note (e.g. the next lesson step) starts closed.
+        <details key={item.conflictNote} className="group rounded bg-red-50 px-1.5 py-[1px] text-red-900 open:w-full open:py-1">
+          <summary className="cursor-pointer list-none select-none font-medium [&::-webkit-details-marker]:hidden">
+            ⚠ o guia diverge <span className="inline-block transition-transform group-open:rotate-90">▸</span>
+          </summary>
+          <p className="mt-1">
+            <Rich text={item.conflictNote} />
+          </p>
+        </details>
       )}
     </div>
   );
