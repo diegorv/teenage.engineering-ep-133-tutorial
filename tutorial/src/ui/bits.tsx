@@ -73,10 +73,12 @@ export function Keys({ keys }: { keys: KeyStep[] }) {
 const PROVENANCE: Record<Provenance, { label: string; cls: string; title: string } | null> = {
   guide: null,
   "guide-image": null,
+  // Shown as a bare warning icon that opens this text, since it repeats on many items.
   cheatsheet: {
-    label: "cheat sheet — não confirmado pelo guia",
+    label: "⚠",
     cls: "bg-amber-100 text-amber-900",
-    title: "Fonte: EP-133 K.O. II Cheat Sheet, de Joey Harrington (ep133.joeyh.org), CC BY 4.0. O guia oficial não confirma.",
+    title:
+      "Vem do cheat sheet da comunidade; o guia oficial não confirma. Fonte: EP-133 K.O. II Cheat Sheet, de Joey Harrington (ep133.joeyh.org), CC BY 4.0.",
   },
   inferred: { label: "inferido", cls: "bg-violet-100 text-violet-900", title: "Dedução nossa; o guia não diz isso explicitamente." },
 };
@@ -86,7 +88,19 @@ export function Trace({ item, className = "" }: { item: Traceable; className?: s
   if (!p && !item.conflictNote) return null;
   return (
     <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-te-ink/70 ${className}`}>
-      {p && (
+      {p && item.provenance === "cheatsheet" && (
+        <details className={`rounded px-1.5 py-[1px] ${p.cls} open:w-full open:py-1`}>
+          <summary
+            className="cursor-pointer list-none font-medium select-none [&::-webkit-details-marker]:hidden"
+            title="Só no cheat sheet: o guia não confirma"
+            aria-label="Só no cheat sheet: o guia não confirma"
+          >
+            {p.label}
+          </summary>
+          <p className="mt-1">{p.title}</p>
+        </details>
+      )}
+      {p && item.provenance !== "cheatsheet" && (
         <span className={`rounded px-1.5 py-[1px] font-medium ${p.cls}`} title={p.title}>
           {p.label}
         </span>

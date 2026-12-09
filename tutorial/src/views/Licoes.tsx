@@ -179,7 +179,7 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
             </p>
           )}
 
-          <Trace item={step} className="mt-3" />
+          <Trace key={step.id} item={step} className="mt-3" />
 
           <div className="mt-4 flex items-center justify-between gap-2">
             <button

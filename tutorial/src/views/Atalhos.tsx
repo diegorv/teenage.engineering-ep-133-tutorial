@@ -48,7 +48,7 @@ export function Atalhos() {
         <h2 className="text-xl font-semibold">Atalhos</h2>
         <p className="mt-1 text-sm text-te-ink/70">
           Todas as combinações do guia ({content.combos.filter((c) => c.provenance !== "cheatsheet").length}) e as que só
-          o cheat sheet da comunidade traz ({content.combos.filter((c) => c.provenance === "cheatsheet").length}, marcadas).
+          o cheat sheet da comunidade traz ({content.combos.filter((c) => c.provenance === "cheatsheet").length}, marcadas com ⚠ amarelo).
           Clique numa para acendê-la no painel.
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
