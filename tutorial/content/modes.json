@@ -1149,7 +1149,7 @@
       },
       {
         "title": "Velocity e duração do passo",
-        "text": "Segure [SHIFT] e gire [X] para mudar a velocity (força) de todas as notas do passo escolhido. Segure [SHIFT] e gire [Y] para mudar a duração delas, de um tick até um compasso.",
+        "text": "Segure [SHIFT] e gire [X] para mudar a velocity (força da nota) de todas as notas do passo escolhido. Segure [SHIFT] e gire [Y] para mudar a duração delas, de um tick até um compasso.",
         "comboIds": [
           "note-velocity-step",
           "note-duration-step"

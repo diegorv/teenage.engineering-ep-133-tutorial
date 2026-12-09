@@ -1133,7 +1133,7 @@
       },
       {
         "context": "com [SHIFT], com um passo escolhido",
-        "action": "Muda a velocity (força) de todas as notas do passo.",
+        "action": "Muda a velocity (força da nota) de todas as notas do passo.",
         "comboId": "note-velocity-step"
       },
       {

@@ -45,7 +45,7 @@ everything (anchors, tokens, references, coverage).
 - Control and screen names stay exactly as printed on the device: SHIFT, MAIN, COMMIT, ENTER, FX, the screen strings such as `DEL` or `FMT`, and so on.
 - Glossary (keep it consistent): pad, pads; grupo A–D; knob X / knob Y; fader; visor; projeto;
   pattern (m.); scene (f.); song; commit / "dar commit"; compasso; passo (step); andamento (BPM);
-  metrônomo; som (sound); sample (m.), samplear; vaga (slot); fonte/entrada; chop/fatiar, fatia;
+  metrônomo; velocity (força da nota); som (sound); sample (m.), samplear; vaga (slot); fonte/entrada; chop/fatiar, fatia;
   resample; modo KEYS; tom (key); escala; quantizado / tempo livre; swing; punch-in FX;
   "aperte" = tap, "segure" = hold, "solte" = release, "gire" = turn, "pisca" = blinks, "acende" = lights.
 

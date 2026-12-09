@@ -566,7 +566,7 @@
     },
     {
       "id": "velocity-do-passo",
-      "text": "Segure [SHIFT] e gire [X]. Você muda a velocity (a força da batida) de todas as notas deste passo: mais força, som mais alto.",
+      "text": "Segure [SHIFT] e gire [X]. Você muda a velocity (a força da nota) de todas as notas deste passo: mais força, som mais alto.",
       "controls": [
         {
           "control": "SHIFT",

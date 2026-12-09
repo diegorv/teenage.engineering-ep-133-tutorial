@@ -438,7 +438,7 @@
   },
   {
     "id": "commit",
-    "term": "confirmar",
+    "term": "guardar e duplicar a scene",
     "termEn": "commit",
     "summary": "Dar commit guarda o que você montou como uma scene e abre uma nova scene igual, para você continuar sem estragar a anterior.",
     "body": "Use [SHIFT] + [MAIN] para dar commit. O K.O. II salva os patterns atuais como uma scene e cria uma nova scene baseada nela, ou seja, duplica a scene atual. Isso serve para guardar uma ideia de que você gostou antes de passar para a próxima, e para criar variações sem sobrescrever a seção anterior. O guia recomenda dar commit antes de gravar sons novos por cima (punch in) e quantas vezes você quiser, para montar a estrutura da música rápido.",
@@ -951,7 +951,7 @@
     "term": "sequenciamento por passo",
     "termEn": "step sequencing",
     "summary": "Em vez de tocar no tempo, você coloca cada nota em um passo exato do pattern.",
-    "body": "Com o aparelho parado, use [-] e [+] para andar pelos passos. Segure [RECORD] e aperte um pad para gravá-lo no passo atual; o pad acende naquele passo. Para tirar uma nota, segure [ERASE] e aperte o pad. Segure [SHIFT] e gire o knob [X] para mudar a velocidade das notas do passo, ou o knob [Y] para mudar a duração. Com intervalos de nota pequenos o resultado é muito preciso.",
+    "body": "Com o aparelho parado, use [-] e [+] para andar pelos passos. Segure [RECORD] e aperte um pad para gravá-lo no passo atual; o pad acende naquele passo. Para tirar uma nota, segure [ERASE] e aperte o pad. Segure [SHIFT] e gire o knob [X] para mudar a velocity (força da nota) das notas do passo, ou o knob [Y] para mudar a duração. Com intervalos de nota pequenos o resultado é muito preciso.",
     "numbers": [
       "duração: de 1 tick a 1 compasso"
     ],
@@ -996,7 +996,7 @@
   },
   {
     "id": "velocidade",
-    "term": "intensidade do toque",
+    "term": "força da nota",
     "termEn": "velocity",
     "summary": "Velocidade é a força com que você toca o pad; ligada, ela muda o volume da nota.",
     "body": "Nas configurações do sistema (pad > vel) você escolhe: off (sem sensibilidade, padrão), hi (para tocar com pouca força) ou lo (para tocar com mais força). O código 301 liga a velocidade alta. A repetição de nota é sensível à pressão quando a velocidade está ligada, e os punch-in FX também são sensíveis à pressão. Em um passo gravado, [SHIFT] com o knob [X] muda a velocidade de todas as notas, e [SHIFT] com o knob [Y] muda a duração delas.",
