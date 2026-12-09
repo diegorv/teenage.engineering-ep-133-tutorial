@@ -4,6 +4,7 @@ import { highlightsFor } from "../lib/highlight";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
 import { Card, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
+import { Cenarios } from "./Cenarios";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
 
 interface Props {
@@ -23,7 +24,8 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
         <h2 className="text-xl font-semibold">Lições</h2>
         <p className="mt-1 text-sm text-te-ink/70">
           Siga com o K.O. II nas mãos. Cada passo acende no painel os controles que você deve usar e diz o que deve
-          aparecer no visor. Seu progresso fica salvo neste navegador.
+          aparecer no visor. Seu progresso fica salvo neste navegador. Mais abaixo, os cenários básicos respondem
+          dúvidas do dia a dia, como desfazer um erro ou começar do zero.
         </p>
       </Card>
       <ol className="space-y-2">
@@ -52,6 +54,7 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
           );
         })}
       </ol>
+      <Cenarios />
     </div>
   );
 }

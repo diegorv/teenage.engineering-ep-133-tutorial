@@ -23,6 +23,12 @@ function valid(): Content {
         ],
       },
     ],
+    scenarios: [
+      {
+        id: "undo", group: "desfazer", title: "Errei, e agora?", summary: "s", comboIds: ["commit"], sources: src, provenance: "guide",
+        steps: [{ text: "segure [SHIFT] e aperte [SOUND]", controls: [{ control: "SHIFT", intent: "hold" }, { control: "SOUND", intent: "press" }] }],
+      },
+    ],
     quiz: [{ id: "q1", question: "Como entrar no SOUND EDIT?", comboId: "sound-edit" }],
   } satisfies Content);
 }
@@ -53,6 +59,21 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/concept pattern.*no source/));
     c.concepts[0].provenance = "cheatsheet";
     expect(validateContent(c, anchors)).toEqual([]);
+  });
+
+  it("checks scenario cards like lesson steps", () => {
+    const c = valid();
+    c.scenarios.push(structuredClone(c.scenarios[0]));
+    c.scenarios[1].steps = [];
+    c.scenarios[0].comboIds = ["nope"];
+    c.scenarios[0].steps[0].controls = [{ control: "SHIFT", intent: "hold" }];
+    c.scenarios[0].group = "nope" as never;
+    const errors = validateContent(c, anchors);
+    expect(errors).toContainEqual(expect.stringMatching(/duplicate scenario id: undo/));
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo: no steps/));
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo.*unknown combo nope/));
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo.*SOUND is named but not highlighted/));
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo: unknown group nope/));
   });
 
   it("reports unknown controls on screen items", () => {

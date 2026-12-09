@@ -2,7 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { GUIDE_PAGES, type Content } from "../src/content/schema";
+import { GUIDE_PAGES, SCENARIO_GROUPS, type Content } from "../src/content/schema";
 import { PANEL_IDS } from "../src/lib/panel";
 import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
@@ -42,6 +42,7 @@ const content: Content = {
   screen: load("screen"),
   system: load("system"),
   lessons: loadDir("lessons"),
+  scenarios: load("scenarios"),
   quiz: load("quiz"),
 };
 
@@ -106,6 +107,13 @@ describe("content", () => {
     for (const id of ["primeiro-beat", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "salvar-backup"]) {
       expect(ids).toContain(id);
     }
+  });
+
+  it("has the basic scenario cards", () => {
+    const ids = content.scenarios.map((s) => s.id);
+    for (const id of ["comecar-do-zero", "desfazer-erro", "trocar-projeto", "apagar-projeto", "criar-scene", "apagar-scene", "regravar"])
+      expect(ids).toContain(id);
+    for (const g of SCENARIO_GROUPS) expect([g, content.scenarios.filter((s) => s.group === g).length >= 3]).toEqual([g, true]);
   });
 
   it("has a practice quiz", () => {

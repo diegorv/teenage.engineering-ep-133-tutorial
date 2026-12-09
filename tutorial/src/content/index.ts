@@ -2,6 +2,7 @@ import concepts from "../../content/concepts.json";
 import controls from "../../content/controls.json";
 import modes from "../../content/modes.json";
 import quiz from "../../content/quiz.json";
+import scenarios from "../../content/scenarios.json";
 import screen from "../../content/screen.json";
 import system from "../../content/system.json";
 import type { Combo, Content, Lesson } from "./schema";
@@ -17,5 +18,6 @@ export const content = {
   screen,
   system,
   lessons: Object.values(lessonFiles).sort((a, b) => a.order - b.order),
+  scenarios,
   quiz,
 } as unknown as Content;

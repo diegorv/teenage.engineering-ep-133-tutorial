@@ -1,7 +1,7 @@
 # Writing tutorial content
 
 The tutorial's content lives in `content/`, separate from the UI: `controls.json`, `modes.json`,
-`concepts.json`, `screen.json`, `system.json`, `quiz.json`, one file per lesson in `lessons/`,
+`concepts.json`, `screen.json`, `system.json`, `quiz.json`, `scenarios.json` (the "Cenários básicos" cards), one file per lesson in `lessons/`,
 combo lists in `combos/*.json` (concatenated) and `coverage-exceptions/*.json` (inventory combo
 ids deliberately not covered, each mapped to a one-line reason). Types are in
 `src/content/schema.ts`; read them first. `npx vitest run tests/content.test.ts` checks

@@ -1,0 +1,1400 @@
+[
+  {
+    "id": "comecar-do-zero",
+    "group": "projetos",
+    "title": "Como começo um beat do zero?",
+    "summary": "O jeito mais simples é abrir um projeto vazio: nada do que você já fez é apagado.",
+    "steps": [
+      {
+        "text": "Segure [MAIN] e segure também um pad de [6] a [9]. De fábrica, os projetos 6 a 9 vêm vazios; os projetos 1 a 5 vêm com sons.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_6",
+            "intent": "hold",
+            "or": [
+              "PAD_7",
+              "PAD_8",
+              "PAD_9"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Aperte um [PAD]: se não sai som, o projeto está vazio.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para colocar sons nos pads, aperte [SOUND], escolha o pad e segure [SOUND] enquanto digita o número do som. A lição “Seu primeiro beat” mostra isso passo a passo.",
+        "controls": [
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "project-change"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "trocar-projeto",
+    "group": "projetos",
+    "title": "Como troco de projeto?",
+    "summary": "O K.O. II tem 9 projetos. Cada um é como uma música separada, com seus sons nos pads, patterns e scenes.",
+    "steps": [
+      {
+        "text": "Segure [MAIN] e segure também o pad do projeto, de [1] a [9].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_1",
+            "intent": "hold",
+            "or": [
+              "PAD_2",
+              "PAD_3",
+              "PAD_4",
+              "PAD_5",
+              "PAD_6",
+              "PAD_7",
+              "PAD_8",
+              "PAD_9"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure o pad em vez de tocar rápido: com [MAIN] segurado, um toque rápido nos números leva a uma scene.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          }
+        ]
+      }
+    ],
+    "warning": "A diferença entre segurar o pad (projeto) e tocar rápido (scene) vem do cheat sheet; o guia não explica.",
+    "comboIds": [
+      "project-change"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      }
+    ],
+    "provenance": "cheatsheet"
+  },
+  {
+    "id": "apagar-projeto",
+    "group": "projetos",
+    "title": "Dá para apagar um projeto inteiro?",
+    "summary": "O guia diz que o ERASE apaga projetos inteiros, mas não mostra o gesto. Estes são os caminhos que ele garante.",
+    "steps": [
+      {
+        "text": "Para começar do zero sem apagar nada, use um projeto vazio: segure [MAIN] e segure um pad de [6] a [9].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_6",
+            "intent": "hold",
+            "or": [
+              "PAD_7",
+              "PAD_8",
+              "PAD_9"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Para limpar o que está tocando no projeto atual: segure [ERASE] e segure os grupos [A], [B], [C] e [D] até PTN piscar no visor. Os patterns atuais dos quatro grupos ficam vazios.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_B",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_C",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_D",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Depois segure [ERASE] e [MAIN] por 2 segundos para limpar a scene atual.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          }
+        ]
+      }
+    ],
+    "warning": "Os outros patterns e scenes do projeto continuam lá, e os sons escolhidos para os pads também (dedução nossa). Apagar tudo de uma vez só formatando o aparelho, o que apaga todos os projetos e os sons de fábrica: veja “Quero apagar tudo do aparelho”.",
+    "comboIds": [
+      "project-change",
+      "erase-pattern",
+      "erase-scene"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "volume-do-grupo",
+    "group": "projetos",
+    "title": "Quero mudar o volume de um grupo no projeto inteiro",
+    "summary": "Esse volume vale para todos os patterns e scenes do projeto e não fica gravado como movimento do fader.",
+    "steps": [
+      {
+        "text": "Segure o grupo ([A] a [D]) e mova o [SLIDER] do fader.",
+        "controls": [
+          {
+            "control": "GROUP_A",
+            "intent": "hold",
+            "or": [
+              "GROUP_B",
+              "GROUP_C",
+              "GROUP_D"
+            ]
+          },
+          {
+            "control": "FADER_SLIDER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "Solte o grupo. Mover o fader sem segurar o grupo muda o parâmetro escolhido no [FADER] (de fábrica, LEVEL, o volume do pattern).",
+        "controls": [
+          {
+            "control": "FADER",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "group-project-volume"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "proteger-projeto",
+    "group": "projetos",
+    "title": "Vou tocar ao vivo e não quero estragar nada",
+    "summary": "O lock mode trava o aparelho: você toca normalmente, e tudo o que mudar é desfeito quando ele reinicia.",
+    "steps": [
+      {
+        "text": "Desligue o aparelho com a chave [POWER].",
+        "controls": [
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "Segure [MAIN] e ligue com [POWER]. O visor mostra lok por cerca de 1 segundo.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "power-on"
+          },
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "Para sair, desligue e ligue de novo sem segurar nada.",
+        "controls": [
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      }
+    ],
+    "warning": "O guia não descreve como sair do lock mode; o passo 3 é dedução nossa.",
+    "comboIds": [
+      "lock-mode"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.3-lock-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "backup-projeto",
+    "group": "projetos",
+    "title": "Dá para fazer backup de um projeto?",
+    "summary": "O guia não descreve como copiar um projeto (patterns, scenes, configurações) para o computador. Ele descreve como guardar os samples.",
+    "steps": [
+      {
+        "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No computador, abra teenage.engineering/apps/ep-sample-tool no navegador. É o EP Sample Tool.",
+        "controls": []
+      },
+      {
+        "text": "Com ele você traz seus samples para o computador e manda de volta para o aparelho.",
+        "controls": []
+      }
+    ],
+    "comboIds": [],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      },
+      {
+        "page": "apps",
+        "anchor": "ep-sample-tool"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "gravar-ao-vivo",
+    "group": "gravar",
+    "title": "Como gravo um beat tocando os pads?",
+    "summary": "Você arma a gravação, ouve uma contagem e toca junto com o metrônomo.",
+    "steps": [
+      {
+        "text": "Aperte e solte [RECORD] para armar a gravação.",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [PLAY]. Você ouve quatro cliques de contagem e a gravação começa.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Toque nos pads no tempo do metrônomo.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para parar tudo, aperte [PLAY]. Para parar de gravar e deixar o beat tocando, aperte [RECORD].",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          },
+          {
+            "control": "RECORD",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para gravar na hora, sem contagem: com o aparelho parado, aperte [RECORD] e [PLAY] juntos.",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "press"
+          },
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "record-count-in",
+      "record-stop-stop-playback",
+      "record-stop-keep-playing",
+      "record-no-count-in"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "gravar-por-cima",
+    "group": "gravar",
+    "title": "Quero somar notas ao que já gravei",
+    "summary": "Isso é o overdub: as notas novas entram junto com as que já estavam no pattern.",
+    "steps": [
+      {
+        "text": "Aperte [PLAY] para tocar o pattern.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Segure [RECORD] e toque nos pads para gravar as notas novas.",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se errar, veja “Gravei notas erradas num pad”.",
+        "controls": []
+      }
+    ],
+    "comboIds": [
+      "overdub"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "regravar",
+    "group": "gravar",
+    "title": "Quero regravar, apagando o que tinha",
+    "summary": "O overwrite apaga a gravação que existe e grava a nova no lugar.",
+    "steps": [
+      {
+        "text": "Segure [RECORD] e aperte [ERASE] e [+].",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Toque nos pads: o que você tocar substitui a gravação anterior.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "O texto do guia só lista os três botões; que [RECORD] fica segurado aparece no desenho.",
+    "comboIds": [
+      "overwrite-record"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "novo-pattern",
+    "group": "gravar",
+    "title": "Quero um pattern novo sem apagar o atual",
+    "summary": "Cada grupo guarda até 99 patterns por projeto. Dá para ir a um vazio e voltar ao anterior depois.",
+    "steps": [
+      {
+        "text": "Segure [SHIFT] e aperte [A]. O K.O. II acha o próximo pattern vazio.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Grave nele como de costume.",
+        "controls": []
+      },
+      {
+        "text": "Para voltar ao pattern anterior, segure o grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número do pattern nos pads.",
+        "controls": [
+          {
+            "control": "GROUP_A",
+            "intent": "hold",
+            "or": [
+              "GROUP_B",
+              "GROUP_C",
+              "GROUP_D"
+            ]
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "main-new-pattern",
+      "main-select-pattern"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "criar-scene",
+    "group": "scenes",
+    "title": "Como crio uma scene nova?",
+    "summary": "Uma scene é uma combinação de patterns dos quatro grupos, como uma parte da música (intro, refrão). O commit cria a próxima a partir da atual.",
+    "steps": [
+      {
+        "text": "Monte a parte que quer guardar: grave ou escolha os patterns de cada grupo.",
+        "controls": []
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [MAIN] (commit). A combinação atual fica guardada numa scene e uma scene nova é criada como cópia dela.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Na scene nova, mude o que quiser: grave por cima, troque o pattern de um grupo (segure o grupo e aperte [-] ou [+]) ou peça um pattern vazio com [SHIFT] + [A].",
+        "controls": [
+          {
+            "control": "GROUP_A",
+            "intent": "hold",
+            "or": [
+              "GROUP_B",
+              "GROUP_C",
+              "GROUP_D"
+            ]
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "commit",
+      "main-select-pattern",
+      "main-new-pattern"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      },
+      {
+        "page": "workflow",
+        "anchor": "6.1-commit"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "guardar-versao",
+    "group": "scenes",
+    "title": "Quero experimentar sem perder o que já fiz",
+    "summary": "O commit guarda a versão atual numa scene e deixa você mexer numa cópia.",
+    "steps": [
+      {
+        "text": "Segure [SHIFT] e aperte [MAIN]. Isso é o commit: a scene atual é duplicada, a versão de agora fica guardada e você continua na cópia.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Mexa à vontade na cópia.",
+        "controls": []
+      },
+      {
+        "text": "Para voltar à versão guardada, segure [MAIN] e aperte [-] para ir à scene anterior ([+] vai para a próxima).",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "commit",
+      "main-select-scene-step"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "trocar-scene",
+    "group": "scenes",
+    "title": "Como troco de scene?",
+    "summary": "Cada projeto tem até 99 scenes. Dá para andar uma a uma ou pular direto para um número.",
+    "steps": [
+      {
+        "text": "Segure [MAIN] e aperte [-] ou [+] para ir à scene anterior ou à próxima (de 01 a 99).",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Ou segure [MAIN] e digite o número da scene nos pads.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_DIGIT",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Toque os números rápido. Segundo o cheat sheet, segurar um pad de 1 a 9 com [MAIN] troca de projeto, não de scene.",
+    "comboIds": [
+      "main-select-scene-step",
+      "main-select-scene-number"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.2"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "refazer-scene",
+    "group": "scenes",
+    "title": "Quero refazer uma scene do zero",
+    "summary": "Vá até a scene e troque os patterns dela por patterns vazios, ou apague os que ela usa.",
+    "steps": [
+      {
+        "text": "Vá até a scene: segure [MAIN] e aperte [-] ou [+].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Jeito seguro: segure [SHIFT] e aperte [A] para achar o próximo pattern vazio e grave nele. O pattern antigo continua guardado.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Jeito direto: segure [ERASE] e os grupos ([A] a [D]) até PTN piscar no visor. Isso apaga os patterns atuais desses grupos.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "hold",
+            "or": [
+              "GROUP_B",
+              "GROUP_C",
+              "GROUP_D"
+            ]
+          }
+        ]
+      }
+    ],
+    "warning": "Uma scene só aponta para patterns. Se outra scene usa o mesmo pattern, o jeito direto também apaga as notas dela (dedução nossa).",
+    "comboIds": [
+      "main-select-scene-step",
+      "main-new-pattern",
+      "erase-pattern"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "apagar-scene",
+    "group": "scenes",
+    "title": "Quero apagar uma scene",
+    "summary": "O ERASE com o MAIN apaga a scene atual ou limpa o que ela tem.",
+    "steps": [
+      {
+        "text": "Vá até a scene: segure [MAIN] e aperte [-] ou [+].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure [ERASE] e [MAIN] por 2 segundos.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Se a scene estava vazia e fora da song, ela é apagada e o visor pisca DEL. Se não, o conteúdo dela é limpo e o visor mostra CLR.",
+        "controls": []
+      }
+    ],
+    "comboIds": [
+      "main-select-scene-step",
+      "erase-scene"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "montar-song",
+    "group": "scenes",
+    "title": "Como coloco as scenes em ordem para tocar a música inteira?",
+    "summary": "A song é uma lista de até 99 scenes que tocam uma depois da outra.",
+    "steps": [
+      {
+        "text": "Segure [MAIN] e aperte o pad [ENTER] para abrir o editor da song.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Escolha a scene da posição atual: segure [SHIFT] e aperte [-] ou [+]. Na primeira vez, a lista tem uma scene só.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [A] para adicionar uma scene nova à lista.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] para andar pelas posições e repita o passo 2 em cada uma.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [PLAY] para tocar a song desde o começo.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "song-editor-enter",
+      "song-change-scene",
+      "song-add-scene",
+      "song-position-step",
+      "song-play-from-start"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "song-mode"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "workflow",
+        "anchor": "6.2-song-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "desfazer-erro",
+    "group": "desfazer",
+    "title": "Errei agora. Como desfaço?",
+    "summary": "O K.O. II tem desfazer (undo). O guarda-chuva no visor acende quando há algo para desfazer.",
+    "steps": [
+      {
+        "text": "Olhe o visor: se o guarda-chuva estiver aceso, dá para desfazer a última ação.",
+        "controls": []
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [B].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_B",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se o erro foi gravar notas a mais, você também pode apagá-las pelo pad (veja “Gravei notas erradas num pad”).",
+        "controls": []
+      }
+    ],
+    "comboIds": [
+      "undo"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "notas-erradas",
+    "group": "desfazer",
+    "title": "Gravei notas erradas num pad. Como tiro?",
+    "summary": "Dá para apagar as notas de um pad com o beat tocando (só o trecho que passar) ou parado (todas).",
+    "steps": [
+      {
+        "text": "Com o beat tocando: segure [ERASE] e segure o [PAD] errado enquanto o trecho passa. As notas desse pad que passarem são apagadas. Dá para segurar vários pads de uma vez.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Com o beat parado: segure [ERASE] e o [PAD] até TRK piscar no visor. Isso apaga todas as notas desse pad no pattern.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "erase-note-playing",
+      "erase-note-step"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "recomecar-pattern",
+    "group": "desfazer",
+    "title": "Quero apagar o pattern e gravar de novo",
+    "summary": "Apagar o pattern de um grupo tira todas as notas dele; os sons dos pads não mudam.",
+    "steps": [
+      {
+        "text": "Segure [ERASE] e segure o grupo do pattern ([A] a [D]) até PTN piscar no visor.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "hold",
+            "or": [
+              "GROUP_B",
+              "GROUP_C",
+              "GROUP_D"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "O pattern desse grupo fica vazio. Para gravar de novo, aperte [RECORD] e depois [PLAY]: você ouve a contagem e a gravação começa.",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "press"
+          },
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "erase-pattern"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fader-estranho",
+    "group": "desfazer",
+    "title": "Mexi no fader e o som ficou estranho",
+    "summary": "Os movimentos do fader podem ficar gravados (automação). Dá para apagar todos ou só os de um parâmetro.",
+    "steps": [
+      {
+        "text": "Com o beat parado: segure [ERASE] e [FADER] até FDR piscar no visor (cerca de 2 segundos). Toda a automação do fader é apagada; depois o visor mostra DEL.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "FADER",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Com o beat tocando, o mesmo gesto apaga os movimentos do fader de todos os parâmetros.",
+        "controls": []
+      },
+      {
+        "text": "Para apagar só um parâmetro: segure [ERASE] e [FADER] e aperte o [PAD] desse parâmetro.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "FADER",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "fader-erase-automation-2s",
+      "fader-erase-live",
+      "fader-erase-individual"
+    ],
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "apagar-sample",
+    "group": "desfazer",
+    "title": "Quero apagar um sample que não uso",
+    "summary": "Os samples ficam guardados na memória do aparelho até você apagá-los no modo SOUND.",
+    "steps": [
+      {
+        "text": "Aperte [SOUND].",
+        "controls": [
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte o [PAD] que toca o sample que você quer apagar.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Segure [ERASE] e [SOUND] até SND piscar no visor.",
+        "controls": [
+          {
+            "control": "ERASE",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "hold"
+          }
+        ]
+      }
+    ],
+    "warning": "Isso remove o sample de vez da memória do aparelho, não só do pad.",
+    "comboIds": [
+      "sample-delete-permanent"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "perdido-nos-menus",
+    "group": "desfazer",
+    "title": "Me perdi. Como volto para o começo?",
+    "summary": "O modo MAIN é a tela inicial: dele você toca, grava e chega a todo o resto.",
+    "steps": [
+      {
+        "text": "Aperte [MAIN]. Você volta ao modo MAIN.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se estiver nas configurações do sistema: segure [SHIFT] e aperte [ENTER] para voltar uma página, ou aperte [MAIN] para sair.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se o beat estiver tocando e você quiser silêncio, aperte [PLAY] para parar.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "system-settings-back",
+      "system-settings-exit"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "12-how-to"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.3-turn-on-metronome-while-playing"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "formatar",
+    "group": "desfazer",
+    "title": "Quero apagar tudo do aparelho",
+    "summary": "Formatar apaga todos os projetos, samples e até os sons de fábrica. Quase nunca é o que você quer.",
+    "steps": [
+      {
+        "text": "Desligue o aparelho com a chave [POWER].",
+        "controls": [
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e [ERASE] e ligue o aparelho com [POWER].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "power-on"
+          },
+          {
+            "control": "ERASE",
+            "intent": "power-on"
+          },
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "FMT aparece no visor por uns 10 segundos e o aparelho liga sem nada.",
+        "controls": []
+      }
+    ],
+    "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Para começar uma música nova, veja “Como começo um beat do zero?”.",
+    "comboIds": [
+      "format-drive"
+    ],
+    "sources": [
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      },
+      {
+        "page": "system",
+        "anchor": "14.4-error-codes"
+      }
+    ],
+    "provenance": "guide"
+  }
+]

@@ -1,5 +1,5 @@
 import { PANEL_IDS } from "./panel";
-import { GUIDE_PAGES, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
+import { GUIDE_PAGES, SCENARIO_GROUPS, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
 import { controlsInText } from "./chips";
 import { createRegistry, isWildcard } from "./registry";
 
@@ -129,6 +129,23 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
       for (const id of controlsInText(s.text, resolve)) if (!lit.has(id)) errors.push(`${w}: ${id} is named but not highlighted`);
       for (const icon of s.expect?.icons ?? []) if (!screenIds.has(icon)) errors.push(`${w}: unknown screen item ${icon}`);
     }
+  }
+
+  unique("scenario", c.scenarios.map((x) => x.id));
+  for (const x of c.scenarios) {
+    const w = `scenario ${x.id}`;
+    traceable(w, x);
+    if (!(SCENARIO_GROUPS as readonly string[]).includes(x.group)) errors.push(`${w}: unknown group ${x.group}`);
+    rich(w, x.title, x.summary, x.warning);
+    x.comboIds.forEach((id) => combo(w, id));
+    if (!x.steps.length) errors.push(`${w}: no steps`);
+    x.steps.forEach((s, i) => {
+      const ws = `${w}/step ${i + 1}`;
+      keys(ws, s.controls);
+      rich(ws, s.text);
+      const lit = new Set(s.controls.flatMap((k) => [k.control, ...(k.or ?? [])]));
+      for (const id of controlsInText(s.text, resolve)) if (!lit.has(id)) errors.push(`${ws}: ${id} is named but not highlighted`);
+    });
   }
 
   unique("quiz", c.quiz.map((x) => x.id));

@@ -229,6 +229,20 @@ export interface QuizItem {
   explanation?: string;
 }
 
+export const SCENARIO_GROUPS = ["projetos", "gravar", "scenes", "desfazer"] as const;
+
+/** A short how-to card for an everyday situation ("como começo do zero?"), shown beside the lessons. */
+export interface Scenario extends Traceable {
+  id: string;
+  group: (typeof SCENARIO_GROUPS)[number];
+  /** The situation, phrased as the beginner would ask it. */
+  title: string;
+  summary: string;
+  steps: { text: string; controls: KeyStep[] }[];
+  warning?: string;
+  comboIds: string[];
+}
+
 export interface Content {
   controls: Control[];
   combos: Combo[];
@@ -237,5 +251,6 @@ export interface Content {
   screen: ScreenItem[];
   system: SystemContent;
   lessons: Lesson[];
+  scenarios: Scenario[];
   quiz: QuizItem[];
 }
