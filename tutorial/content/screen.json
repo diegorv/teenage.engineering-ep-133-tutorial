@@ -2117,7 +2117,7 @@
   {
     "id": "msg.fx-names",
     "kind": "message",
-    "name": "OFF / DLY / RVB / DST / CHO / FIL / CMP",
+    "name": "OFF / DLY / RVB / DST / CHO / FLT / CMP",
     "meaning": "Nomes dos efeitos na página FX: OFF (desligado), delay, reverb, distortion, chorus, filter e compressor. No desenho do chorus (6557d7fa465b920b145a55c9) o caractere do meio parece um X; CHO é a leitura provável.",
     "when": "Em [FX], [-] e [+] percorrem os efeitos.",
     "sources": [
@@ -2151,8 +2151,8 @@
   {
     "id": "msg.sch",
     "kind": "message",
-    "name": "S.C.h",
-    "meaning": "Página do sidechain, dentro das configurações de saída (compressor mestre). O desenho do guia mostra as letras S, C e h separadas por pontos.",
+    "name": "S.Ch",
+    "meaning": "Página do sidechain, dentro das configurações de saída (compressor mestre). O desenho do guia mostra S.Ch: um ponto aceso depois do S e nenhum entre o C e o h.",
     "when": "Em [SHIFT] + [FX] aparece a saída; aperte [+] para abrir o sidechain.",
     "sources": [
       {

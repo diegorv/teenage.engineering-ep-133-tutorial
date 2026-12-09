@@ -954,7 +954,7 @@
     {
       "id": "filter",
       "name": "filter",
-      "display": "FIL",
+      "display": "FLT",
       "summary": "O filter remove frequências graves ou agudas (ou as reforça) e muda o caráter do som; bom para deixar o som mais suave.",
       "x": "Gire [X] para ajustar o corte (cutoff): a faixa de frequências cortadas. Para a esquerda corta os agudos, para a direita corta os graves.",
       "y": "Gire [Y] para ajustar a ressonância (resonance): realça o filtro e cria varreduras legais. Tente aumentá-la e depois mexer no corte com [X].",
@@ -999,7 +999,7 @@
     {
       "id": "sidechain",
       "name": "sidechain",
-      "display": "S.C.h",
+      "display": "S.Ch",
       "summary": "Sidechain 'abaixa' (ducking) o volume de certos sons quando outro som entra, por exemplo o baixo quando o bumbo toca. Usa notas como gatilho, então funciona até sem som. Abra com [SHIFT] + [FX] e depois [+]. Escolha a fonte segurando um grupo e tocando num som; escolha o destino segurando [SHIFT] e apertando um grupo.",
       "x": "Gire [X] para ajustar o comprimento (length) do duck, a duração da abaixada de volume.",
       "y": "Gire [Y] para ajustar o formato (shape) do duck.",
