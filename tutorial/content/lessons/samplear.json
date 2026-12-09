@@ -1,6 +1,6 @@
 {
   "id": "samplear",
-  "order": 2,
+  "order": 3,
   "title": "Samplear do microfone ou da entrada",
   "level": 1,
   "goal": "Gravar seus próprios samples pelo microfone embutido e pela entrada [INPUT], ouvi-los e tocá-los no seu beat.",

@@ -1,0 +1,806 @@
+{
+  "id": "baixo-e-melodia",
+  "order": 2,
+  "title": "Baixo e melodia no modo KEYS",
+  "level": 1,
+  "goal": "Você vai colocar um baixo no grupo B e um som melódico no grupo C, tocá-los como teclado no modo KEYS e gravar uma linha de baixo e uma melodia por cima do seu beat.",
+  "minutes": 25,
+  "prerequisites": [
+    "Ter feito a lição \"Seu primeiro beat\": um projeto com um beat gravado no grupo A.",
+    "Fones de ouvido ou caixa de som ligados."
+  ],
+  "sources": [
+    {
+      "page": "get-started",
+      "anchor": "7.1-make-a-beat-from-scratch"
+    },
+    {
+      "page": "get-started",
+      "anchor": "7.2-sequencing-a-beat-from-scratch"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.3-keys"
+    },
+    {
+      "page": "how-to",
+      "anchor": "12.2-change-the-scale-in-keys-mode"
+    },
+    {
+      "page": "modes",
+      "anchor": "8.1-sound"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.1-live-record"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.2-step-sequence"
+    },
+    {
+      "page": "play-and-record",
+      "anchor": "9.6-erase-undo"
+    },
+    {
+      "page": "whats-new",
+      "anchor": "everything-else",
+      "note": "Lista de mudanças do OS 2.5, parte keys mode."
+    }
+  ],
+  "steps": [
+    {
+      "id": "o-que-e-keys",
+      "text": "Até agora, cada pad tocava um som diferente: bumbo, caixa, chimbal. No modo KEYS é diferente: um único som se espalha pelos 12 pads, cada pad numa nota, como um teclado. É assim que se toca uma linha de baixo ou uma melodia com um sample.",
+      "controls": [],
+      "tip": "O guia sugere organizar os grupos assim: A para bateria, B para baixo, C para melodias e D para samples. Esta lição segue essa ideia.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-sound",
+      "text": "Aperte [SOUND]. Primeiro você vai escolher os sons do baixo e da melodia.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "A palavra SOUND acende no visor.",
+        "icons": [
+          "icon.mode-sound"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupo-b",
+      "text": "Aperte o grupo [B] e depois o pad [1]. O pad 1 do grupo B vai receber o som de baixo.",
+      "controls": [
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "carregar-baixo",
+      "text": "Segure [SOUND], digite 4, 0, 0 nos pads [4] e [0] e solte [SOUND]. O pad recebe o sample 400: os baixos ficam nos números 400 a 499.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_4",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_0",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o número do sample que está no pad."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "escolher-baixo",
+      "text": "Aperte o pad [1] para ouvir o baixo. Para trocar por outro, aperte [-] ou [+] e toque o pad de novo. Pare quando achar um de que goste.",
+      "controls": [
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        },
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "expect": {
+        "text": "A cada toque em [-] ou [+], o número do sample no visor muda."
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupo-c",
+      "text": "Agora o som da melodia. Aperte o grupo [C] e depois o pad [1].",
+      "controls": [
+        {
+          "control": "GROUP_C",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "carregar-melodia",
+      "text": "Segure [SOUND], digite 5, 0, 0 nos pads [5] e [0] e solte [SOUND]. O pad recebe o sample 500: os sons melódicos ficam nos números 500 a 599.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_5",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_0",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O visor mostra o número do sample que está no pad."
+      },
+      "tip": "Quer outro? Use [-] e [+], como fez com o baixo.",
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "modo-main",
+      "text": "Aperte [MAIN] para voltar ao modo de tocar e gravar.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "MAIN acende no visor.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-baixo",
+      "text": "Aperte o grupo [B] e depois o pad [1], o do seu baixo. O modo KEYS usa o som do pad selecionado.",
+      "controls": [
+        {
+          "control": "GROUP_B",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.2-change-the-scale-in-keys-mode"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "entrar-keys",
+      "text": "Aperte [KEYS]. Os 12 pads agora tocam o seu baixo, cada um numa nota.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone KEYS MODE acende no visor.",
+        "icons": [
+          "icon.keys-mode"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.2-change-the-scale-in-keys-mode"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tocar-notas",
+      "text": "Toque os [PAD] um de cada vez e ouça: é sempre o mesmo som, cada pad numa nota diferente.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "oitava",
+      "text": "Segure [KEYS] e aperte [-] para descer uma oitava, ou [+] para subir. Uma oitava é o mesmo conjunto de notas, mais grave ou mais agudo. Para um baixo, experimente descer.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "hold"
+        },
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "tip": "Passando da oitava mais alta, as notas da mesma oitava se repetem, para você continuar tocando.",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.2-change-the-scale-in-keys-mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tom-e-escala",
+      "text": "Opcional: segure [KEYS] e gire [X] para mudar o tom (key), ou gire [Y] para mudar a escala, o conjunto de notas que os pads tocam. Se não souber o que escolher, deixe como está.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "hold"
+        },
+        {
+          "control": "KNOB_X",
+          "intent": "turn"
+        },
+        {
+          "control": "KNOB_Y",
+          "intent": "turn"
+        }
+      ],
+      "tip": "Tom e escala ficam salvos em cada projeto. Entre as escalas há Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI).",
+      "sources": [
+        {
+          "page": "how-to",
+          "anchor": "12.2-change-the-scale-in-keys-mode"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Lista de mudanças do OS 2.5, parte keys mode."
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema. Seguimos how-to 12.2 e a lista de mudanças do OS 2.5: segurar [KEYS] e girar [X] (tom) ou [Y] (escala)."
+    },
+    {
+      "id": "praticar",
+      "text": "Aperte [PLAY]. Seu beat do grupo A toca em loop. Toque o baixo nos [PAD] por cima dele até achar uma linha simples de que goste. Para começar, tente uma nota no início de cada tempo, junto com o bumbo.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O símbolo de play acende e o beat toca.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "pausar",
+      "text": "Achou a sua linha? Aperte [PLAY] para parar.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "armar-gravacao",
+      "text": "Aperte e solte [RECORD] para armar a gravação. O que você tocar agora entra no pattern do grupo B, separado da bateria.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone de gravação (bolinha vermelha) pisca no visor.",
+        "icons": [
+          "icon.record"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "contagem",
+      "text": "Aperte [PLAY]. Depois de 4 cliques de contagem, a gravação começa.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "Acendem a bolinha de gravação e o símbolo de play, e a posição começa a andar.",
+        "icons": [
+          "icon.record",
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "gravar-baixo",
+      "text": "Toque a sua linha de baixo nos [PAD].",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com tudo parado, aperte [RECORD] e depois [+]. O visor mostra o tamanho (Ln.2 = 2 compassos).",
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide",
+      "conflictNote": "Em get-started 7.1 e 7.2 o guia diz para segurar RECORD e apertar PLUS. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD e depois MINUS ou PLUS; tocando, segure RECORD e aperte MINUS ou PLUS. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
+    },
+    {
+      "id": "parar-gravacao",
+      "text": "Aperte [PLAY]. A gravação para.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-baixo",
+      "text": "Aperte [PLAY] e ouça a bateria com o baixo. Depois aperte [PLAY] de novo para parar.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O símbolo de play acende e você ouve bateria e baixo juntos.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "tip": "Uma nota saiu errada? Com o beat tocando, segure [ERASE] e o pad dela para apagá-la. O guia diz que isso vale também para notas gravadas no modo KEYS.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "selecionar-melodia",
+      "text": "Agora a melodia. Aperte o grupo [C] e depois o pad [1], onde está o som melódico.",
+      "controls": [
+        {
+          "control": "GROUP_C",
+          "intent": "press"
+        },
+        {
+          "control": "PAD_1",
+          "intent": "press"
+        }
+      ],
+      "tip": "O guia não explica como sair do modo KEYS. Para saber em que estado os pads estão, olhe o visor: com o ícone KEYS MODE aceso, eles são um teclado.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "keys-melodia",
+      "text": "Aperte [KEYS]. Agora os 12 pads tocam o som melódico, cada um numa nota.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O ícone KEYS MODE fica aceso no visor.",
+        "icons": [
+          "icon.keys-mode"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "oitava-melodia",
+      "text": "Se quiser, segure [KEYS] e aperte [+] para subir uma oitava. Uma melodia costuma ficar mais aguda que o baixo.",
+      "controls": [
+        {
+          "control": "KEYS",
+          "intent": "hold"
+        },
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.2-change-the-scale-in-keys-mode"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ir-ao-inicio",
+      "text": "Desta vez você grava nota por nota, sem precisar tocar no tempo. Com tudo parado, segure [SHIFT] e segure [-] até o visor mostrar 1.1.1.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "MINUS",
+          "intent": "hold"
+        }
+      ],
+      "expect": {
+        "display": "1.1.1",
+        "text": "O visor mostra 1.1.1: compasso 1, tempo 1, passo 1."
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "primeira-nota",
+      "text": "Segure [RECORD] e aperte um [PAD]. Essa nota fica gravada no passo 1.1.1.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "andar-um-tempo",
+      "text": "Aperte [+] quatro vezes, até o visor mostrar 1.2.1, o começo do 2º tempo.",
+      "controls": [
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "display": "1.2.1",
+        "text": "O visor mostra 1.2.1."
+      },
+      "tip": "Passou do ponto? Aperte [-] para voltar um passo.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "mais-notas",
+      "text": "Segure [RECORD] e aperte outro [PAD]. Repita em 1.3.1 e em 1.4.1: aperte [+] quatro vezes e grave uma nota nova. Use pads diferentes para a melodia subir e descer.",
+      "controls": [
+        {
+          "control": "RECORD",
+          "intent": "hold"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        },
+        {
+          "control": "PLUS",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "ouvir-tudo",
+      "text": "Aperte [PLAY] e ouça: bateria no grupo A, baixo no B e melodia no C, tocando juntos. Aperte [PLAY] de novo para parar.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O símbolo de play acende e você ouve as três partes.",
+        "icons": [
+          "icon.play"
+        ]
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "resumo",
+      "text": "Recapitulando: você colocou um baixo no grupo B e um som melódico no grupo C pelo número do sample, tocou cada um como teclado no modo KEYS, mudou a oitava, gravou o baixo ao vivo com contagem e a melodia nota por nota. Na próxima lição, \"Samplear do microfone ou da entrada\", você aprende a gravar seus próprios sons.",
+      "controls": [],
+      "tip": "O guia sugere dar commit ([SHIFT] + [MAIN]) depois de gravar cada parte, para ir montando a estrutura da música. Você aprende o commit na lição \"Scenes e song: montar uma música\". Por enquanto não dê commit: assim aquela lição começa da scene 1, como ela espera.",
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "workflow",
+          "anchor": "6.1-commit"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ]
+}

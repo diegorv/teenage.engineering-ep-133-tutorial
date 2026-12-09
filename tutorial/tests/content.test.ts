@@ -104,7 +104,7 @@ describe("content", () => {
 
   it("has the beginner lessons", () => {
     const ids = content.lessons.map((l) => l.id);
-    for (const id of ["primeiro-beat", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "salvar-backup"]) {
+    for (const id of ["primeiro-beat", "baixo-e-melodia", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "salvar-backup"]) {
       expect(ids).toContain(id);
     }
   });
