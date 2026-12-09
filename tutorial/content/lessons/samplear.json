@@ -102,7 +102,7 @@
           "icon.group-d"
         ]
       },
-      "tip": "Se o grupo D já tiver sons, grave num pad que ainda não toca nada. O guia não explica o que acontece com o som antigo de um pad quando você grava por cima.",
+      "tip": "Se o grupo D já tiver sons, grave num pad que ainda não toca nada. O guia não explica o que acontece quando você grava por cima. Segundo o cheat sheet, o sample antigo continua na biblioteca, mas o pad passa a tocar a gravação nova, inclusive nas notas que já estavam gravadas nele.",
       "sources": [
         {
           "page": "get-started",
@@ -114,7 +114,7 @@
     },
     {
       "id": "entrar-sample",
-      "text": "Aperte [SAMPLE] para entrar no modo de sample. Os pads começam a piscar: é o aviso de que eles podem receber uma gravação.",
+      "text": "Aperte [SAMPLE] para entrar no modo de sample. Os pads começam a piscar: é o aviso de que eles podem receber uma gravação. Segundo o cheat sheet, só piscam os pads que ainda não têm som.",
       "controls": [
         {
           "control": "SAMPLE",
@@ -248,7 +248,7 @@
       "expect": {
         "text": "O K.O. II grava enquanto o pad está apertado."
       },
-      "tip": "Um sample estéreo pode ter até 20 segundos e um mono até 40 segundos (OS 2.5).",
+      "tip": "Um sample estéreo pode ter até 20 segundos e um mono até 40 segundos (OS 2.5). Segundo o cheat sheet, o microfone grava em mono, então você tem até 40 segundos.",
       "sources": [
         {
           "page": "functions",
@@ -368,7 +368,7 @@
         }
       ],
       "expect": {
-        "text": "A gravação começa sem você precisar segurar o pad."
+        "text": "O K.O. II segura o pad por você. Com o limiar ajustado, a gravação só começa quando o som passa dele. Segundo o cheat sheet, só o pad de destino pisca, e o visor pisca 0.0 enquanto espera e depois conta os segundos."
       },
       "tip": "O guia lembra de ajustar o ganho [X] e o limiar [Y] antes: com o limiar, a gravação só começa quando você tocar.",
       "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
@@ -635,7 +635,7 @@
           "icon.line-in"
         ]
       },
-      "tip": "O guia não diz qual ícone confirma mono ou estéreo nessa hora. Achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
+      "tip": "Segundo o cheat sheet, in só aparece enquanto o cabo está ligado em [INPUT]. O guia não diz qual ícone confirma mono ou estéreo nessa hora. Achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
       "sources": [
         {
           "page": "functions",

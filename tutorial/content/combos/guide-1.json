@@ -291,7 +291,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Segure um [PAD] para gravar um sample nele. Quando você solta, a gravação para. Depois de gravado, o pad para de piscar e fica aceso.",
+    "action": "Segure um [PAD] para gravar um sample nele. Quando você solta, a gravação para. Depois de gravado, o pad para de piscar e fica aceso. Desde o OS 2.0.2, o sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Segundo o cheat sheet, gravar num pad que já tem som troca o som do pad: o sample antigo continua na biblioteca, e as notas já gravadas nesse pad passam a tocar a gravação nova.",
     "category": "sample",
     "sources": [
       {
@@ -309,6 +309,11 @@
       {
         "page": "whats-new",
         "anchor": "mono-samples"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sampling: newly recorded samples no longer inherit pad settings."
       }
     ],
     "provenance": "guide",
@@ -354,7 +359,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor.",
+    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor. Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono (até 40 segundos).",
     "category": "sample",
     "sources": [
       {
@@ -462,7 +467,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Sampling de mãos livres: segure [SHIFT] e aperte um [PAD]. O KO II segura o pad por você e a gravação continua até você parar (veja sample-stop-hands-free). Com a fonte RSP, dá para trocar de grupo depois de ativar, para samplear sons de outro grupo.",
+    "action": "Sampling de mãos livres: segure [SHIFT] e aperte um [PAD]. O KO II segura o pad por você e a gravação continua até você parar (veja sample-stop-hands-free). Com a fonte RSP, dá para trocar de grupo depois de ativar, para samplear sons de outro grupo. Segundo o cheat sheet, só o pad de destino pisca e o visor pisca 0.0 até o som passar do limiar; aí a gravação começa e o visor conta os segundos.",
     "category": "sample",
     "os": "2.0",
     "sources": [
@@ -1708,7 +1713,7 @@
       }
     ],
     "context": "Em qualquer modo",
-    "action": "Segure [SOUND] e digite nos pads o número do som que você quer.",
+    "action": "Segure [SOUND] e digite nos pads o número do som que você quer. Digitar o número carrega o som do zero: os ajustes do pad voltam ao padrão. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2). Segundo o cheat sheet, para confirmar o número solte [SOUND] ou aperte [ENTER].",
     "category": "som",
     "sources": [
       {
@@ -1718,6 +1723,11 @@
       {
         "page": "functions",
         "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sound editing: numpad selection acts as a fresh load."
       }
     ],
     "provenance": "guide",

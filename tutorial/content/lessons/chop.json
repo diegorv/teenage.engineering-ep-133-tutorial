@@ -279,7 +279,7 @@
         ],
         "text": "O visor mostra o número de fatias escolhido."
       },
-      "tip": "Começar com 4 fatias facilita ouvir onde cada corte caiu. Depois teste outros números. O guia não diz qual é o máximo.",
+      "tip": "Começar com 4 fatias facilita ouvir onde cada corte caiu. Depois teste outros números. As fatias ocupam quantos pads o sample precisar; o guia não diz qual é o máximo.",
       "sources": [
         {
           "page": "whats-new",

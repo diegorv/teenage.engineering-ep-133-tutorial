@@ -214,7 +214,7 @@
     "term": "vaga de amostra / biblioteca de sons",
     "termEn": "sample slot / sound library",
     "summary": "As vagas são os lugares numerados, de 1 a 999, onde os samples ficam guardados na biblioteca de sons do aparelho.",
-    "body": "O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro. Todo sample que você grava vai para a biblioteca na próxima vaga livre e é atribuído automaticamente, em ordem. Para escolher a vaga, segure [SOUND], digite o número nos pads (por exemplo 3, 0, 3), aperte [ENTER] e depois [SAMPLE]. Os sons de fábrica ficam organizados por tipo: bumbos de 1 a 99, caixas de 100 a 199, chimbais de 200 a 299, percussão de 300 a 399, baixos de 400 a 499 e sons melódicos de 500 a 599. De fábrica vêm mais de 300 samples.",
+    "body": "O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro. Todo sample que você grava vai para a biblioteca na próxima vaga livre e é atribuído automaticamente, em ordem. Segundo o cheat sheet, gravar num pad que já tem som não apaga o sample antigo: ele continua na biblioteca, mas o pad passa a tocar a gravação nova, inclusive nas notas já gravadas. Para escolher a vaga, segure [SOUND], digite o número nos pads (por exemplo 3, 0, 3), aperte [ENTER] e depois [SAMPLE]. Os sons de fábrica ficam organizados por tipo: bumbos de 1 a 99, caixas de 100 a 199, chimbais de 200 a 299, percussão de 300 a 399, baixos de 400 a 499 e sons melódicos de 500 a 599. De fábrica vêm mais de 300 samples.",
     "numbers": [
       "999 vagas",
       "128 MB de memória",
@@ -1062,9 +1062,10 @@
     "term": "tom / escala / oitava",
     "termEn": "key / scale / octave",
     "summary": "O tom diz qual é a nota principal e a escala diz quais notas os pads tocam; juntos escolhem o clima do modo KEYS.",
-    "body": "No modo KEYS, segure [KEYS] e gire o knob [X] para mudar o tom, ou o knob [Y] para mudar a escala. Segure [KEYS] e aperte um pad para transpor a escala (a nota raiz), e segure [KEYS] com [-] ou [+] para a oitava. A versão atual trouxe três escalas novas: Blues (BLU), Harmônica menor (H.MI) e Melódica menor (M.MI). A escala e o tom ficam salvos por projeto.",
+    "body": "No modo KEYS, segure [KEYS] e gire o knob [X] para mudar o tom, ou o knob [Y] para mudar a escala. Segure [KEYS] e aperte um pad para transpor a escala (a nota raiz), e segure [KEYS] com [-] ou [+] para a oitava. A versão atual trouxe três escalas novas: Blues (BLU), Harmônica menor (H.MI) e Melódica menor (M.MI). O guia não lista as outras escalas; segundo o cheat sheet, são maior, menor, dórica, frígia, lídia, mixolídia, lócria, pentatônica maior e pentatônica menor. A escala e o tom ficam salvos por projeto.",
     "numbers": [
-      "escalas novas: BLU, H.MI, M.MI"
+      "escalas novas: BLU, H.MI, M.MI",
+      "outras escalas (cheat sheet): maior, menor, dórica, frígia, lídia, mixolídia, lócria, pentatônica maior e menor"
     ],
     "related": [
       "modo-keys",
@@ -1319,7 +1320,7 @@
     "term": "fonte de entrada / nível de entrada / limiar",
     "termEn": "sample source / input level / threshold",
     "summary": "A fonte diz de onde vem o som que você vai gravar; o nível e o limiar controlam o volume e quando a gravação começa.",
-    "body": "No modo [SAMPLE], [-] e [+] trocam a fonte: microfone, line in mono (in), line in estéreo (in), resample mono ou estéreo (rsp), line in esquerda (L.IN), line in direita (R.IN), USB mono ou estéreo (usb). O knob [X] é o nível de entrada. O knob [Y] é o limiar (threshold): a gravação só começa quando o som passa de determinado volume. Em MAIN, o knob [X] também ajusta o volume da entrada.",
+    "body": "No modo [SAMPLE], [-] e [+] trocam a fonte: microfone, line in mono (in), line in estéreo (in), resample mono ou estéreo (rsp), line in esquerda (L.IN), line in direita (R.IN), USB mono ou estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono, então vale o limite de 40 segundos. O knob [X] é o nível de entrada. O knob [Y] é o limiar (threshold): a gravação só começa quando o som passa de determinado volume. Em MAIN, o knob [X] também ajusta o volume da entrada.",
     "numbers": [
       "fontes: mic, in, in estéreo, rsp, rsp estéreo, L.IN, R.IN, usb, usb estéreo"
     ],
@@ -1400,7 +1401,7 @@
     "term": "fatiar",
     "termEn": "chop",
     "summary": "Chop fatia um sample em pedaços e distribui as fatias pelos pads para você tocá-las em outra ordem.",
-    "body": "Aperte [SHIFT] + [SAMPLE] para entrar em CHOP. O AUTO-CHOP divide o sample sozinho: aperte um grupo, de [A] a [D], para escolher onde as fatias vão (isso apaga os pads daquele grupo) e use [-] e [+] para o número de fatias. Segure o pad do mesmo grupo e use [-] e [+] para alternar entre EQU (fatias de tamanho igual) e ataque (corta nas partes mais fortes). No LIVE CHOP você aperta um pad enquanto o sample toca e cada corte é feito no momento do toque. Para refinar, escolha o pad e gire os knobs [X] e [Y] (início e fim); [SHIFT] dá ajuste mais fino.",
+    "body": "Aperte [SHIFT] + [SAMPLE] para entrar em CHOP. O AUTO-CHOP divide o sample sozinho: aperte um grupo, de [A] a [D], para escolher onde as fatias vão (isso apaga os pads daquele grupo) e use [-] e [+] para o número de fatias; elas ocupam quantos pads o sample precisar. Segure o pad do mesmo grupo e use [-] e [+] para alternar entre EQU (fatias de tamanho igual) e ataque (corta nas partes mais fortes). No LIVE CHOP você aperta um pad enquanto o sample toca e cada corte é feito no momento do toque. Para refinar, escolha o pad e gire os knobs [X] e [Y] (início e fim); [SHIFT] dá ajuste mais fino.",
     "numbers": [
       "fatias distribuídas de baixo à esquerda para cima à direita"
     ],

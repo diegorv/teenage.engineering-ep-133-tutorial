@@ -249,7 +249,7 @@
       },
       {
         "title": "Digitar o número do som",
-        "text": "Como alternativa, segure [SOUND] e digite o número do som nos pads.",
+        "text": "Como alternativa, segure [SOUND] e digite o número do som nos pads. Digitar o número carrega o som do zero: os ajustes do pad voltam ao padrão. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2).",
         "comboIds": [
           "sound-enter-number"
         ]
@@ -301,6 +301,11 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sound editing: numpad selection acts as a fresh load."
       }
     ],
     "provenance": "guide"
@@ -574,7 +579,7 @@
       },
       {
         "title": "Gravar num pad",
-        "text": "Segure um pad para gravar; ao soltar, a gravação para. O pad deixa de piscar e fica aceso, mostrando que tem um sample. Aperte o pad de novo para ouvir.",
+        "text": "Segure um pad para gravar; ao soltar, a gravação para. O pad deixa de piscar e fica aceso, mostrando que tem um sample. Aperte o pad de novo para ouvir. O sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Segundo o cheat sheet, só os pads sem som piscam ao entrar no SAMPLE; gravar num pad que já tem som troca o som dele, o sample antigo continua na biblioteca e as notas já gravadas nesse pad passam a tocar a gravação nova.",
         "comboIds": [
           "sample-hold-pad-record",
           "sample-audition-pad"
@@ -589,7 +594,7 @@
       },
       {
         "title": "Escolher a fonte",
-        "text": "Com [-] e [+] você escolhe a fonte: mic, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in esquerda (L.IN), line in direita (R.IN), usb mono (usb) ou usb estéreo (usb).",
+        "text": "Com [-] e [+] você escolhe a fonte: mic, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in esquerda (L.IN), line in direita (R.IN), usb mono (usb) ou usb estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono.",
         "comboIds": [
           "sample-source-select"
         ]
@@ -662,6 +667,11 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sampling: newly recorded samples no longer inherit pad settings."
       }
     ],
     "provenance": "guide"
@@ -764,7 +774,7 @@
       },
       {
         "title": "Auto-chop: número de fatias",
-        "text": "Os pontos de corte são detectados automaticamente e preenchem os pads de baixo à esquerda para cima à direita. Use [-] e [+] para decidir quantas fatias.",
+        "text": "Os pontos de corte são detectados automaticamente e preenchem os pads de baixo à esquerda para cima à direita. Use [-] e [+] para decidir quantas fatias. As fatias ocupam quantos pads o sample precisar.",
         "comboIds": [
           "chop-slices"
         ]
@@ -1206,7 +1216,7 @@
       },
       {
         "title": "Tom e escala",
-        "text": "Segure [KEYS] e gire [X] para mudar o tom (key) e [Y] para mudar a escala. Há três escalas novas: Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI). Tom e escala são salvos por projeto.",
+        "text": "Segure [KEYS] e gire [X] para mudar o tom (key) e [Y] para mudar a escala. Há três escalas novas: Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI). O guia não lista as outras; segundo o cheat sheet, são maior, menor, dórica, frígia, lídia, mixolídia, lócria, pentatônica maior e pentatônica menor. Tom e escala são salvos por projeto.",
         "comboIds": [
           "keys-key",
           "keys-scale"
