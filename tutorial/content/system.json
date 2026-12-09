@@ -838,7 +838,7 @@
       "code": "502",
       "group": "smp rec",
       "value": "high",
-      "meaning": "Taxa de gravação alta: 46.875 Hz, a qualidade nativa do K.O. II (padrão).",
+      "meaning": "Taxa de gravação alta: 46.875 Hz, a qualidade nativa do K.O. II (padrão). Em whats-new o guia chama essa opção de hi.",
       "isDefault": true,
       "sources": [
         {
@@ -1102,7 +1102,7 @@
     {
       "id": "system-menu-map",
       "title": "Mapa das configurações do sistema",
-      "body": "O menu tem cinco páginas principais, cada uma com subpáginas (o texto entre aspas é o que aparece no visor):\n- mid (MIDI): clk (clock), chn (canal), thr (thru), rst (reset de controladores). Códigos 100 a 141.\n- syn (sync): in (entrada), out (saída). Códigos 200 a 212.\n- pad: vel (velocity), aud (audição de sample), led (brilho), pot (takeover de knobs e fader). Códigos 300 a 331.\n- seq (sequenciador): met (metrônomo), scn (troca de scene), lop (loop da song), ply (onde o play começa). Códigos 400 a 431.\n- smp (sample): rec (taxa de gravação), usb (modo de entrada de áudio USB). Códigos 500 a 511.\nDez opções têm um padrão marcado no guia; seis configurações (mid chn, mid thr, pad aud, pad led, seq lop, seq ply) não têm padrão marcado.",
+      "body": "O menu tem cinco páginas principais, cada uma com subpáginas:\n- mid (MIDI): clk (clock), chn (canal), thr (thru), rst (reset de controladores). Códigos 100 a 141.\n- syn (sync): in (entrada), out (saída). Códigos 200 a 212.\n- pad: vel (velocity), aud (audição de sample), led (brilho), pot (takeover de knobs e fader). Códigos 300 a 331.\n- seq (sequenciador): met (metrônomo), scn (troca de scene), lop (loop da song), ply (onde o play começa). Códigos 400 a 431.\n- smp (sample): rec (taxa de gravação), usb (modo de entrada de áudio USB). Códigos 500 a 511.\nDez opções têm um padrão marcado no guia; seis configurações (mid chn, mid thr, pad aud, pad led, seq lop, seq ply) não têm padrão marcado.",
       "comboIds": [
         "system-settings-open",
         "system-code-entry",

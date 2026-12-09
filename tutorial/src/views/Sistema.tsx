@@ -59,7 +59,7 @@ export function Sistema() {
             <thead className="bg-te-ink/5 text-left text-xs uppercase tracking-wider text-te-ink/60">
               <tr>
                 <th className="px-3 py-2">código</th>
-                <th className="px-3 py-2">visor</th>
+                <th className="px-3 py-2">caminho no menu</th>
                 <th className="px-3 py-2">o que faz</th>
               </tr>
             </thead>
