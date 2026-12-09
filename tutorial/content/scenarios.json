@@ -1497,5 +1497,346 @@
       }
     ],
     "provenance": "app"
+  },
+  {
+    "id": "pads-sensiveis",
+    "group": "ajustes",
+    "title": "Todas as batidas saem com o mesmo volume. Os pads sentem a força?",
+    "summary": "Só se você ligar a sensibilidade dos pads (velocity). De fábrica ela vem desligada.",
+    "steps": [
+      {
+        "text": "Com o aparelho ligado, segure [SHIFT] e aperte [ERASE] para abrir as configurações do sistema.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] até o visor mostrar pad e aperte o pad [ENTER].",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] até o visor mostrar vel e aperte o pad [ENTER].",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Escolha hi se você toca leve, ou lo se toca com força, e aperte [ENTER]. off desliga de novo.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [MAIN] para sair e bata nos pads com forças diferentes.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Atalho: com as configurações abertas, digite 301 (hi) ou 302 (lo) nos pads e aperte [ENTER].",
+        "controls": [
+          {
+            "control": "PAD_DIGIT",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Só abra as configurações com o aparelho já ligado. Segurar [SHIFT] e [ERASE] no momento de ligar formata a memória e apaga tudo.",
+    "comboIds": [
+      "system-settings-open",
+      "velocity-enable-path",
+      "system-code-entry"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      }
+    ],
+    "provenance": "guide",
+    "conflictNote": "O passo a passo do how-to 12.1 escreve low; a tabela de configurações mostra lo (código 302), que é o que seguimos."
+  },
+  {
+    "id": "metronomo-tocando",
+    "group": "ajustes",
+    "title": "O metrônomo só toca quando eu gravo. Dá para ouvir tocando também?",
+    "summary": "Sim. De fábrica ele só toca na gravação (rec); mude para on nas configurações do sistema.",
+    "steps": [
+      {
+        "text": "Com o aparelho ligado, segure [SHIFT] e aperte [ERASE] para abrir as configurações do sistema.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] até o visor mostrar seq e aperte o pad [ENTER].",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] até o visor mostrar met e aperte o pad [ENTER].",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Escolha on (gravando e tocando) e aperte [ENTER]. As outras opções são rec, só ao gravar (o padrão), e cnt, só na contagem.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [MAIN] para sair. Depois aperte [TEMPO] e gire [Y] para subir o volume do metrônomo.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          },
+          {
+            "control": "TEMPO",
+            "intent": "press"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [PLAY]: o metrônomo toca junto com o beat.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Atalho: com as configurações abertas, digite 400 nos pads e aperte [ENTER].",
+        "controls": [
+          {
+            "control": "PAD_DIGIT",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Só abra as configurações com o aparelho já ligado. Segurar [SHIFT] e [ERASE] no momento de ligar formata a memória e apaga tudo.",
+    "comboIds": [
+      "system-settings-open",
+      "metronome-setting-path",
+      "system-code-entry"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.3-turn-on-metronome-while-playing"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "erro-no-visor",
+    "group": "ajustes",
+    "title": "O visor mostra E. e um número. E agora?",
+    "summary": "É um código de erro. Alguns pedem reparo; outros pedem para formatar a memória, o que apaga tudo.",
+    "steps": [
+      {
+        "text": "E.01, E.02 ou E.03: erro de hardware (memória ou codec). O guia diz que o aparelho precisa de reparo.",
+        "controls": []
+      },
+      {
+        "text": "E.05, E.10, E.11 ou E.12: erro no sistema de arquivos. O guia manda formatar a memória.",
+        "controls": []
+      },
+      {
+        "text": "Para formatar: desligue com a chave [POWER], segure [SHIFT] e [ERASE] e ligue de novo.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "power-on"
+          },
+          {
+            "control": "ERASE",
+            "intent": "power-on"
+          },
+          {
+            "control": "POWER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "Depois, atualize o sistema para a versão mais recente: o guia diz que esses bugs vão sendo corrigidos (veja “Como atualizo o sistema do K.O. II?”).",
+        "controls": []
+      }
+    ],
+    "warning": "Formatar apaga todos os samples e projetos, inclusive os sons de fábrica, que só voltam pelo EP Sample Tool (veja “Apaguei os sons de fábrica. Dá para recuperar?”).",
+    "comboIds": [
+      "format-drive"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.4-error-codes"
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "knob-pulando",
+    "group": "ajustes",
+    "title": "Mexi no knob ou no fader e o valor pulou (ou não mudou)",
+    "summary": "Isso depende do modo de takeover: como o knob ou o fader retoma um valor que já estava salvo. O guia só lista as duas opções; a explicação vem do cheat sheet.",
+    "steps": [
+      {
+        "text": "scaling (código 330, o padrão): o controle responde na hora, sem pular. O resto do curso dele é esticado para ir do valor salvo até o fim da faixa.",
+        "controls": []
+      },
+      {
+        "text": "catch (código 331): o controle não faz nada até passar pelo valor salvo. Daí em diante, segue o seu movimento.",
+        "controls": []
+      },
+      {
+        "text": "Para trocar: com o aparelho ligado, segure [SHIFT] e aperte [ERASE], digite 330 ou 331 nos pads e aperte [ENTER]. Saia com [MAIN].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_DIGIT",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "system-settings-open",
+      "system-code-entry"
+    ],
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      }
+    ],
+    "provenance": "cheatsheet"
   }
 ]
