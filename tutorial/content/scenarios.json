@@ -68,7 +68,7 @@
     "summary": "O K.O. II tem 9 projetos. Cada um é como uma música separada, com seus sons nos pads, patterns e scenes.",
     "steps": [
       {
-        "text": "Segure [MAIN] e segure também o pad do projeto, de [1] a [9].",
+        "text": "Segure [MAIN] e segure também o pad do projeto, de [1] a [9]. Segundo o cheat sheet, enquanto você segura [MAIN], a luz que pisca acima de um dos pads de 1 a 9 mostra o projeto atual. Com o beat tocando, a troca acontece no fim do compasso (OS 2.0).",
         "controls": [
           {
             "control": "MAIN",
@@ -120,6 +120,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Nota: 'sync live project switch to bar end'."
       }
     ],
     "provenance": "cheatsheet"
@@ -922,7 +927,7 @@
         ]
       },
       {
-        "text": "Aperte [-] ou [+] para andar pelas posições e repita o passo 2 em cada uma.",
+        "text": "Aperte [-] ou [+] para andar pelas posições e repita o passo 2 em cada uma. A mesma scene pode aparecer em várias posições, então não precisa copiar uma parte para repeti-la.",
         "controls": [
           {
             "control": "MINUS",

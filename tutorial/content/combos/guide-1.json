@@ -2820,7 +2820,7 @@
       }
     ],
     "context": "Em qualquer modo",
-    "action": "Segure [MAIN] e um dos pads de [1] a [9] para trocar de projeto. Segundo o cheat sheet, é preciso segurar o pad (cerca de 1 segundo); um toque rápido vai para a scene com esse número. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 estão vazios.",
+    "action": "Segure [MAIN] e um dos pads de [1] a [9] para trocar de projeto. Segundo o cheat sheet, é preciso segurar o pad (cerca de 1 segundo); um toque rápido vai para a scene com esse número. Segundo o cheat sheet, enquanto você segura [MAIN], a luz que pisca acima de um dos pads de 1 a 9 mostra o projeto atual. Com o beat tocando, a troca acontece no fim do compasso (OS 2.0). De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 estão vazios.",
     "category": "projeto",
     "sources": [
       {
@@ -2834,6 +2834,11 @@
       {
         "page": "get-started",
         "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Nota: 'sync live project switch to bar end'."
       }
     ],
     "provenance": "guide",
