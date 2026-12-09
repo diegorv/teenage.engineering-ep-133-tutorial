@@ -1784,7 +1784,7 @@
       },
       {
         "title": "Sensibilidade à velocity",
-        "text": "Em pad, vel, escolha off, hi (para tocar com menos força) ou low (para tocar com mais força). Equivale aos códigos 300 a 302.",
+        "text": "Em pad, vel, escolha off, hi (para tocar com menos força) ou lo (para tocar com mais força). Equivale aos códigos 300 a 302.",
         "comboIds": [
           "velocity-enable-path"
         ]

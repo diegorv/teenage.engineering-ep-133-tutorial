@@ -1916,13 +1916,14 @@
   {
     "id": "msg.lok",
     "kind": "message",
-    "name": "lok",
+    "name": "LOK",
     "meaning": "Modo de bloqueio (lock mode) ativo: projetos, patterns, scenes, pads e configurações não mudam.",
     "when": "Aparece por cerca de 1 segundo ao ligar o aparelho segurando [MAIN].",
     "sources": [
       {
         "page": "system",
-        "anchor": "14.3-lock-mode"
+        "anchor": "14.3-lock-mode",
+        "note": "O texto escreve lok; o desenho 6565e430dbc59af3332d5292 mostra LOK."
       }
     ],
     "provenance": "guide"
@@ -1977,8 +1978,8 @@
   {
     "id": "msg.ln",
     "kind": "message",
-    "name": "ln.1",
-    "meaning": "Comprimento do pattern em compassos. Pattern novo começa com 1 compasso. O guia também escreve len:1 para o mesmo ajuste.",
+    "name": "Ln.1",
+    "meaning": "Comprimento do pattern em compassos. Pattern novo começa com 1 compasso. No texto o guia escreve ln.1 (get-started 7.1) e len:1 (7.2); o desenho de play-and-record 9.1 mostra Ln.1.",
     "when": "Aparece ao mudar o comprimento do pattern. Com o aparelho parado, aperte [RECORD] (a gravação fica armada) e depois [-] ou [+]. Com o pattern tocando, segure [RECORD] e aperte [-] ou [+].",
     "sources": [
       {
@@ -1992,7 +1993,8 @@
       },
       {
         "page": "play-and-record",
-        "anchor": "9.1-live-record"
+        "anchor": "9.1-live-record",
+        "note": "O desenho 655686b810a83aaf4eeed11c mostra Ln.1."
       }
     ],
     "provenance": "guide",

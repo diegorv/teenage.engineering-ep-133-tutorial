@@ -2496,7 +2496,7 @@
       }
     ],
     "context": "Nas configurações do sistema",
-    "action": "Para ligar a sensibilidade dos pads: [SHIFT] + [ERASE], vá com [-] e [+] até pad e aperte [ENTER], vá até vel e aperte [ENTER], escolha off, hi (toque leve) ou low (toque forte) e aperte [ENTER]. Saia com [MAIN]. Atalho: códigos 300 a 302.",
+    "action": "Para ligar a sensibilidade dos pads: [SHIFT] + [ERASE], vá com [-] e [+] até pad e aperte [ENTER], vá até vel e aperte [ENTER], escolha off, hi (toque leve) ou lo (toque forte) e aperte [ENTER]. Saia com [MAIN]. Atalho: códigos 300 a 302.",
     "category": "sistema",
     "sources": [
       {
@@ -2511,7 +2511,8 @@
     "provenance": "guide",
     "inventoryIds": [
       "velocity-enable-path"
-    ]
+    ],
+    "conflictNote": "O passo a passo do how-to 12.1 escreve low; a tabela de configurações mostra lo (código 302), que é o que seguimos."
   },
   {
     "id": "metronome-setting-path",

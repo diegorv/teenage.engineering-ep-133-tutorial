@@ -4976,7 +4976,7 @@
       },
       {
         "context": "caminho de configurações",
-        "action": "Velocity dos pads: pad, vel, off/hi/low (códigos 300 a 302).",
+        "action": "Velocity dos pads: pad, vel, off/hi/lo (códigos 300 a 302).",
         "comboId": "velocity-enable-path"
       },
       {
