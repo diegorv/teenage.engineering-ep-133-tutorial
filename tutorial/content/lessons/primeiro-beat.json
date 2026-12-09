@@ -447,10 +447,19 @@
           "intent": "press"
         }
       ],
+      "expect": {
+        "display": "16",
+        "text": "No desenho do guia, o visor mostra 16, o intervalo de nota padrão (16 passos por compasso)."
+      },
       "sources": [
         {
           "page": "functions",
           "anchor": "10.4-timing"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.4-timing",
+          "note": "O desenho 65578b2d465b920b145a4eb2 mostra 16 ao abrir o TIMING."
         }
       ],
       "provenance": "guide"

@@ -855,14 +855,14 @@
       },
       {
         "title": "Intervalo de nota",
-        "text": "Gire [X] para escolher entre 1/1, 1/2, 1/4, 1/8, 1/8T, 1/16, 1/16T e 1/32. O número diz quantos passos há por compasso. O T indica tercina: 8T são 12 passos por compasso e 16T são 24.",
+        "text": "Gire [X] para escolher entre 1/1, 1/2, 1/4, 1/8, 1/8T, 1/16, 1/16T e 1/32. O número diz quantos passos há por compasso. O T indica tercina: 8T são 12 passos por compasso e 16T são 24. No visor aparecem 1, 2, 4, 8, 8T, 16, 16T e 32.",
         "comboIds": [
           "timing-note-interval"
         ]
       },
       {
         "title": "Swing",
-        "text": "Gire [Y] para o swing, que dá balanço à batida. Ele só vale para os intervalos 1/8 e 1/16.",
+        "text": "Gire [Y] para o swing, que dá balanço à batida. Ele só vale para os intervalos 1/8 e 1/16. O visor mostra o swing como número, com o ícone SWING aceso; o desenho do guia mostra 50.",
         "comboIds": [
           "timing-swing"
         ]
@@ -920,6 +920,11 @@
       {
         "page": "whats-new",
         "anchor": "arpeggio"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.7-timing",
+        "note": "Os desenhos de cada intervalo mostram 8T e 16T no visor; o texto escreve 1/8T e 1/16T."
       }
     ],
     "provenance": "guide",

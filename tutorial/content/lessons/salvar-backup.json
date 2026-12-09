@@ -251,7 +251,8 @@
         "icons": [
           "icon.mode-sound"
         ],
-        "text": "As edições ficam salvas. Elas valem só para este projeto e não alteram o arquivo do sample."
+        "text": "O visor mostra SAV: as edições ficam salvas. Elas valem só para este projeto e não alteram o arquivo do sample.",
+        "display": "SAV"
       },
       "tip": "Esse gesto funciona também com o beat tocando.",
       "sources": [
@@ -266,6 +267,11 @@
         {
           "page": "whats-new",
           "anchor": "2.0.1"
+        },
+        {
+          "page": "modes",
+          "anchor": "8.2-sound-edit",
+          "note": "O desenho 68a42834d66c33497caefced mostra SAV."
         }
       ],
       "provenance": "guide"

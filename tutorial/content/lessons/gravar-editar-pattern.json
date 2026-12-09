@@ -162,7 +162,8 @@
         }
       ],
       "expect": {
-        "text": "O número no visor muda a cada clique do knob. Termine com 16 no visor."
+        "text": "O número no visor muda a cada clique do knob. Termine com 16 no visor.",
+        "display": "16"
       },
       "tip": "Intervalo maior (32) dá mais detalhe; intervalo menor (8, 4) deixa a gravação passo a passo mais rápida. O knob [Y] ajusta o swing, que só vale para 8 e 16. Intervalo e swing valem para o que você gravar depois, não para o que já está gravado.",
       "sources": [
@@ -690,7 +691,8 @@
         }
       ],
       "expect": {
-        "text": "O visor muda para a página do timing correct."
+        "text": "O visor mostra T.C., a página do timing correct.",
+        "display": "T.C."
       },
       "tip": "Os dois próximos passos só funcionam dentro do timing correct. Sem ele, segurar um pad e apertar [−] ou [+] não move todas as notas do pad.",
       "sources": [
@@ -701,6 +703,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.7-offset-notes"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.4.2-timing-correct",
+          "note": "O desenho 65578f1d465b920b145a4f7c mostra T.C."
         }
       ],
       "provenance": "guide"

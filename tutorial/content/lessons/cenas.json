@@ -211,10 +211,10 @@
         { "control": "MAIN", "intent": "hold" },
         { "control": "PAD_ENTER", "intent": "press" }
       ],
-      "expect": { "text": "O visor mostra a posição atual da song." },
+      "expect": { "display": "L.01", "text": "O visor mostra a posição atual da song: L.01 é a posição 1." },
       "tip": "Na primeira vez que você monta uma song, a lista tem só uma scene.",
       "sources": [
-        { "page": "modes", "anchor": "8.3.1-song-mode" },
+        { "page": "modes", "anchor": "8.3.1-song-mode", "note": "O desenho 6b0d964b50c9b805615e2e08 mostra L.01." },
         { "page": "workflow", "anchor": "6.2-song-mode" },
         { "page": "whats-new", "anchor": "song-mode" }
       ],

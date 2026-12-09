@@ -714,7 +714,7 @@
     "term": "balanço",
     "termEn": "swing",
     "summary": "Swing dá balanço à batida, mudando o ritmo certinho da grade.",
-    "body": "Aperte [TIMING] e gire o knob [Y]. O swing só vale para os intervalos de nota 1/8 e 1/16. Ele é uma configuração do projeto, e não global: cada projeto guarda o seu. No timing correct ([SHIFT] + [TIMING]), o knob [Y] também ajusta o swing quando o intervalo é 8 ou 16.",
+    "body": "Aperte [TIMING] e gire o knob [Y]. O visor mostra o swing como número, com o ícone SWING aceso (o desenho do guia mostra 50; o guia não diz qual valor é sem swing). O swing só vale para os intervalos de nota 1/8 e 1/16. Ele é uma configuração do projeto, e não global: cada projeto guarda o seu. No timing correct ([SHIFT] + [TIMING]), o knob [Y] também ajusta o swing quando o intervalo é 8 ou 16.",
     "numbers": [
       "só vale para 1/8 e 1/16"
     ],
@@ -736,6 +736,11 @@
         "page": "whats-new",
         "anchor": null,
         "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4-timing",
+        "note": "O desenho 65578b2d465b920b145a4eb8 mostra 50 com o ícone SWING."
       }
     ],
     "provenance": "guide"

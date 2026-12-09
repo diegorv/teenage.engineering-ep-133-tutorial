@@ -75,7 +75,7 @@
     "kind": "icon",
     "name": "MIDI ACTIVITY",
     "meaning": "Mostra que mensagens MIDI estão sendo enviadas ou recebidas.",
-    "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende.",
+    "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende. Nos desenhos do guia, ele também aparece na página MID do SOUND EDIT, ao lado de MID, Ch. e da nota raiz.",
     "art": [404, 4.4, 58, 56.1],
     "paths": ["s-41-1"],
     "controls": ["MIDI"],
@@ -89,6 +89,11 @@
         "page": "how-to",
         "anchor": "12.8-control-koii-with-a-midi-keyboard",
         "note": "O guia diz que, ao detectar notas, o K.O. II acende o ícone MIDI ou o ícone usb, conforme a entrada usada."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi",
+        "note": "Desenhos 6556782310a83aaf4eeecdbd, 6556782310a83aaf4eeecdb9 e 6556782310a83aaf4eeecdbb."
       }
     ],
     "provenance": "guide"
@@ -156,7 +161,7 @@
     "kind": "icon",
     "name": "SAMPLE MODE",
     "meaning": "Mostra que o aparelho está sampleando, isto é, gravando um som.",
-    "when": "Fica aceso enquanto você está sampleando.",
+    "when": "Fica aceso enquanto você está sampleando. O desenho do tempo match ([SAMPLE] + [TEMPO]) também mostra esse ícone aceso enquanto o aparelho escuta o áudio, com o visor só com pontos, sem números.",
     "art": [115.8, 584.6, 57.3, 58],
     "paths": ["s-114-2", "s-114-3"],
     "controls": ["SAMPLE"],
@@ -165,6 +170,11 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match",
+        "note": "O desenho 655682fa10a83aaf4eeed043 mostra o ícone aceso e o visor só com pontos."
       }
     ],
     "provenance": "guide-image"
@@ -1345,6 +1355,43 @@
     "provenance": "guide"
   },
   {
+    "id": "readout.scene-pattern",
+    "kind": "readout",
+    "name": "S.01 / A.01",
+    "meaning": "Número da scene ou do pattern. A scene aparece como S mais o número (S.01 a S.99). O pattern aparece como a letra do grupo mais o número: A.01 é o pattern 01 do grupo A.",
+    "when": "Com [MAIN] segurado (scene) ou com um grupo segurado (pattern), enquanto [-] e [+] escolhem o número. O ícone da mãozinha (NUMPAD ACTIVE) acende junto.",
+    "controls": ["MAIN"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3-main",
+        "note": "Lido nos desenhos 65567fb710a83aaf4eeecf2f ('select scene', S.01) e 65567fb710a83aaf4eeecf31 ('select pattern', A.01)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "readout.song-position",
+    "kind": "readout",
+    "name": "L.01",
+    "meaning": "Posição atual da song, de L.01 a L.99.",
+    "when": "No editor da song ([MAIN] + [ENTER]), o visor mostra a posição atual.",
+    "controls": ["MAIN", "PAD_ENTER"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode",
+        "note": "Lido no desenho 6b0d964b50c9b805615e2e08 ('song position')."
+      },
+      {
+        "page": "workflow",
+        "anchor": "6.2-song-mode",
+        "note": "O desenho 67f6576fa83b625d845c6643 rotula as posições como SONG POS 1 (L.01) a SONG POS 4 (L.04)."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
     "id": "readout.time-code-view",
     "kind": "readout",
     "name": "Visão de código de tempo (convenção do guia)",
@@ -1500,6 +1547,22 @@
     "provenance": "guide"
   },
   {
+    "id": "msg.mic",
+    "kind": "message",
+    "name": "MIC",
+    "meaning": "Fonte do sample: o microfone embutido.",
+    "when": "No modo [SAMPLE], é uma das fontes que [-] e [+] escolhem. No desenho de entrada no modo SAMPLE, o visor já mostra MIC.",
+    "controls": ["SAMPLE", "MIC"],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "Lido no desenho 6557336f465b920b145a1bfe ('enter sample mode')."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
     "id": "msg.rsp",
     "kind": "message",
     "name": "rsp",
@@ -1583,6 +1646,59 @@
     "provenance": "guide"
   },
   {
+    "id": "msg.note-interval",
+    "kind": "message",
+    "name": "1 / 2 / 4 / 8 / 8T / 16 / 16T / 32",
+    "meaning": "Intervalo de nota: quantos passos cabem num compasso. O T indica tercina.",
+    "when": "No [TIMING], gire [X]. No desenho de entrada no TIMING, o visor mostra 16 com os ícones de quantizado (Q) e FREE.",
+    "controls": ["TIMING", "KNOB_X"],
+    "sources": [
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.7-timing",
+        "note": "Lido nos desenhos de cada intervalo (65528b79780a5ee8c03bfe30 = 8T, 65528b79780a5ee8c03bfe2b = 16T); o texto escreve 1/8T e 1/16T."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4-timing",
+        "note": "O desenho 65578b2d465b920b145a4eb2 mostra 16 ao abrir o TIMING."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "readout.swing",
+    "kind": "readout",
+    "name": "50 (swing)",
+    "meaning": "Quantidade de swing, mostrada como número com o ícone SWING aceso.",
+    "when": "No [TIMING], gire [Y]. O desenho do guia mostra 50; o guia não diz qual valor é sem swing.",
+    "controls": ["TIMING", "KNOB_Y"],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing",
+        "note": "Lido no desenho 65578b2d465b920b145a4eb8 ('swing')."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.tc",
+    "kind": "message",
+    "name": "T.C.",
+    "meaning": "Página do timing correct, que encaixa no tempo as notas de um pad ou notas soltas.",
+    "when": "Aparece ao segurar [SHIFT] e apertar [TIMING]. O desenho da quantização ao vivo também mostra T.C.",
+    "controls": ["TIMING"],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct",
+        "note": "Lido nos desenhos 65578f1d465b920b145a4f7c e 65578f1d465b920b145a4f7e; o texto não escreve T.C."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
     "id": "msg.rev",
     "kind": "message",
     "name": "rev",
@@ -1636,6 +1752,70 @@
         "page": "whats-new",
         "anchor": "everything-else",
         "note": "Cita TRI."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.sav",
+    "kind": "message",
+    "name": "SAV",
+    "meaning": "As edições do som foram salvas.",
+    "when": "No SOUND EDIT, ao segurar [SHIFT] + [SOUND] por dois segundos. Na página trim, o mesmo gesto grava o corte no arquivo, e o visor mostra CRP.",
+    "controls": ["SOUND"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit",
+        "note": "Lido no desenho 68a42834d66c33497caefced ('save sound edits'); o texto não escreve SAV."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.crp",
+    "kind": "message",
+    "name": "CRP",
+    "meaning": "O corte do trim foi gravado no próprio arquivo do sample. Não dá para desfazer.",
+    "when": "Na página trim do SOUND EDIT, ao segurar [SHIFT] + [SOUND]. O desenho mostra TRI à esquerda e CRP ao lado.",
+    "controls": ["SOUND"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim",
+        "note": "Lido no desenho 6a2fbe48066adb286dc79386 ('crop sample'); o texto não escreve CRP."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.ch",
+    "kind": "message",
+    "name": "Ch.",
+    "meaning": "Canal MIDI do pad, na página MID do SOUND EDIT.",
+    "when": "Na página MID, gire [X] para escolher o canal. O desenho mostra Ch. com o ponto aceso depois do h, sem o número do canal.",
+    "controls": ["KNOB_X"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi",
+        "note": "Lido no desenho 6556782310a83aaf4eeecdb9 ('midi channel')."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "readout.midi-root",
+    "kind": "readout",
+    "name": "C 4",
+    "meaning": "Nota raiz MIDI do pad: a nota em notação inglesa (C = dó) seguida de um número. Achamos que o número é a oitava, mas o guia não explica; isso é dedução nossa.",
+    "when": "Na página MID do SOUND EDIT, gire [Y]. O desenho do guia mostra C 4.",
+    "controls": ["KNOB_Y"],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi",
+        "note": "Lido no desenho 6556782310a83aaf4eeecdbb ('root note')."
       }
     ],
     "provenance": "guide-image"
@@ -1978,6 +2158,22 @@
     "provenance": "guide"
   },
   {
+    "id": "msg.hands-free-wait",
+    "kind": "message",
+    "name": "0.0",
+    "meaning": "Gravação com mãos livres armada, esperando o som passar do limiar.",
+    "when": "No modo [SAMPLE], depois de [SHIFT] + pad. Segundo o cheat sheet, 0.0 pisca até o som passar do limiar; depois o visor conta os segundos gravados.",
+    "controls": ["SAMPLE"],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "O guia não descreve o visor no hands-free; o desenho 67dbe4dff7e99a22dd4f7fbd mostra só o ícone de sample."
+      }
+    ],
+    "provenance": "cheatsheet"
+  },
+  {
     "id": "msg.ln",
     "kind": "message",
     "name": "Ln.1",
@@ -2148,6 +2344,22 @@
         "page": "effects",
         "anchor": "11.9.1-sidechain",
         "note": "Letras lidas no desenho 67e266051859743953e5b096; o texto não escreve a abreviação."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.out",
+    "kind": "message",
+    "name": "OUT",
+    "meaning": "Página de saída: as configurações do compressor mestre.",
+    "when": "Aparece ao segurar [SHIFT] e apertar [FX]. Dali, [+] abre o sidechain (S.Ch).",
+    "controls": ["FX"],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9-output",
+        "note": "Lido no desenho 655e07b40ef9e99c4401dbbc ('output settings')."
       }
     ],
     "provenance": "guide-image"
