@@ -1217,7 +1217,7 @@
     "term": "esticar o tempo",
     "termEn": "time stretch",
     "summary": "Time stretch estica ou encolhe um sample para ele acompanhar o andamento do projeto.",
-    "body": "Na página time do sound edit, o knob [X] escolhe o modo: BPM, BAR ou reverse. BPM estica o sample para o andamento do projeto, mas você precisa informar o BPM do sample. BAR encaixa o sample num número de compassos (1 compasso, 2 compassos...) usando o andamento do projeto. Reverse toca o sample ao contrário. O knob [Y] define o andamento do sample (BPM) ou o comprimento (BAR). Para descobrir o andamento de um áudio de entrada, segure [SAMPLE] + [TEMPO].",
+    "body": "Na página time do sound edit, o knob [X] escolhe o modo: BPM, BAR ou reverse. BPM estica o sample para o andamento do projeto, mas você precisa informar o BPM do sample. BAR encaixa o sample num número de compassos (1 compasso, 2 compassos...) usando o andamento do projeto. Reverse toca o sample ao contrário. O knob [Y] define o andamento do sample (BPM) ou o comprimento (BAR). Para descobrir o andamento de um áudio de entrada, segure [SAMPLE] + [TEMPO]. Atenção: isso também muda o andamento do projeto para o valor encontrado.",
     "numbers": [
       "modos: BPM, BAR, reverse"
     ],
@@ -1231,6 +1231,10 @@
       {
         "page": "modes",
         "anchor": "8.2.4-time"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match"
       },
       {
         "page": "whats-new",

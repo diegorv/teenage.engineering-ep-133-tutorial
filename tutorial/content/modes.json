@@ -388,7 +388,7 @@
       },
       {
         "title": "Página time: tempo ou tamanho do sample",
-        "text": "Gire [Y] para definir o andamento do sample (BPM) ou o comprimento dele em compassos (BAR). Para descobrir o andamento de um áudio que está entrando, segure [SAMPLE] + [TEMPO].",
+        "text": "Gire [Y] para definir o andamento do sample (BPM) ou o comprimento dele em compassos (BAR). Para descobrir o andamento de um áudio que está entrando, segure [SAMPLE] + [TEMPO]. Atenção: isso também muda o andamento do projeto para o valor encontrado.",
         "comboIds": [
           "time-sample-tempo",
           "tempo-match-listen"
@@ -437,6 +437,10 @@
       {
         "page": "modes",
         "anchor": "8.2.4-time"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match"
       },
       {
         "page": "modes",
