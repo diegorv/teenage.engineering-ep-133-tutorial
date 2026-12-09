@@ -314,7 +314,7 @@
         },
         {
           "page": "whats-new",
-          "anchor": "everything-else",
+          "anchor": "2.0.1",
           "note": "Nota do OS 2.0.1: 'system setting MID -> CHN -> OFF (127)'."
         }
       ],
@@ -729,8 +729,8 @@
         },
         {
           "page": "whats-new",
-          "anchor": "everything-else",
-          "note": "Nota do changelog: 'system setting 412: SEQ/SCN/PTN'."
+          "anchor": null,
+          "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Nota do changelog: 'system setting 412: SEQ/SCN/PTN'."
         }
       ],
       "provenance": "guide"
@@ -1019,8 +1019,8 @@
       "id": "punch-in-fx",
       "name": "punch-in fx 2.0",
       "summary": "Segurar [FX] transforma os pads em punch-in FX: um jeito rápido de criar variações no beat e de tocar ao vivo com o que você fez. Segure [FX] e aperte os pads. Os punch-in FX respondem à pressão e podem ser combinados.",
-      "x": "O guia não diz o que [X] faz nos punch-in FX. (Um changelog sem versão cita ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
-      "y": "O guia não diz o que [Y] faz nos punch-in FX. (Um changelog sem versão cita ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
+      "x": "O guia não diz o que [X] faz nos punch-in FX. (As notas do OS 2.5 citam ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
+      "y": "O guia não diz o que [Y] faz nos punch-in FX. (As notas do OS 2.5 citam ajustar X/Y de FX ao vivo segurando [FX] durante um resample de mãos livres.)",
       "sources": [
         {
           "page": "effects",
@@ -1029,7 +1029,7 @@
         {
           "page": "whats-new",
           "anchor": "everything-else",
-          "note": "Linha do changelog sem versão: 'Hold FX during latched resampling (SHIFT+pad) to tweak FX X/Y live.'"
+          "note": "Notas do OS 2.5: 'Hold FX during latched resampling (SHIFT+pad) to tweak FX X/Y live.'"
         }
       ],
       "provenance": "guide"

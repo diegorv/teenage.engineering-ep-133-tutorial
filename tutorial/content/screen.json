@@ -900,8 +900,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else",
-        "note": "O changelog cita um \"brain icon\" que antes mostrava alterações não salvas e diz que ele deixou de ser necessário; é provável, mas não certo, que seja este ícone da cabeça."
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. O changelog cita um \"brain icon\" que antes mostrava alterações não salvas e diz que ele deixou de ser necessário; é provável, mas não certo, que seja este ícone da cabeça."
       }
     ],
     "provenance": "guide-image"
@@ -1311,8 +1311,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else",
-        "note": "Cita \"bar 10\" e uma posição como 10.1.2."
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Cita \"bar 10\" e uma posição como 10.1.2."
       }
     ],
     "provenance": "inferred"
@@ -1326,8 +1326,8 @@
     "sources": [
       {
         "page": "whats-new",
-        "anchor": "everything-else",
-        "note": "\"Since a position like 10.1.2 will not fit on the display, steps are shown with the TIC display.\""
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. \"Since a position like 10.1.2 will not fit on the display, steps are shown with the TIC display.\""
       }
     ],
     "provenance": "guide"
@@ -1465,8 +1465,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else",
-        "note": "Diz que o ajuste de pitch agora é contínuo."
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Diz que o ajuste de pitch agora é contínuo."
       }
     ],
     "provenance": "guide"
@@ -1853,10 +1853,6 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
-      },
-      {
-        "page": "whats-new",
-        "anchor": "everything-else"
       }
     ],
     "provenance": "guide"

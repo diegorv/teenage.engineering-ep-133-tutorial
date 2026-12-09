@@ -24,7 +24,9 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
   const sources = (where: string, refs: SourceRef[]) => {
     for (const r of refs) {
       if (!(GUIDE_PAGES as readonly string[]).includes(r.page)) errors.push(`${where}: unknown page ${r.page}`);
-      else if (r.anchor !== null && !anchors[r.page]?.has(r.anchor)) errors.push(`${where}: anchor ${r.page}#${r.anchor} not found`);
+      else if (r.anchor === null) {
+        if (!r.note) errors.push(`${where}: ${r.page} source without anchor needs a note`);
+      } else if (!anchors[r.page]?.has(r.anchor)) errors.push(`${where}: anchor ${r.page}#${r.anchor} not found`);
     }
   };
   const traceable = (where: string, t: Traceable) => {

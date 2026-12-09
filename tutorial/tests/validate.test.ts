@@ -53,6 +53,14 @@ describe("validateContent", () => {
     expect(errors).toContainEqual(expect.stringMatching(/page.*nope/));
   });
 
+  it("requires a note on a source without an anchor", () => {
+    const c = valid();
+    c.concepts[0].sources = [{ page: "modes", anchor: null }];
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/concept pattern: modes source without anchor needs a note/));
+    c.concepts[0].sources = [{ page: "modes", anchor: null, note: "Seção sem id." }];
+    expect(validateContent(c, anchors)).toEqual([]);
+  });
+
   it("requires a guide source unless the item is from the cheat sheet or inferred", () => {
     const c = valid();
     c.concepts[0].sources = [];

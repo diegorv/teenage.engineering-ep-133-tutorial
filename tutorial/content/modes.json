@@ -148,7 +148,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else"
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "guide",
@@ -456,6 +457,16 @@
       {
         "page": "how-to",
         "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Nota do OS 2.0.1: 'Holding SHIFT+SOUND to save a sound now works during playback.'"
       }
     ],
     "provenance": "guide",

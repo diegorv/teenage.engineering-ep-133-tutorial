@@ -98,8 +98,8 @@
       "sources": [
         {
           "page": "whats-new",
-          "anchor": "everything-else",
-          "note": "Notas da OS 2.0: 'changes are now saved to disk also during sample playback'."
+          "anchor": null,
+          "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Notas da OS 2.0: 'changes are now saved to disk also during sample playback'."
         },
         {
           "page": "screen",

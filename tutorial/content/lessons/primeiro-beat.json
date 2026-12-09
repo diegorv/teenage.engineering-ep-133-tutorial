@@ -951,7 +951,8 @@
         },
         {
           "page": "whats-new",
-          "anchor": "everything-else"
+          "anchor": null,
+          "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
         }
       ],
       "provenance": "guide"

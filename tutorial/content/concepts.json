@@ -68,6 +68,11 @@
       {
         "page": "whats-new",
         "anchor": "everything-else"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "guide",
@@ -604,7 +609,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else"
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "inferred"
@@ -718,7 +724,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "everything-else"
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "guide"
@@ -1464,6 +1471,11 @@
       {
         "page": "whats-new",
         "anchor": "everything-else"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Correções do OS 2.0.1 citam o 'tape-stop punch in fx'."
       }
     ],
     "provenance": "guide"
@@ -1753,6 +1765,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "guide"
