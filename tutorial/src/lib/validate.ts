@@ -1,5 +1,5 @@
 import { PANEL_IDS } from "./panel";
-import { GUIDE_PAGES, SCENARIO_GROUPS, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
+import { GUIDE_PAGES, PROVENANCES, SCENARIO_GROUPS, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
 import { controlsInText } from "./chips";
 import { createRegistry, isWildcard } from "./registry";
 
@@ -28,6 +28,7 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     }
   };
   const traceable = (where: string, t: Traceable) => {
+    if (!(PROVENANCES as readonly string[]).includes(t.provenance)) errors.push(`${where}: unknown provenance ${t.provenance}`);
     if (!t.sources.length && (t.provenance === "guide" || t.provenance === "guide-image")) errors.push(`${where}: no source`);
     sources(where, t.sources);
   };

@@ -61,6 +61,15 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toEqual([]);
   });
 
+  it("accepts facts seen in a TE web app and rejects unknown provenances", () => {
+    const c = valid();
+    c.concepts[0].provenance = "app";
+    c.concepts[0].sources = [];
+    expect(validateContent(c, anchors)).toEqual([]);
+    c.lessons[0].steps[0].provenance = "nope" as never;
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/lesson first-beat\/s1: unknown provenance nope/));
+  });
+
   it("checks scenario cards like lesson steps", () => {
     const c = valid();
     c.scenarios.push(structuredClone(c.scenarios[0]));

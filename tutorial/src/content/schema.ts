@@ -42,8 +42,10 @@ export interface SourceRef {
  * guide-image: only visible in a guide illustration (printed labels, icon map).
  * cheatsheet: only in the community cheat sheet by Joey Harrington (CC BY 4.0), not confirmed by the guide.
  * inferred: deduced by us, not stated anywhere.
+ * app: seen in a Teenage Engineering web app mirrored in mirror/offline/apps (EP Sample Tool, update utility), not in the guide.
  */
-export type Provenance = "guide" | "guide-image" | "cheatsheet" | "inferred";
+export const PROVENANCES = ["guide", "guide-image", "cheatsheet", "inferred", "app"] as const;
+export type Provenance = (typeof PROVENANCES)[number];
 
 export interface Traceable {
   sources: SourceRef[];
@@ -229,7 +231,7 @@ export interface QuizItem {
   explanation?: string;
 }
 
-export const SCENARIO_GROUPS = ["projetos", "gravar", "scenes", "desfazer"] as const;
+export const SCENARIO_GROUPS = ["projetos", "gravar", "scenes", "desfazer", "computador"] as const;
 
 /** A short how-to card for an everyday situation ("como começo do zero?"), shown beside the lessons. */
 export interface Scenario extends Traceable {

@@ -31,6 +31,9 @@ everything (anchors, tokens, references, coverage).
   - `guide-image`: only visible in an illustration, such as the printed pad labels, the icon map or the display strings in drawings.
   - `cheatsheet`: only in the cheat sheet. Still cite the closest guide section if there is one.
   - `inferred`: our own deduction. Use it sparingly and say so in the text.
+  - `app`: seen in a Teenage Engineering web app mirrored in `mirror/offline/apps` (EP Sample Tool, update utility),
+    such as button names and screen messages, but not in the guide. Quote the app's strings as they appear and still
+    cite the closest guide section (usually `functions#10.2-sample-tool`, `apps` or `power-on#update-device`).
 - `conflictNote`: required when the guide contradicts itself. Follow the newer or more
   specific passage (whats-new or how-to over get-started), and write in Portuguese what the
   other passage says, e.g. `"Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema."`

@@ -111,7 +111,7 @@ describe("content", () => {
 
   it("has the basic scenario cards", () => {
     const ids = content.scenarios.map((s) => s.id);
-    for (const id of ["comecar-do-zero", "desfazer-erro", "trocar-projeto", "apagar-projeto", "criar-scene", "apagar-scene", "regravar"])
+    for (const id of ["comecar-do-zero", "desfazer-erro", "trocar-projeto", "apagar-projeto", "criar-scene", "apagar-scene", "regravar", "backup-projeto", "sons-de-fabrica", "atualizar-sistema"])
       expect(ids).toContain(id);
     for (const g of SCENARIO_GROUPS) expect([g, content.scenarios.filter((s) => s.group === g).length >= 3]).toEqual([g, true]);
   });

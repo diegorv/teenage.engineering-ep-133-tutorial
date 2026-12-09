@@ -545,6 +545,22 @@
       "provenance": "guide-image"
     },
     {
+      "id": "se-nao-conectar",
+      "text": "Se o app não achar o aparelho, ele fica em looking for devices. Use o Chrome ou o Brave, permita o acesso MIDI quando o navegador perguntar (sem isso aparece web MIDI must be enabled) e deixe o EP Sample Tool aberto numa aba só.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "apps",
+          "anchor": "ep-sample-tool"
+        }
+      ],
+      "provenance": "app"
+    },
+    {
       "id": "o-que-a-ferramenta-faz",
       "text": "Use o EP Sample Tool para mandar arquivos de áudio do computador para o K.O. II e para trazer seus samples de volta ao computador. Arquivos com taxa de amostragem menor que 46875 Hz mantêm essa taxa e ocupam menos espaço.",
       "controls": [],
@@ -567,20 +583,21 @@
     },
     {
       "id": "backup-projetos",
-      "text": "Backup de projetos: o guia não descreve nenhum jeito de copiar projetos (patterns, scenes, configurações) para o computador nem de restaurá-los. Dedução nossa: confira no próprio EP Sample Tool se existe uma opção de backup e, se existir, use-a antes de atualizar ou formatar.",
+      "text": "Backup: o guia não descreve, mas o próprio EP Sample Tool tem. Clique em backup & restore e escolha create local backup: todos os samples e projetos vão para um arquivo .pak no computador. Para trazer tudo de volta, use restore local backup com esse arquivo.",
       "controls": [],
-      "tip": "O que o guia garante: samples podem ir para o computador pelo EP Sample Tool, e os sons de fábrica, se apagados, só voltam por ele.",
+      "tip": "Também dá para guardar um projeto só, num arquivo .ppak com os sons que ele usa, na área PROJECT BACKUP to local file do app.",
+      "warning": "Restaurar substitui o que está no aparelho. Para o restore completo, o app pede para você digitar overwrite.",
       "sources": [
         {
           "page": "functions",
           "anchor": "10.2-sample-tool"
         },
         {
-          "page": "erase-drive",
-          "anchor": "15-factory-reset"
+          "page": "apps",
+          "anchor": "ep-sample-tool"
         }
       ],
-      "provenance": "inferred"
+      "provenance": "app"
     },
     {
       "id": "gravar-audio-no-computador",
@@ -606,24 +623,20 @@
     },
     {
       "id": "atualizar-firmware",
-      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB. O guia diz apenas para manter o K.O. II atualizado usando o update utility, um app web da Teenage Engineering listado na página de apps, e não descreve as etapas.",
+      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB, com o update utility: abra teenage.engineering/apps/update no computador. Ele mostra version … is available quando há uma versão nova. Clique para atualizar, confirme no próprio K.O. II quando o app pedir e espere, sem desconectar o cabo, até aparecer has been successfully updated.",
       "controls": [],
-      "tip": "Dedução nossa: tire seus samples para o computador antes de atualizar, por precaução.",
+      "tip": "Por precaução, faça o backup completo antes de atualizar. No Windows, se a atualização não funcionar, o app mostra o link windows setup guide com instruções.",
       "sources": [
         {
           "page": "power-on",
           "anchor": "update-device"
         },
         {
-          "page": "hardware-overview",
-          "anchor": "sync-connections"
-        },
-        {
           "page": "apps",
           "anchor": "update-utility"
         }
       ],
-      "provenance": "guide"
+      "provenance": "app"
     },
     {
       "id": "desligar-para-lock",

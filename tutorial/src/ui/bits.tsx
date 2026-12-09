@@ -81,6 +81,11 @@ const PROVENANCE: Record<Provenance, { label: string; cls: string; title: string
       "Vem do cheat sheet da comunidade; o guia oficial não confirma. Fonte: EP-133 K.O. II Cheat Sheet, de Joey Harrington (ep133.joeyh.org), CC BY 4.0.",
   },
   inferred: { label: "inferido", cls: "bg-violet-100 text-violet-900", title: "Dedução nossa; o guia não diz isso explicitamente." },
+  app: {
+    label: "app da TE",
+    cls: "bg-sky-100 text-sky-900",
+    title: "Visto no app web da Teenage Engineering (EP Sample Tool ou update utility); o guia não descreve isso.",
+  },
 };
 
 export function Trace({ item, className = "" }: { item: Traceable; className?: string }) {

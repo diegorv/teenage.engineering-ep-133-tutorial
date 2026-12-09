@@ -313,43 +313,6 @@
     "provenance": "guide"
   },
   {
-    "id": "backup-projeto",
-    "group": "projetos",
-    "title": "Dá para fazer backup de um projeto?",
-    "summary": "O guia não descreve como copiar um projeto (patterns, scenes, configurações) para o computador. Ele descreve como guardar os samples.",
-    "steps": [
-      {
-        "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
-        "controls": [
-          {
-            "control": "USB",
-            "intent": "plug"
-          }
-        ]
-      },
-      {
-        "text": "No computador, abra teenage.engineering/apps/ep-sample-tool no navegador. É o EP Sample Tool.",
-        "controls": []
-      },
-      {
-        "text": "Com ele você traz seus samples para o computador e manda de volta para o aparelho.",
-        "controls": []
-      }
-    ],
-    "comboIds": [],
-    "sources": [
-      {
-        "page": "functions",
-        "anchor": "10.2-sample-tool"
-      },
-      {
-        "page": "apps",
-        "anchor": "ep-sample-tool"
-      }
-    ],
-    "provenance": "guide"
-  },
-  {
     "id": "gravar-ao-vivo",
     "group": "gravar",
     "title": "Como gravo um beat tocando os pads?",
@@ -1396,5 +1359,143 @@
       }
     ],
     "provenance": "guide"
+  },
+  {
+    "id": "backup-projeto",
+    "group": "computador",
+    "title": "Dá para fazer backup de um projeto?",
+    "summary": "Sim, pelo EP Sample Tool, no computador. O guia não descreve isso: os passos vêm do próprio app.",
+    "steps": [
+      {
+        "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No computador, abra teenage.engineering/apps/ep-sample-tool no Chrome ou no Brave e permita o acesso MIDI se o navegador pedir. É o EP Sample Tool.",
+        "controls": []
+      },
+      {
+        "text": "Clique em backup & restore.",
+        "controls": []
+      },
+      {
+        "text": "Para guardar tudo, escolha create local backup: todos os samples e projetos vão para um arquivo .pak no computador.",
+        "controls": []
+      },
+      {
+        "text": "Para guardar um projeto só, use a área PROJECT BACKUP to local file: ela gera um arquivo .ppak com o projeto e só os sons que ele usa.",
+        "controls": []
+      }
+    ],
+    "warning": "Restaurar substitui o que está no aparelho. O restore local backup apaga o conteúdo atual e põe o do arquivo (o app pede para você digitar overwrite para confirmar). Restaurar um projeto sobrescreve o projeto de destino sem volta; o próprio app sugere fazer backup dele antes.",
+    "comboIds": [],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      },
+      {
+        "page": "apps",
+        "anchor": "ep-sample-tool"
+      }
+    ],
+    "provenance": "app"
+  },
+  {
+    "id": "sons-de-fabrica",
+    "group": "computador",
+    "title": "Apaguei os sons de fábrica. Dá para recuperar?",
+    "summary": "Sim, só pelo EP Sample Tool, no computador, como o guia diz. Os passos vêm do próprio app.",
+    "steps": [
+      {
+        "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No computador, abra teenage.engineering/apps/ep-sample-tool no Chrome ou no Brave e permita o acesso MIDI se o navegador pedir. É o EP Sample Tool.",
+        "controls": []
+      },
+      {
+        "text": "Clique em backup & restore e escolha restore factory content.",
+        "controls": []
+      },
+      {
+        "text": "O app pede para você digitar overwrite para confirmar. Depois ele apaga tudo e grava de novo o conteúdo de fábrica.",
+        "controls": []
+      }
+    ],
+    "warning": "Isso apaga todos os samples e projetos do aparelho, inclusive os seus. Se quiser guardar algo, faça antes um create local backup (veja “Dá para fazer backup de um projeto?”).",
+    "comboIds": [],
+    "sources": [
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      },
+      {
+        "page": "apps",
+        "anchor": "ep-sample-tool"
+      }
+    ],
+    "provenance": "app"
+  },
+  {
+    "id": "atualizar-sistema",
+    "group": "computador",
+    "title": "Como atualizo o sistema do K.O. II?",
+    "summary": "Pelo update utility, um app web da Teenage Engineering. O guia só diz para usá-lo; os passos vêm do próprio app.",
+    "steps": [
+      {
+        "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No computador, abra teenage.engineering/apps/update e permita o acesso MIDI se o navegador pedir: o app avisa que precisa de web MIDI para funcionar.",
+        "controls": []
+      },
+      {
+        "text": "O app mostra version … is available quando há uma versão nova, ou is up to date quando o aparelho já está atualizado.",
+        "controls": []
+      },
+      {
+        "text": "Clique para atualizar e confirme no próprio K.O. II quando o app pedir (ele mostra confirm the update on your …).",
+        "controls": []
+      },
+      {
+        "text": "Espere sem desconectar o cabo até aparecer has been successfully updated.",
+        "controls": []
+      }
+    ],
+    "warning": "Por precaução, faça um backup antes (veja “Dá para fazer backup de um projeto?”). No Windows, se a atualização não funcionar, o app mostra o link windows setup guide com instruções.",
+    "comboIds": [],
+    "sources": [
+      {
+        "page": "power-on",
+        "anchor": "update-device"
+      },
+      {
+        "page": "apps",
+        "anchor": "update-utility"
+      }
+    ],
+    "provenance": "app"
   }
 ]

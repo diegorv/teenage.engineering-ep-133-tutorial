@@ -7,6 +7,7 @@ const GROUP_TITLE: Record<Scenario["group"], string> = {
   gravar: "Gravar e regravar",
   scenes: "Scenes e song",
   desfazer: "Desfazer e apagar",
+  computador: "Computador: backup e atualização",
 };
 
 /** Short how-to cards for everyday situations, listed under the lessons. Hovering a step lights its controls. */
