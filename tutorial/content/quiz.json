@@ -483,7 +483,7 @@
     "id": "q-081",
     "question": "Você sabe o número do som que quer no pad. Como carrega esse som digitando o número?",
     "comboId": "sound-enter-number",
-    "explanation": "Segure [SOUND] e digite o número nos pads. Digitando, o som chega com os ajustes do pad no padrão."
+    "explanation": "Segure [SOUND] e digite o número nos pads. Digitar o número age como um carregamento novo do som; segundo o cheat sheet, os ajustes do pad voltam ao padrão."
   },
   {
     "id": "q-082",

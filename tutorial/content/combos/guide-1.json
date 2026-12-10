@@ -1740,7 +1740,7 @@
       }
     ],
     "context": "Em qualquer modo",
-    "action": "Segure [SOUND] e digite nos pads o número do som que você quer. Digitar o número carrega o som do zero: os ajustes do pad voltam ao padrão. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2). Segundo o cheat sheet, para confirmar o número solte [SOUND] ou aperte [ENTER].",
+    "action": "Segure [SOUND] e digite nos pads o número do som que você quer. Digitar o número age como um carregamento novo do som. Segundo o cheat sheet, os ajustes do pad voltam ao padrão; o guia não diz isso. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2). Segundo o cheat sheet, para confirmar o número solte [SOUND] ou aperte [ENTER].",
     "category": "som",
     "sources": [
       {
