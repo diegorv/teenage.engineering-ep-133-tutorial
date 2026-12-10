@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Card, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
+import { ComboRow } from "./Explorar";
 
 export function Sistema() {
   const { content, setPanel } = useApp();
@@ -47,6 +48,14 @@ export function Sistema() {
             <p className="mt-1 whitespace-pre-line text-sm leading-relaxed">
               <Rich text={t.body} />
             </p>
+            {t.comboIds.length > 0 && (
+              <ul className="mt-2 space-y-2">
+                {t.comboIds.map((id) => {
+                  const c = content.combos.find((x) => x.id === id);
+                  return c ? <ComboRow key={id} combo={c} /> : null;
+                })}
+              </ul>
+            )}
             <Trace item={t} className="mt-2" />
           </Card>
         ))}
