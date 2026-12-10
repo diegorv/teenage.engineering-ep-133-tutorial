@@ -1065,11 +1065,19 @@
             "intent": "press"
           },
           {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
             "control": "SHIFT",
             "intent": "hold"
           },
           {
             "control": "GROUP_C",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
             "intent": "press"
           },
           {
@@ -1106,7 +1114,8 @@
         "note": "Ícones COPY e PASTE, lidos na imagem do mapa de ícones."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O texto de play-and-record 9.4 (per-pad pattern copy and paste) manda segurar o pad e apertar SHIFT + C para copiar o pattern do pad, sem dizer em que modo. O desenho dessa seção mostra o visor com SOUND e os ícones de copiar e colar. Seguimos o texto; em que modo o gesto funciona, só o aparelho confirma."
   },
   {
     "id": "nota-fora-do-lugar",
