@@ -2017,6 +2017,10 @@
         "anchor": "4.4-shift"
       },
       {
+        "page": "buttons-and-combos",
+        "anchor": "4.6-x-and-y"
+      },
+      {
         "page": "modes",
         "anchor": "8.3-main"
       },
@@ -2027,6 +2031,10 @@
       {
         "page": "modes",
         "anchor": "8.1-sound"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
       },
       {
         "page": "play-and-record",
@@ -2051,6 +2059,14 @@
       {
         "page": "functions",
         "anchor": "10.4.1-note-repeat"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
       },
       {
         "page": "effects",
