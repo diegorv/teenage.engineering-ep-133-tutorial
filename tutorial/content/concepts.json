@@ -1295,7 +1295,7 @@
     "term": "polifonia",
     "termEn": "polyphony",
     "summary": "Polifonia é quantos sons o aparelho consegue tocar ao mesmo tempo.",
-    "body": "O K.O. II toca até 16 sons mono e 12 estéreo ao mesmo tempo (antes eram 12 mono e 6 estéreo). Samples com time stretch, estéreo ou muito agudos podem reduzir esse número. Se você notar sons sendo cortados, pode ser o limite de polifonia.",
+    "body": "O K.O. II toca até 16 sons mono e 12 estéreo ao mesmo tempo (antes eram 12 mono e 6 estéreo). Samples com time stretch, estéreo ou muito agudos podem reduzir esse número. Se você notar sons sendo cortados, isso pode ser o limite de polifonia. Essa ligação é dedução nossa: o guia só diz que esses samples podem reduzir a polifonia.",
     "numbers": [
       "16 sons mono",
       "12 sons estéreo"
@@ -1398,7 +1398,7 @@
     "term": "reamostrar",
     "termEn": "resample",
     "summary": "Resample grava a saída do próprio K.O. II em um novo sample, para você juntar sons em um só.",
-    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp e aperte o grupo onde o sample novo vai ficar; depois segure [SHIFT], aperte um pad vazio e aperte [PLAY]. Para samplear um acorde, inicie a gravação, volte ao grupo do som, toque o acorde no modo [KEYS] e aperte [SAMPLE] para parar.",
+    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp e aperte o grupo onde o sample novo vai ficar; depois segure [SHIFT], aperte um pad vazio (segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação) e aperte [PLAY]. Para samplear um acorde, inicie a gravação, volte ao grupo do som, toque o acorde no modo [KEYS] e aperte [SAMPLE] para parar.",
     "numbers": [],
     "related": [
       "maos-livres",
@@ -1418,6 +1418,11 @@
       {
         "page": "whats-new",
         "anchor": "resampling"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Nota do OS 2.0.1: 'hands-free sampling was allowed on already recorded pads, causing a weird state'."
       }
     ],
     "provenance": "guide"
