@@ -1484,7 +1484,7 @@
     "context": "No TIMING CORRECT",
     "action": "Segure um [PAD] e aperte [-] ou [+] para empurrar todas as notas desse pad para trás ou para frente, um tick (o menor passo de tempo do sequenciador) por vez.",
     "category": "sequencer",
-    "os": "2.5 ou 2.6",
+    "os": "2.5",
     "sources": [
       {
         "page": "functions",
@@ -2093,7 +2093,7 @@
     "context": "No SOUND EDIT, página trim",
     "action": "Segure [SHIFT] e [SOUND] na página trim para gravar os pontos de corte no próprio sample. Atenção: isso sobrescreve o arquivo e não dá para desfazer.",
     "category": "som",
-    "os": "2.5 ou 2.6",
+    "os": "2.5",
     "sources": [
       {
         "page": "modes",
@@ -2126,9 +2126,9 @@
       }
     ],
     "context": "No SOUND EDIT, página trim",
-    "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y] para ajustar os pontos de trim com mais precisão: o aparelho dá zoom numa janela de 1 segundo.",
+    "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y] para ajustar os pontos de trim com mais precisão: o aparelho dá zoom numa janela de 1 segundo. Segundo as notas do OS 2.5, essa janela de zoom é uma melhoria dessa versão.",
     "category": "som",
-    "os": "2.5 ou 2.6",
+    "os": "2.5",
     "sources": [
       {
         "page": "whats-new",
