@@ -145,6 +145,29 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/NOPE/));
   });
 
+  it("accepts a multiple-choice question about a concept", () => {
+    const c = valid();
+    c.quiz.push({ id: "q2", question: "O que é um pattern?", conceptId: "pattern", answer: "Uma sequência de notas de um grupo", wrong: ["Um sample", "Um projeto"] });
+    expect(validateContent(c, anchors)).toEqual([]);
+  });
+
+  it("checks the shape of multiple-choice questions", () => {
+    const c = valid();
+    c.quiz.push(
+      { id: "q2", question: "?", conceptId: "missing-concept", answer: "a", wrong: ["b", "c"] },
+      { id: "q3", question: "?", conceptId: "pattern", answer: "a", wrong: ["b"] },
+      { id: "q4", question: "?", conceptId: "pattern", answer: "a", wrong: ["a", "c"] },
+      { id: "q5", question: "?", comboId: "sound-edit", conceptId: "pattern", answer: "a", wrong: ["b", "c"] },
+      { id: "q6", question: "?" },
+    );
+    const errors = validateContent(c, anchors).join("\n");
+    expect(errors).toContain("quiz q2: unknown concept missing-concept");
+    expect(errors).toContain("quiz q3: needs at least 2 wrong choices");
+    expect(errors).toContain("quiz q4: duplicate choice a");
+    expect(errors).toContain("quiz q5: needs either a comboId or a conceptId with choices");
+    expect(errors).toContain("quiz q6: needs either a comboId or a conceptId with choices");
+  });
+
   it("reports dangling references", () => {
     const c = valid();
     c.quiz[0].comboId = "missing-combo";

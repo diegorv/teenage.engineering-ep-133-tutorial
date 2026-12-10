@@ -508,5 +508,198 @@
     "question": "Você quer que o fader controle quanto do grupo vai para o efeito, em vez do volume. Qual combinação?",
     "comboId": "cs-fader-fx",
     "explanation": "Segundo o cheat sheet, segure [FADER] e aperte o pad que tem →FX impresso acima, o [6]. O guia só diz que as opções estão impressas acima dos pads."
+  },
+  {
+    "id": "q-086",
+    "question": "Quantos sons cabem num grupo?",
+    "conceptId": "grupo",
+    "answer": "12, um por pad",
+    "wrong": [
+      "4, um por grupo",
+      "99, um por pattern",
+      "16, um por voz de polifonia"
+    ]
+  },
+  {
+    "id": "q-087",
+    "question": "O que é uma scene?",
+    "conceptId": "scene",
+    "answer": "Um arranjo de patterns dos grupos: uma seção da música",
+    "wrong": [
+      "A lista que diz em que ordem as seções tocam",
+      "Um sample gravado pelo microfone",
+      "Um dos 9 projetos do aparelho"
+    ],
+    "explanation": "A lista em ordem é a song; a scene é cada seção que entra nela."
+  },
+  {
+    "id": "q-088",
+    "question": "O que o commit faz?",
+    "conceptId": "commit",
+    "answer": "Guarda a scene atual e abre uma scene nova igual, para você continuar sem estragar a anterior",
+    "wrong": [
+      "Manda o projeto para o computador",
+      "Apaga a scene atual e volta para a anterior",
+      "Grava o movimento do fader no pattern"
+    ]
+  },
+  {
+    "id": "q-089",
+    "question": "Para que serve a song?",
+    "conceptId": "song",
+    "answer": "Tocar as scenes em ordem, do começo ao fim, sozinha",
+    "wrong": [
+      "Guardar os samples da biblioteca",
+      "Tocar um som como teclado nos 12 pads",
+      "Repetir um pedaço enquanto você toca por cima"
+    ]
+  },
+  {
+    "id": "q-090",
+    "question": "No modo KEYS, o que os 12 pads tocam?",
+    "conceptId": "modo-keys",
+    "answer": "O mesmo som, cada pad numa nota diferente",
+    "wrong": [
+      "12 sons diferentes, um por pad",
+      "Os efeitos punch-in",
+      "Os números dos samples da biblioteca"
+    ]
+  },
+  {
+    "id": "q-091",
+    "question": "Qual a diferença entre gravar quantizado e em tempo livre?",
+    "conceptId": "quantizacao-e-tempo-livre",
+    "answer": "Quantizado encaixa as notas na grade do intervalo de nota; tempo livre grava exatamente como você tocou",
+    "wrong": [
+      "Quantizado grava com metrônomo; tempo livre grava sem ele",
+      "Quantizado grava só 1 compasso; tempo livre grava até 99",
+      "Quantizado grava em mono; tempo livre grava em estéreo"
+    ]
+  },
+  {
+    "id": "q-092",
+    "question": "O que é overdub?",
+    "conceptId": "overdub",
+    "answer": "Gravar mais notas por cima de um pattern que já existe, sem apagar o que estava lá",
+    "wrong": [
+      "Gravar a saída do K.O. II num sample novo",
+      "Apagar o pattern e gravar de novo do zero",
+      "Copiar um pattern para outro grupo"
+    ],
+    "explanation": "Gravar a saída do aparelho num sample novo é o resample."
+  },
+  {
+    "id": "q-093",
+    "question": "O que é resample?",
+    "conceptId": "resample",
+    "answer": "Gravar a saída do próprio K.O. II num sample novo",
+    "wrong": [
+      "Trocar a taxa de amostragem de um sample",
+      "Fatiar um sample pelos pads",
+      "Gravar o som do celular pela entrada de linha"
+    ]
+  },
+  {
+    "id": "q-094",
+    "question": "O que o chop faz com um sample?",
+    "conceptId": "chop",
+    "answer": "Fatia o sample e espalha as fatias pelos pads",
+    "wrong": [
+      "Corta só o começo e o fim do sample",
+      "Estica o sample para acompanhar o andamento",
+      "Junta vários samples num só"
+    ],
+    "explanation": "Cortar o começo e o fim é o trim; esticar para o andamento é o time stretch."
+  },
+  {
+    "id": "q-095",
+    "question": "Você põe o chimbal aberto e o fechado no mesmo mute group. O que acontece?",
+    "conceptId": "mute-group",
+    "answer": "Um corta o outro: o último que você aperta interrompe o anterior",
+    "wrong": [
+      "Os dois ficam mudos até você tirá-los do mute group",
+      "Os dois passam a tocar juntos num pad só",
+      "O volume do grupo inteiro abaixa"
+    ]
+  },
+  {
+    "id": "q-096",
+    "question": "Para que serve o sidechain?",
+    "conceptId": "sidechain",
+    "answer": "Abaixar o volume de um som quando outro toca, como o baixo cedendo espaço ao bumbo",
+    "wrong": [
+      "Fazer dois aparelhos tocarem no mesmo andamento",
+      "Mandar o som para o computador pela USB",
+      "Repetir o som várias vezes, como um eco"
+    ],
+    "explanation": "Dois aparelhos no mesmo andamento é o sync."
+  },
+  {
+    "id": "q-097",
+    "question": "Como você salva um projeto no K.O. II?",
+    "conceptId": "salvar",
+    "answer": "Não precisa: pelo que o guia indica, o aparelho guarda as mudanças sozinho",
+    "wrong": [
+      "Segurando SHIFT e SOUND por 2 segundos",
+      "Dando commit antes de desligar",
+      "Só pelo EP Sample Tool, no computador"
+    ],
+    "explanation": "Segurar SHIFT e SOUND por 2 segundos salva as edições de um som no sound edit, não o projeto."
+  },
+  {
+    "id": "q-098",
+    "question": "Você grava um sample novo. Onde ele fica guardado?",
+    "conceptId": "vaga-de-sample",
+    "answer": "Numa vaga numerada da biblioteca de sons, de 1 a 999",
+    "wrong": [
+      "Só no pad em que você gravou; se trocar o som do pad, ele some",
+      "Só no projeto atual; ele some ao trocar de projeto",
+      "No computador, pela USB"
+    ]
+  },
+  {
+    "id": "q-099",
+    "question": "Qual é a faixa de andamento do K.O. II?",
+    "conceptId": "andamento",
+    "answer": "De 40 a 399 BPM digitando; o knob X vai de 60 a 180",
+    "wrong": [
+      "De 60 a 180 BPM, de qualquer jeito",
+      "De 1 a 999 BPM",
+      "De 40 a 399 BPM, também pelo knob X"
+    ]
+  },
+  {
+    "id": "q-100",
+    "question": "Quantos sons mono o K.O. II consegue tocar ao mesmo tempo?",
+    "conceptId": "polifonia",
+    "answer": "16",
+    "wrong": [
+      "12",
+      "4",
+      "32"
+    ],
+    "explanation": "Com sons estéreo, são 12."
+  },
+  {
+    "id": "q-101",
+    "question": "De fábrica, os pads respondem à força com que você toca?",
+    "conceptId": "velocidade",
+    "answer": "Não: a velocidade vem desligada e se liga nas configurações do sistema",
+    "wrong": [
+      "Sim, sempre",
+      "Só no modo KEYS",
+      "Só enquanto você grava"
+    ]
+  },
+  {
+    "id": "q-102",
+    "question": "Em quais intervalos de nota o swing funciona?",
+    "conceptId": "swing",
+    "answer": "Só em 1/8 e 1/16",
+    "wrong": [
+      "Em todos os intervalos",
+      "Só nos tercinados, 1/8T e 1/16T",
+      "Só em 1/32"
+    ]
   }
 ]

@@ -233,10 +233,15 @@ export interface Lesson {
   sources: SourceRef[];
 }
 
+/** Either answered on the panel (comboId) or a multiple-choice question about a concept (conceptId, answer, wrong). */
 export interface QuizItem {
   id: string;
   question: string;
-  comboId: string;
+  comboId?: string;
+  conceptId?: string;
+  answer?: string;
+  /** Hand-written wrong choices, shown shuffled with the answer. */
+  wrong?: string[];
   explanation?: string;
 }
 

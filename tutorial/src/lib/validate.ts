@@ -159,8 +159,17 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
 
   unique("quiz", c.quiz.map((x) => x.id));
   for (const q of c.quiz) {
-    combo(`quiz ${q.id}`, q.comboId);
-    rich(`quiz ${q.id}`, q.question, q.explanation);
+    const w = `quiz ${q.id}`;
+    const choice = q.conceptId !== undefined || q.answer !== undefined || q.wrong !== undefined;
+    if (q.comboId !== undefined && !choice) combo(w, q.comboId);
+    else if (q.comboId === undefined && q.conceptId !== undefined && q.answer !== undefined && q.wrong !== undefined) {
+      if (!conceptIds.has(q.conceptId)) errors.push(`${w}: unknown concept ${q.conceptId}`);
+      if (q.wrong.length < 2) errors.push(`${w}: needs at least 2 wrong choices`);
+      const all = [q.answer, ...q.wrong];
+      for (const x of new Set(all.filter((x, i) => all.indexOf(x) !== i))) errors.push(`${w}: duplicate choice ${x}`);
+      rich(w, ...all);
+    } else errors.push(`${w}: needs either a comboId or a conceptId with choices`);
+    rich(w, q.question, q.explanation);
   }
 
   return errors;
