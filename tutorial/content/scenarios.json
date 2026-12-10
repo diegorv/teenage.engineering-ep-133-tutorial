@@ -291,7 +291,7 @@
     "id": "proteger-projeto",
     "group": "projetos",
     "title": "Vou tocar ao vivo e não quero estragar nada",
-    "summary": "O lock mode trava o aparelho: você toca normalmente, e tudo o que mudar é desfeito quando ele reinicia.",
+    "summary": "O lock mode serve para impedir mudanças nos projetos, patterns, scenes, pads e configurações. O guia diz que qualquer mudança feita no aparelho é desfeita quando ele reinicia. O guia não diz o que continua funcionando enquanto ele está travado.",
     "steps": [
       {
         "text": "Desligue o aparelho com a chave [POWER].",
