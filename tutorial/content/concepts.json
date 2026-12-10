@@ -630,7 +630,7 @@
     "term": "posição no visor",
     "termEn": "position display",
     "summary": "Em MAIN o visor mostra a posição da batida em três números, como 1.1.1.",
-    "body": "Segure [SHIFT] e aperte [-] até o visor mostrar 1.1.1: esse é o primeiro passo do pattern. O guia põe bumbos em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 (os quatro tempos do compasso 1). O desenho do guia dá nome aos três números: o primeiro é o compasso (BAR), o segundo é o tempo (BEAT) e o terceiro é o passo (STEP) dentro do tempo. Depois do compasso 10 uma posição como 10.1.2 não cabe no visor, então os passos aparecem no formato TIC.",
+    "body": "Segure [SHIFT] e aperte [-] até o visor mostrar 1.1.1: esse é o primeiro passo do pattern. O guia põe bumbos em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 (os quatro tempos do compasso 1). O desenho do guia dá nome aos três números: o primeiro é o compasso (BAR), o segundo é o tempo (BEAT) e o terceiro é o passo (STEP) dentro do tempo. A partir do compasso 10, uma posição como 10.1.2 não cabe no visor, então os passos aparecem no formato TIC.",
     "numbers": [
       "1.1.1 = primeiro passo do pattern"
     ],

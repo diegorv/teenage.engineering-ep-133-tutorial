@@ -824,7 +824,7 @@
       },
       {
         "context": "sozinho",
-        "action": "No modo MAIN, [-] e [+] percorrem os passos (steps), mesmo depois do compasso 10.",
+        "action": "No modo MAIN, [-] e [+] percorrem os passos (steps), também a partir do compasso 10.",
         "comboId": "main-step-navigate"
       },
       {

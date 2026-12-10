@@ -1388,7 +1388,7 @@
     "kind": "readout",
     "name": "Display TIC",
     "meaning": "A partir do compasso 10, uma posição como 10.1.2 não cabe no visor. Então [-] e [+] passam a andar por passos, e os passos aparecem no formato TIC. O guia não descreve esse formato.",
-    "when": "Aparece no modo [MAIN] depois do compasso 10.",
+    "when": "Aparece no modo [MAIN] a partir do compasso 10.",
     "sources": [
       {
         "page": "whats-new",

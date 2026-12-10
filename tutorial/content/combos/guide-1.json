@@ -2476,7 +2476,7 @@
       }
     ],
     "context": "No modo MAIN, com o aparelho parado",
-    "action": "Avança e volta pelos passos do pattern. O KO II sequencia passo a passo. Desde o OS 2.0, [-] e [+] andam de passo em passo mesmo depois do compasso 10; aí o visor mostra os passos no formato TIC.",
+    "action": "Avança e volta pelos passos do pattern. O KO II sequencia passo a passo. Desde o OS 2.0, [-] e [+] andam de passo em passo também a partir do compasso 10; aí o visor mostra os passos no formato TIC.",
     "category": "sequencer",
     "os": "2.0",
     "sources": [

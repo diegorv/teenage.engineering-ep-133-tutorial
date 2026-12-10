@@ -87,7 +87,7 @@
       },
       {
         "title": "Andar pelos passos",
-        "text": "Com o aparelho parado, [-] e [+] andam pelos passos do pattern. Passando do compasso 10 o visor mostra os passos no formato TIC, porque a posição não cabe no visor.",
+        "text": "Com o aparelho parado, [-] e [+] andam pelos passos do pattern. A partir do compasso 10 o visor mostra os passos no formato TIC, porque a posição não cabe no visor.",
         "comboIds": [
           "main-step-navigate"
         ]
