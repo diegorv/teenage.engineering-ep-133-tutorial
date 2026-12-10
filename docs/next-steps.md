@@ -1,0 +1,133 @@
+# Next steps for the tutorial
+
+What is still open from section 5 (UX) of `docs/gaps-review.md`, plus the facts that only the device
+can settle. Every item below is a separate commit. The working rules in `tutorial/CONTENT.md` still
+apply:
+- check facts in `mirror/text` and the rendered guide drawings;
+- write the test first when behaviour changes;
+- after each change run `npm test`, then `npm run build && npm run check`;
+- take your own headless screenshots of the views the check does not open.
+
+Finding ids in brackets point to `docs/gaps-review.json`.
+
+## E. Other UX
+
+### E1. OS badges and a "Novidades" view
+[`reference-html:os-version-badges`, `cheatsheet:ux-os-badge-not-rendered`, `whats-new:version-badges-ux`]
+- **Now:** 36 combos already carry `os` (19 in `combos/guide-1.json`, 17 in `guide-2.json`), but no view
+  shows it.
+- **To do:**
+  - Render a small badge (e.g. `OS 2.5`) in `ComboRow` (`src/views/Explorar.tsx`), so it shows
+    everywhere combos are listed.
+  - Add a "Novidades" list grouped by OS version. It can be a section of Atalhos or its own tab; ask
+    the user which.
+- **Verify:** a test that groups combos by `os`; headless run of the new view.
+
+### E2–E7. Diagrams (own inline SVG, pt-BR labels)
+[`old-guide-1:diagrama-hierarquia-commit`, `old-guide-2:diagram-note-interval-grid`,
+`old-guide-2:diagram-project-timeline`, `effects-supreme:fx-signal-flow-diagram`,
+`old-guide-3:fx-conceptual-diagrams`, `functions:diagrams-ux`, `old-guide-2:diagrams-sound-edit`,
+`reference-html:conceitos-hierarchy-diagram`]
+
+The user chose simple SVGs of our own over embedding the guide's drawings. Each one must match the
+guide's text and the rendered drawings (`rsvg-convert -w 1400 -b white mirror/offline/_cdn/_img/<id>_opt.svg`).
+Place each next to the concept or mode it explains. The likely seam is an optional `diagram` id on
+`Concept`, rendered by a small component map; keep it minimal.
+
+| # | Diagram | Facts to show | Source |
+|---|---|---|---|
+| E2 | Project hierarchy and commit | 9 projects, 4 groups each, 99 patterns per group, 99 scenes, a 99-position song; commit duplicates the scene | concepts `projeto`, `grupo`, `scene`, `song`, `commit`; modes 8.3 |
+| E3 | Note interval grid | Steps per bar for 1/1 … 1/32, including 1/8T = 12 and 1/16T = 24 | buttons-and-combos 4.7 drawings; concept `intervalo-de-nota` |
+| E4 | FX signal flow | Groups → send (fader) → master FX → compressor (OUTPUT) → out; line in → FX | effects 11; concept `efeitos`, `compressor-geral` |
+| E5 | Delay, reverb, filter, sidechain | What X and Y change in each | effects 11.1–11.9.1. The filter drawing swaps the X/Y labels against the text (`effects-supreme:filter-diagram-xy-conflict`); follow the text and keep the existing `conflictNote` |
+| E6 | LOOP and chop | LOOP: LENGTH and SLIDE; chop: slices across pads, IN/OUT points | functions 10.3, 10.5 |
+| E7 | MIDI notes per group | Notes 36–83 mapped onto groups A–D | concept `midi`; tech specs |
+
+- **Verify:** a validator test if a `diagram` field is added; headless screenshot of each, compared
+  side by side with the guide drawing.
+
+### E8–E10. Atalhos
+[`reference-html:atalhos-open-in-explorar`]
+- **E8:** clicking a shortcut row opens Explorar with the held key and its partner preselected. Explorar
+  has no route argument for a held key yet, so add one (e.g. `#/explorar/SHIFT+SOUND`).
+- **E9:** a print layout: a `@media print` stylesheet that hides the panel and the nav.
+- **E10:** a filter for "stopped / playing". It needs a reliable signal in combo `context` (strings like
+  "Parado", "Tocando"). Check how consistent those strings are before relying on them.
+- **Verify:** a route-parsing test for E8; headless print emulation (`page.emulateMedia({ media: "print" })`)
+  for E9; a filter test for E10.
+
+### E11–E14. Explorar
+[`reference-html:explorar-hold-picker`, `reference-html:explorar-link-to-mode`]
+- **E11:** a "Segurar um botão" chip row (SHIFT, MAIN, SOUND, FX, ERASE, RECORD, KEYS, FADER, groups) that
+  selects the held modifier.
+- **E12:** the physical keyboard Shift key acts as SHIFT while held. Ignore it while focus is in an input.
+- **E13:** dim the controls that do not combine with the held one. Dimming means a change to the
+  vendored panel (`src/vendor/loosand/`); list it in the vendor README.
+- **E14:** a "Ficha completa" link from a control card to the mode it belongs to (`#/modos/<id>`).
+- **Verify:** headless keyboard and click tests; a unit test for whatever computes "combines with".
+
+### E15. Panel: I/O marks on the SYNC and MIDI jacks
+[`others-visual:io-markers-sync-midi`]
+- **To do:** add the small "I" and "O" marks above the SYNC and MIDI jacks in the vendored panel, and
+  document the change in `src/vendor/loosand/README.md`.
+- **Verify:** compare against the hardware-overview drawings.
+
+### E16. Remember the UI state
+[`tutorial-health:progress-partial`]
+- **To do:** saved progress (`src/lib/progress.ts`, `version: 1`) covers lessons only. Add the last tab,
+  the selected control in Explorar and the quiz score.
+- **Keep compatible:** old saved data must still load. Add optional fields, or bump the version with a
+  migration and a test.
+- **Verify:** tests in `tests/progress.test.ts` for load, save and migration.
+
+## F. Tests
+
+### F1. Headless check: scenarios and quiz
+[`tutorial-health:headless-check-gaps`]
+- **Now:** `scripts/headless-check.mjs` never opens a Cenários card and only reveals a quiz answer.
+- **To do:**
+  - open every scenario card;
+  - answer one combo question by clicking the panel;
+  - answer one concept question right and one wrong.
+- **Keep in mind:** questions are shuffled. Pick by the question text, the way the scratchpad scripts
+  of the last session did.
+
+### F2. Coverage beyond combos
+[`tutorial-health:inventory-coverage-only-combos`]
+- **Now:** the coverage test enforces only combos.
+- **To do:** extend it to screen items, concepts and procedures from `docs/inventory/`.
+- **Mind the ids:** screen items do not keep the inventory ids that `CONTENT.md` asks for, so map them
+  first or record exceptions in `content/coverage-exceptions/`.
+
+## Known limitations left on purpose
+
+- **Lessons:** the click feedback does not check order. "✓ Isso." appears once all the keys of the step
+  have been clicked, in any order.
+- **Modos:**
+  - Hovering a combo row inside an item card and leaving it clears the panel back to the mode's enter
+    keys, not to the item's keys. Fixing it needs a hover stack in the app context.
+  - Mode item and situation screens are not drawn on the panel on hover; only the Visor presets draw
+    on it.
+- **Visor:** hovering the icon list clears the selected situation.
+- **Mode screens not filled:**
+  - change project: the drawing reads like "P" and "1" and could not be read for sure;
+  - jump in tens: the drawing shows a partial number;
+  - the MIDI page icon is not in `screen.json`;
+  - the icon in the LEV drawing may not be `icon.fader`, which documents fader automation.
+- **Lesson steps without `expect`:** 39 steps stay without one because the guide does not draw the
+  display for them, they would repeat the previous step, or the drawing is ambiguous. The reasons by
+  category are in the commit message of `ad9b21f`.
+
+## Facts that need the device
+
+The guide does not settle these; check them on a K.O. II before changing the text that hedges them:
+- whether pressing KEYS again leaves KEYS mode;
+- whether system codes 330/331 + ENTER apply directly;
+- whether a pattern resample stops by itself;
+- whether a quick ERASE + pad removes only the current step's note;
+- whether a new project's default scale is chromatic;
+- what the display shows for "high" and "ch.11";
+- the USB sampling gesture (press vs hold; the tutorial follows the newer hold);
+- whether cutting a song position keeps the scene (the tutorial follows the cheat sheet);
+- whether the 0.42 / 3.88 values in the trim drawing are on the display or only drawing labels;
+- whether MAIN stays lit while changing the octave in KEYS.
