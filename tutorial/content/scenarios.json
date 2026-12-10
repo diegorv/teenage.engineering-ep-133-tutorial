@@ -395,6 +395,11 @@
       {
         "page": "get-started",
         "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.3-turn-on-metronome-while-playing",
+        "note": "O padrão rec liga o metrônomo só na gravação."
       }
     ],
     "provenance": "guide"
@@ -2561,7 +2566,7 @@
     "summary": "Um cabo de 3,5 mm do sync out de um K.O. II ao sync in do outro deixa os dois no mesmo andamento. O guia também mostra dois K.O. II ligados ao K.O. Sidekick, numa montagem portátil para produzir e tocar ao vivo.",
     "steps": [
       {
-        "text": "Nos dois aparelhos, o sync de entrada e o de saída precisam estar em 16 (1/16 de nota). É o padrão. Para conferir, segure [SHIFT], aperte [ERASE], vá até syn com [-] e [+] e aperte [ENTER].",
+        "text": "Nos dois aparelhos, o sync de entrada e o de saída precisam estar em 16 (1/16 de nota). É o padrão. Para conferir ou ajustar, segure [SHIFT], aperte [ERASE], vá até syn com [-] e [+] e aperte [ENTER]. Dentro de syn, escolha in com [-] e [+], aperte [ENTER], escolha 16 e aperte [ENTER]. Faça o mesmo com out. Atalho: nas configurações do sistema, os códigos 201 (in) e 211 (out) levam direto ao 16.",
         "controls": [
           {
             "control": "SHIFT",
@@ -2589,7 +2594,7 @@
         }
       },
       {
-        "text": "Ligue um cabo de 3,5 mm do sync out [SYNC] de um K.O. II ao sync in do outro. No painel, I marca a entrada e O marca a saída.",
+        "text": "Ligue um cabo de 3,5 mm do sync out [SYNC] de um K.O. II ao sync in do outro. No painel, segundo o desenho do guia, I marca a entrada e O marca a saída.",
         "controls": [
           {
             "control": "SYNC",
@@ -2615,6 +2620,16 @@
         "page": "hardware-overview",
         "anchor": "output-example",
         "note": "Exemplo de saída 6: dois K.O. II ligados ao K.O. Sidekick. Os exemplos de saída dividem o mesmo id."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.5-sync-a-pocket-operator-to-koii",
+        "note": "Passos 3 e 4: abrir as configurações do sistema e ir até sync com [-] e [+]; os passos 5 e 6 escolhem out e o valor."
+      },
+      {
+        "page": "system",
+        "anchor": "12-how-to",
+        "note": "Como navegar nas configurações do sistema e usar os códigos de atalho."
       }
     ],
     "provenance": "guide"
@@ -3958,6 +3973,11 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode",
+        "note": "Passo 1: aperte MAIN para entrar no modo MAIN de qualquer página do aparelho."
       }
     ],
     "provenance": "guide"
@@ -4494,6 +4514,11 @@
         "page": "system",
         "anchor": "midi",
         "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity",
+        "note": "Passo 5: aperte MAIN para voltar ao MAIN e sair das configurações do sistema."
       }
     ],
     "provenance": "cheatsheet"
