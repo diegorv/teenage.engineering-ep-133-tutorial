@@ -229,6 +229,11 @@
         "page": "system",
         "anchor": null,
         "note": "A tabela de códigos de configuração fica no topo da página system, sem id próprio."
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "inputs-outputs",
+        "note": "Ilustração do lado de cima do aparelho: mostra um I e um O pequenos acima do par SYNC e do par MIDI. O texto do guia não explica essas marcas."
       }
     ],
     "provenance": "guide"
@@ -246,7 +251,7 @@
     "functions": [
       {
         "context": "marcação no painel",
-        "action": "O painel mostra um I e um O acima do par MIDI: um conector de entrada (MIDI in) e um de saída (MIDI out).",
+        "action": "O painel mostra um I e um O acima do par MIDI: um conector de entrada (MIDI in) e um de saída (MIDI out). Só a ilustração mostra essas marcas; o texto do guia não fala delas.",
         "provenance": "guide-image"
       },
       {
@@ -345,6 +350,11 @@
         "page": "whats-new",
         "anchor": "2.0.1",
         "note": "Nota do OS 2.0.1: 'pads only send and receive MIDI voice messages if a MIDI channel is assigned in SOUND EDIT'."
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "inputs-outputs",
+        "note": "Ilustração do lado de cima do aparelho: mostra um I e um O pequenos acima do par SYNC e do par MIDI. O texto do guia não explica essas marcas."
       }
     ],
     "provenance": "guide",
