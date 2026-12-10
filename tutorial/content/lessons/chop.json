@@ -138,9 +138,14 @@
           "page": "whats-new",
           "anchor": "everything-else",
           "note": "Correção do OS 2.5: SHIFT+CHOP fatiava o pad errado depois de trocar de grupo. Isso confirma que o chop usa o pad selecionado."
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "tip": "Olhe o visor: com o ícone KEYS MODE aceso, os pads tocam como teclado (o mesmo som em notas diferentes), e você não ouve um sample por pad. O guia não diz se o modo KEYS continua depois de trocar de grupo."
     },
     {
       "id": "entrar-chop",

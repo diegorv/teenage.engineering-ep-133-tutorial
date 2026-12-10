@@ -319,11 +319,15 @@
       "expect": {
         "text": "Na volta seguinte do loop, você ouve suas notas tocando sozinhas."
       },
-      "tip": "Não se preocupe se uma batida sair atrasada: você vai corrigir isso com o timing correct.",
+      "tip": "Não se preocupe se uma batida sair atrasada: você vai corrigir isso com o timing correct. Se os pads tocarem o mesmo som em notas diferentes, o ícone KEYS MODE pode estar aceso: o guia não diz se o modo KEYS continua depois de trocar de grupo.",
       "sources": [
         {
           "page": "play-and-record",
           "anchor": "9.1-live-record"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.3-keys"
         }
       ],
       "provenance": "guide"
