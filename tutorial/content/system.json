@@ -1226,7 +1226,7 @@
     {
       "id": "midi-note-map",
       "title": "Mapa de notas MIDI",
-      "body": "Com um teclado ou pad MIDI externo, você pode usar esta tabela para tocar pads específicos em cada grupo. No modo [KEYS] o mapa vira um teclado cromático.\n- Grupo A: notas 36 a 47 (C2 a B2).\n- Grupo B: notas 48 a 59 (C3 a B3).\n- Grupo C: notas 60 a 71 (C4 a B4).\n- Grupo D: notas 72 a 83 (C5 a B5).\nDentro de cada grupo, as notas sobem na ordem dos pads: [.], [0], [ENTER], [1], [2], [3], [4], [5], [6], [7], [8], [9]. Exemplo: nota 36 (C2) = pad [.] do grupo A; nota 47 (B2) = pad [9] do grupo A.\nConfira se está usando o canal MIDI certo: ele é definido na página MIDI do sound edit e também nas configurações do sistema (mid chn). Para chegar a todos os sons de 1 a 999, use bank select.",
+      "body": "Com um teclado ou pad MIDI externo, você pode usar esta tabela para tocar pads específicos em cada grupo. No modo [KEYS] o mapa vira um teclado cromático.\n- Grupo A: notas 36 a 47 (C2 a B2).\n- Grupo B: notas 48 a 59 (C3 a B3).\n- Grupo C: notas 60 a 71 (C4 a B4).\n- Grupo D: notas 72 a 83 (C5 a B5).\nDentro de cada grupo, as notas sobem na ordem dos pads: [.], [0], [ENTER], [1], [2], [3], [4], [5], [6], [7], [8], [9]. Exemplo: nota 36 (C2) = pad [.] do grupo A; nota 47 (B2) = pad [9] do grupo A.\nConfira se está usando o canal MIDI certo: ele é definido na página MIDI do sound edit e também nas configurações do sistema (mid chn). Para chegar a todos os sons de 1 a 999 por MIDI, use program change junto com bank select.",
       "comboIds": [
         "midi-channel-knob",
         "system-code-entry"
@@ -1240,6 +1240,25 @@
           "page": "system",
           "anchor": "14.-midi-implementation-chart",
           "note": "Nota sobre bank select no quadro de implementação MIDI."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "midi-implementation",
+      "title": "O que o K.O. II envia e recebe por MIDI",
+      "body": "O quadro de implementação MIDI do guia (14.1) diz o que o K.O. II envia e o que ele reconhece. Na tabela, o \"sim\" é um ícone de visto e o \"não\" é um x.\n- Canal: 1 por padrão, de 1 a 16. O canal escolhido fica memorizado. Modo 1 (OMNI ON, POLY).\n- Notas: envia e recebe note on com velocity; a velocity do note off não é usada. As notas vão de 36 a 83, 12 por grupo. Num pad com canal próprio, vão de 0 a 127, e no modo KEYS ele recebe de 0 a 127.\n- Aftertouch: não envia nem recebe.\n- Pitch bend: só recebe.\n- Bank select (CC 0 e 32): envia e recebe.\n- Mod wheel (CC 1): só recebe.\n- Program change (0 a 127): envia e recebe. Junto com bank select, chega a todos os sons de 1 a 999.\n- System exclusive: envia e recebe identity request e reply, e mensagens próprias do fabricante.\n- Song position, clock e os comandos de transporte (commands): envia e recebe. Song select e tune request: não.\n- All sound off e active sensing: só envia. Reset all controllers, local on/off, all notes off e system reset: nem envia nem recebe.\nA tabela marca reset all controllers como não enviado, mas a configuração 141 reinicia os controladores MIDI quando o sequenciador para. O guia não diz se isso sai pela saída MIDI.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "system",
+          "anchor": "14.-midi-implementation-chart",
+          "note": "As marcas de sim são ícones (655925ce3b3fb091108d4850) nas células da tabela; lemos as colunas transmitted e recognised célula por célula no HTML."
+        },
+        {
+          "page": "system",
+          "anchor": "midi",
+          "note": "Configurações 140 e 141 (rst)."
         }
       ],
       "provenance": "guide"
