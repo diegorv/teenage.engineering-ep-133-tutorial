@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import iconMap from "../assets/icon-map.svg";
 import { SCREEN_FAMILIES, type PanelId, type ScreenItem } from "../content/schema";
 import { fold } from "../lib/combos";
+import { itemAtPath } from "../lib/screen";
 import { Card, Chip, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
@@ -27,6 +28,8 @@ export function Visor() {
   const [active, setActive] = useState<ScreenItem[]>([]);
   // A click on the panel: which control, and a counter so clicking it again scrolls again.
   const [pick, setPick] = useState<{ control: PanelId; n: number } | null>(null);
+  // Counts clicks on icons of the drawn screen, so each click scrolls to the icon's card.
+  const [jump, setJump] = useState(0);
   const cards = useRef(new Map<string, HTMLLIElement>());
 
   const hover = (s: ScreenItem) => {
@@ -43,8 +46,17 @@ export function Visor() {
           : [{ id: "SCREEN", intent: "press", label: "VISOR" }],
       litPaths: active.flatMap((s) => s.paths ?? []),
       segmentText: active.length === 1 && active[0].kind === "message" ? active[0].name : "",
+      onScreenPathClick: (pathId) => {
+        const it = itemAtPath(content.screen, pathId);
+        if (!it) return false;
+        setQ("");
+        setActive([it]);
+        setPick(null);
+        setJump((n) => n + 1);
+        return true;
+      },
     });
-  }, [active, pick, setPanel]);
+  }, [active, pick, content, setPanel]);
   useEffect(() => {
     setPanelClick((control) => {
       setQ("");
@@ -53,10 +65,10 @@ export function Visor() {
     });
     return () => setPanelClick(null);
   }, [content, setPanelClick]);
-  // Keyed on pick only: scroll once per click, not when hovering changes the selection.
+  // Keyed on clicks only: scroll once per click, not when hovering changes the selection.
   useEffect(() => {
-    if (pick && active[0]) cards.current.get(active[0].id)?.scrollIntoView({ behavior: "smooth", block: "center" });
-  }, [pick]);
+    if ((pick || jump) && active[0]) cards.current.get(active[0].id)?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [pick, jump]);
 
   const terms = fold(q).split(/\s+/).filter(Boolean);
   const match = (s: ScreenItem) => terms.every((t) => fold([s.name, s.meaning, s.when].join(" ")).includes(t));

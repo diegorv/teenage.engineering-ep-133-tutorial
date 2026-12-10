@@ -9,6 +9,8 @@ export interface PanelState {
   /** Screen paths to light; when set, litLayers is ignored. */
   litPaths?: string[];
   segmentText?: string;
+  /** Click on a drawn screen path; return true when it was handled, so it does not count as a SCREEN click. */
+  onScreenPathClick?: (pathId: string) => boolean;
 }
 
 const noop = () => {};
@@ -46,6 +48,7 @@ export function Panel({ state, onControlClick }: { state: PanelState; onControlC
         litLayers: state.litLayers ?? [],
         litPaths: state.litPaths,
         segmentText: state.segmentText ?? "",
+        onPathClick: state.onScreenPathClick,
       }}
       tutorialHighlights={state.highlights}
       reverseLookupActive

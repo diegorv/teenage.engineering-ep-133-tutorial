@@ -37,6 +37,8 @@ export interface Ep133ScreenProps {
   litPaths?: readonly string[];
   /** When set, replaces the 7-segment digits with this text in the TenSegTeen font. */
   segmentText?: string;
+  /** Called with the id of a clicked drawn path; returning true stops the click from reaching the parent. */
+  onPathClick?: (pathId: string) => boolean;
 }
 
 // Segments a..g bitmask per character (a=top, b=tr, c=br, d=bottom, e=bl, f=tl, g=mid)
@@ -172,6 +174,7 @@ export function Ep133Screen({
   litLayers,
   litPaths,
   segmentText,
+  onPathClick,
 }: Ep133ScreenProps) {
   const segRefs = useRef<(SVGPathElement | null)[][]>([[], [], []]);
   const dotRefs = useRef<(SVGCircleElement | null)[]>([]);
@@ -328,6 +331,10 @@ export function Ep133Screen({
         role="img"
         aria-label="EP-133 Super Segment Display"
         className="block h-full max-h-[27.22cqw] w-full select-none"
+        onClick={(e) => {
+          const id = (e.target as Element).closest("[data-path]")?.getAttribute("data-path");
+          if (id && onPathClick?.(id)) e.stopPropagation();
+        }}
       >
         <rect width="890" height="251" fill="#000000" />
         <rect x="331" y="47" width="144" height="73" rx="5" fill="#0b0b0b" stroke="#1b1a19" strokeWidth="1" />
@@ -353,6 +360,7 @@ export function Ep133Screen({
               {paths.map((p) => (
                 <path
                   key={p.id}
+                  data-path={p.id}
                   d={p.d}
                   fill={p.fill}
                   fillRule="evenodd"

@@ -12,6 +12,8 @@ Local changes:
   since several icons share a layer or sit in `ambient`) and `segmentText`
   (draw the 3-character display with the TenSegTeen font instead of 7-segment digits, which
   cannot show strings such as FMT or DEL).
+- Each drawn screen path carries `data-path` with its id, and `Ep133Screen` takes `onPathClick`
+  (the Visor tab uses it to select the icon that was clicked).
 
 `ep133-screen-data.ts` says it was generated from Teenage Engineering's screen artwork.
 Keep this tutorial local; do not publish it.
