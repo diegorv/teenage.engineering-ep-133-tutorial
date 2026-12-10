@@ -2199,7 +2199,7 @@
       {
         "label": "X e Y",
         "comboId": "fx-delay-length",
-        "text": "Ajustam o efeito escolhido; veja a ficha Efeitos e seus knobs"
+        "text": "Ajustam o efeito escolhido (no delay, o X é o tempo entre as repetições); veja a ficha Efeitos e seus knobs"
       },
       {
         "label": "fader",
@@ -2297,6 +2297,10 @@
       {
         "page": "effects",
         "anchor": "11.6-compressor"
+      },
+      {
+        "page": "effects",
+        "anchor": "11-effects"
       }
     ],
     "provenance": "guide"
@@ -2357,6 +2361,10 @@
       {
         "page": "effects",
         "anchor": "11.9.1-sidechain"
+      },
+      {
+        "page": "effects",
+        "anchor": "11-effects"
       },
       {
         "page": "whats-new",
