@@ -1068,7 +1068,8 @@
         "anchor": "9.2-step-sequence"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O passo a passo do how-to 12.1 escreve low; a tabela de configurações mostra lo (código 302), que é o que seguimos."
   },
   {
     "id": "modo-keys",
