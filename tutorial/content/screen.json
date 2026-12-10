@@ -1712,7 +1712,7 @@
     "kind": "message",
     "name": "EQU",
     "meaning": "Modo de auto chop de tamanho igual: divide o sample em fatias iguais.",
-    "when": "Em [CHOP], segure um pad de grupo e use [-] e [+] até EQU. Depois escolha o número de fatias com [-] e [+].",
+    "when": "Em [CHOP], segure o botão do grupo e use [-] e [+] até EQU. Depois escolha o número de fatias com [-] e [+].",
     "sources": [
       {
         "page": "whats-new",
@@ -2077,7 +2077,7 @@
     "kind": "message",
     "name": "PTN",
     "meaning": "Apagar o pattern atual (segundo o cheat sheet, vale para cada grupo que você segurar).",
-    "when": "Segure [ERASE] e os pads de grupo [A]-[D] até PTN piscar.",
+    "when": "Segure [ERASE] e os botões de grupo [A]-[D] até PTN piscar.",
     "sources": [
       {
         "page": "play-and-record",
