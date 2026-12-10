@@ -192,7 +192,7 @@
         "note": "Desenhos 'tempo' e 'bpm' (6556812810a83aaf4eeecfcf, 6556812810a83aaf4eeecfcb): TEMPO aceso e 120 no visor."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "metronomo",
@@ -207,14 +207,15 @@
     "sources": [
       {
         "page": "modes",
-        "anchor": "8.4-tempo"
+        "anchor": "8.4-tempo",
+        "note": "O desenho 6556812810a83aaf4eeecfcd mostra MET com TEMPO aceso."
       },
       {
         "page": "how-to",
         "anchor": "12.3-turn-on-metronome-while-playing"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "timing",
@@ -406,7 +407,7 @@
         "anchor": "song-mode"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "loop",
