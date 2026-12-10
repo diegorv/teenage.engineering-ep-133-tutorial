@@ -9,7 +9,8 @@ official guide (OS 2.6).
 sources/              material we did not write
 ├── official/         copy of teenage.engineering: the guide and the web apps   (not in git)
 ├── scraper/          our scripts that download sources/official
-└── third-party/      community material used as reference                       (not in git)
+├── third-party/      community material used as reference                       (not in git)
+└── open-source-projects/  community tools that reverse-engineered the device      (not in git)
 research/             our analysis of the sources
 tutorial/             our tutorial: the app, its content and its tests
 ```
@@ -44,12 +45,21 @@ Each item has its own licence or copyright. It stays out of git.
   - `KO II botoes e funcoes.html`: the reference tutorial (OS 2.5) used for UX ideas.
   - The community Figma file of the panel and PDFs.
 
+### `sources/open-source-projects/`: reverse-engineered tools
+Community projects that talk to the device over USB MIDI or read its files: sample managers, the
+SysEx protocol, project export to a DAW and a firmware flasher.
+- Each is its own git repository with its own licence, and it stays out of git here.
+- They help with facts the guide leaves implicit (MIDI mapping, sample formats, project structure).
+  They are not a source for UI behaviour, and the tutorial has no provenance kind for them yet.
+- Some contain `AGENTS.md` or `CLAUDE.md` files. Those describe their own projects, not this one.
+
 ### `research/`: our analysis
 - `inventory/`: every control, combo, concept, screen element and procedure extracted from the guide,
   with anchors. The tutorial's coverage test reads `inventory/combos.json`.
 - `gaps-review.md` / `.json`: the review of what the tutorial was missing, with a verdict per finding.
 - `next-steps.md`: the work still open.
-- `prompts/`: the brief the tutorial was built from.
+- `prompts/`: the brief the tutorial was built from, and the brief for a full review against every
+  source (`full-review.md`).
 
 ### `tutorial/`: our tutorial
 - How to build and use it: [`tutorial/README.md`](tutorial/README.md).
