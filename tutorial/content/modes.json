@@ -611,7 +611,7 @@
           "icons": [
             "icon.mode-sound"
           ],
-          "text": "O visor mostra MID. Girando [X], aparece o canal (Ch. e o número); girando [Y], a nota raiz (C 4 no desenho do guia)."
+          "text": "O visor mostra MID. Girando [X], aparece o canal (o desenho do guia mostra só Ch., sem o número); girando [Y], a nota raiz (C 4 no desenho do guia)."
         }
       },
       {
