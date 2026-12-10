@@ -3695,63 +3695,63 @@
  ],
  "assets": [
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/TenSegTeen-Regular.woff2",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/TenSegTeen-Regular.woff2",
    "format": "woff2 (2.9 KB)",
    "license": "SIL OFL 1.1 (c) 2026 Joey Harrington",
    "note": "Same face as the .ttf (40.7 KB, same dir). Ten-segment LCD face traced from an illuminated EP-133 display. 99 mapped codepoints: ASCII 0x20-0x7E (A-Z, a-z, 0-9, all printable punctuation), U+00A1, U+2122, U+E000 (unlit ten-segment scaffold cell) and U+E001 (scaffold + inter-cell dot). Mono-spaced cells; \".\" and \",\" have zero advance and light the dot after the previous cell; space = one unlit cell. Core alphanumerics were checked against the hardware; punctuation is a stylistic extension. Suitable for an offline 10-segment display: yes. Cheatsheet pattern: layer U+E001 (all but last cell) + U+E000 (last cell) at low opacity behind the text in a CSS grid (.lcd-display/.lcd-scaffold/.lcd-text; scaffold opacity .06 light / .18 dark). It is a ten-segment (not seven-segment) font, so letters like K, M, W, X are approximations; verify glyphs against the guide screen codes (e.g. DLY, RVB, S.Ch, TRK, PTN, SND, FMT, LOK)."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/source/ (build.py, mapping.json, segments.svg)",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/source/ (build.py, mapping.json, segments.svg)",
    "format": "Python build script + JSON segment map + SVG outlines",
    "license": "OFL 1.1 (font source); build script MIT unless noted",
    "note": "mapping.json gives the lit segments per character (segment-top, segment-upper-left, ...), useful for drawing per-segment SVG/CSS displays without the font or animating individual segments. Build needs Python 3.11+ and fontTools."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/specimen.html",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/fonts/tensegteen/specimen.html",
    "format": "HTML",
    "license": "MIT (code)",
    "note": "Interactive specimen; reference for usage."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/fonts/inter-latin.woff2, space-mono-regular-latin.woff2, space-mono-bold-latin.woff2",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/fonts/inter-latin.woff2, space-mono-regular-latin.woff2, space-mono-bold-latin.woff2",
    "format": "woff2 (latin subset)",
    "license": "SIL OFL 1.1 (INTER-LICENSE.txt, SPACE-MONO-LICENSE.txt alongside)",
    "note": "UI text and mono key labels."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/icons/app-icon.svg (+ app-icon-180/192/512.png)",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/icons/app-icon.svg (+ app-icon-180/192/512.png)",
    "format": "SVG + PNG",
    "license": "CC BY 4.0 (original visual asset, c) Joey Harrington",
    "note": "Stylised \"k\" plus orange knob mark. No EP-133 photography. Resembles Teenage Engineering styling; LICENSE.md grants no rights to TE marks or product designs, so avoid reusing as product branding."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/assets/images/social-preview.svg / .png",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/assets/images/social-preview.svg / .png",
    "format": "SVG + PNG",
    "license": "CC BY 4.0",
    "note": "Open Graph card; not useful for a tutorial."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/index.html (CSS: .key, .key-white, .key-pad, .held, .op, .ctx, .combo-legend, .lcd-*, .page-rail*)",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/index.html (CSS: .key, .key-white, .key-pad, .held, .op, .ctx, .combo-legend, .lcd-*, .page-rail*)",
    "format": "Inline CSS/JS",
    "license": "MIT (code)",
    "note": "Key-cap notation: plain press, \"+\" together, \"->\" then, hold style, black pad / group pad keycaps, light/dark themes, print layout. renderCombo() parses \"[KEY]\" strings; reusable pattern for rendering (SHIFT)+(SOUND) in a tutorial. There are no per-device images or SVG diagrams of the hardware."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/index.html (DATA array, lines ~2998-3248)",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/index.html (DATA array, lines ~2998-3248)",
    "format": "JS array of {s, c, d, ...}; 214 rows",
    "license": "CC BY 4.0 (original written content)",
    "note": "Not a separate JSON file. Reusing the wording requires the attribution: \"EP-133 K.O. II Cheat Sheet by Joey Harrington (https://ep133.joeyh.org/), licensed under CC BY 4.0.\" Prefer rewriting from the official guide (TE copyright) for tutorial text."
   },
   {
-   "path": "josephharrington-ep133-cheatsheet/ (README.md, LICENSE.md)",
+   "path": "sources/third-party/josephharrington-ep133-cheatsheet/ (README.md, LICENSE.md)",
    "format": "text",
    "license": "n/a",
    "note": "LICENSE.md: code MIT, original content/graphics CC BY 4.0, TenSegTeen OFL 1.1, Inter and Space Mono OFL. No trademark grant to Teenage Engineering names. No hardware photos or icon sets exist in the repo."
   }
  ],
  "meta": {
-  "source": "josephharrington-ep133-cheatsheet/index.html const DATA (214 rows) + overview quick-reference panels (36 rows)",
-  "mirrorVersionNote": "mirror/text/index.txt says guide ver 2.6, but whats-new.txt only goes up to os 2.5; no explicit 2.6 section in the mirror. Only 2.6-like delta found: system codes 310/311 (pad aud).",
-  "classification": "hand-classified against mirror/text/*.txt; anchors from mirror/data/<slug>.json ids; system table has no anchor"
+  "source": "sources/third-party/josephharrington-ep133-cheatsheet/index.html const DATA (214 rows) + overview quick-reference panels (36 rows)",
+  "mirrorVersionNote": "sources/official/text/index.txt says guide ver 2.6, but whats-new.txt only goes up to os 2.5; no explicit 2.6 section in the mirror. Only 2.6-like delta found: system codes 310/311 (pad aud).",
+  "classification": "hand-classified against sources/official/text/*.txt; anchors from sources/official/data/<slug>.json ids; system table has no anchor"
  }
 }

@@ -1,12 +1,12 @@
 """Mirror the teenage engineering EP-133 online guide (and the /apps listing page).
 
-Usage: python3 -I tools/scrape_ep133.py [output_dir]   (default: mirror/)
+Usage: python3 -I sources/scraper/scrape_ep133.py [output_dir]   (default: sources/official/)
 
 Output:
   raw/<slug>.html     HTML exactly as served
   text/<slug>.txt     plain text of each page's <main>
   data/<slug>.json    CMS loader data, decoded from the React Router turbo-stream
-  offline/            the site tree at its original paths, served by tools/serve_offline.py:
+  offline/            the site tree at its original paths, served by sources/scraper/serve_offline.py:
                         <page>/index.html and <page>.data (client-side navigation payload)
                         assets/  every JS/CSS/font/media module the pages load
                         _cdn/    files from assets.teenage.engineering
@@ -15,7 +15,7 @@ Output:
                       at /_cdn instead; CSS font urls are made relative (same target).
   manifest.json       pages and files with their source URLs
 
-The script-free copy (offline/static/) is rendered from offline/ by tools/snapshot_static.mjs.
+The script-free copy (offline/static/) is rendered from offline/ by sources/scraper/snapshot_static.mjs.
 """
 
 import html
@@ -36,7 +36,7 @@ EXTRA_PAGES = ["/apps"]
 API_SNAPSHOTS = ["/_api/mw2/products.json", "/_api/mw2/countries.json", "/_api/mw2/country"]
 UA = "Mozilla/5.0 (personal offline copy)"
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "mirror").resolve()
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "sources/official").resolve()
 SITE = OUT / "offline"
 
 

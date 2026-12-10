@@ -4,7 +4,7 @@ A local, offline tutorial in Brazilian Portuguese for the Teenage Engineering EP
 (guide OS 2.6). It does not talk to the device: the drawn panel only shows where things are
 and what they do.
 
-It is built from the official guide mirror in `../mirror`, which is copyrighted by Teenage
+It is built from the official guide mirror in `../sources/official`, which is copyrighted by Teenage
 Engineering. Keep it local and never publish or deploy it.
 
 ## Use
@@ -46,7 +46,7 @@ It writes screenshots to `.screenshots/`.
   - content validation.
 - `src/views/`: one component per tab.
 - `src/vendor/loosand/`: the panel drawing from loosand/ep133-studio (MIT). The local changes are listed in its README.
-- `docs/inventory/` (repo root): the raw inventory extracted from the guide, used by the coverage test.
+- `research/inventory/` (repo root): the raw inventory extracted from the guide, used by the coverage test.
 
 ## Credits
 

@@ -1,6 +1,6 @@
 """Serve the mirrored teenage engineering pages and apps at their original paths.
 
-Usage: python3 -I tools/serve_offline.py [offline_dir] [port]   (default: mirror/offline 8133)
+Usage: python3 -I sources/scraper/serve_offline.py [offline_dir] [port]   (default: sources/official/offline 8133)
 Open:  http://localhost:8133/guides/ep-133   http://localhost:8133/apps
        http://localhost:8133/static/guides/ep-133/index.html   (script-free copy)
 Use "localhost", not 127.0.0.1, in the URL: Chrome only allows Web MIDI there.
@@ -18,7 +18,7 @@ import sys
 import urllib.parse
 from pathlib import Path
 
-ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "mirror/offline").resolve()
+ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "sources/official/offline").resolve()
 PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8133
 
 

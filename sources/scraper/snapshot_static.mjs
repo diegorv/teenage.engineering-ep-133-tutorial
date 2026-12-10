@@ -1,7 +1,7 @@
 // Render every mirrored page in headless Chrome and save the finished DOM as a
 // script-free copy, so content drawn by JavaScript (inline SVGs, etc.) is kept.
 //
-// usage: node tools/snapshot_static.mjs [mirror_dir]      (default: mirror)
+// usage: node sources/scraper/snapshot_static.mjs [mirror_dir]      (default: mirror)
 // output: <mirror>/offline/static/<page path>/index.html — opens straight from disk.
 // Needs: npm install --prefix tools   (uses the installed Google Chrome)
 import { chromium } from 'playwright';
@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const MIRROR = path.resolve(process.argv[2] || 'mirror');
+const MIRROR = path.resolve(process.argv[2] || 'sources/official');
 const OFFLINE = path.join(MIRROR, 'offline');
 const PORT = 8150;
 const BASE = `http://localhost:${PORT}`;

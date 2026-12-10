@@ -1,4 +1,4 @@
-// Checks the real content against the mirrored guide and the inventory in docs/inventory.
+// Checks the real content against the mirrored guide and the inventory in research/inventory.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -8,7 +8,7 @@ import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
 
 const ROOT = join(__dirname, "..", "..");
-const STATIC = join(ROOT, "mirror/offline/static/guides/ep-133");
+const STATIC = join(ROOT, "sources/official/offline/static/guides/ep-133");
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const CONTENT = join(__dirname, "..", "content");
 const load = (name: string) => read(join(CONTENT, `${name}.json`));
@@ -20,12 +20,12 @@ const loadDir = (dir: string) =>
     .map((f) => read(join(CONTENT, dir, f)));
 
 function mirrorAnchors(): Record<string, Set<string>> {
-  if (!existsSync(STATIC)) throw new Error(`mirror missing at ${STATIC}; regenerate it with the scripts in tools/`);
+  if (!existsSync(STATIC)) throw new Error(`mirror missing at ${STATIC}; regenerate it with the scripts in sources/scraper/`);
   const out: Record<string, Set<string>> = {};
   for (const page of GUIDE_PAGES) {
     const file =
       page === "apps"
-        ? join(ROOT, "mirror/offline/apps/index.html")
+        ? join(ROOT, "sources/official/offline/apps/index.html")
         : page === "index"
           ? join(STATIC, "index.html")
           : join(STATIC, page, "index.html");
@@ -58,7 +58,7 @@ describe("content", () => {
   });
 
   it("covers every combo found in the guide", () => {
-    const inventory: { id: string }[] = read(join(ROOT, "docs/inventory/combos.json")).combos;
+    const inventory: { id: string }[] = read(join(ROOT, "research/inventory/combos.json")).combos;
     const exceptions: Record<string, string> = Object.assign({}, ...loadDir("coverage-exceptions"));
     const covered = new Set(content.combos.flatMap((c) => c.inventoryIds));
     const missing = inventory.map((c) => c.id).filter((id) => !covered.has(id) && !exceptions[id]);

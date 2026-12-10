@@ -42,7 +42,7 @@ export interface SourceRef {
  * guide-image: only visible in a guide illustration (printed labels, icon map).
  * cheatsheet: only in the community cheat sheet by Joey Harrington (CC BY 4.0), not confirmed by the guide.
  * inferred: deduced by us, not stated anywhere.
- * app: seen in a Teenage Engineering web app mirrored in mirror/offline/apps (EP Sample Tool, update utility), not in the guide.
+ * app: seen in a Teenage Engineering web app mirrored in sources/official/offline/apps (EP Sample Tool, update utility), not in the guide.
  */
 export const PROVENANCES = ["guide", "guide-image", "cheatsheet", "inferred", "app"] as const;
 export type Provenance = (typeof PROVENANCES)[number];
@@ -121,7 +121,7 @@ export interface Combo extends Traceable {
   action: string;
   category: ComboCategory;
   os?: string;
-  /** Ids in docs/inventory/combos.json that this entry covers. */
+  /** Ids in research/inventory/combos.json that this entry covers. */
   inventoryIds: string[];
 }
 

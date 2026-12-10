@@ -1,7 +1,7 @@
 {
  "ux": {
   "file": {
-   "path": "/Users/diegorv/Downloads/KO II botoes e funcoes.html",
+   "path": "sources/third-party/others/KO II botoes e funcoes.html",
    "shape": "Single self-contained HTML, ~105 KB, 1101 lines, lang pt-BR. Three inline <style> blocks, one inline <script> (~800 lines, no framework, no build). Only external dependency: Google Fonts link (IBM Plex Mono and Sans). Light/dark follows prefers-color-scheme (CSS also supports data-theme, but no toggle exists). prefers-reduced-motion respected.",
    "claudeSearchMeta": "Has a <meta name=claude:search> describing the page as an interactive PT course/cheat sheet."
   },

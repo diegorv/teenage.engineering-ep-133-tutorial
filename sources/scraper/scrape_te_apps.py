@@ -1,11 +1,11 @@
 """Mirror the teenage engineering web apps (teenage.engineering/apps/*) for local use.
 
-Usage: python3 -I tools/scrape_te_apps.py [output_dir] [extra_urls_file]
-  default output: mirror/ (shared with tools/scrape_ep133.py)
+Usage: python3 -I sources/scraper/scrape_te_apps.py [output_dir] [extra_urls_file]
+  default output: sources/official/ (shared with sources/scraper/scrape_ep133.py)
   extra_urls_file: optional list of same-origin URLs (one per line) seen at
   runtime that static scanning can't find; they are fetched and scanned too.
 
-Serve with tools/serve_offline.py, then open http://localhost:8133/apps/ep-sample-tool
+Serve with sources/scraper/serve_offline.py, then open http://localhost:8133/apps/ep-sample-tool
 (Web MIDI only works on localhost/https, and in Chrome.)
 
 Output:
@@ -30,7 +30,7 @@ APPS = ["ep-sample-tool", "update", "drum-utility", "po-80-mastering-machine"]
 FIRMWARE_SKUS_PREFIX = "/_software/ep-133/"
 UA = "Mozilla/5.0 (personal offline copy)"
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "mirror").resolve()
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "sources/official").resolve()
 EXTRA = Path(sys.argv[2]) if len(sys.argv) > 2 else None
 
 ASSET_EXT = r"(?:js|mjs|css|json|wasm|pak|tar|png|jpe?g|webp|svg|gif|ico|woff2?|ttf|otf|mp3|wav|ogg|mp4|webm|webmanifest|txt|tfw|bin)"

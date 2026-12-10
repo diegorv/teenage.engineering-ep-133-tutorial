@@ -1,19 +1,19 @@
 # Prompt: build a guided EP-133 K.O. II tutorial
 
-I just bought a Teenage Engineering EP-133 K.O. II (128 MB) and have never used a sampler. I want a local, interactive, guided tutorial that helps me learn the device and find things fast. Think of it as the official guide reorganized for a beginner: something like `/Users/diegorv/Downloads/KO II botoes e funcoes.html`, but more complete and more guided.
+I just bought a Teenage Engineering EP-133 K.O. II (128 MB) and have never used a sampler. I want a local, interactive, guided tutorial that helps me learn the device and find things fast. Think of it as the official guide reorganized for a beginner: something like `sources/third-party/others/KO II botoes e funcoes.html`, but more complete and more guided.
 
 **What I don't want:** a simulator or a studio. Don't connect to the device: no Web MIDI, no SysEx, no USB. The panel only exists to show me *where* things are and *what* they do.
 
 ## Sources, in priority order
 
 1. **Official guide mirror (source of truth)**, in this repo (`/Users/diegorv/Dev/hobbies/geek-music/teenage-ep-133`). It covers OS 2.6.
-   - `mirror/text/<slug>.txt`: plain text of each of the 21 guide pages.
-   - `mirror/data/<slug>.json`: the guide's CMS data, decoded. It is structured (sections, steps, image IDs), so prefer it over the text when you need structure.
-   - `mirror/offline/static/guides/ep-133/<slug>/index.html`: rendered pages, viewable offline. The illustrations are in `mirror/offline/_cdn/_img/`.
-   - `mirror/offline/`: the exact copy, served by `python3 -I tools/serve_offline.py` at http://localhost:8133/guides/ep-133.
-   - If `mirror/` is missing, regenerate it with the tools in `tools/`.
+   - `sources/official/text/<slug>.txt`: plain text of each of the 21 guide pages.
+   - `sources/official/data/<slug>.json`: the guide's CMS data, decoded. It is structured (sections, steps, image IDs), so prefer it over the text when you need structure.
+   - `sources/official/offline/static/guides/ep-133/<slug>/index.html`: rendered pages, viewable offline. The illustrations are in `sources/official/offline/_cdn/_img/`.
+   - `sources/official/offline/`: the exact copy, served by `python3 -I sources/scraper/serve_offline.py` at http://localhost:8133/guides/ep-133.
+   - If `sources/official/` is missing, regenerate it with the tools in `sources/scraper/`.
    - This content is copyrighted by Teenage Engineering and is for my personal use only. The tutorial stays local; never publish or deploy it.
-2. **UX reference:** `/Users/diegorv/Downloads/KO II botoes e funcoes.html`. It is a single file in Brazilian Portuguese with these tabs: Explorar, Funções, Lições, Treino, Atalhos, Conceitos, Visor, Sistema. It is based on OS 2.5, so check every fact against the mirror instead of copying it.
+2. **UX reference:** `sources/third-party/others/KO II botoes e funcoes.html`. It is a single file in Brazilian Portuguese with these tabs: Explorar, Funções, Lições, Treino, Atalhos, Conceitos, Visor, Sistema. It is based on OS 2.5, so check every fact against the mirror instead of copying it.
 3. **Panel layout (code to reuse):** `/Users/diegorv/Dev/hobbies/geek-music/teenage-ep-133-mcp/references/loosand-ep133-studio` (MIT license).
    - `packages/hardware/src/ep133-unit.tsx` + `ep133.css`: the 1:1 panel in React/CSS.
    - `ep133-screen.tsx` + `ep133-screen-data.ts`: the segment display.
@@ -25,7 +25,7 @@ I just bought a Teenage Engineering EP-133 K.O. II (128 MB) and have never used 
      - showing the expected screen state.
    - Ignore the studio, MCP relay, AI coach, synth and device transport parts.
    - If you copy code, keep the MIT notice.
-4. **Shortcut list:** `josephharrington-ep133-cheatsheet/` in this repo. It is a searchable list of button combos (firmware 2.5). Read its `LICENSE.md` before reusing anything, and use it to cross-check that no combo from the guide is missing.
+4. **Shortcut list:** `sources/third-party/josephharrington-ep133-cheatsheet/` in this repo. It is a searchable list of button combos (firmware 2.5). Read its `LICENSE.md` before reusing anything, and use it to cross-check that no combo from the guide is missing.
 
 ## What the tutorial must do
 

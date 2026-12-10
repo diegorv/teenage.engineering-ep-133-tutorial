@@ -1,14 +1,14 @@
 # Next steps for the tutorial
 
-What is still open from section 5 (UX) of `docs/gaps-review.md`, plus the facts that only the device
+What is still open from section 5 (UX) of `research/gaps-review.md`, plus the facts that only the device
 can settle. Every item below is a separate commit. The working rules in `tutorial/CONTENT.md` still
 apply:
-- check facts in `mirror/text` and the rendered guide drawings;
+- check facts in `sources/official/text` and the rendered guide drawings;
 - write the test first when behaviour changes;
 - after each change run `npm test`, then `npm run build && npm run check`;
 - take your own headless screenshots of the views the check does not open.
 
-Finding ids in brackets point to `docs/gaps-review.json`.
+Finding ids in brackets point to `research/gaps-review.json`.
 
 ## E. Other UX
 
@@ -30,7 +30,7 @@ Finding ids in brackets point to `docs/gaps-review.json`.
 `reference-html:conceitos-hierarchy-diagram`]
 
 The user chose simple SVGs of our own over embedding the guide's drawings. Each one must match the
-guide's text and the rendered drawings (`rsvg-convert -w 1400 -b white mirror/offline/_cdn/_img/<id>_opt.svg`).
+guide's text and the rendered drawings (`rsvg-convert -w 1400 -b white sources/official/offline/_cdn/_img/<id>_opt.svg`).
 Place each next to the concept or mode it explains. The likely seam is an optional `diagram` id on
 `Concept`, rendered by a small component map; keep it minimal.
 
@@ -95,7 +95,7 @@ Place each next to the concept or mode it explains. The likely seam is an option
 ### F2. Coverage beyond combos
 [`tutorial-health:inventory-coverage-only-combos`]
 - **Now:** the coverage test enforces only combos.
-- **To do:** extend it to screen items, concepts and procedures from `docs/inventory/`.
+- **To do:** extend it to screen items, concepts and procedures from `research/inventory/`.
 - **Mind the ids:** screen items do not keep the inventory ids that `CONTENT.md` asks for, so map them
   first or record exceptions in `content/coverage-exceptions/`.
 

@@ -5,7 +5,7 @@ Fontes revisadas: mirror oficial OS 2.6 (todas as 21 páginas), cheatsheet do Jo
 (EP Sample Tool, update), assets visuais em `others/` e a saúde do próprio tutorial (brief, inventário, testes).
 
 224 achados → 170 confirmados, 53 parciais (com correção do verificador), 1 sem verificação, 0 refutados.
-Dados completos: `docs/gaps-review.json` (por achado: citação da fonte, estado atual do tutorial, sugestão e veredito do verificador).
+Dados completos: `research/gaps-review.json` (por achado: citação da fonte, estado atual do tutorial, sugestão e veredito do verificador).
 Abaixo, deduplicado por tema. Entre parênteses, quantas fontes independentes apontaram o mesmo gap.
 
 ---

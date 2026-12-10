@@ -5456,7 +5456,7 @@
    "guideCovers": "Only fragments: samples are stored automatically (10.1); sound edits saved with hold SHIFT+SOUND 2 s; crop saves trims destructively; erase sound; lock mode; factory reset; sample tool transfer over USB; USB audio out to record the beat on a computer.",
    "missingForBeginner": [
     "The guide never states that projects/patterns/scenes are auto-saved, when they are written, or whether powering off loses work (OS 2.6 notes mention 'saving settings and pattern data' on disk-full, which implies persistence; unverified).",
-    "No project backup/restore procedure in the guide. The EP Sample Tool app mirrored at mirror/offline/apps/ep-sample-tool contains Backup/Restore code (project .ppak files) - this is outside the guide text and its UI was NOT verified.",
+    "No project backup/restore procedure in the guide. The EP Sample Tool app mirrored at sources/official/offline/apps/ep-sample-tool contains Backup/Restore code (project .ppak files) - this is outside the guide text and its UI was NOT verified.",
     "No export-song/stems procedure except audio out over USB (hardware-overview example 5) or 'sample tool'.",
     "Firmware update flow is only referenced (update utility).",
     "Battery power-loss behaviour (OS 2.6 'BAT' message) is only in release notes."
@@ -5607,7 +5607,7 @@
   },
   {
    "q": "Anchors",
-   "a": "Real anchors are section ids from mirror/data/*.json (e.g. 7.1-make-a-beat-from-scratch, 12.1-enable-velocity-sensitivity, 9.1-live-record, 10.3-chop, 11-effects). Two have trailing spaces in the CMS id: '12.6-sync-koii-to-a-pocket-operator ' and '12.9-sequence-external-midi-with-k.o.ii '. Individual steps and play-and-record/functions sub-headings do NOT have their own ids (except power-on steps: open-lid, insert-batteries, switch-on, on, usb, update-device, and hardware inputs: input-example, input-example-ii, output-example). The system-settings intro section has no id; SY-14.1 anchor is a placeholder. Several JSON ids ('1.3-sync-connections') are leftover copy artifacts, ignore."
+   "a": "Real anchors are section ids from sources/official/data/*.json (e.g. 7.1-make-a-beat-from-scratch, 12.1-enable-velocity-sensitivity, 9.1-live-record, 10.3-chop, 11-effects). Two have trailing spaces in the CMS id: '12.6-sync-koii-to-a-pocket-operator ' and '12.9-sequence-external-midi-with-k.o.ii '. Individual steps and play-and-record/functions sub-headings do NOT have their own ids (except power-on steps: open-lid, insert-batteries, switch-on, on, usb, update-device, and hardware inputs: input-example, input-example-ii, output-example). The system-settings intro section has no id; SY-14.1 anchor is a placeholder. Several JSON ids ('1.3-sync-connections') are leftover copy artifacts, ignore."
   },
   {
    "q": "Pages with numbered ((n)) procedures",
@@ -5615,8 +5615,8 @@
   }
  ],
  "meta": {
-  "source": "mirror/text + mirror/data (guide ver 2.6)",
-  "imageIdFormat": "CDN image id; file = mirror/offline/_cdn/_img/<id>_opt.svg",
+  "source": "sources/official/text + sources/official/data (guide ver 2.6)",
+  "imageIdFormat": "CDN image id; file = sources/official/offline/_cdn/_img/<id>_opt.svg",
   "gestureVocabulary": "press, tap, hold, hold+press, combo, sequence, turn, move, type, play-pads, connect, observe"
  }
 }

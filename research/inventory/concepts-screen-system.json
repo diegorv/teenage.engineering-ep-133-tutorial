@@ -4350,7 +4350,7 @@
     }
    ],
    "unverified": true,
-   "note": "Release note text is in mirror/original/releases.json, not in the guide pages."
+   "note": "Release note text is in sources/official/original/releases.json, not in the guide pages."
   },
   {
    "id": "live-input-fx",
@@ -5757,12 +5757,12 @@
   },
   {
    "id": "oq.anchors",
-   "question": "Section ids in mirror/data differ from the TOC hashes in index.json (e.g. data '14.-midi-implementation-chart' vs TOC '14.1-midi-refrence'; data '11.3-chorus' for TOC 11.4). Several sections have no id (modes intro '8. modes', tech-specs, guide-conventions); source refs use anchor null for those. The system settings table container has id 'midi'. Some how-to ids end with a trailing space ('12.6-sync-koii-to-a-pocket-operator ', '12.9-sequence-external-midi-with-k.o.ii ') and are used verbatim.",
+   "question": "Section ids in sources/official/data differ from the TOC hashes in index.json (e.g. data '14.-midi-implementation-chart' vs TOC '14.1-midi-refrence'; data '11.3-chorus' for TOC 11.4). Several sections have no id (modes intro '8. modes', tech-specs, guide-conventions); source refs use anchor null for those. The system settings table container has id 'midi'. Some how-to ids end with a trailing space ('12.6-sync-koii-to-a-pocket-operator ', '12.9-sequence-external-midi-with-k.o.ii ') and are used verbatim.",
    "impact": "all source refs"
   },
   {
    "id": "oq.os-version",
-   "question": "Guide header says ver 2.6 and mirror/original/releases.json lists OS 2.6.1 ('stability and MIDI update'), but whats-new.txt contains no 2.6 section; its newest block is 'os 2.5', followed by a long unlabeled list (keys-mode scales BLU/H.MI/M.MI, per-pad copy/paste, etc.) that is attributed here to 2.5/2.6 without proof.",
+   "question": "Guide header says ver 2.6 and sources/official/original/releases.json lists OS 2.6.1 ('stability and MIDI update'), but whats-new.txt contains no 2.6 section; its newest block is 'os 2.5', followed by a long unlabeled list (keys-mode scales BLU/H.MI/M.MI, per-pad copy/paste, etc.) that is attributed here to 2.5/2.6 without proof.",
    "impact": "keys scales, per-pad copy/paste, CC64/12/13 items"
   },
   {
