@@ -532,7 +532,7 @@
           "intent": "press"
         }
       ],
-      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com tudo parado, aperte [RECORD] e depois [+]. O visor mostra o tamanho (Ln.2 = 2 compassos).",
+      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com o beat tocando, segure [RECORD] e aperte [+]; com tudo parado, aperte [RECORD] e depois [+]. O visor mostra o tamanho (Ln.2 = 2 compassos).",
       "sources": [
         {
           "page": "play-and-record",
@@ -541,10 +541,14 @@
         {
           "page": "get-started",
           "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
         }
       ],
       "provenance": "guide",
-      "conflictNote": "Em get-started 7.1 e 7.2 o guia diz para segurar RECORD e apertar PLUS. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD e depois MINUS ou PLUS; tocando, segure RECORD e aperte MINUS ou PLUS. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
+      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Nos passos do baixo (7.1 passo 8, 7.2 passo 14), quando você está tocando por cima do pattern, é o mesmo gesto que 9.1 dá para mudar o tamanho com o pattern tocando. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD e depois MINUS ou PLUS; tocando, segure RECORD e aperte MINUS ou PLUS. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
     },
     {
       "id": "parar-gravacao",
