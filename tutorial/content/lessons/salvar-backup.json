@@ -614,7 +614,7 @@
       "id": "o-que-a-ferramenta-faz",
       "text": "Use o EP Sample Tool para mandar arquivos de áudio do computador para o K.O. II e para trazer seus samples de volta ao computador. Arquivos com taxa de amostragem menor que 46875 Hz mantêm essa taxa e ocupam menos espaço.",
       "controls": [],
-      "tip": "Um sample só tem nome se for importado ou renomeado pelo EP Sample Tool. No modo SOUND, segure o pad para ver o nome.",
+      "tip": "Um sample só tem nome se for importado ou renomeado pelo EP Sample Tool. No modo SOUND, segure o pad para ver o nome. Segundo o código do app, ao enviar ou renomear, o EP Sample Tool tira os acentos e escreve em minúsculas. O que não for letra sem acento, número, espaço ou símbolo comum vira ?. Nomes com mais de 16 caracteres são encurtados: 7 primeiros, um ponto e 8 últimos.",
       "sources": [
         {
           "page": "functions",
@@ -627,6 +627,11 @@
         {
           "page": "modes",
           "anchor": "8.1-sound"
+        },
+        {
+          "page": "apps",
+          "anchor": "ep-sample-tool",
+          "note": "Regras de nome: função normalizeFileName do app."
         }
       ],
       "provenance": "guide"
