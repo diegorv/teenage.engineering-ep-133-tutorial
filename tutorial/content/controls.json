@@ -1258,6 +1258,10 @@
         "anchor": "8.4-tempo"
       },
       {
+        "page": "modes",
+        "anchor": "8.4.1-time-signature"
+      },
+      {
         "page": "functions",
         "anchor": "10.1-sample"
       },
@@ -1496,6 +1500,10 @@
       {
         "page": "modes",
         "anchor": "8.4-tempo"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4.1-time-signature"
       },
       {
         "page": "functions",
@@ -2773,6 +2781,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -2806,6 +2822,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -2933,6 +2953,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -2966,6 +2994,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3093,6 +3125,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3126,6 +3166,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3253,6 +3297,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3286,6 +3338,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3413,6 +3469,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3446,6 +3510,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3573,6 +3641,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3606,6 +3682,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3733,6 +3813,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3766,6 +3854,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -3893,6 +3985,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -3926,6 +4026,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -4053,6 +4157,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -4086,6 +4198,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -4207,6 +4323,14 @@
       {
         "page": "play-and-record",
         "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
       },
       {
         "page": "play-and-record",
@@ -4378,6 +4502,14 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.6-erase-undo"
       },
       {
@@ -4411,6 +4543,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       },
       {
         "page": "get-started",
@@ -4546,6 +4682,14 @@
       {
         "page": "play-and-record",
         "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
       },
       {
         "page": "play-and-record",
