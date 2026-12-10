@@ -4378,7 +4378,7 @@
             "icon.mode-main",
             "icon.umbrella"
           ],
-          "text": "O guarda-chuva acende quando existe algo para desfazer."
+          "text": "O guarda-chuva aceso no visor."
         }
       },
       {
@@ -4398,7 +4398,7 @@
             "icon.mode-main",
             "icon.umbrella"
           ],
-          "text": "O guarda-chuva acende quando existe algo para desfazer."
+          "text": "A última ação é desfeita."
         }
       },
       {
