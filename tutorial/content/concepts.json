@@ -287,7 +287,7 @@
     "term": "sequência de notas",
     "termEn": "pattern",
     "summary": "Um pattern é a sequência de notas gravada num grupo; cada grupo guarda até 99 por projeto.",
-    "body": "O pattern guarda o que você grava num grupo: quais pads tocam e em que momento. Cada pattern tem no máximo 99 compassos. Para escolher o pattern, segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads; segure vários grupos para mudar os patterns de todos de uma vez. [SHIFT] + [A] encontra o próximo pattern vazio. Os patterns de vários grupos se juntam numa scene.",
+    "body": "O pattern guarda o que você grava num grupo: quais pads tocam e em que momento. Cada pattern tem no máximo 99 compassos. Para escolher o pattern, segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads; segure vários grupos para mudar os patterns de todos de uma vez. Segundo o cheat sheet, com [-] e [+] eles andam juntos e mantêm a diferença que já havia entre os números dos patterns. [SHIFT] + [A] encontra o próximo pattern vazio. Os patterns de vários grupos se juntam numa scene.",
     "numbers": [
       "99 patterns por grupo, por projeto",
       "máximo de 99 compassos por pattern",

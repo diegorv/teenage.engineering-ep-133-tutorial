@@ -2582,7 +2582,7 @@
       }
     ],
     "context": "No modo MAIN",
-    "action": "Segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads, para escolher o pattern. Se segurar vários grupos, muda o pattern de todos de uma vez.",
+    "action": "Segure um grupo ([A] a [D]) e aperte [-] ou [+], ou digite o número nos pads, para escolher o pattern. Se segurar vários grupos, muda o pattern de todos de uma vez. Segundo o cheat sheet, com [-] e [+] eles andam juntos e mantêm a diferença que já havia entre os números dos patterns.",
     "category": "pattern",
     "sources": [
       {
