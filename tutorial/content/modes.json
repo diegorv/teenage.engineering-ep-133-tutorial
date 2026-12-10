@@ -820,6 +820,13 @@
           ],
           "text": "O ícone SAMPLE MODE acende e o visor fica só com os pontos enquanto o aparelho escuta."
         }
+      },
+      {
+        "title": "Andamento temporário",
+        "text": "Segundo o cheat sheet, com o beat tocando, segure [-] ou [+] para deixar o andamento temporariamente mais lento ou mais rápido. Ao soltar, ele volta ao BPM definido. O guia não descreve isso.",
+        "comboIds": [
+          "cs-tempo-nudge"
+        ]
       }
     ],
     "sources": [
@@ -1667,6 +1674,13 @@
           ],
           "text": "No desenho do guia, MAIN, BAR e o guarda-chuva acendem. O visor mostra VEL ao girar [X] e DUR ao girar [Y]."
         }
+      },
+      {
+        "title": "Nota mais longa",
+        "text": "Segundo o cheat sheet, depois de segurar [RECORD] e apertar um pad, continue segurando o pad para gravar uma nota mais longa; apertar rápido grava uma nota curta. O guia não fala de duração de nota nesse gesto.",
+        "comboIds": [
+          "cs-step-long-note"
+        ]
       }
     ],
     "sources": [
