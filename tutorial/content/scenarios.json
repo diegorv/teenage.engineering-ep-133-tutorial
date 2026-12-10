@@ -1187,10 +1187,11 @@
         ],
         "expect": {
           "display": "GRP",
-          "text": "Nos sons do grupo inteiro, o visor mostra GRP e o ícone COPY acende. Não é a página mute group do sound edit, que também mostra GRP.",
+          "text": "Nos sons do grupo inteiro, o visor mostra GRP, o rótulo SOUND e os ícones COPY e PASTE acesos. Não é a página mute group do sound edit, que também mostra GRP.",
           "icons": [
             "icon.mode-sound",
-            "icon.copy"
+            "icon.copy",
+            "icon.paste"
           ]
         }
       }

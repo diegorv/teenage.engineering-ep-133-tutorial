@@ -2001,7 +2001,7 @@
     "id": "msg.grp-copy",
     "kind": "message",
     "name": "GRP",
-    "meaning": "Cópia de todos os sons de um grupo. O desenho do guia mostra GRP com o ícone COPY aceso. Não é a página GRP (mute group) do sound edit.",
+    "meaning": "Cópia de todos os sons de um grupo. O desenho do guia mostra GRP com o rótulo SOUND e os ícones COPY e PASTE acesos. Não é a página GRP (mute group) do sound edit.",
     "when": "No modo [SOUND], depois de apertar [SHIFT] + [C] duas vezes. Para colar, escolha o grupo de destino e aperte [SHIFT] + [D].",
     "sources": [
       {
