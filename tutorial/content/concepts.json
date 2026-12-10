@@ -1073,7 +1073,7 @@
     "id": "velocidade",
     "term": "força da nota",
     "termEn": "velocity",
-    "summary": "Velocidade é a força com que você toca o pad; ligada, ela muda o volume da nota.",
+    "summary": "Velocidade é a força com que você toca o pad; ligada, o pad responde a essa força. Dedução nossa: isso muda o volume da nota (o guia não diz isso).",
     "body": "Nas configurações do sistema (pad > vel) você escolhe: off (sem sensibilidade, padrão), hi (para tocar com pouca força) ou lo (para tocar com mais força). O código 301 liga a velocidade alta. A repetição de nota é sensível à pressão quando a velocidade está ligada, e os punch-in FX também são sensíveis à pressão. Em um passo gravado, [SHIFT] com o knob [X] muda a velocidade de todas as notas, e [SHIFT] com o knob [Y] muda a duração delas.",
     "numbers": [
       "pad > vel: off (padrão), hi, lo"
