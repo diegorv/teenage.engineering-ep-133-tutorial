@@ -424,7 +424,7 @@
       {
         "page": "apps",
         "anchor": "ep-sample-tool",
-        "note": "Regras de nome do EP Sample Tool: função normalizeFileName do app (minúsculas, sem acentos, ? para caracteres fora do ASCII, 16 caracteres no máximo)."
+        "note": "Regras de nome do EP Sample Tool: função normalizeFileName do app (minúsculas, sem acentos, ? para caracteres fora do ASCII, barras e aspas duplas apagadas, 16 caracteres no máximo)."
       },
       {
         "page": "whats-new",
