@@ -3497,6 +3497,126 @@
     "provenance": "guide"
   },
   {
+    "id": "reorganizar-song",
+    "group": "scenes",
+    "title": "Quero mudar a ordem das partes da song",
+    "summary": "No editor da song, [SHIFT] + [C] recorta uma posição da lista e [SHIFT] + [D] insere uma scene em outra posição.",
+    "steps": [
+      {
+        "text": "Segure [MAIN] e aperte o pad [ENTER] para abrir o editor da song.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "L.01",
+          "text": "O visor mostra a posição atual da song."
+        }
+      },
+      {
+        "text": "Aperte [-] ou [+] até a posição que você quer mudar de lugar.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [C] para recortar a scene dessa posição. Segundo o cheat sheet, isso tira só a posição da lista: a scene continua no projeto.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_C",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] até a posição onde ela deve entrar.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [D] para inserir uma scene na posição selecionada. Segundo o cheat sheet, é aí que entra o que você recortou.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_D",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para só trocar a scene de uma posição, sem mudar a ordem, segure [SHIFT] e aperte [-] ou [+].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Aperte [PLAY] para tocar a partir da posição selecionada, ou segure [SHIFT] e aperte [PLAY] para tocar desde o começo.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "song-editor-enter",
+      "song-position-step",
+      "song-cut-scene",
+      "song-insert-scene",
+      "song-change-scene",
+      "song-play",
+      "song-play-from-start"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "desfazer-erro",
     "group": "desfazer",
     "title": "Errei agora. Como desfaço?",
