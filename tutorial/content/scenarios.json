@@ -1882,7 +1882,11 @@
         ],
         "expect": {
           "display": "REV",
-          "text": "O sample toca invertido."
+          "text": "O sample toca invertido.",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-time"
+          ]
         }
       },
       {
