@@ -1819,7 +1819,7 @@
     "id": "som-longo-ou-cortado",
     "group": "som",
     "title": "O som toca demais, corta cedo ou não deixa outra nota soar",
-    "summary": "Isso depende do modo de tocar do sample e do envelope, as duas primeiras páginas de som do SOUND EDIT.",
+    "summary": "Isso depende do modo de tocar do sample e do envelope, duas páginas do SOUND EDIT: a página sound e a página envelope.",
     "steps": [
       {
         "text": "Aperte o pad, segure [SHIFT] e aperte [SOUND]. O SOUND EDIT abre na página sound.",
