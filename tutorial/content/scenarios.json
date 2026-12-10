@@ -1781,7 +1781,7 @@
         ]
       }
     ],
-    "warning": "Os samples ficam guardados automaticamente na biblioteca e, segundo o texto do guia, só saem dela quando você os apaga no SOUND (veja “Quero apagar um sample que não uso”). O guia não diz o que acontece com a gravação anterior na biblioteca. Segundo o cheat sheet (firmware 2.5), refazer descarta essa gravação e deixa o mesmo pad pronto para gravar de novo, na mesma vaga da biblioteca. A luz do pad de destino se apaga.",
+    "warning": "Os samples ficam guardados automaticamente na biblioteca e, segundo o texto do guia, só saem dela quando você os apaga no SOUND (veja “Quero apagar um sample que não uso”). O guia não diz o que o refazer faz com a gravação anterior. Segundo o cheat sheet (firmware 2.5), e ao contrário do que diz o texto do guia, refazer descarta essa gravação e deixa o mesmo pad pronto para gravar de novo, na mesma vaga da biblioteca. A luz do pad de destino se apaga.",
     "comboIds": [
       "sample-retake",
       "sample-input-level",
@@ -1801,7 +1801,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
+    "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve. Sobre o refazer, o texto do guia diz que os samples só saem da biblioteca no SOUND, e o cheat sheet (firmware 2.5) diz que refazer descarta a gravação anterior. Mantemos as duas informações, cada uma com a sua fonte; só o aparelho mostra qual vale."
   },
   {
     "id": "pad-ocupado",
