@@ -1936,7 +1936,7 @@
     "term": "áudio por USB",
     "termEn": "USB audio",
     "summary": "O USB-C do K.O. II manda e recebe áudio de um computador ou celular, sem precisar de cabo de áudio.",
-    "body": "Conecte o K.O. II a qualquer aparelho com USB audio class compliant. Para samplear o som do computador, aperte [SAMPLE], aperte [+] até a fonte usb e aperte um pad. Também dá para gravar o K.O. II direto numa DAW. O USB-C também serve como MIDI e para transferir samples e atualizar o firmware. Nas configurações do sistema (smp > usb) você escolhe: rec (só o sampler, padrão) ou mon (sampler com monitoramento ao vivo).",
+    "body": "Conecte o K.O. II a qualquer aparelho com USB audio class compliant. Para samplear o som do computador, aperte [SAMPLE], aperte [+] até a fonte usb e segure um pad (a gravação para quando você solta). Também dá para gravar o K.O. II direto numa DAW. O USB-C também serve como MIDI e para transferir samples e atualizar o firmware. Nas configurações do sistema (smp > usb) você escolhe: rec (só o sampler, padrão) ou mon (sampler com monitoramento ao vivo).",
     "numbers": [
       "smp > usb: rec (padrão) ou mon"
     ],
@@ -1961,9 +1961,14 @@
       {
         "page": "system",
         "anchor": "midi"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz que a gravação dura enquanto o pad fica segurado e para quando você solta. Seguimos 10.1, que descreve o gesto em detalhe."
   },
   {
     "id": "ep-sample-tool",

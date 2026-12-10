@@ -339,7 +339,7 @@
     "id": "q-057",
     "question": "Você ligou o aparelho a um computador por USB e quer samplear o áudio dele. Estando no modo MAIN, qual sequência escolhe a fonte e grava?",
     "comboId": "sample-usb-source",
-    "explanation": "Aperte [SAMPLE], use [PLUS] até a fonte USB e aperte um [PAD] para gravar o áudio do computador."
+    "explanation": "Aperte [SAMPLE], use [PLUS] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação para quando você solta."
   },
   {
     "id": "q-058",

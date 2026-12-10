@@ -1354,7 +1354,7 @@
     {
       "id": "usb-audio",
       "title": "Áudio USB",
-      "body": "O K.O. II funciona com qualquer aparelho USB class compliant (computador, celular) por um cabo USB-C. Ele aceita áudio estéreo de entrada, como fonte de sample e como fonte de áudio, e envia áudio USB de saída, para gravar direto na sua DAW.\nPara gravar um sample vindo do computador:\n1. Conecte o K.O. II por USB-C.\n2. No aparelho conectado, escolha o K.O. II como saída de áudio.\n3. Aperte [SAMPLE].\n4. Aperte [+] para escolher USB como fonte.\n5. Aperte um pad para samplear o som que vem do computador.\nConfiguração smp usb: 510 'rec' (padrão, só sampler) ou 511 'mon' (sampler + monitoramento ao vivo).\nA porta USB-C também faz o K.O. II funcionar como dispositivo MIDI com clock e transporte, e serve para transferir samples e atualizar o firmware.",
+      "body": "O K.O. II funciona com qualquer aparelho USB class compliant (computador, celular) por um cabo USB-C. Ele aceita áudio estéreo de entrada, como fonte de sample e como fonte de áudio, e envia áudio USB de saída, para gravar direto na sua DAW.\nPara gravar um sample vindo do computador:\n1. Conecte o K.O. II por USB-C.\n2. No aparelho conectado, escolha o K.O. II como saída de áudio.\n3. Aperte [SAMPLE].\n4. Aperte [+] para escolher USB como fonte.\n5. Segure um pad para samplear o som que vem do computador; a gravação para quando você solta.\nConfiguração smp usb: 510 'rec' (padrão, só sampler) ou 511 'mon' (sampler + monitoramento ao vivo).\nA porta USB-C também faz o K.O. II funcionar como dispositivo MIDI com clock e transporte, e serve para transferir samples e atualizar o firmware.",
       "comboIds": [
         "sample-source-select",
         "sample-usb-source",
@@ -1377,9 +1377,14 @@
           "page": "hardware-overview",
           "anchor": "1.3-sync-connections",
           "note": "Descrição da porta USB-C (o mesmo bloco de conexões)."
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz que a gravação dura enquanto o pad fica segurado e para quando você solta. Seguimos 10.1, que descreve o gesto em detalhe."
     },
     {
       "id": "firmware-and-apps",

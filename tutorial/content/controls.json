@@ -371,7 +371,7 @@
       },
       {
         "context": "samplear do computador",
-        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte usb e aperte um pad para gravar o som que vem do computador.",
+        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação para quando você solta.",
         "comboId": "sample-usb-source"
       },
       {
@@ -4558,7 +4558,7 @@
       },
       {
         "context": "fonte USB",
-        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte usb e aperte um pad para gravar o som que vem do computador.",
+        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação para quando você solta.",
         "comboId": "sample-usb-source"
       },
       {
