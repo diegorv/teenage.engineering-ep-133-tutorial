@@ -872,7 +872,14 @@
         "comboIds": [
           "sample-enter",
           "group-then-sample"
-        ]
+        ],
+        "screen": {
+          "display": "MIC",
+          "icons": [
+            "icon.sample-mode"
+          ],
+          "text": "No desenho do guia, o ícone de sample acende e o visor mostra MIC."
+        }
       },
       {
         "title": "Gravar num pad",
@@ -1082,7 +1089,14 @@
         "text": "[SHIFT] + [SAMPLE] abre o chop. Selecione antes o pad com o sample que quer fatiar.",
         "comboIds": [
           "chop-enter"
-        ]
+        ],
+        "screen": {
+          "display": "Cho",
+          "icons": [
+            "icon.chop"
+          ],
+          "text": "O visor mostra Cho e o ícone da tesoura (CHOP) acende."
+        }
       },
       {
         "title": "Auto-chop: grupo de destino",
