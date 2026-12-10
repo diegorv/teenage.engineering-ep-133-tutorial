@@ -2229,7 +2229,7 @@
     "id": "msg.ful",
     "kind": "message",
     "name": "FUL",
-    "meaning": "Mensagem de disco cheio. O guia só a cita em uma correção: ela aparecia por engano ao samplear 20 segundos estéreo no modo mãos livres.",
+    "meaning": "Provavelmente é uma mensagem de disco cheio, mas isso é dedução nossa: o guia não diz o que FUL significa. Ele só cita FUL em uma correção: a mensagem aparecia por engano ao samplear 20 segundos estéreo no modo mãos livres, e a gravação era descartada.",
     "when": "O guia não diz quando ela aparece, além dessa correção.",
     "sources": [
       {
@@ -2238,7 +2238,7 @@
         "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5."
       }
     ],
-    "provenance": "guide"
+    "provenance": "inferred"
   },
   {
     "id": "msg.disk-low",
