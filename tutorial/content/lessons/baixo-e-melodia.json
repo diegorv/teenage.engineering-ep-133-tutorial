@@ -606,6 +606,14 @@
           "page": "screen",
           "anchor": "3.1-icon-map",
           "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): PLAY \"lit when playing\"."
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.2-step-sequence"
         }
       ],
       "provenance": "guide"
