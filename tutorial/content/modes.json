@@ -928,7 +928,7 @@
       },
       {
         "title": "Gravar áudio do computador ou celular",
-        "text": "Ligue o aparelho por USB-C a um host de áudio e escolha o K.O. II como saída de áudio. No modo SAMPLE, aperte [+] até a fonte usb e segure um pad para gravar o som que vem de lá; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
+        "text": "Ligue o aparelho por USB-C a um host de áudio e escolha o ko2 como saída de áudio. No modo SAMPLE, aperte [+] até a fonte usb e segure um pad para gravar o som que vem de lá; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboIds": [
           "sample-usb-source"
         ]
