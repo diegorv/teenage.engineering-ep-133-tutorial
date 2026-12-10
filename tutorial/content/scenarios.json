@@ -748,7 +748,7 @@
         ]
       },
       {
-        "text": "Para gravar tocando, aperte e solte [RECORD] e depois [PLAY]: vem uma contagem de quatro tempos. Para gravar nota por nota, com o aparelho parado, segure [RECORD] e aperte o pad no passo escolhido.",
+        "text": "Para gravar tocando, aperte e solte [RECORD] e depois [PLAY]: vem uma contagem de quatro tempos.",
         "controls": [
           {
             "control": "RECORD",
@@ -756,6 +756,19 @@
           },
           {
             "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para gravar nota por nota, com o aparelho parado, segure [RECORD] e aperte o pad no passo escolhido.",
+        "controls": [
+          {
+            "control": "RECORD",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
             "intent": "press"
           }
         ]
