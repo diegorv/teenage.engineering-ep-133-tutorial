@@ -1806,7 +1806,7 @@
     "term": "apagar",
     "termEn": "erase",
     "summary": "ERASE remove notas, automações, patterns, scenes, samples e até tudo; quanto mais você segura, mais apaga.",
-    "body": "Tocando, segure [ERASE] e o pad para tirar as notas dele (vários pads de uma vez). Parado, segure [ERASE] e um pad até TRK piscar para apagar todas as notas do pad no pattern; [ERASE] + grupo até PTN piscar apaga os patterns atuais. [ERASE] + [MAIN] por dois segundos apaga a scene: se ela está vazia e fora da song ela é excluída (DEL), senão o conteúdo é limpo (CLR). [ERASE] + [SOUND] até SND piscar remove o sample selecionado da memória de forma permanente. Para formatar tudo, segure [SHIFT] + [ERASE] ao ligar: aparece FMT por cerca de 10 segundos e o aparelho volta sem nenhum conteúdo, inclusive sem os sons de fábrica, que só voltam pelo EP Sample Tool.",
+    "body": "Tocando, segure [ERASE] e o pad para tirar as notas dele (vários pads de uma vez). Parado, segure [ERASE] e um pad até TRK piscar para apagar todas as notas do pad no pattern. Segure [ERASE] e o botão do grupo até PTN piscar para apagar os patterns atuais; o guia não diz se o aparelho precisa estar parado. [ERASE] + [MAIN] por dois segundos apaga a scene: se ela está vazia e fora da song ela é excluída (DEL), senão o conteúdo é limpo (CLR). [ERASE] + [SOUND] até SND piscar remove o sample selecionado da memória de forma permanente. Para formatar tudo, segure [SHIFT] + [ERASE] ao ligar: aparece FMT por cerca de 10 segundos e o aparelho volta sem nenhum conteúdo, inclusive sem os sons de fábrica, que só voltam pelo EP Sample Tool.",
     "numbers": [
       "FMT aparece por cerca de 10 s ao formatar"
     ],
