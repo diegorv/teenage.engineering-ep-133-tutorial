@@ -1281,7 +1281,7 @@
     {
       "id": "midi-implementation",
       "title": "O que o K.O. II envia e recebe por MIDI",
-      "body": "O quadro de implementação MIDI do guia (14.1) diz o que o K.O. II envia e o que ele reconhece. Na tabela, o \"sim\" é um ícone de visto e o \"não\" é um x.\n- Canal: 1 por padrão, de 1 a 16. O canal escolhido fica memorizado. Modo 1 (OMNI ON, POLY).\n- Notas: envia e recebe note on com velocity; a velocity do note off não é usada. As notas vão de 36 a 83, 12 por grupo. Num pad com canal próprio, vão de 0 a 127, e no modo KEYS ele recebe de 0 a 127.\n- Aftertouch: não envia nem recebe.\n- Pitch bend: só recebe. Desde o OS 2.0, o pitch bend que chega de um controlador externo afeta como o sample toca. O guia não diz exatamente o que muda.\n- Bank select (CC 0 e 32): envia e recebe.\n- Mod wheel (CC 1): só recebe.\n- Program change (0 a 127): o quadro diz que envia e recebe. Desde o OS 2.0.2, o K.O. II só grava e repassa essa mensagem. Ela não é mais mapeada no aparelho, então não conte com ela para trocar o som. O quadro ainda traz a nota \"use bank select to reach all sounds 1-999\" (use bank select para chegar a todos os sons de 1 a 999); as notas do OS 2.0.2 não falam de bank select.\n- System exclusive: envia e recebe identity request e reply, e mensagens próprias do fabricante.\n- Song position, clock e os comandos de transporte (commands): envia e recebe. Song select e tune request: não.\n- All sound off e active sensing: só envia. Reset all controllers, local on/off, all notes off e system reset: nem envia nem recebe.\nA tabela marca reset all controllers como não enviado, mas a configuração 141 reinicia os controladores MIDI quando o sequenciador para. O guia não diz se isso sai pela saída MIDI.",
+      "body": "O quadro de implementação MIDI do guia (14.1) diz o que o K.O. II envia e o que ele reconhece. Na tabela, o \"sim\" é um ícone de visto e o \"não\" é um x.\n- Canal: 1 por padrão, de 1 a 16. O canal escolhido fica memorizado. Modo 1 (OMNI ON, POLY).\n- Notas: envia e recebe note on com velocity; a velocity do note off não é usada. As notas vão de 36 a 83, 12 por grupo. Num pad com canal próprio, vão de 0 a 127, e no modo KEYS ele recebe de 0 a 127.\n- Aftertouch: não envia nem recebe.\n- Pitch bend: só recebe. Desde o OS 2.0, o pitch bend que chega de um controlador externo afeta como o sample toca. O guia não diz exatamente o que muda.\n- Bank select (CC 0 e 32): envia e recebe.\n- Mod wheel (CC 1): só recebe.\n- Program change (0 a 127): o quadro diz que envia e recebe. Desde o OS 2.0.2, o K.O. II só grava e repassa essa mensagem. Ela não é mais mapeada no aparelho, então não conte com ela para trocar o som. O quadro ainda traz a nota \"use bank select to reach all sounds 1-999\" (use bank select para chegar a todos os sons de 1 a 999); as notas do OS 2.0.2 não falam de bank select.\n- System exclusive: envia e recebe identity request e reply, e mensagens próprias do fabricante. Desde o OS 2.5, o identity request e o reply também funcionam pelo MIDI TRS.\n- Song position, clock e os comandos de transporte (commands): envia e recebe. Song select e tune request: não. Desde o OS 2.5, o song position pointer (SPP) conta a partir do começo da song, e não do começo da scene, e assim o cursor de um DAW acompanha a song. Também no OS 2.5, o clock por BLE MIDI ficou mais estável (menos jitter, a oscilação no tempo). O guia só cita o BLE MIDI nessa nota de versão.\n- All sound off e active sensing: só envia. Reset all controllers, local on/off, all notes off e system reset: nem envia nem recebe.\nA tabela marca reset all controllers como não enviado, mas a configuração 141 reinicia os controladores MIDI quando o sequenciador para. O guia não diz se isso sai pela saída MIDI. Desde o OS 2.5, esse reset também zera o estado local de pitch bend e de mod wheel.",
       "comboIds": [],
       "sources": [
         {
@@ -1303,6 +1303,11 @@
           "page": "whats-new",
           "anchor": "midi-thru",
           "note": "Lista de melhorias de MIDI do OS 2.0: 'incoming pitch bend and mod wheel messages now affect sample playback'."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Lista do OS 2.5: blocos 'Sequencer and Performance' (reset all controllers), 'MIDI and sync' (identity pelo TRS) e 'improvements' (SPP e clock BLE)."
         }
       ],
       "provenance": "guide",
@@ -1311,7 +1316,7 @@
     {
       "id": "midi-settings",
       "title": "Configurações de MIDI (mid)",
-      "body": "Na página mid das configurações do sistema:\n- clk (clock): off (padrão), in (só recebe o clock) ou out (só envia o clock). Códigos 100 a 102.\n- chn (canal): all recebe em todos os canais e envia no canal 1; ch.1 a ch.16 recebem e enviam naquele canal; off só envia e recebe notas MIDI se o pad tiver um canal definido no SOUND EDIT. Códigos 110 a 127.\n- thr (thru): liga ou desliga o repasse do que entra para a saída (MIDI out e USB). Códigos 130 e 131. Caminho: [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on, [ENTER].\n- rst (reset): se os controladores MIDI são reiniciados quando o sequenciador para. Códigos 140 (off, padrão) e 141 (on).\nPara enviar notas a um aparelho externo, defina o canal MIDI do pad na página MIDI do sound edit: [X] muda o canal e [Y] muda a nota raiz.",
+      "body": "Na página mid das configurações do sistema:\n- clk (clock): off (padrão), in (só recebe o clock) ou out (só envia o clock). Códigos 100 a 102.\n- chn (canal): all recebe em todos os canais e envia no canal 1; ch.1 a ch.16 recebem e enviam naquele canal; off só envia e recebe notas MIDI se o pad tiver um canal definido no SOUND EDIT. Códigos 110 a 127.\n- thr (thru): liga ou desliga o repasse do que entra para a saída (MIDI out e USB). Códigos 130 e 131. Caminho: [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on, [ENTER].\n- rst (reset): se os controladores MIDI são reiniciados quando o sequenciador para. Códigos 140 (off, padrão) e 141 (on). Desde o OS 2.5, esse reset também zera o estado local de pitch bend e de mod wheel.\nPara enviar notas a um aparelho externo, defina o canal MIDI do pad na página MIDI do sound edit: [X] muda o canal e [Y] muda a nota raiz.",
       "comboIds": [
         "midi-clock-setting-path",
         "midi-thru-enable",
@@ -1335,6 +1340,11 @@
           "page": "whats-new",
           "anchor": "2.0.1",
           "note": "Nota do OS 2.0.1: 'pads only send and receive MIDI voice messages if a MIDI channel is assigned in SOUND EDIT'."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Lista do OS 2.5, bloco 'Sequencer and Performance': o reset all controllers também zera pitch bend e mod wheel locais."
         }
       ],
       "provenance": "guide",
@@ -1343,7 +1353,7 @@
     {
       "id": "sync-settings",
       "title": "Configurações de sync (syn)",
-      "body": "O K.O. II tem entrada e saída de sync para tocar junto com outros aparelhos (Pocket Operators, baterias eletrônicas antigas, outro K.O. II). Na página syn:\n- in (entrada): 8 (1/8 de nota), 16 (1/16 de nota, padrão) ou 24 (24 pulsos por semínima, sync24). Códigos 200 a 202.\n- out (saída): as mesmas três taxas, com 16 como padrão. Códigos 210 a 212.\nExemplos do guia: para sincronizar um Pocket Operator, use a taxa 8 (saída para ele, ou entrada vinda dele); para uma bateria eletrônica antiga com sync24, use 24 (cabo 3,5 mm para DIN sync; um cabo MIDI não funciona). Depois, aperte [PLAY] nos dois aparelhos. Para dois K.O. II, deixe os dois em 16 na entrada e na saída. Em seguida, ligue um cabo de 3,5 mm entre o sync out de um e o sync in do outro.\nEspecificações técnicas do sync: saída e entrada com sync de 8ª, 16ª ou 24 ppqn na ponta (tip) e start/stop no anel (ring); 3,3 V; entrada com nível máximo de 10 V.",
+      "body": "O K.O. II tem entrada e saída de sync para tocar junto com outros aparelhos (Pocket Operators, baterias eletrônicas antigas, outro K.O. II). Na página syn:\n- in (entrada): 8 (1/8 de nota), 16 (1/16 de nota, padrão) ou 24 (24 pulsos por semínima, sync24). Códigos 200 a 202.\n- out (saída): as mesmas três taxas, com 16 como padrão. Códigos 210 a 212.\nExemplos do guia: para sincronizar um Pocket Operator, use a taxa 8 (saída para ele, ou entrada vinda dele); para uma bateria eletrônica antiga com sync24, use 24 (cabo 3,5 mm para DIN sync; um cabo MIDI não funciona). Depois, aperte [PLAY] nos dois aparelhos. Para dois K.O. II, deixe os dois em 16 na entrada e na saída. Em seguida, ligue um cabo de 3,5 mm entre o sync out de um e o sync in do outro.\nEspecificações técnicas do sync: saída e entrada com sync de 8ª, 16ª ou 24 ppqn na ponta (tip) e start/stop no anel (ring); 3,3 V; entrada com nível máximo de 10 V. Desde o OS 2.5, a entrada de sync 16 ou 24 lida melhor com sinais de start/stop com ruído.",
       "comboIds": [
         "sync-setting-path",
         "system-code-entry"
@@ -1377,6 +1387,11 @@
           "page": "tech-specs",
           "anchor": null,
           "note": "A seção de especificações técnicas não tem id."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "everything-else",
+          "note": "Lista do OS 2.5, bloco 'MIDI and sync': entrada SYNC 16/24 com sinais de start/stop ruidosos."
         }
       ],
       "provenance": "guide",
