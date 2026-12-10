@@ -1,0 +1,1572 @@
+{
+ "about": "Status of every finding of research/full-review.json after the fix run on main. fixed: the commit that fixed it. skipped: the tutorial was already right, with the reason. deferred: what it waits for. stillOpen: what the finding still needs outside tutorial/content (schema, UI, tests or a note in next-steps.md); only its content part was applied. followUps: problems that the recheck found in the applied fixes, with the commit that solved each.",
+ "counts": {
+  "high": {
+   "fixed": 2,
+   "skipped": 0,
+   "deferred": 0
+  },
+  "medium": {
+   "fixed": 38,
+   "skipped": 0,
+   "deferred": 3
+  },
+  "low": {
+   "fixed": 178,
+   "skipped": 5,
+   "deferred": 13
+  }
+ },
+ "findings": {
+  "O-cross.conflicts:sound-edit-no-write-back-vs-crop": {
+   "priority": "high",
+   "status": "fixed",
+   "commit": "a58644c",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.drift:program-change-removed-2.0.2": {
+   "priority": "high",
+   "status": "fixed",
+   "commit": "a1c9e7b",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.conflicts:loop-diagram-xy-swapped": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "16f481b"
+  },
+  "S-pages.how-to-b:usb-conflictnote-misattributes-10-1": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "a20723e"
+  },
+  "S-pages.modes-a:edit-writeback-vs-crop-no-conflictnote": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "a58644c",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.drift:os-2.5-on-fix-only-features": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "fbae18d"
+  },
+  "S-pages.play-and-record-b:erase-note-step-provenance": {
+   "priority": "medium",
+   "status": "deferred",
+   "waitsFor": "Should erase-note-step stay 'guide' (gesture in play-and-record 9.2/9.3, detail flagged inline with 'Segundo o cheat sheet'), become 'cheatsheet', or be split into a guide combo plus a cs- combo? It is the same convention question as U005. The guide supports the gesture, so relabelling the whole combo would be wrong, and 'quick ERASE + pad removes only the current step' needs the device. Independent of the label, the action also describes the TRK variant from 9.6, so play-and-record#9.6-erase-undo could be added to its sources once the convention is set."
+  },
+  "S-pages.how-to-b:concept-resample-merges-two-recipes": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "a2e4550",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.whats-new-b:concepts-inferred-marked-guide": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "7a588ad",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.guide-conventions:group-key-icons-guide-image": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "822ab13"
+  },
+  "S-pages.hardware-overview:mic-functions-provenance-override": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "0cc2276"
+  },
+  "cheatsheet:fader-function-meanings-not-used-in-controls": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "611cab6",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.lessons:beat-left-playing-into-resample": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "9953938"
+  },
+  "S-pages.hardware-overview:fader-fx-send-provenance": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "1c08677"
+  },
+  "O-cross.lessons:commit-advice-contradicts-cenas-start": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "f074b9f"
+  },
+  "S-pages.functions-a:sample-delete-only-in-sound-menu": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "a9e7371"
+  },
+  "third-apps:backup-do-not-close-window": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "c5336f0"
+  },
+  "third-apps:sample-tool-library-workflow": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "5f076f2",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-b:samplear-usb-tip-lacks-ko2-output": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "e01e20d"
+  },
+  "S-pages.functions-b:loop-diagram-xy-conflict": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "16f481b"
+  },
+  "S-pages.get-started-b:note-interval-wording-no-conflictnote": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "d56adc7"
+  },
+  "S-pages.erase-drive+power-on:update-steps-beyond-guide": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "61fef29",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.get-started-b:samplear-usb-release-source": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "a20723e"
+  },
+  "S-pages.how-to-a:pocket-operator-plug-colors-vs-drawing": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "9a13a62",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-a:scenarios-cite-wrong-or-missing-how-to-section": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "49cdc36",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-a:som-longo-summary-first-two-pages": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "0bab9f3"
+  },
+  "S-pages.modes-a:tempo-match-warning-missing-in-scenario": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "95bef3c",
+   "note": "applied as revised by the reviewer"
+  },
+  "third-apps:format-scenario-no-backup-link": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "80c8995"
+  },
+  "third-apps:project-backup-switch-and-restore-steps": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "c5336f0"
+  },
+  "S-pages.how-to-b:icon-sample-mode-meaning-recording-only": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "fafefa0"
+  },
+  "S-pages.effects:situation-output-provenance": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "308d19a"
+  },
+  "S-pages.get-started-a:tocando-situation-icon-provenance": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "2a09d8d",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.hardware-overview:usb-situation-provenance-guide-image": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "2afe622"
+  },
+  "S-pages.modes-b:situations-tempo-metronome-song-provenance": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "470ce37"
+  },
+  "third-apps:sample-import-rules-and-errors": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "25a6992",
+   "note": "applied as revised by the reviewer",
+   "stillOpen": "Topics carry a single provenance field; the app-only sentences are flagged in the text and in a source note, but per-sentence provenance would need a schema change."
+  },
+  "cheatsheet:mute-group-toggle-and-one-per-group": {
+   "status": "deferred",
+   "priority": "medium",
+   "waitsFor": "a check on the device or a verifier correction; left out by decision 1 (plausible with no correction)"
+  },
+  "S-pages.play-and-record-b:erase-pattern-multi-group-cheatsheet": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "cd6449b"
+  },
+  "cheatsheet:guide-provenance-song-erase-sound-number": {
+   "priority": "medium",
+   "status": "deferred",
+   "waitsFor": "Items such as song-cut-scene, song-insert-scene and song-play mix a guide-backed gesture (modes 8.3.1) with one cheat-sheet sentence, and the Combo schema has no per-function provenance (only controls have it). Which convention do you want? (a) keep provenance 'guide' and rely on the inline 'Segundo o cheat sheet' wording, as now; (b) split each cheat-sheet sentence into a separate cs- combo with provenance 'cheatsheet' (new combos, coverage-exceptions and pointers to update); (c) add a per-sentence provenance field to the schema (code change). Relabelling the whole item as 'cheatsheet' would be wrong, because the main gesture is in the guide. The cut-keeps-the-scene fact needs the device either way."
+  },
+  "O-cross.lessons:keys-mode-left-on-after-lesson-3": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "443f580"
+  },
+  "S-pages.play-and-record-b:empurrar-nota-one-tick-direction": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "b82fe91"
+  },
+  "O-cross.lessons:destructive-file-steps-ignore-shared-samples": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "8a4e6d0",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-a:dois-ko2-how-to-set-16": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "49cdc36",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-b:drawing-only-displays-marked-guide": {
+   "priority": "medium",
+   "status": "fixed",
+   "commit": "82952e6"
+  },
+  "S-pages.buttons-and-combos:quiz-triplet-and-default-fader": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6b1c2fe"
+  },
+  "S-pages.functions-a:scenarios-chop-resample-handsfree-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bba9c4b",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.index:warranty-and-key-feel-note": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "7f40158",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.supreme:warranty-12-months-tactile-feedback": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "7f40158",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.tech-specs+warnings-warranty-fcc:warnings-page-not-covered": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "7f40158",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.drift:os-2.5-ou-2.6-hedge": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b4ecd9e"
+  },
+  "S-pages.functions-a:resample-protip-start-while-playing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bae2be5"
+  },
+  "S-pages.functions-b:timing-correct-offset-os-label": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b4ecd9e"
+  },
+  "S-pages.play-and-record-b:grp-display-sound-copy": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4bf59b6",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.system:combos-guide-1-sample-rate-codes-citation": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "47d5570"
+  },
+  "S-pages.whats-new-a:fresh-load-means-default-settings": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "df1bfa3"
+  },
+  "S-pages.effects:combo-context-output-settings": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "38b294b"
+  },
+  "S-pages.effects:os-badge-solo-and-beat-repeat": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "fbae18d"
+  },
+  "S-pages.erase-drive+power-on:format-citations-missing-erase-drive": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8b5adbc"
+  },
+  "S-pages.get-started-a:play-main-context-claims-not-in-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d125ed3"
+  },
+  "S-pages.modes-b:em-qualquer-modo-context-unsupported": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4ecd83b"
+  },
+  "S-pages.play-and-record-b:em-qualquer-momento-contexts": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8d8a36f"
+  },
+  "S-pages.play-and-record-b:fader-record-movement-context": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "26fd07e"
+  },
+  "S-pages.system:combos-guide-2-code-table-cited-to-12-how-to": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0f7c364"
+  },
+  "S-pages.whats-new-a:os-label-from-fix-lines": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "fbae18d"
+  },
+  "O-cross.drift:old-sample-stays-guide-backed": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0e27b68"
+  },
+  "S-pages.buttons-and-combos:interval-concept-list-conflict-note": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "31bf810"
+  },
+  "S-pages.how-to-a:tom-e-escala-conflictnote-source-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e2b9df4"
+  },
+  "S-pages.how-to-a:velocity-lo-low-conflictnote-gaps": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4afdf3f"
+  },
+  "S-pages.modes-a:sound-edit-every-page-uses-knobs": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c5eb6a0",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.whats-new-a:sample-tool-trim-points-and-bpm-detection": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b44a023"
+  },
+  "S-pages.workflow:project-vs-scene-tap-hold-cheatsheet-only": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e3be4f1",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.effects:traceability-controls-json": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "31b33ac"
+  },
+  "S-pages.guide-conventions:guide-conventions-anchor-null-note": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "ce73c0f"
+  },
+  "S-pages.hardware-overview:sync-midi-io-marks-no-drawing-cited": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5eba169",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.hardware-overview:sync-ring-signal-no-conflictnote": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "69cf0c1",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-a:controls-main-cites-no-how-to": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "15bf037"
+  },
+  "S-pages.modes-b:controls-pad-and-knob-citations-8-4": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "810b817"
+  },
+  "S-pages.play-and-record-a:pad-controls-missing-9-1-9-3-citations": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "810b817"
+  },
+  "S-pages.system:controls-screen-lok-cites-error-codes-section": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "15db65e"
+  },
+  "S-pages.whats-new-a:controls-cite-os-2.5-heading-only": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c7dd6b1"
+  },
+  "S-pages.whats-new-b:controls-main-sample-citation": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "58b24f1"
+  },
+  "cheatsheet:takeover-difference-not-reflected-in-controls": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "fd0a17b",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-a:lesson-keys-pad-transpose-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "92ae95a",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.buttons-and-combos:group-icon-lit-expect-uncited": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8242e93",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.whats-new-b:ir-posicao-2-display": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "042892f",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.workflow:cenas-lesson-commit-sources": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "92ca5ce",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-a:equal-length-drawing-pads-1-4-6-9": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "12281d9",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.guide-conventions:hold-sequence-legend-incomplete": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "9a3af7e",
+   "stillOpen": "tutorial/src/views/Atalhos.tsx has its own legend line that could get the same HOLD!/TAP! explanation; not changed here."
+  },
+  "S-pages.effects:display-expect-missing-drawn-screens": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "2922679",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.whats-new-b:efeitos-main-display-citation": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "2c8ccf7"
+  },
+  "cheatsheet:efeitos-lesson-punch-in-names-discover-by-ear": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "257e8d5"
+  },
+  "S-pages.erase-drive+power-on:power-switch-direction-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4b3d680"
+  },
+  "S-pages.erase-drive+power-on:usb-lesson-tip-charger-wording": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0b435d7"
+  },
+  "S-pages.get-started-b:four-on-the-floor-not-named-in-lesson": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "7479912"
+  },
+  "S-pages.hardware-overview:primeiro-beat-speaker-tip": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d913f5d",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-b:apagar-erro-warning-next-step": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "42b49cb"
+  },
+  "S-pages.whats-new-b:resample-compassos-citation": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "1a2c8df"
+  },
+  "S-oss-structure-limits:backup-restore-needs-same-device-model": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c5336f0"
+  },
+  "S-pages.functions-a:sample-tool-app-messages-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b1135a0"
+  },
+  "third-apps:chrome-152-and-edge-support": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "543b5e3"
+  },
+  "S-pages.functions-a:delete-gesture-press-not-hold": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "694845c"
+  },
+  "S-pages.effects:modes-fx-output-screens-empty": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "dcd86f5"
+  },
+  "S-pages.effects:traceability-modes-json": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "822a67e"
+  },
+  "S-pages.modes-a:crop-tri-crp-side-by-side": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4968d94"
+  },
+  "S-pages.modes-a:trim-zero-crossing-reason-inferred": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b66fa49",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-a:mode-items-screen-null-drawings-available": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "f8d7bb8"
+  },
+  "S-pages.play-and-record-a:modes-sources-missing-9-6-whats-new-arpeggio": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "541eb62"
+  },
+  "S-pages.system:modes-sistema-resumo-sources-and-code-range": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bc7123f"
+  },
+  "S-pages.whats-new-a:arpeggio-drawing-screen-unused": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "2ca95dc"
+  },
+  "oss-sound-sample-midi:sample-name-ascii-16-chars": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "9f205f7",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-a:quiz-time-playmode-tens-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d706d11"
+  },
+  "S-pages.functions-b:scenario-controls-missing-pad": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e0402bc"
+  },
+  "S-pages.functions-b:timing-steps-expect-null-fillable": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a659447"
+  },
+  "S-pages.get-started-b:baixo-melodia-step5-controls-incomplete": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b5393b8"
+  },
+  "S-pages.how-to-a:scenarios-settings-steps-no-expect": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6b594e1",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-a:time-sample-tempo-listening-display": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "95bef3c",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-b:mute-icon-drawing-vs-icon-map": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "08b327d",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-b:scenario-steps-expect-null-fillable-from-8-3-drawings": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "eed8db2"
+  },
+  "S-pages.play-and-record-a:pattern-length-conflictnote-gaps": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d80572d"
+  },
+  "S-pages.play-and-record-b:volume-do-grupo-fader-press": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5949579",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.system:lok-drawing-unused-in-scenario-and-mode": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "edb8db0",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.system:perdido-nos-menus-alternatives-in-one-step": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a5edb62"
+  },
+  "S-pages.whats-new-a:reverse-step-icons-from-drawing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e1221d0",
+   "note": "applied as revised by the reviewer"
+  },
+  "cheatsheet:daw-clock-setup-missing": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "Add a new card to the Conexões scenarios (for example 'Quero sincronizar com o computador (DAW)', provenance cheatsheet, text saying 'Segundo o cheat sheet', cited with hardware-overview 1.3 and system midi) with: USB-C cable to the computer; system codes 101 (K.O. II follows the DAW), 102 (K.O. II leads) or 100 (MIDI clock off); and, in the DAW, enable MIDI clock and transport for the K.O. II port? The finding is a missing card, not a wrong fact, and the author brief forbids creating new items. A cheat-sheet-only card also means the codes 101 and 102 apply only as the cheat sheet says; whether typing a code plus ENTER applies directly is a device question."
+  },
+  "cheatsheet:scenario-cards-still-missing-tempo-chop-punch-in": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bba9c4b",
+   "note": "applied as revised by the reviewer"
+  },
+  "third-apps:atualizar-provenance-unplug-and-usb": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "61fef29",
+   "note": "applied as revised by the reviewer"
+  },
+  "third-apps:update-failure-messages": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e279208"
+  },
+  "third-apps:windows-link-not-failure-only": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "28c023a"
+  },
+  "S-pages.effects:fx-params-shp-case": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0944313"
+  },
+  "S-pages.system:screen-error-codes-and-menu-labels-claims": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "37caa42"
+  },
+  "screen:keys-icon-caption-chromatic": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "ddff019",
+   "stillOpen": "modes.json#keys and controls.json#KEYS carry their own conflictNote for the same conflict; they could also name the caption (not changed here, outside this finding's item)."
+  },
+  "screen:segment-display-decimal-points": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8b19076",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.effects:situation-sidechain-page-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "cb5d38e"
+  },
+  "S-pages.functions-b:loop-drawings-play-icon": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "1ea6067",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-a:recording-situations-omit-main-icon": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "98b522f",
+   "note": "applied as revised by the reviewer"
+  },
+  "screen:trace-situations-and-controls-icons": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a089922"
+  },
+  "S-pages.apps:web-app-claims-cite-anchors-without-that-text": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bde5634"
+  },
+  "S-pages.effects:chorus-side-to-side": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "2cdeb28"
+  },
+  "S-pages.erase-drive+power-on:battery-drawing-orientation": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "835265f"
+  },
+  "S-pages.whats-new-a:midi-sync-changelog-facts-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0a1ef3d",
+   "note": "applied as revised by the reviewer"
+  },
+  "cheatsheet:cs-combos-not-linked-tempo-nudge-long-note": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "85c212d"
+  },
+  "S-pages.buttons-and-combos:em-qualquer-modo-unsourced": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "eb55d55",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-b:any-mode-context-unsupported": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "227f5e9"
+  },
+  "S-pages.how-to-b:midi-pad-empty-000-context-and-confirm": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a9aa482"
+  },
+  "S-pages.modes-a:traceability-combos-guide-1": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "46a9a57"
+  },
+  "S-pages.modes-b:cheatsheet-sentences-under-guide-provenance-main": {
+   "priority": "low",
+   "status": "skipped",
+   "reason": "Verdict is PLAUSIBLE and the correction calls it a convention gap: the combos, modes, controls, quiz and scenarios already attribute the cheat-sheet sentences in the text and conflictNote, and the guide-backed core gesture justifies provenance guide. Changing combo provenance or moving sentences to cs- combos is a project-wide rule that belongs to the combos lane (U053)."
+  },
+  "S-pages.modes-b:fader-level-group-vs-pattern-volume": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "98fcca0",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.whats-new-a:citations-point-elsewhere-lessons-combos": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8528703"
+  },
+  "S-pages.whats-new-b:chop-between-groups-order": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "1aac718",
+   "note": "applied as revised by the reviewer"
+  },
+  "cheatsheet:guide-provenance-sample-items": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "Verdict PLAUSIBLE, correction calls it a project-wide convention gap: each cheat-sheet sentence is already attributed inline and the core of each item is guide-backed. Waits for an owner decision on how mixed guide plus cheat-sheet items are tagged (split items, per-function overrides, or document inline attribution)."
+  },
+  "cheatsheet:os-missing-trim-position-display": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "9e5661c"
+  },
+  "cheatsheet:pattern-select-multi-group-offset-still-open": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a6eba84",
+   "note": "applied as revised by the reviewer"
+  },
+  "cheatsheet:sound-000-unassign-details-still-open": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5781b00",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-b:cheatsheet-sentences-under-guide-provenance-song": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "Items such as song-cut-scene, song-insert-scene and song-play mix a guide-backed gesture (modes 8.3.1) with one cheat-sheet sentence, and the Combo schema has no per-function provenance (only controls have it). Which convention do you want? (a) keep provenance 'guide' and rely on the inline 'Segundo o cheat sheet' wording, as now; (b) split each cheat-sheet sentence into a separate cs- combo with provenance 'cheatsheet' (new combos, coverage-exceptions and pointers to update); (c) add a per-sentence provenance field to the schema (code change). Relabelling the whole item as 'cheatsheet' would be wrong, because the main gesture is in the guide. The cut-keeps-the-scene fact needs the device either way."
+  },
+  "S-pages.modes-b:song-add-scene-new-vs-current-scene": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c9054e1"
+  },
+  "S-oss-structure-limits:sound-library-tabs-600-999": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "Should concepts#vaga-de-sample (and modes#sound) get a sentence saying that the EP Sample Tool groups slots 600-699 as LOOP, 700-799 as USER 1, 800-899 as USER 2 and 900-999 as SFX? The item is tagged provenance guide and the schema holds one provenance per item, so an app-only sentence would mix sources in a guide item (the same mixed-item convention left open in U063). The app reads its tabs from the device's /sounds metadata first and uses this table only as a fallback, so it is not settled whether the names come from the device or the app, and no source says what the device ships in 600-999. The alternative is to leave the tutorial at the guide's 1-599 list."
+  },
+  "S-pages.effects:concept-velocidade-punch-in-wording": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d909269"
+  },
+  "S-pages.hardware-overview:ep-sample-tool-resampler-wording": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "ccdf8a5",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.how-to-a:tom-e-escala-cheatsheet-under-guide-provenance": {
+   "priority": "low",
+   "status": "skipped",
+   "reason": "Verifier correction: only the scale list is cheat-sheet-only and the text already attributes it inline ('segundo o cheat sheet'); 'nota principal' for the key is ordinary music vocabulary and the cheat sheet also says X sets the root. The item mixes guide facts with one cheat-sheet detail, so no change of provenance."
+  },
+  "S-pages.modes-a:play-mode-drawings-oneshot-cut": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "f39420f",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-a:other-items-missing-9-x-citations": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4b9197c"
+  },
+  "S-pages.system:concepts-system-citations-wrong-section": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4eeae38"
+  },
+  "S-pages.whats-new-b:main-display-after-bar-10-wording": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "afa2e5e"
+  },
+  "S-pages.workflow:concepts-cite-wrong-workflow-anchor": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "11e4360"
+  },
+  "S-pages.workflow:song-reuse-drawing-only-and-derived-total": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6c14274"
+  },
+  "cheatsheet:other-scales-list-from-pre-2.5-codes": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e50de32"
+  },
+  "O-cross.drift:beat-repeat-name-guide-stated": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "9a50057"
+  },
+  "S-pages.guide-conventions:illustration-symbols-pads-knob-fader-hand": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "1e34454",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-a:traceability-controls-json": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8187c96"
+  },
+  "screen:controls-screen-fader-icon-in-use": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a26871c"
+  },
+  "S-pages.get-started-b:pattern-length-on-the-fly-bass-melody": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c769484"
+  },
+  "S-pages.play-and-record-a:keys-octave-direction-not-in-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0ba09af"
+  },
+  "S-pages.play-and-record-a:lesson-scenario-steps-expect-null-drawings": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "df2f834",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-b:abrir-compasso-hold-vs-together": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bae0535"
+  },
+  "S-pages.whats-new-b:sair-song-play-exits-editor": {
+   "status": "deferred",
+   "priority": "low",
+   "waitsFor": "a check on the device or a verifier correction; left out by decision 1 (plausible: the correction says only the device can settle it)"
+  },
+  "S-pages.functions-a:controls-do-not-match-step-text": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "74185c9"
+  },
+  "S-pages.modes-a:trim-y-end-vs-length": {
+   "status": "deferred",
+   "priority": "low",
+   "waitsFor": "a check on the device or a verifier correction; left out by decision 1 (plausible: the correction says the tutorial states nothing false; the 3.88 reading needs the device)"
+  },
+  "S-pages.whats-new-a:scissors-icon-also-marks-trim": {
+   "status": "deferred",
+   "priority": "low",
+   "waitsFor": "a check on the device or a verifier correction; left out by decision 1 (plausible with no correction)"
+  },
+  "S-pages.play-and-record-a:conhecer-painel-play-then-record-order": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "493f469"
+  },
+  "S-pages.effects:filter-xy-conflict-missing-in-items": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6a607bd"
+  },
+  "S-pages.effects:lesson-efeitos-unstated-behaviors-as-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "df6125a"
+  },
+  "S-pages.effects:off-meaning-from-cheatsheet-marked-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6c20f84"
+  },
+  "S-pages.get-started-a:fx-fader-max-drawing-not-taught": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "ddaa06a",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.lessons:free-time-carried-into-cenas": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d0a0d50",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-a:pattern-loops-claim-provenance-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4a8d180"
+  },
+  "S-pages.play-and-record-b:apagar-tocando-expect-icons": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5aff17c"
+  },
+  "S-pages.whats-new-a:undo-after-erase-not-cited": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "51f77a4",
+   "note": "applied as revised by the reviewer"
+  },
+  "screen:trace-lessons-gravar-editar-pattern": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "b9a6430"
+  },
+  "S-pages.erase-drive+power-on:power-on-all-icons-drawing": {
+   "priority": "low",
+   "status": "skipped",
+   "reason": "The tutorial is not wrong: it matches the guide text. The all-icons reading of the boot drawing is uncertain (it may only depict the screen layout) and the verdict calls it a hedged nice-to-have, so nothing is added."
+  },
+  "S-pages.get-started-a:sound-number-entry-release-cheatsheet-only": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "148d25e",
+   "note": "applied as revised by the reviewer"
+  },
+  "O-cross.lessons:resample-length-follows-group-d": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0342f4c",
+   "stillOpen": "Add the open question 'which group's pattern sets the default hands-free resample length' to research/next-steps.md (Facts that need the device)."
+  },
+  "S-pages.how-to-b:resample-lesson-inferred-steps-cite-guide": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5e5a500"
+  },
+  "S-pages.erase-drive+power-on:fmt-drawing-expect-missing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "47f7e5b"
+  },
+  "S-pages.functions-a:samplear-uncited-advice": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "72848be"
+  },
+  "S-pages.get-started-a:press-main-sound-cites-wrong-section-lessons": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c9ea2cb"
+  },
+  "S-pages.hardware-overview:achar-microfone-mic-press": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "The samplear step achar-microfone says 'Ache o microfone embutido [MIC]' but lists MIC with intent 'press', because the schema has no 'locate' intent. Do you prefer (a) keep the chip and the highlight of the mic on the panel and accept 'press' as a pointing convention, (b) add a 'locate' intent to schema.ts, or (c) drop the brackets and the control from this step, which removes the panel highlight? The citation (input-example drawing circles the mic) is correct and stays.",
+   "stillOpen": "Either add a non-press intent such as 'locate' to Intent in tutorial/src/content/schema.ts (and the UI that reads it), or accept the 'press' intent as a highlight-only convention."
+  },
+  "cheatsheet:mono-stereo-icons-called-deduction": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "8aef3af"
+  },
+  "S-pages.functions-a:cheatsheet-claims-inside-guide-items": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "Same convention question as cheatsheet:guide-provenance-sample-items; the correction says sources hold only guide anchors and the items are inline-attributed, so no per-item fix is due until the owner decides the rule for mixed items."
+  },
+  "S-pages.functions-a:sample-chop-modes-without-screen": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "f544294"
+  },
+  "S-pages.modes-a:midi-page-ch-number-not-in-drawing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c3299ff"
+  },
+  "S-pages.modes-a:midi-page-no-pointer-to-midi-chart": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d14c66e"
+  },
+  "S-pages.modes-a:sound-empty-display-underscores": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "dd0e1a9",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.modes-b:undo-drawing-new-pattern-icon-lit": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "2910c1b"
+  },
+  "S-pages.play-and-record-a:keys-scale-list-is-pre-2.5-menu": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e50de32"
+  },
+  "S-pages.system:system-open-drawings-fill-screen": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "07aabe2"
+  },
+  "S-pages.modes-b:shift-a-new-pattern-group-scope": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a55958e",
+   "note": "applied as revised by the reviewer",
+   "stillOpen": "Optionally list 'which group moves when SHIFT + A is pressed' under the device-only facts in research/next-steps.md (outside tutorial/content, not edited here)."
+  },
+  "third-apps:quiz-q097-vs-backup-content": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "98fc0d3"
+  },
+  "S-pages.get-started-a:press-main-play-cites-wrong-section-scenarios": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "74e52f0"
+  },
+  "S-pages.hardware-overview:scenario-line-in-sources-cheatsheet": {
+   "priority": "low",
+   "status": "skipped",
+   "reason": "The step already attributes the claim inline ('Segundo o cheat sheet, essas fontes só aparecem com um cabo ligado na entrada.'), as CONTENT.md asks. Sources hold guide sections only, so no cheat sheet entry is expected there; the verifier's correction says this is not a defect. The concept fonte-de-entrada uses the same attribution."
+  },
+  "S-pages.how-to-a:pocket-operator-function-vs-record-button": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "4c9055d"
+  },
+  "S-pages.how-to-b:teclado-midi-no-pointer-to-pad-channel": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e71fc66"
+  },
+  "S-pages.modes-a:traceability-lessons-scenarios": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "700b72d"
+  },
+  "S-pages.play-and-record-a:erase-while-playing-press-vs-hold": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "The guide words erasing a note during playback two ways: 9.2 says hold ERASE then press the pad, and 9.6 says hold ERASE and the pad while the pattern runs. The tutorial uses press (combo erase-note-playing, modes.json#erase, controls ERASE and PAD_*, quiz q-011) and hold (scenario notas-erradas, lessons primeiro-beat#apagar-erro, gravar-editar-pattern#apagar-tocando, baixo-e-melodia#ouvir-baixo, concept apagar). Should the tutorial teach hold (9.6, and the scenario already does), or keep press, or say both with a conflictNote naming 9.2 and 9.6? Whether a short press erases only the instant that passes under it cannot be settled from the sources and needs the device. The change touches about 20 items across lanes, so it needs one decision."
+  },
+  "S-pages.play-and-record-b:copiar-colar-pad-step-mode": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "9ae850d",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.play-and-record-b:erase-fader-drawings-unused": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "c45bf90"
+  },
+  "S-pages.system:scenarios-system-facts-uncited": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "682f3d4"
+  },
+  "S-pages.workflow:scenarios-missing-workflow-cites": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "d24fc99"
+  },
+  "cheatsheet:retake-same-slot-says-unknown": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "77a3695",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.effects:traceability-screen-json": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "ae6f6b5"
+  },
+  "S-pages.functions-a:lvl-thr-letters-not-confirmed": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "58f3cb6",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-b:screen-json-timing-loop-sources": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "46f52e6"
+  },
+  "S-pages.get-started-b:controls-screen-sources-omit-get-started": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "bbb9636"
+  },
+  "S-pages.guide-conventions:pad-blink-colour-red-vs-orange": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "f3853b5"
+  },
+  "S-pages.guide-conventions:time-code-view-not-on-device": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0093ee4"
+  },
+  "S-pages.play-and-record-b:snd-undo-claim": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "e14dde7"
+  },
+  "S-pages.system:lock-mode-prevent-vs-reset-no-conflictnote": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "0814225"
+  },
+  "screen:auto-save-icon-obsolete-no-conflictnote": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a68e670",
+   "note": "applied as revised by the reviewer"
+  },
+  "screen:icon-glosses-without-source": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "a6e06f5"
+  },
+  "S-pages.functions-a:mic-drawing-shows-mono-stereo-not-mic-icon": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "997d31c",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-a:rsp-display-uppercase-in-drawing": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "814233a",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.functions-b:timing-q-free-both-drawn": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "5d9609c"
+  },
+  "S-pages.how-to-a:sync-settings-topic-two-ko": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "3cd0062",
+   "note": "applied as revised by the reviewer"
+  },
+  "S-pages.index:box-contents-citation-and-image-provenance": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "217c363"
+  },
+  "S-pages.index:guide-version-label-2-6-vs-2-5": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "The guide header says 'user guide ver 2.6' but its newest what's-new section is 'os 2.5', and no page names an OS 2.6 change. Should the tutorial keep calling the guide 'OS 2.6' (CONTENT.md, the app header, three combos tagged os '2.5 ou 2.6'), or relabel it (for example 'guia ver 2.6, changelog até o OS 2.5')? The answer changes labels in CONTENT.md and src/App.tsx, outside the content files, and the sources cannot settle whether 2.6 is an OS release."
+  },
+  "S-pages.supreme:tech-specs-64mb-no-conflictnote": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "The Supreme page header says '64 mb sampler' (supreme.txt:3) and the index header says '128 mb sampler' (index.txt:2). The guide never says whether Supreme is another edition or an old label, so it is unclear whether this is a self-contradiction. Should tech-specs get a conflictNote (Portuguese, neutral: 'A página Supreme diz 64 MB no cabeçalho; as outras páginas dizem 128 MB, que seguimos. O guia não diz se é outra edição.') and the matching body sentence moved into it? Recommendation: add the neutral conflictNote, since the body already says the same; the Supreme source keeps anchor null (the header sits before id 'hero')."
+  },
+  "S-pages.system:defaults-110-130-420-only-in-cheatsheet": {
+   "priority": "low",
+   "status": "deferred",
+   "waitsFor": "The tutorial says correctly that the OS 2.6 guide marks no default for mid chn (110), mid thr (130) and seq lop (420); only the 2.5 cheat sheet marks 110, 130 and 420 as defaults. Do you want one cheat-sheet sentence in system-menu-map ('Segundo o cheat sheet (firmware 2.5), os padrões são all, thru off e loop da song off; o guia 2.6 não marca')? system.json topics carry a single provenance field, so the sentence would sit in a 'guide' topic, or the item would have to become 'cheatsheet' as a whole. Recommendation: skip it, since nothing in the tutorial is wrong and the default of 110/130/420 does not change what the player does."
+  },
+  "S-pages.system:midi-implementation-reset-controllers-no-conflictnote": {
+   "priority": "low",
+   "status": "skipped",
+   "reason": "The verifier's correction says the guide does not clearly say the reset is sent as a MIDI message, so this is at most a possible conflict. The body already states the chart mark, setting 141 and the open question about the MIDI output. A conflictNote would only change display, and the OS 2.5 fix ('also resets local pitch bend and mod wheel state') suggests the reset may be internal."
+  },
+  "S-pages.whats-new-a:stereo-20s-and-ful-inferred": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "fccdde8"
+  },
+  "S-pages.whats-new-b:midi-pitchbend-modwheel-running-status": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "28f7751"
+  },
+  "third-apps:other-apps-not-for-ko2": {
+   "priority": "low",
+   "status": "fixed",
+   "commit": "6e3965c",
+   "note": "applied as revised by the reviewer"
+  }
+ },
+ "needsDecision": {
+  "reference-html:erase-longer-hold-gloss": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "S-oss-structure-limits:ep133-memory-64-vs-128-mib": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "S-oss-structure-limits:project-holds-tempo-master-fx-fader-assignment": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:single-shared-mute-group": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "reference-html:concept-terms-off-glossary": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "reference-html:volume-knob-function": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "S-oss-structure-limits:commit-copies-patterns-single-source": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "third-visual:autosave-when-not-playing": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:sound-edit-value-ranges": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:midi-out-note-law-os261": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:release-default-play-through": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:daw-midi-clock-start-behaviour": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  },
+  "oss-sound-sample-midi:usb-audio-stereo-mix-only": {
+   "status": "deferred",
+   "waitsFor": "a provenance kind for community sources (open-source projects, reference tutorial, old guide)"
+  }
+ },
+ "followUps": [
+  {
+   "id": "lessons-01",
+   "severity": "medium",
+   "item": "lessons/efeitos.json#fader-fx-send",
+   "problem": "Commit 1c08677 (U019) dropped 'também fora do menu FX' from this step's expect",
+   "status": "fixed",
+   "commit": "a89e8fd"
+  },
+  {
+   "id": "lessons-02",
+   "severity": "medium",
+   "item": "lessons/cenas.json#armar-gravacao",
+   "problem": "The tip added by commit d0a0d50 (U091) has the learner press TIMING and then minus 'antes deste passo', and then the step itself presses RECORD",
+   "status": "fixed",
+   "commit": "46be89c"
+  },
+  {
+   "id": "lessons-03",
+   "severity": "medium",
+   "item": "lessons/resample.json#fonte-rsp-de-novo",
+   "problem": "Commit bae2be5 (U040) added the guide's pro-tip 'com o pattern tocando, vá direto para o sampling' to a step where the learner is already in SAMPLE mode with the beat stopped: the lesson stopped it on purpose in modo-main",
+   "status": "fixed",
+   "commit": "828091a"
+  },
+  {
+   "id": "language-05",
+   "severity": "low",
+   "item": "combos/guide-1.json#sample-resample-pattern",
+   "problem": "The rewritten guide tip leaves the English word 'sampling' untranslated ('vá direto para o sampling'), although the glossary has samplear and the mode is SAMPLE",
+   "status": "fixed",
+   "commit": "828091a"
+  },
+  {
+   "id": "quiz-01",
+   "severity": "medium",
+   "item": "quiz.json#q-103",
+   "problem": "q-103 and q-104 (inserted by fix 98fc0d3) point to the concept ep-sample-tool, but that concept says nothing about backup & restore, create local backup, restore factory content or typing overwrite",
+   "status": "fixed",
+   "commit": "80811f2"
+  },
+  {
+   "id": "quiz-02",
+   "severity": "medium",
+   "item": "quiz.json#q-068",
+   "problem": "q-032 and q-068 ask for the same goal in almost the same words but expect different answers",
+   "status": "fixed",
+   "commit": "f4ad81b"
+  },
+  {
+   "id": "duplicates-01",
+   "severity": "medium",
+   "item": "scenarios.json#refazer-sample",
+   "problem": "Two fixes (U021, U159) put contradictory claims into the same warning",
+   "status": "fixed",
+   "commit": "c32d6eb"
+  },
+  {
+   "id": "duplicates-02",
+   "severity": "medium",
+   "item": "scenarios.json#gravar-beat-num-pad",
+   "problem": "The new scenario step (U209) says the guide does not say whether pattern resampling stops on its own",
+   "status": "fixed",
+   "commit": "065cb5a"
+  },
+  {
+   "id": "duplicates-03",
+   "severity": "low",
+   "item": "controls.json#ERASE",
+   "problem": "U144 updated the system-settings summary in modes [sistema-resumo] to the display paths (seq, syn) and split the sync codes into 200–202 for in and 210–212 for out",
+   "status": "fixed",
+   "commit": "1eb5bcd"
+  },
+  {
+   "id": "language-06",
+   "severity": "low",
+   "item": "modes.json#sistema-resumo",
+   "problem": "The fix changed 'Em sync' to the screen string 'Em syn (sync)' and 'Em sequencer' to 'Em seq (sequencer)'",
+   "status": "fixed",
+   "commit": "1eb5bcd"
+  },
+  {
+   "id": "duplicates-04",
+   "severity": "low",
+   "item": "modes.json#live-record",
+   "problem": "U154 rewrote the pattern-length conflictNotes in the lesson and in the beat-curto scenario",
+   "status": "fixed",
+   "commit": "7643af2"
+  },
+  {
+   "id": "duplicates-05",
+   "severity": "low",
+   "item": "lessons/gravar-editar-pattern.json#intervalo-de-notas",
+   "problem": "U024 dropped the words \"intervalo maior/menor\" everywhere else, because guide sections 9.2 and 7.2 use them in opposite senses, and switched to \"mais/menos passos por compasso\"",
+   "status": "fixed",
+   "commit": "f16421d"
+  },
+  {
+   "id": "duplicates-06",
+   "severity": "low",
+   "item": "combos/guide-1.json#sample-usb-source",
+   "problem": "U017 changed concepts, controls, quiz and scenarios to tell the learner to pick \"ko2\", the name the guide gives for the audio output device",
+   "status": "fixed",
+   "commit": "7e1c4bd"
+  },
+  {
+   "id": "language-02",
+   "severity": "low",
+   "item": "modes.json#sistema-resumo",
+   "problem": "Item 'Travar e formatar ao ligar': the added screen text repeats the item text (appears for about 1 second) and writes LOK, while the item text writes lok",
+   "status": "fixed",
+   "commit": "64692e0"
+  },
+  {
+   "id": "language-07",
+   "severity": "low",
+   "item": "controls.json#GROUP_A",
+   "problem": "The added sentence names the group button without its token ('a tecla A'), and calls it 'tecla' right after 'O botão A' in the same item",
+   "status": "fixed",
+   "commit": "08dc9af"
+  },
+  {
+   "id": "language-12",
+   "severity": "low",
+   "item": "concepts.json#resample",
+   "problem": "The fix put a long parenthetical about OS 2.0.1 between two steps of the instruction sequence (press an empty pad ..",
+   "status": "fixed",
+   "commit": "2adc5c6"
+  },
+  {
+   "id": "lessons-04",
+   "severity": "low",
+   "item": "lessons/salvar-backup.json#escolher-pad-editar",
+   "problem": "Commit 8a4e6d0 (U020) added two texts to lesson 10 that pull in different directions",
+   "status": "fixed",
+   "commit": "7298f04"
+  },
+  {
+   "id": "quiz-03",
+   "severity": "low",
+   "item": "quiz.json#q-067",
+   "problem": "Fix 0ba09af hedged the octave direction everywhere, including q-067's explanation: the guide does not say which of [-] and [+] goes up",
+   "status": "fixed",
+   "commit": "06d81d1"
+  },
+  {
+   "id": "recheck-01",
+   "severity": "low",
+   "item": "modes.json#sound",
+   "problem": "Lead from a fast scanner, to verify: the EP Sample Tool file-name rules added to modes.json#sound (and to the backup lesson) say that characters outside ASCII become ? and that common symbols stay",
+   "status": "fixed",
+   "commit": "a644972"
+  },
+  {
+   "id": "recheck-02",
+   "severity": "low",
+   "item": "lessons/cenas.json#ir-posicao-2",
+   "problem": "Lead from a fast scanner, to verify: the step now has expect.display \"L.02\"",
+   "status": "fixed",
+   "commit": "22f2ea7"
+  },
+  {
+   "id": "language-01",
+   "severity": "low",
+   "item": "scenarios.json#proteger-projeto",
+   "problem": "The fix added an expect block whose text repeats the step text word for word, and it writes the screen string as LOK while the step text, two lines above, writes lok",
+   "status": "fixed",
+   "commit": "e593246"
+  },
+  {
+   "id": "language-03",
+   "severity": "low",
+   "item": "scenarios.json#formatar",
+   "problem": "The added expect text for step 3 repeats the step text: both say that FMT shows for about 10 seconds.",
+   "status": "fixed",
+   "commit": "41f126c"
+  },
+  {
+   "id": "language-04",
+   "severity": "low",
+   "item": "scenarios.json#desfazer-erro",
+   "problem": "The fix gave steps 1 and 2 the same expect text, which also repeats step 1's own text",
+   "status": "fixed",
+   "commit": "37c73a1"
+  },
+  {
+   "id": "language-08",
+   "severity": "low",
+   "item": "scenarios.json#fatiar-sample",
+   "problem": "Grammar: 'sobrescrever' needs a direct object, so 'um em que você aceite sobrescrever' does not parse",
+   "status": "fixed",
+   "commit": "142e172"
+  },
+  {
+   "id": "language-09",
+   "severity": "low",
+   "item": "scenarios.json#gravar-beat-num-pad",
+   "problem": "'as mãos livres ligadas' (literally 'the free hands switched on') is an odd phrase",
+   "status": "fixed",
+   "commit": "852dcd1"
+  },
+  {
+   "id": "language-10",
+   "severity": "low",
+   "item": "scenarios.json#tocar-punch-in-fx",
+   "problem": "A user-facing step writes the combination as 'FX+1' without control tokens",
+   "status": "fixed",
+   "commit": "a5e7234"
+  },
+  {
+   "id": "language-11",
+   "severity": "low",
+   "item": "scenarios.json#fatiar-sample",
+   "problem": "Step 4 packs three ideas into one step: choosing the number of slices, switching the chop type, and what each type is good for",
+   "status": "fixed",
+   "commit": "14c3f45"
+  },
+  {
+   "id": "recheck-03",
+   "severity": "low",
+   "item": "situations.json#usb",
+   "problem": "Lead from a fast scanner, to verify: the usb situation says the USB MIDI icon stays lit while the cable is connected and blinks with activity",
+   "status": "skipped",
+   "reason": "The lead is wrong. The icon map drawing 68b18e6515c8d9516a4fa88e, rendered and read, prints for USB MIDI the caption 'LIT WHEN USB IS CONNECTED, BLINKING WHEN THERE IS ACTIVITY', so the situation text is backed by the drawing and its provenance guide-image is right. The how-to text (notes from a USB MIDI keyboard) is a separate fact kept in the icon.usb-midi screen item. The situation's source note only mentions the lit-when-connected part; left alone as it does not change the claim."
+  }
+ ]
+}

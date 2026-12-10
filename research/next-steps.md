@@ -8,7 +8,9 @@ apply:
 - after each change run `npm test`, then `npm run build && npm run check`;
 - take your own headless screenshots of the views the check does not open.
 
-Finding ids in brackets point to `research/gaps-review.json`.
+Finding ids in brackets point to `research/gaps-review.json`. Section G lists what the fix run of
+`research/full-review.json` left open; its ids point to that file, and `research/full-review-status.json`
+has the status of every finding.
 
 ## E. Other UX
 
@@ -99,6 +101,81 @@ Place each next to the concept or mode it explains. The likely seam is an option
 - **Mind the ids:** screen items do not keep the inventory ids that `CONTENT.md` asks for, so map them
   first or record exceptions in `content/coverage-exceptions/`.
 
+## G. Open after the full-review fixes
+
+The fix run applied 218 of the 239 findings of `research/full-review.json`, skipped 5 where the tutorial
+was already right and deferred 16. A recheck of the applied fixes found 28 follow-up problems; 27 were
+fixed and one was a false lead. `research/full-review-status.json` has the commit, the reason or what is
+awaited for each finding id, and the follow-ups.
+
+### G1. One provenance per item, but two sources in the text
+[`cheatsheet:guide-provenance-song-erase-sound-number`,
+`S-pages.modes-b:cheatsheet-sentences-under-guide-provenance-song`,
+`S-pages.play-and-record-b:erase-note-step-provenance`, `cheatsheet:guide-provenance-sample-items`,
+`S-pages.functions-a:cheatsheet-claims-inside-guide-items`,
+`S-oss-structure-limits:sound-library-tabs-600-999`,
+`S-pages.system:defaults-110-130-420-only-in-cheatsheet`, `third-apps:sample-import-rules-and-errors`]
+- **Now:** many items are backed by the guide and carry one sentence from the cheat sheet or from an
+  official app. The sentence says so in the text ("Segundo o cheat sheet"), but the item's `provenance`
+  stays `guide`, because combos, concepts and topics hold a single provenance. Only control functions can
+  override it.
+- **Decide:** keep the inline attribution as the rule and write it into `tutorial/CONTENT.md`; or split
+  each such sentence into its own item (`cs-` combos); or allow a provenance per sentence, which is a
+  schema, UI and test change.
+- Two additions wait for the same answer: the EP Sample Tool tabs for sounds 600 to 999 (app), and the
+  defaults of codes 110, 130 and 420 (cheat sheet only).
+
+### G2. Decisions about wording and labels
+- **"OS 2.6" or "OS 2.5".** [`S-pages.index:guide-version-label-2-6-vs-2-5`] The guide header says
+  "ver 2.6" but its newest what's-new section is OS 2.5. The answer changes `tutorial/CONTENT.md`,
+  `src/App.tsx` and the combos tagged `2.5 ou 2.6`.
+- **64 MB on the Supreme page.** [`S-pages.supreme:tech-specs-64mb-no-conflictnote`] Whether `tech-specs`
+  gets a `conflictNote`. See also the needs-decision finding about the two board revisions.
+- **Erase while playing: press or hold the pad.** [`S-pages.play-and-record-a:erase-while-playing-press-vs-hold`]
+  The guide words it both ways (9.2 and 9.6) and the tutorial uses both. Pick one and apply it to the
+  combo, the mode item, the controls, the quiz, the scenario and three lesson steps.
+- **The MIC chip in `samplear#achar-microfone`.** [`S-pages.hardware-overview:achar-microfone-mic-press`]
+  The step only points at the microphone, but the schema has no intent for that, so it says `press`.
+  Accept it, add a `locate` intent (schema and UI), or drop the chip.
+- **A card for syncing with a DAW.** [`cheatsheet:daw-clock-setup-missing`] The facts are in the cheat
+  sheet only.
+
+### G3. Deferred until someone checks the device
+[`cheatsheet:mute-group-toggle-and-one-per-group`, `S-pages.whats-new-b:sair-song-play-exits-editor`,
+`S-pages.modes-a:trim-y-end-vs-length`, `S-pages.whats-new-a:scissors-icon-also-marks-trim`]
+Plausible findings whose verifier gave no correction, or said that only the device settles them. The
+questions are in "Facts that need the device" below.
+
+### G4. The needs-decision list
+The 13 findings under `needsDecision` rest on the open-source projects, the reference tutorial or the old
+guide PDF. They stay out until there is a provenance kind for community sources, which is a schema, UI and
+test change of its own.
+
+### G5. The OS 2.6 release notes
+They exist only on `teenage.engineering/downloads/ep-133`, which the mirror lacks. No finding depended on
+them. To use them, extend `sources/scraper/` and re-run it (needs network), then review the MIDI topics of
+`system.json` against them.
+
+### G6. Code that the fixes point to
+- `src/views/Atalhos.tsx` has its own reading legend; it could get the HOLD!/TAP! explanation that the
+  lesson step now has. [`S-pages.guide-conventions:hold-sequence-legend-incomplete`]
+- `modes.json#keys` and `controls.json#KEYS` carry the same conflict note as `icon.keys-mode` and could
+  name the icon-map caption too. This one is content, left out because it was outside the finding's item.
+  [`screen:keys-icon-caption-chromatic`]
+
+### G7. Display strings with or without dots
+The content writes pattern and scene readouts as `A.02` and `S.02`. The drawing transcriptions in
+`research/full-review/drawings.json` read `A02` and `S02`, with the decimal points unlit (for example
+drawings `659ea80cf9781fcc9bf7db7c` and `65567fb810a83aaf4eeecf55`). The dotted form was already in the
+content before the fix run and several fixes followed it. Check the drawings, or the device, and make all
+of them agree.
+
+### G8. What the recheck did not settle
+A fast model labelled 4,215 claims of the 358 edited items against the sections they cite: 3,781
+supported, 238 uncited, 161 in a section the item does not cite and 35 contradicted. Only the labels inside
+text that a fix wrote were read by hand, and almost all were limits of the check (icon-map captions exist
+only as an image; quiz items have no sources). The labels on text that no fix touched were not examined.
+
 ## Known limitations left on purpose
 
 - **Lessons:** the click feedback does not check order. "✓ Isso." appears once all the keys of the step
@@ -130,4 +207,13 @@ The guide does not settle these; check them on a K.O. II before changing the tex
 - the USB sampling gesture (press vs hold; the tutorial follows the newer hold);
 - whether cutting a song position keeps the scene (the tutorial follows the cheat sheet);
 - whether the 0.42 / 3.88 values in the trim drawing are on the display or only drawing labels;
-- whether MAIN stays lit while changing the octave in KEYS.
+- whether MAIN stays lit while changing the octave in KEYS;
+- which group's pattern sets the default length of a hands-free pattern resample;
+- which group gets the new pattern when SHIFT + A is pressed;
+- whether redoing a sample (SAMPLE again) discards the earlier take or leaves it in the library (the guide
+  text and the cheat sheet disagree; the tutorial gives both);
+- whether a pad can leave the mute group by pressing it again, and whether each group has a single mute
+  group (cheat sheet only);
+- whether PLAY in the song list editor also leaves the editor (cheat sheet only);
+- whether the scissors icon also lights for a trimmed sound that was never chopped;
+- which of minus and plus raises the octave in KEYS.
