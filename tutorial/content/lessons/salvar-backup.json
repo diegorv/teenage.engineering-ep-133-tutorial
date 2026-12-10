@@ -623,6 +623,24 @@
       "provenance": "guide"
     },
     {
+      "id": "usar-biblioteca-da-ferramenta",
+      "text": "Na biblioteca de samples do app, a ajuda do próprio app traz quatro dicas em inglês. \"drag & drop to upload samples\": arraste arquivos de áudio para a lista para enviá-los. \"drag & drop to assign sample\": arraste um sample da lista até um pad para atribuí-lo a ele. \"SPACE TO LISTEN\": a barra de espaço toca o sample. \"MOVE UP & DOWN WITH KEYBOARD ARROWS\": as setas do teclado sobem e descem na lista.",
+      "controls": [],
+      "tip": "Essas dicas foram lidas no próprio app, não no guia, e o app pode mudar. O guia, em functions 10.2, só manda usar a ferramenta e aponta para as instruções dela.",
+      "sources": [
+        {
+          "page": "functions",
+          "anchor": "10.2-sample-tool",
+          "note": "O guia só manda usar a ferramenta e aponta para as instruções do app; os textos citados vêm da ajuda do app (EP Sample Tool)."
+        },
+        {
+          "page": "apps",
+          "anchor": "ep-sample-tool"
+        }
+      ],
+      "provenance": "app"
+    },
+    {
       "id": "backup-projetos",
       "text": "Backup: o guia não descreve, mas o próprio EP Sample Tool tem. Clique em backup & restore e escolha create local backup: todos os samples e projetos vão para um arquivo .pak no computador. Para trazer tudo de volta, use restore local backup com esse arquivo.",
       "controls": [],
