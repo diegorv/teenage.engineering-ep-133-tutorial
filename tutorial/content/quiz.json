@@ -642,7 +642,7 @@
     "wrong": [
       "Segurando SHIFT e SOUND por 2 segundos",
       "Dando commit antes de desligar",
-      "Só pelo EP Sample Tool, no computador"
+      "Só fazendo um backup no EP Sample Tool, a cada vez"
     ],
     "explanation": "Segurar SHIFT e SOUND por 2 segundos salva as edições de um som no sound edit, não o projeto."
   },
@@ -701,5 +701,29 @@
       "Só nos tercinados, 1/8T e 1/16T",
       "Só em 1/32"
     ]
+  },
+  {
+    "id": "q-103",
+    "question": "Você quer guardar no computador uma cópia de todos os samples e projetos do K.O. II. O que você faz?",
+    "conceptId": "ep-sample-tool",
+    "answer": "No EP Sample Tool, em backup & restore, escolhe create local backup",
+    "wrong": [
+      "Segura SHIFT e SOUND por 2 segundos",
+      "Dá commit no projeto",
+      "Formata a memória ao ligar, com SHIFT e ERASE"
+    ],
+    "explanation": "O EP Sample Tool salva todos os samples e projetos num arquivo .pak no computador. O guia não descreve esse backup; ele vem do próprio app."
+  },
+  {
+    "id": "q-104",
+    "question": "No EP Sample Tool, você escolhe restore factory content. O que o app avisa antes de confirmar?",
+    "conceptId": "ep-sample-tool",
+    "answer": "Que vai apagar todo o conteúdo do aparelho e sobrescrevê-lo com o de fábrica, e você precisa digitar overwrite",
+    "wrong": [
+      "Que só os sons de fábrica voltam e os seus projetos ficam como estão",
+      "Nada: ele restaura sem pedir confirmação",
+      "Que você precisa segurar SHIFT e ERASE no aparelho para confirmar"
+    ],
+    "explanation": "O app pergunta se você quer apagar de forma permanente todo o conteúdo e sobrescrevê-lo com o conteúdo de fábrica, e só segue depois que você digita overwrite. Se quiser guardar seus projetos, faça antes um create local backup."
   }
 ]
