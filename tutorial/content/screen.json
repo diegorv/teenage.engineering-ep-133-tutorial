@@ -2379,7 +2379,7 @@
     "id": "msg.fx-names",
     "kind": "message",
     "name": "OFF / DLY / RVB / DST / CHO / FLT / CMP",
-    "meaning": "Nomes dos efeitos na página FX: OFF (desligado), delay, reverb, distortion, chorus, filter e compressor. No desenho do chorus (6557d7fa465b920b145a55c9) o caractere do meio parece um X; CHO é a leitura provável.",
+    "meaning": "Nomes dos efeitos na página FX: OFF (efeito desligado, segundo o cheat sheet; o guia só mostra OFF no desenho), delay, reverb, distortion, chorus, filter e compressor. No desenho do chorus (6557d7fa465b920b145a55c9) o caractere do meio parece um X; CHO é a leitura provável.",
     "when": "Em [FX], [-] e [+] percorrem os efeitos.",
     "sources": [
       {

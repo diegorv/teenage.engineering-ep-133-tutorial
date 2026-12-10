@@ -2162,7 +2162,7 @@
           "icons": [
             "icon.fx-mode"
           ],
-          "text": "O ícone FX acende. No desenho do guia o visor mostra OFF ao entrar: nenhum efeito escolhido."
+          "text": "O ícone FX acende. No desenho do guia o visor mostra OFF ao entrar. Segundo o cheat sheet, OFF é o efeito mestre desligado."
         }
       },
       {
@@ -2261,7 +2261,7 @@
         ]
       },
       {
-        "text": "Aperte [FX] e olhe o visor. Se mostrar OFF, o efeito está desligado: aperte [-] ou [+] até um efeito, por exemplo DLY.",
+        "text": "Aperte [FX] e olhe o visor. Se mostrar OFF, o efeito está desligado (segundo o cheat sheet): aperte [-] ou [+] até um efeito, por exemplo DLY.",
         "controls": [
           {
             "control": "FX",
@@ -2280,7 +2280,7 @@
           "icons": [
             "icon.fx-mode"
           ],
-          "text": "OFF: nenhum efeito escolhido."
+          "text": "OFF: efeito mestre desligado, segundo o cheat sheet."
         }
       },
       {

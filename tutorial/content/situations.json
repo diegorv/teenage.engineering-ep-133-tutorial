@@ -348,7 +348,7 @@
       "icons": [
         "icon.fx-mode"
       ],
-      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Sem efeito, ele mostra OFF."
+      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Com o efeito desligado, ele mostra OFF (segundo o cheat sheet)."
     },
     "sources": [
       {
