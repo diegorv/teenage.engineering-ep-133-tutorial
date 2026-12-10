@@ -1474,7 +1474,7 @@
     "kind": "readout",
     "name": "Visão de código de tempo (convenção do guia)",
     "meaning": "Nas ilustrações do guia, quando uma célula mostra a visão de código de tempo, a função dessa visão vem descrita abaixo da célula. Os ícones acesos no visor em certos casos aparecem numa barra no topo da ilustração.",
-    "when": "Só vale para ler as ilustrações do guia. Não é algo que aparece no aparelho.",
+    "when": "A convenção só vale para ler as ilustrações do guia. A visão que a célula mostra é o visor de três caracteres do aparelho, como o 1.2.1 do desenho (veja \"Posição 1.1.1\").",
     "sources": [
       {
         "page": "guide-conventions",
