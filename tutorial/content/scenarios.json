@@ -540,7 +540,14 @@
             "control": "GROUP_A",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "A.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra A.02 (grupo A, pattern 02); o seu número pode ser outro."
+        }
       },
       {
         "text": "Grave nele como de costume.",
@@ -3191,7 +3198,14 @@
             "control": "MAIN",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia, depois do commit o visor mostra S.02, a scene nova."
+        }
       },
       {
         "text": "Na scene nova, mude o que quiser: grave por cima, troque o pattern de um grupo (segure o grupo e aperte [-] ou [+]) ou peça um pattern vazio com [SHIFT] + [A].",
@@ -3265,7 +3279,14 @@
             "control": "MAIN",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia, depois do commit o visor mostra S.02, a scene nova."
+        }
       },
       {
         "text": "Mexa à vontade na cópia.",
@@ -3285,7 +3306,15 @@
               "PLUS"
             ]
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       }
     ],
     "comboIds": [
@@ -3328,7 +3357,15 @@
               "PLUS"
             ]
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       },
       {
         "text": "Ou segure [MAIN] e digite o número da scene nos pads.",
@@ -3341,7 +3378,15 @@
             "control": "PAD_DIGIT",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       }
     ],
     "warning": "Toque os números rápido. Segundo o cheat sheet, segurar um pad de 1 a 9 com [MAIN] troca de projeto, não de scene.",
@@ -3387,7 +3432,15 @@
               "PLUS"
             ]
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       },
       {
         "text": "Jeito seguro: segure [SHIFT] e aperte [A] para achar o próximo pattern vazio e grave nele. O pattern antigo continua guardado.",
@@ -3400,7 +3453,14 @@
             "control": "GROUP_A",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "A.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra A.02 (grupo A, pattern 02); o seu número pode ser outro."
+        }
       },
       {
         "text": "Jeito direto: segure [ERASE] e os grupos ([A] a [D]) até PTN piscar no visor. Isso apaga os patterns atuais desses grupos.",
@@ -3463,7 +3523,15 @@
               "PLUS"
             ]
           }
-        ]
+        ],
+        "expect": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       },
       {
         "text": "Segure [ERASE] e [MAIN] por 2 segundos.",
@@ -3520,7 +3588,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "L.01",
+          "text": "O visor mostra a posição atual da song."
+        }
       },
       {
         "text": "Escolha a scene da posição atual: segure [SHIFT] e aperte [-] ou [+]. Na primeira vez, a lista tem uma scene só.",
@@ -3732,7 +3804,14 @@
     "steps": [
       {
         "text": "Olhe o visor: se o guarda-chuva estiver aceso, dá para desfazer a última ação.",
-        "controls": []
+        "controls": [],
+        "expect": {
+          "icons": [
+            "icon.mode-main",
+            "icon.umbrella"
+          ],
+          "text": "O guarda-chuva acende quando existe algo para desfazer."
+        }
       },
       {
         "text": "Segure [SHIFT] e aperte [B].",
@@ -3745,7 +3824,14 @@
             "control": "GROUP_B",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "icons": [
+            "icon.mode-main",
+            "icon.umbrella"
+          ],
+          "text": "O guarda-chuva acende quando existe algo para desfazer."
+        }
       },
       {
         "text": "Se o erro foi gravar notas a mais, você também pode apagá-las pelo pad (veja “Gravei notas erradas num pad”).",
