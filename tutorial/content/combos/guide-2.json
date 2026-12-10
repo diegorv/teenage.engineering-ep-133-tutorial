@@ -1171,7 +1171,7 @@
         "intent": "slide"
       }
     ],
-    "context": "Tocando e gravando",
+    "context": "Gravando o beat, ou passo a passo",
     "action": "Segure [RECORD] e mova o fader para gravar o movimento dele no beat. Passo a passo: segure [RECORD] e mova o fader para gravar a posição dele no passo atual. Essa posição fica gravada (é fixa, não momentânea).",
     "category": "fader",
     "sources": [
