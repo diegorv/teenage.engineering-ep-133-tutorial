@@ -1309,7 +1309,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O texto de play-and-record 9.6 diz para segurar [ERASE] + [FADER] e o pad do parâmetro; o desenho mostra primeiro o pad e depois [ERASE] + [FADER]. A ordem exata não é decisiva.",
+    "conflictNote": "O texto de play-and-record 9.6 diz para segurar [ERASE] + [FADER] e o pad do parâmetro; o desenho mostra primeiro o pad e depois [ERASE] + [FADER]. Seguimos o texto, que manda segurar [ERASE] e [FADER] e depois apertar o pad. O guia não diz se a ordem importa.",
     "inventoryIds": [
       "fader-erase-individual"
     ]
