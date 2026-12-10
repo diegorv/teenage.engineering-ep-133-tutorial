@@ -420,6 +420,11 @@
         {
           "page": "functions",
           "anchor": "10.1-sample"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "2.0.1",
+          "note": "fix: in hands-free sampling, prevent changing the fixed recording length using (plus) / (minus) after recording has started"
         }
       ],
       "provenance": "guide"
