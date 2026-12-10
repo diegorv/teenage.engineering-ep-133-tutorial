@@ -1100,6 +1100,10 @@
       {
         "page": "effects",
         "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4.1-note-repeat"
       }
     ],
     "provenance": "guide",
