@@ -7,6 +7,7 @@ const GROUP_TITLE: Record<Scenario["group"], string> = {
   gravar: "Gravar e regravar",
   som: "Som e sample",
   efeitos: "Efeitos",
+  conexoes: "Ligar a outros aparelhos",
   scenes: "Scenes e song",
   desfazer: "Desfazer e apagar",
   ajustes: "Ajustes do aparelho",

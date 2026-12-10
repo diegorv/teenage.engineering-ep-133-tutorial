@@ -2537,6 +2537,532 @@
     "provenance": "guide"
   },
   {
+    "id": "dois-ko2",
+    "group": "conexoes",
+    "title": "Quero tocar dois K.O. II juntos",
+    "summary": "Um cabo de 3,5 mm do sync out de um K.O. II ao sync in do outro deixa os dois no mesmo andamento. O guia também mostra dois K.O. II ligados ao K.O. Sidekick, numa montagem portátil para produzir e tocar ao vivo.",
+    "steps": [
+      {
+        "text": "Nos dois aparelhos, o sync de entrada e o de saída precisam estar em 16 (1/16 de nota). É o padrão. Para conferir, segure [SHIFT], aperte [ERASE], vá até syn com [-] e [+] e aperte [ENTER].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "syn",
+          "text": "Página de sync das configurações do sistema; dentro dela ficam in e out."
+        }
+      },
+      {
+        "text": "Ligue um cabo de 3,5 mm do sync out [SYNC] de um K.O. II ao sync in do outro. No painel, I marca a entrada e O marca a saída.",
+        "controls": [
+          {
+            "control": "SYNC",
+            "intent": "plug"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "system-settings-open",
+      "sync-setting-path"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.4-sync-two-koii-units"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "output-example",
+        "note": "Exemplo de saída 6: dois K.O. II ligados ao K.O. Sidekick. Os exemplos de saída dividem o mesmo id."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "pocket-operator",
+    "group": "conexoes",
+    "title": "Quero sincronizar com um Pocket Operator",
+    "summary": "Os dois tocam no mesmo andamento com sync de 1/8 de nota. Escolha quem comanda: o K.O. II (passos 1 a 4) ou o Pocket Operator (passos 5 a 7).",
+    "steps": [
+      {
+        "text": "K.O. II comanda: ligue um cabo de 3,5 mm do sync out [SYNC] do K.O. II à entrada do lado esquerdo do Pocket Operator.",
+        "controls": [
+          {
+            "control": "SYNC",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No Pocket Operator, aperte o botão de função (embaixo do knob da direita) e o botão de BPM até a tela mostrar SY2. Assim ele escuta o sync na entrada e manda o som estéreo pela saída.",
+        "controls": []
+      },
+      {
+        "text": "No K.O. II, segure [SHIFT], aperte [ERASE] e vá em syn → out → 8 com [-] e [+], apertando [ENTER] em cada um.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "8",
+          "text": "Sync out em 8: o K.O. II manda um pulso a cada 1/8 de nota."
+        }
+      },
+      {
+        "text": "Aperte play no Pocket Operator e depois [PLAY] no K.O. II.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Pocket Operator comanda: use um cabo de 3,5 mm estéreo (TRS) para dois mono (TS). A ponta estéreo vai na saída do Pocket Operator. O canal direito (anel, vermelho nos cabos da TE) vai na [INPUT] do K.O. II e o esquerdo (ponta, marrom ou branco) no sync in [SYNC].",
+        "controls": [
+          {
+            "control": "INPUT",
+            "intent": "plug"
+          },
+          {
+            "control": "SYNC",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No Pocket Operator, escolha SY1 do mesmo jeito. No K.O. II, segure [SHIFT], aperte [ERASE] e vá em syn → in → 8, apertando [ENTER] em cada um.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "8",
+          "text": "Sync in em 8: o K.O. II segue o pulso de 1/8 de nota do Pocket Operator."
+        }
+      },
+      {
+        "text": "Aperte play no Pocket Operator e depois [PLAY] no K.O. II. Como o som do Pocket Operator entra pela entrada de áudio, dá para passar nele os efeitos do K.O. II.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "system-settings-open",
+      "sync-setting-path"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.5-sync-a-pocket-operator-to-koii"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.6-sync-koii-to-a-pocket-operator "
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "bateria-antiga",
+    "group": "conexoes",
+    "title": "Quero sincronizar com uma bateria eletrônica antiga",
+    "summary": "O guia indica o sync24 para baterias eletrônicas antigas. O K.O. II recebe ou manda esse sync pela entrada e saída de sync.",
+    "steps": [
+      {
+        "text": "Ligue o sync out da bateria eletrônica ao sync in [SYNC] do K.O. II. Algumas máquinas usam DIN sync: aí é preciso um cabo de 3,5 mm para DIN sync. Um cabo MIDI não funciona.",
+        "controls": [
+          {
+            "control": "SYNC",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT], aperte [ERASE] e vá em syn → in → 24 com [-] e [+], apertando [ENTER] em cada um.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "24",
+          "text": "Sync in em 24: o K.O. II segue o sync24 da máquina."
+        }
+      },
+      {
+        "text": "Aperte play na bateria eletrônica e [PLAY] no K.O. II ao mesmo tempo.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para o K.O. II comandar a bateria, faça o contrário: ligue o sync out [SYNC] do K.O. II ao sync in da máquina e escolha syn → out → 24.",
+        "controls": [
+          {
+            "control": "SYNC",
+            "intent": "plug"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "system-settings-open",
+      "sync-setting-path"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "teclado-midi",
+    "group": "conexoes",
+    "title": "Quero tocar o K.O. II com um teclado MIDI",
+    "summary": "As notas do teclado tocam os pads. Com [KEYS], um pad só vira um instrumento ao longo do teclado.",
+    "steps": [
+      {
+        "text": "Ligue o teclado na entrada [MIDI]. Se o teclado tem MIDI DIN, use um cabo de 3,5 mm estéreo (TRS) para MIDI DIN. Se ele tem MIDI TRS, basta um cabo de 3,5 mm TRS.",
+        "controls": [
+          {
+            "control": "MIDI",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Teclado USB não liga direto: ele precisa de um host MIDI no meio, normalmente um computador ligado pelo USB-C ou uma caixinha host MIDI.",
+        "controls": []
+      },
+      {
+        "text": "Toque o teclado. As notas disparam os pads.",
+        "controls": [],
+        "expect": {
+          "icons": [
+            "icon.midi-activity"
+          ],
+          "text": "Quando o K.O. II recebe notas, acende o ícone MIDI ou o USB, conforme a entrada usada."
+        }
+      },
+      {
+        "text": "Para tocar bateria e melodia ao mesmo tempo, ajuste o teclado para o canal MIDI do pad.",
+        "controls": []
+      },
+      {
+        "text": "Para tocar um pad só, transposto ao longo do teclado, aperte [KEYS].",
+        "controls": [
+          {
+            "control": "KEYS",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "keys-midi-keyboard-single-pad"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.8-control-koii-with-a-midi-keyboard"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "tocar-synth-externo",
+    "group": "conexoes",
+    "title": "Quero que o K.O. II toque um synth externo",
+    "summary": "Cada pad pode mandar as suas notas por MIDI num canal. O que você toca ou grava nesse pad vai para o synth.",
+    "steps": [
+      {
+        "text": "Ligue o synth na saída [MIDI] (cabo de 3,5 mm TRS para MIDI DIN, ou TRS direto se o synth tiver MIDI TRS). Synth USB liga pelo [USB] com um cabo USB-C.",
+        "controls": [
+          {
+            "control": "MIDI",
+            "intent": "plug"
+          },
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [SOUND] para entrar no SOUND EDIT. Escolha um pad e vá com [-] e [+] até a página midi.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Gire [X] para escolher o canal MIDI para onde o pad manda as notas.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Gire [Y] para a nota raiz MIDI, para combinar com a nota raiz do sample.",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Pronto: as notas que você tocar ou gravar nesse pad vão para o synth nesse canal.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Dica do guia: segure [SOUND] e digite [0] [0] [0] para deixar o pad vazio. Assim ele guarda só o MIDI e não ocupa vozes do K.O. II.",
+        "controls": [
+          {
+            "control": "SOUND",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_0",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_0",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_0",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para mandar ou receber o andamento pelo MIDI, segure [SHIFT], aperte [ERASE] e vá em mid → clk com [-], [+] e [ENTER]. Escolha off, in ou out.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "ERASE",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "PAD_ENTER",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "sound-edit-enter",
+      "sound-edit-change-page",
+      "midi-channel-knob",
+      "midi-root-note-knob",
+      "midi-pad-empty-000",
+      "system-settings-open",
+      "midi-clock-setting-path"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fones-caixa",
+    "group": "conexoes",
+    "title": "Onde ligo fones, caixa de som ou o computador",
+    "summary": "O som sai pela [OUTPUT] (cabo estéreo de 3,5 mm) ou pelo [USB]. A [INPUT] é só para o som que entra.",
+    "steps": [
+      {
+        "text": "Fones de ouvido ou caixa de som: ligue direto na saída [OUTPUT].",
+        "controls": [
+          {
+            "control": "OUTPUT",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Mesa de som ou placa de áudio: também pela [OUTPUT], com um cabo estéreo de 3,5 mm.",
+        "controls": [
+          {
+            "control": "OUTPUT",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Computador: ligue pelo [USB] com um cabo USB-C para tocar e gravar o som do K.O. II direto no computador.",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Celular para samplear vai na entrada [INPUT], não na saída. O card “Quero samplear do celular ou de um synth” mostra como.",
+        "controls": [
+          {
+            "control": "INPUT",
+            "intent": "plug"
+          }
+        ]
+      }
+    ],
+    "comboIds": [],
+    "sources": [
+      {
+        "page": "hardware-overview",
+        "anchor": "inputs-outputs"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "output-example",
+        "note": "Exemplos de saída 3 a 5: fones, caixa de som e computador pelo USB. Os exemplos de saída dividem o mesmo id."
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "input-example"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "criar-scene",
     "group": "scenes",
     "title": "Como crio uma scene nova?",
