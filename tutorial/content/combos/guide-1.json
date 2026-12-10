@@ -813,6 +813,11 @@
       {
         "page": "system",
         "anchor": "12-how-to"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de códigos: 500, 501 e 502 (taxa de gravação)."
       }
     ],
     "provenance": "guide",
