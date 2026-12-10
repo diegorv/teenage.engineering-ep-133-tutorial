@@ -3800,6 +3800,10 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
       }
     ],
     "provenance": "guide"

@@ -162,6 +162,10 @@
       {
         "page": "modes",
         "anchor": "8.4-tempo"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
       }
     ],
     "provenance": "guide"
