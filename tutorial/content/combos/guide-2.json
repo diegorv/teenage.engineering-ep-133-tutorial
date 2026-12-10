@@ -1197,10 +1197,9 @@
         "intent": "press"
       }
     ],
-    "context": "Parado (não funciona durante a reprodução)",
+    "context": "Parado (desde o OS 2.5, não funciona durante a reprodução)",
     "action": "Aperte [SHIFT] e [FADER] para voltar a posição virtual do fader ao valor padrão em todos os parâmetros do grupo atual (o visor mostra RES). Apertar de novo desfaz o reset (o visor mostra SET).",
     "category": "fader",
-    "os": "2.5",
     "sources": [
       {
         "page": "play-and-record",
@@ -1898,9 +1897,8 @@
       }
     ],
     "context": "Tocando",
-    "action": "Segure [FX] e aperte o botão de um grupo para deixar só esse grupo tocando (solo). Segure vários grupos para fazer solo de vários. O grupo também passa a ser o grupo ativo para edição.",
+    "action": "Segure [FX] e aperte o botão de um grupo para deixar só esse grupo tocando (solo). Segure vários grupos para fazer solo de vários. Desde o OS 2.5, o grupo também passa a ser o grupo ativo para edição.",
     "category": "fx",
-    "os": "2.5",
     "sources": [
       {
         "page": "effects",
@@ -2231,7 +2229,6 @@
     "context": "Tocando",
     "action": "Segure [FX] e aperte o pad [1] para usar o punch-in FX beat repeat (repetição da batida). As notas de versão do guia citam essa combinação como 'FX+1'.",
     "category": "fx",
-    "os": "2.5",
     "sources": [
       {
         "page": "whats-new",
