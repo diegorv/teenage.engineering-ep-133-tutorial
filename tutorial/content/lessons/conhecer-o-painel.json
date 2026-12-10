@@ -1,0 +1,258 @@
+{
+  "id": "conhecer-o-painel",
+  "order": 1,
+  "title": "Conhecer o painel",
+  "level": 1,
+  "goal": "Antes do primeiro beat, você vai conhecer o painel: os três modos, os grupos, os pads, os botões − e +, o SHIFT, os knobs, o fader e o play.",
+  "minutes": 3,
+  "prerequisites": [
+    "Nada: o tour é feito no desenho ao lado."
+  ],
+  "steps": [
+    {
+      "id": "como-ler",
+      "text": "Este tour é feito no desenho ao lado: clique em cada controle que acender. Se tiver o K.O. II por perto, acompanhe olhando para ele. Nas lições, \"aperte\" quer dizer tocar e soltar, e \"segure\" quer dizer manter apertado. Quando dois controles vêm ligados por +, é uma combinação: os dois juntos. Quando vêm ligados por uma seta, é uma sequência: um depois do outro.",
+      "controls": [],
+      "sources": [
+        {
+          "page": "guide-conventions",
+          "anchor": null,
+          "note": "Convenções: single press, hold, combination press e sequence press."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "main",
+      "text": "Aperte [MAIN]. O K.O. II tem três modos principais: SOUND, MAIN e TEMPO. O MAIN é a sua página inicial, o lugar para onde você sempre volta: daqui você cuida dos projetos, scenes e patterns, monta a song, grava e toca ao vivo.",
+      "controls": [
+        {
+          "control": "MAIN",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "No aparelho, MAIN acende no visor.",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main"
+        },
+        {
+          "page": "modes",
+          "anchor": null,
+          "note": "O guia diz que o aparelho funciona em três modos principais: SOUND, MAIN e TEMPO."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "sound",
+      "text": "Aperte [SOUND]. No modo SOUND você decide qual sample (som gravado) vai em cada pad, apaga o que não precisa e ajusta coisas básicas do som, como volume e afinação.",
+      "controls": [
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "No aparelho, SOUND acende no visor.",
+        "icons": [
+          "icon.mode-sound"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "tempo",
+      "text": "Aperte [TEMPO]. No modo TEMPO fica o andamento da música, em BPM (batidas por minuto), e o volume do metrônomo.",
+      "controls": [
+        {
+          "control": "TEMPO",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "No aparelho, TEMPO acende no visor.",
+        "icons": [
+          "icon.mode-tempo"
+        ]
+      },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.4-tempo"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "grupos",
+      "text": "Aperte um dos grupos, [A], [B], [C] ou [D]: os 4 botões cinza à esquerda. Cada grupo tem 12 sons e 99 patterns próprios.",
+      "controls": [
+        {
+          "control": "GROUP_A",
+          "intent": "press",
+          "or": [
+            "GROUP_B",
+            "GROUP_C",
+            "GROUP_D"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.1-groups"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "pads",
+      "text": "Aperte um dos [PAD], os 12 botões escuros do meio. Eles tocam os sons do grupo atual e também servem de teclado numérico, para digitar números.",
+      "controls": [
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.2-pads"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "menos-mais",
+      "text": "Aperte [-] ou [+]. Eles são controles centrais do K.O. II: trocam scene e pattern, mudam o tamanho do pattern, andam pelos passos, escolhem efeitos e sons, ajustam o andamento e muito mais, conforme o modo.",
+      "controls": [
+        {
+          "control": "MINUS",
+          "intent": "press",
+          "or": [
+            "PLUS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.3-minus-and-plus"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "shift",
+      "text": "Segure [SHIFT] e aperte [SOUND]. O SHIFT é a porta para outras funções: SOUND sozinho abre o modo SOUND, mas SHIFT + SOUND abre o SOUND EDIT, onde você edita o som. O SHIFT funciona com quase todos os botões.",
+      "controls": [
+        {
+          "control": "SHIFT",
+          "intent": "hold"
+        },
+        {
+          "control": "SOUND",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.4-shift"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "knobs",
+      "text": "Gire o knob [X] ou o [Y]. Eles controlam vários ajustes, do nível dos efeitos ao andamento, ao swing e à velocidade do compressor. Com SHIFT segurado eles reagem mais devagar, para ajustes finos.",
+      "controls": [
+        {
+          "control": "KNOB_X",
+          "intent": "turn",
+          "or": [
+            "KNOB_Y"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.6-x-and-y"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "fader",
+      "text": "Deslize o fader [SLIDER]. Ele ajusta rápido um parâmetro do grupo atual; de fábrica, o volume do grupo. Para escolher outra função, segure [FADER] e aperte uma das opções impressas acima dos pads.",
+      "controls": [
+        {
+          "control": "FADER_SLIDER",
+          "intent": "slide"
+        },
+        {
+          "control": "FADER",
+          "intent": "hold"
+        }
+      ],
+      "sources": [
+        {
+          "page": "buttons-and-combos",
+          "anchor": "4.5-fader"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
+      "id": "play-record",
+      "text": "Aperte [PLAY] e depois [RECORD]. O PLAY faz o beat tocar e, apertado de novo, parar. O RECORD prepara a gravação. Você usa os dois já na próxima lição, \"Seu primeiro beat\", onde liga o aparelho e grava um beat com estes controles.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        },
+        {
+          "control": "RECORD",
+          "intent": "press"
+        }
+      ],
+      "sources": [
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record"
+        }
+      ],
+      "provenance": "guide"
+    }
+  ],
+  "sources": [
+    {
+      "page": "modes",
+      "anchor": null,
+      "note": "Os três modos principais: SOUND, MAIN e TEMPO."
+    },
+    {
+      "page": "buttons-and-combos",
+      "anchor": "4.1-groups"
+    },
+    {
+      "page": "guide-conventions",
+      "anchor": null,
+      "note": "Convenções de aperto: single press, hold, combination press e sequence press."
+    }
+  ]
+}

@@ -104,9 +104,15 @@ describe("content", () => {
 
   it("has the beginner lessons", () => {
     const ids = content.lessons.map((l) => l.id);
-    for (const id of ["primeiro-beat", "baixo-e-melodia", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "resample", "salvar-backup"]) {
+    for (const id of ["conhecer-o-painel", "primeiro-beat", "baixo-e-melodia", "samplear", "chop", "gravar-editar-pattern", "cenas", "efeitos", "resample", "salvar-backup"]) {
       expect(ids).toContain(id);
     }
+  });
+
+  it("starts with the panel tour and numbers the lessons 1 to N", () => {
+    const lessons = [...content.lessons].sort((a, b) => a.order - b.order);
+    expect(lessons[0].id).toBe("conhecer-o-painel");
+    expect(lessons.map((l) => l.order)).toEqual(lessons.map((_, i) => i + 1));
   });
 
   it("has the basic scenario cards", () => {

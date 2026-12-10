@@ -77,8 +77,8 @@ export function Explorar({ selected }: { selected?: PanelId }) {
           </p>
           <p className="mt-2 text-sm">
             Primeira vez com um sampler? Comece pela lição{" "}
-            <a className="text-te-orange underline" href="#/licoes/primeiro-beat">
-              Seu primeiro beat
+            <a className="text-te-orange underline" href="#/licoes/conhecer-o-painel">
+              Conhecer o painel
             </a>
             .
           </p>
