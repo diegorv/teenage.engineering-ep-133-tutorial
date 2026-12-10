@@ -1174,7 +1174,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral (o guia não diz em quais modos funciona)",
     "action": "Abre a página TIMING, onde você escolhe o intervalo de nota, o swing e se a gravação é quantizada ou em tempo livre.",
     "category": "sequencer",
     "sources": [
@@ -1337,7 +1337,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral (o guia não diz em quais modos funciona)",
     "action": "Note repeat travado: aperte [TIMING], depois segure [SHIFT] e aperte um [PAD]. O pad continua repetindo sozinho. Para soltar, repita a mesma combinação no mesmo pad. Com o intervalo 1/1, dá para tocar um loop sampleado.",
     "category": "sequencer",
     "os": "2.0",
@@ -1404,7 +1404,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral (o guia não diz em quais modos funciona)",
     "action": "Abre o TIMING CORRECT, que quantiza pads ou notas individuais sem estragar o balanço do resto.",
     "category": "sequencer",
     "sources": [
@@ -1560,7 +1560,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral (o guia não diz em quais modos funciona)",
     "action": "Cria um loop (repetição de um trecho). Dica do guia: se você segurar [SHIFT] e [TEMPO], o loop começa quando você segura os dois botões e termina quando solta, e assim define o comprimento.",
     "category": "sequencer",
     "sources": [
