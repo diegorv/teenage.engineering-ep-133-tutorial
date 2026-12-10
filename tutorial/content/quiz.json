@@ -644,7 +644,7 @@
       "Dando commit antes de desligar",
       "Só fazendo um backup no EP Sample Tool, a cada vez"
     ],
-    "explanation": "Segurar SHIFT e SOUND por 2 segundos salva as edições de um som no sound edit, não o projeto."
+    "explanation": "O guia não descreve um comando para salvar o projeto: o aparelho guarda as mudanças sozinho. A exceção são as edições de um som no sound edit, que valem só dentro do projeto e pedem [SHIFT] + [SOUND] por 2 segundos. Por isso esse gesto sozinho não é a resposta."
   },
   {
     "id": "q-098",
