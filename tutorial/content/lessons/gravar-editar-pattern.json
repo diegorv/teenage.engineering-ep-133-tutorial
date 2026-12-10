@@ -614,7 +614,7 @@
       "expect": {
         "text": "Ao tocar o pattern, o prato soa um pouquinho mais tarde."
       },
-      "tip": "Em tempo livre, cada toque move a nota 1 tick (cada passo tem 24 ticks), por isso a mudança é sutil. Em quantizado, cada toque move a nota um passo inteiro.",
+      "tip": "Em tempo livre, a nota anda em ticks, a menor unidade do sequenciador (cada passo tem 24 ticks). O guia não diz quanto cada toque move; confira no aparelho. Em quantizado, cada toque move a nota um passo inteiro.",
       "sources": [
         {
           "page": "play-and-record",
