@@ -339,7 +339,7 @@
     "id": "q-057",
     "question": "Você ligou o aparelho a um computador por USB e quer samplear o áudio dele. Estando no modo MAIN, qual sequência escolhe a fonte e grava?",
     "comboId": "sample-usb-source",
-    "explanation": "Aperte [SAMPLE], use [PLUS] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa)."
+    "explanation": "No computador, escolha o ko2 como saída de áudio. Aperte [SAMPLE], use [PLUS] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa)."
   },
   {
     "id": "q-058",

@@ -582,7 +582,7 @@
       "expect": {
         "text": "O celular está ligado à entrada estéreo de 3,5 mm."
       },
-      "tip": "Celular sem saída de fone? Desde o OS 2.5 dá para ligar o K.O. II por USB e usar a fonte usb.",
+      "tip": "Celular sem saída de fone? Desde o OS 2.5 dá para ligar o K.O. II por USB-C, escolher ko2 como saída de áudio no celular e usar a fonte usb (veja o cenário \"Quero samplear um som do computador pelo USB\").",
       "warning": "Toca-discos: use um amplificador RIAA ou um toca-discos com amplificador embutido. A entrada também aceita sintetizadores e gravadores de fita.",
       "sources": [
         {
@@ -602,6 +602,10 @@
         {
           "page": "whats-new",
           "anchor": "usb-audio"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.11-record-a-sample-using-usb-audio"
         }
       ],
       "provenance": "guide"
