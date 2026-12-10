@@ -2069,7 +2069,7 @@
     "id": "msg.snd",
     "kind": "message",
     "name": "SND",
-    "meaning": "Apagar o som: remove de forma permanente o sample selecionado da memória do aparelho. Não dá para desfazer.",
+    "meaning": "Apagar o som: remove de forma permanente o sample selecionado da memória do aparelho.",
     "when": "Segure [ERASE] e [SOUND] até SND piscar.",
     "sources": [
       {
