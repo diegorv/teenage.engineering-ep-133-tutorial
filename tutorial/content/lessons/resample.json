@@ -405,7 +405,7 @@
     },
     {
       "id": "compassos",
-      "text": "Opcional: aperte [-] ou [+] para escolher quantos compassos gravar. Se não mexer, o K.O. II grava o comprimento do pattern selecionado.",
+      "text": "Aperte [-] ou [+] para escolher quantos compassos gravar. Escolha o tamanho do seu beat: por exemplo, 2 compassos se você fez a lição \"Gravar e editar um pattern\". Se não mexer, o K.O. II grava o comprimento do pattern selecionado, mas o guia não diz de qual grupo é esse pattern. Por isso escolher o número é mais seguro (sugestão nossa).",
       "controls": [
         {
           "control": "MINUS",
