@@ -2495,14 +2495,14 @@
       },
       {
         "title": "Metrônomo",
-        "text": "Em sequencer, met, escolha on, rec (padrão) ou cnt. Equivale aos códigos 400 a 402. Depois use [TEMPO] e o knob [Y] para o volume.",
+        "text": "Em seq (sequencer), met, escolha on, rec (padrão) ou cnt. Equivale aos códigos 400 a 402. Depois use [TEMPO] e o knob [Y] para o volume.",
         "comboIds": [
           "metronome-setting-path"
         ]
       },
       {
         "title": "Sync e MIDI clock",
-        "text": "Em sync, escolha in ou out e depois 8, 16 ou 24 (códigos 200 a 212). Em MIDI, Clock, escolha off, in ou out (códigos 100 a 102).",
+        "text": "Em syn (sync), escolha in ou out e depois 8, 16 ou 24 (códigos 200 a 202 para in e 210 a 212 para out). Em MIDI, Clock, escolha off, in ou out (códigos 100 a 102).",
         "comboIds": [
           "sync-setting-path",
           "midi-clock-setting-path"
@@ -2539,6 +2539,10 @@
       {
         "page": "system",
         "anchor": "14.3-lock-mode"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
       },
       {
         "page": "how-to",
