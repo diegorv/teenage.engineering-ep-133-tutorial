@@ -887,7 +887,7 @@
       "id": "resumo",
       "text": "Pronto! Você gravou ao vivo com contagem, escolheu intervalo e tempo livre, mudou o tamanho do pattern, usou note repeat e overdub, apagou e desfez, editou passo a passo (velocity, duração, empurrar nota), corrigiu um pad com o timing correct e copiou o pattern. Na próxima lição, \"Scenes e song: montar uma música\", você junta patterns em scenes para montar a estrutura da música.",
       "controls": [],
-      "tip": "Para apagar um pattern inteiro: segure [ERASE] e o botão do grupo até PTN piscar. Lembre de dar commit ([SHIFT] + [MAIN]) quando gostar do resultado.",
+      "tip": "Para apagar um pattern inteiro: segure [ERASE] e o botão do grupo até PTN piscar. Por enquanto não dê commit: você aprende o commit na próxima lição, que começa da scene 1.",
       "sources": [
         {
           "page": "play-and-record",
