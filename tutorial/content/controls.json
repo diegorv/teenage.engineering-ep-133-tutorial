@@ -2757,7 +2757,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [7] para trocar para o projeto 7. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [7] vai para a scene 7. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [7] para trocar para o projeto 7. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [7] vai para a scene 7. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -2929,7 +2929,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [8] para trocar para o projeto 8. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [8] vai para a scene 8. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [8] para trocar para o projeto 8. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [8] vai para a scene 8. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3101,7 +3101,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [9] para trocar para o projeto 9. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [9] vai para a scene 9. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [9] para trocar para o projeto 9. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [9] vai para a scene 9. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3273,7 +3273,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [4] para trocar para o projeto 4. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [4] vai para a scene 4. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [4] para trocar para o projeto 4. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [4] vai para a scene 4. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3445,7 +3445,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [5] para trocar para o projeto 5. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [5] vai para a scene 5. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [5] para trocar para o projeto 5. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [5] vai para a scene 5. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3617,7 +3617,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [6] para trocar para o projeto 6. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [6] vai para a scene 6. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [6] para trocar para o projeto 6. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [6] vai para a scene 6. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3789,7 +3789,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [1] para trocar para o projeto 1. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [1] vai para a scene 1. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [1] para trocar para o projeto 1. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [1] vai para a scene 1. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -3965,7 +3965,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [2] para trocar para o projeto 2. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [2] vai para a scene 2. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [2] para trocar para o projeto 2. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [2] vai para a scene 2. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
@@ -4137,7 +4137,7 @@
       },
       {
         "context": "segurando [MAIN]",
-        "action": "Segure [MAIN] e [3] para trocar para o projeto 3. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [3] vai para a scene 3. Projetos 1 a 5 vêm com sons; 6 a 9 estão vazios.",
+        "action": "Segure [MAIN] e [3] para trocar para o projeto 3. Segundo o cheat sheet, segure o pad cerca de 1 segundo; um toque rápido em [3] vai para a scene 3. De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {
