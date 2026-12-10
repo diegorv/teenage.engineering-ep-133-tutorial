@@ -315,13 +315,13 @@
     {
       "id": "abrir-compasso",
       "part": "Compasso e apagar",
-      "text": "Segure [MAIN] e aperte [TEMPO]. Aqui você vê a fórmula de compasso da scene atual, ou seja, quantos tempos cabem em cada compasso.",
+      "text": "Aperte [MAIN] e [TEMPO] juntos. Aqui você vê a fórmula de compasso da scene atual, ou seja, quantos tempos cabem em cada compasso.",
       "controls": [
-        { "control": "MAIN", "intent": "hold" },
-        { "control": "TEMPO", "intent": "press" }
+        { "control": "MAIN", "intent": "press" },
+        { "control": "TEMPO", "intent": "press", "together": true }
       ],
       "expect": { "text": "O visor mostra a fórmula de compasso; na ilustração do guia, 4 e 4 (4/4)." },
-      "tip": "O guia diz só \"aperte MAIN e TEMPO\", sem dizer se é ao mesmo tempo.",
+      "tip": "No desenho do guia, MAIN e TEMPO aparecem ligados por um +, que o guia chama de combinação (apertar os dois juntos), sem o ícone de segurar.",
       "sources": [{ "page": "modes", "anchor": "8.4.1-time-signature" }],
       "provenance": "guide"
     },
