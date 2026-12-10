@@ -301,7 +301,11 @@
             "control": "POWER",
             "intent": "slide"
           }
-        ]
+        ],
+        "expect": {
+          "display": "LOK",
+          "text": "LOK aparece no visor por cerca de 1 segundo."
+        }
       },
       {
         "text": "Para sair, desligue e ligue de novo sem segurar nada.",

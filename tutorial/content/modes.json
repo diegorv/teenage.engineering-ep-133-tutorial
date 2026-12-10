@@ -2552,7 +2552,11 @@
         "comboIds": [
           "lock-mode",
           "format-drive"
-        ]
+        ],
+        "screen": {
+          "display": "LOK",
+          "text": "Ao ligar segurando [MAIN] (lock mode), LOK aparece no visor por cerca de 1 segundo."
+        }
       }
     ],
     "sources": [
