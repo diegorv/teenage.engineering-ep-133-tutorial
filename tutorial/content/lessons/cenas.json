@@ -190,10 +190,10 @@
     },
     {
       "id": "pular-por-numero",
-      "text": "Segure [MAIN], toque [1] uma vez, rápido, e solte [MAIN]. A música pula direto para a scene 1.",
+      "text": "Segure [MAIN], digite nos pads [0-9] o número da scene 1 que você anotou (um toque rápido em cada pad) e solte [MAIN]. A música pula direto para a scene 1.",
       "controls": [
         { "control": "MAIN", "intent": "hold" },
-        { "control": "PAD_1", "intent": "press" }
+        { "control": "PAD_DIGIT", "intent": "press" }
       ],
       "expect": { "text": "Você volta a ouvir a batida original." },
       "tip": "Para scenes acima de 9, digite os dois algarismos; por exemplo, 1 e 2 para a scene 12.",
