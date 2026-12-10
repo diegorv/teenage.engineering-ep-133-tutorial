@@ -2250,7 +2250,7 @@
         ]
       }
     ],
-    "warning": "O AUTO-CHOP apaga o que estava nos pads do grupo que você escolher. Use um grupo vazio ou um em que você aceite sobrescrever.",
+    "warning": "O AUTO-CHOP apaga o que estava nos pads do grupo que você escolher. Use um grupo vazio ou um que você aceite perder.",
     "comboIds": [
       "chop-enter",
       "chop-auto-select-group",

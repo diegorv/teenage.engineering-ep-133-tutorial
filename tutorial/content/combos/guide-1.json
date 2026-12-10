@@ -964,7 +964,7 @@
       }
     ],
     "context": "No modo CHOP (auto-chop)",
-    "action": "Escolha o grupo [A] a [D] que vai receber as fatias. Atenção: isso apaga o que estava nos pads desse grupo, então escolha um grupo vazio ou um em que você aceite sobrescrever.",
+    "action": "Escolha o grupo [A] a [D] que vai receber as fatias. Atenção: isso apaga o que estava nos pads desse grupo, então escolha um grupo vazio ou um que você aceite perder.",
     "category": "chop",
     "sources": [
       {
