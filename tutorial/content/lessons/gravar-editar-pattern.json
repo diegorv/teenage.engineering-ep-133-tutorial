@@ -451,8 +451,9 @@
         }
       ],
       "expect": {
-        "text": "Enquanto você segura, os ícones ERASE e PLAY ficam acesos. As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
+        "text": "Enquanto você segura, os ícones MAIN, ERASE e PLAY ficam acesos. As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
         "icons": [
+          "icon.mode-main",
           "icon.umbrella",
           "icon.erase",
           "icon.play"
@@ -466,7 +467,8 @@
         },
         {
           "page": "play-and-record",
-          "anchor": "9.2-step-sequence"
+          "anchor": "9.2-step-sequence",
+          "note": "O desenho 6556891710a83aaf4eeed19f (apagar enquanto toca) mostra MAIN, ERASE, o guarda-chuva e o símbolo de play. O desenho de 9.6 para o mesmo gesto mostra só play e ERASE."
         },
         {
           "page": "whats-new",
