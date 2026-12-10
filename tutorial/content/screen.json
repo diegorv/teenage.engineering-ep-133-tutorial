@@ -1344,7 +1344,7 @@
     "id": "readout.segment-display",
     "kind": "readout",
     "name": "Visor de segmentos",
-    "meaning": "É a área de letras e números do visor. O desenho do guia mostra três caracteres, cada um com um ponto decimal. Mostra números (número do sample, BPM, scene, pattern), códigos de três letras e a posição do sequenciador.",
+    "meaning": "É a área de letras e números do visor. O desenho do guia mostra três caracteres, separados por pontos decimais (como em 1.1.1). Mostra números (número do sample, BPM, scene, pattern), códigos de três letras e a posição do sequenciador.",
     "when": "O que aparece depende do modo em que você está.",
     "sources": [
       {
