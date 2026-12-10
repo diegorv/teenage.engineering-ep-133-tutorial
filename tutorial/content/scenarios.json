@@ -4020,7 +4020,7 @@
         "controls": []
       }
     ],
-    "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Para começar uma música nova, veja “Como começo um beat do zero?”.",
+    "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Se quiser guardar algo antes, faça um create local backup no EP Sample Tool (veja “Dá para fazer backup de um projeto?”). Para recuperar os sons de fábrica, veja “Apaguei os sons de fábrica. Dá para recuperar?”. Para começar uma música nova, veja “Como começo um beat do zero?”.",
     "comboIds": [
       "format-drive"
     ],
@@ -4032,9 +4032,13 @@
       {
         "page": "system",
         "anchor": "14.4-error-codes"
+      },
+      {
+        "page": "apps",
+        "anchor": "ep-sample-tool"
       }
     ],
-    "provenance": "guide"
+    "provenance": "app"
   },
   {
     "id": "backup-projeto",
