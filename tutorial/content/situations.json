@@ -325,7 +325,8 @@
         "anchor": "resampling"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O texto de functions 10.1 escreve a fonte como rsp, em minúsculas. O desenho de resample da mesma seção e as notas do OS 2.0 (whats-new, resampling) escrevem RSP, em maiúsculas. Seguimos a lista de fontes do texto. Só o aparelho confirma se o visor mostra maiúsculas ou minúsculas."
   },
   {
     "id": "chop",
