@@ -7,7 +7,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo (MAIN, SOUND, SAMPLE)",
+    "context": "Uso geral (MAIN, SOUND, SAMPLE)",
     "action": "Escolhe um dos 4 grupos, [A] a [D]. Cada grupo tem 99 patterns e 12 sons (um por pad). No modo SOUND, escolha o grupo e depois um pad para carregar um sample nele.",
     "category": "basico",
     "sources": [
@@ -90,7 +90,7 @@
         ]
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral",
     "action": "[-] e [+] são controles centrais do aparelho: trocam de scene e de pattern, mudam o tamanho do pattern, vão para o passo ou compasso anterior e seguinte, percorrem os efeitos, deslocam notas, ajustam o andamento e escolhem sons. O que fazem depende do modo.",
     "category": "basico",
     "sources": [
@@ -112,7 +112,7 @@
         "intent": "hold"
       }
     ],
-    "context": "Em qualquer modo, junto com quase qualquer botão",
+    "context": "Uso geral, junto com quase qualquer botão",
     "action": "[SHIFT] dá acesso a outras funções e menus. Por exemplo, [SOUND] abre o modo SOUND, mas [SHIFT] + [SOUND] abre o SOUND EDIT. Segure [SHIFT] e aperte o outro botão.",
     "category": "basico",
     "sources": [
@@ -134,7 +134,7 @@
         "intent": "slide"
       }
     ],
-    "context": "Em qualquer modo (função padrão do fader)",
+    "context": "Uso geral (função padrão do fader)",
     "action": "Move o [SLIDER] para ajustar o volume (level) do grupo atual. É o que o fader faz se você não escolher outra função.",
     "category": "fader",
     "sources": [
@@ -164,7 +164,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral",
     "action": "Segure [FADER] e aperte um [PAD] para escolher o que o [SLIDER] controla no grupo atual. As opções estão impressas acima dos pads.",
     "category": "fader",
     "sources": [
@@ -201,7 +201,7 @@
         ]
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Uso geral",
     "action": "Segure [SHIFT] enquanto gira o [X] ou o [Y]: os knobs reagem mais devagar e você ajusta com precisão.",
     "category": "basico",
     "sources": [
