@@ -4566,7 +4566,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "pad",
+          "text": "No desenho do guia, o visor mostra pad."
+        }
       },
       {
         "text": "Aperte [-] ou [+] até o visor mostrar vel e aperte o pad [ENTER].",
@@ -4582,7 +4586,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "vel",
+          "text": "No desenho do guia, o visor mostra vel."
+        }
       },
       {
         "text": "Escolha hi se você toca leve, ou lo se toca com força, e aperte [ENTER]. off desliga de novo.",
@@ -4598,7 +4606,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "hi",
+          "text": "No desenho do guia, o visor mostra hi, uma das opções."
+        }
       },
       {
         "text": "Aperte [MAIN] para sair e bata nos pads com forças diferentes.",
@@ -4680,7 +4692,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "seq",
+          "text": "No desenho do guia, o visor mostra seq."
+        }
       },
       {
         "text": "Aperte [-] ou [+] até o visor mostrar met e aperte o pad [ENTER].",
@@ -4696,7 +4712,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "met",
+          "text": "No desenho do guia, o visor mostra met."
+        }
       },
       {
         "text": "Escolha on (gravando e tocando) e aperte [ENTER]. As outras opções são rec, só ao gravar (o padrão), e cnt, só na contagem.",
@@ -4712,7 +4732,11 @@
             "control": "PAD_ENTER",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "on",
+          "text": "No desenho do guia, o visor mostra on."
+        }
       },
       {
         "text": "Aperte [MAIN] para sair. Depois aperte [TEMPO] e gire [Y] para subir o volume do metrônomo.",
