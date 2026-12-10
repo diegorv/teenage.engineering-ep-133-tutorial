@@ -1200,7 +1200,7 @@
     "term": "aparar início e fim",
     "termEn": "trim",
     "summary": "Trim ajusta onde o sample começa e onde termina, para você tocar só o pedaço que quer.",
-    "body": "Na página trim do sound edit, o knob [X] muda o ponto de início e o knob [Y] muda o comprimento. Em sons mono, o início se encaixa no ponto em que a onda passa pelo zero (zero crossing), o que evita estalos; por isso ele anda aos saltos. Segure [SHIFT] enquanto gira os knobs para um ajuste mais fino (o zoom vai para uma janela de 1 segundo). Segurando [SHIFT] + [SOUND] na página trim, os pontos são gravados no sample: isso sobrescreve o arquivo e não dá para desfazer. O visor mostra a posição em segundos enquanto você segura um pad.",
+    "body": "Na página trim do sound edit, o knob [X] muda o ponto de início e o knob [Y] muda o comprimento. Em sons mono, o início se encaixa no ponto em que a onda passa pelo zero (zero crossing), o que evita estalos; por isso ele anda aos saltos. Segure [SHIFT] enquanto gira os knobs para um ajuste mais fino (o zoom vai para uma janela de 1 segundo). Segurando [SHIFT] + [SOUND] na página trim, os pontos são gravados no sample: isso sobrescreve o arquivo e não dá para desfazer. O visor mostra a posição em segundos enquanto você segura um pad (OS 2.5).",
     "numbers": [
       "janela de zoom de 1 segundo com SHIFT"
     ],

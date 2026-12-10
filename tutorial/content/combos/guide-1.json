@@ -2061,7 +2061,7 @@
       }
     ],
     "context": "No SOUND EDIT, página trim",
-    "action": "Gire o [Y] para mudar o comprimento do sample. Enquanto você segura um pad, a página TRI mostra a posição em segundos.",
+    "action": "Gire o [Y] para mudar o comprimento do sample. Enquanto você segura um pad, a página TRI mostra a posição em segundos (OS 2.5).",
     "category": "som",
     "sources": [
       {
