@@ -255,11 +255,11 @@
         ]
       },
       {
-        "text": "Solte o grupo. Mover o fader sem segurar o grupo muda o parâmetro escolhido no [FADER] (de fábrica, LEVEL, o volume do pattern).",
+        "text": "Solte o grupo. Mover o [SLIDER] sem segurar o grupo muda o parâmetro que o fader controla (de fábrica, LEVEL, o volume do pattern).",
         "controls": [
           {
-            "control": "FADER",
-            "intent": "press"
+            "control": "FADER_SLIDER",
+            "intent": "slide"
           }
         ]
       }
