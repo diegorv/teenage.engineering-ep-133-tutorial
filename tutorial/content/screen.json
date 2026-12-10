@@ -2402,7 +2402,37 @@
       {
         "page": "effects",
         "anchor": "11-effects",
-        "note": "O texto cita os efeitos; as abreviações foram lidas nos desenhos do guia, na ordem dos efeitos (por exemplo 6557cdb1465b920b145a53e1 e 6557d6fa465b920b145a5507). OFF aparece no desenho 'enter fx' (6557cdb1465b920b145a53df)."
+        "note": "O texto cita os efeitos; as abreviações foram lidas nos desenhos do guia, na ordem dos efeitos (por exemplo 6557cdb1465b920b145a53e1, em 11-effects, e 6557d6fa465b920b145a5507, em 11.1-delay). OFF aparece no desenho 'enter fx' (6557cdb1465b920b145a53df)."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.1-delay",
+        "note": "Desenho 6557d6fa465b920b145a5507: DLY."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.2-reverb",
+        "note": "Desenho 6557d6ff465b920b145a5533: RVB."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-distortion",
+        "note": "Desenho 6557d7f1465b920b145a559a: DST."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-chorus",
+        "note": "Desenho 6557d7fa465b920b145a55c9: o chorus (CHO, leitura provável)."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.5-filter",
+        "note": "Desenho 6557d84a465b920b145a55f8: FLT."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor",
+        "note": "Desenho 6557d8a0465b920b145a562a: CMP."
       }
     ],
     "provenance": "guide-image"
@@ -2422,6 +2452,31 @@
       {
         "page": "effects",
         "anchor": "11.9.1-sidechain"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.2-reverb",
+        "note": "Desenho 6557d6ff465b920b145a5535: COL."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-distortion",
+        "note": "Desenhos 6557d7f1465b920b145a5596 e 6557d7f1465b920b145a5598: DRV e COL."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-chorus",
+        "note": "Desenho 6557d7fa465b920b145a55cd: MOD."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.5-filter",
+        "note": "Desenhos 6557d84a465b920b145a55f6 e 6557d84a465b920b145a5603: CUT e RES."
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor",
+        "note": "Desenho 6557d8a0465b920b145a562e: SPD."
       }
     ],
     "provenance": "guide-image"
