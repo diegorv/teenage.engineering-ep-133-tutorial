@@ -1,14 +1,17 @@
-import { useEffect } from "react";
-import { Card, Rich, Trace } from "../ui/bits";
+import { useEffect, useState } from "react";
+import { matchSetting } from "../lib/system";
+import { Card, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { ComboRow } from "./Explorar";
 
 export function Sistema() {
   const { content, setPanel } = useApp();
   const { settings, effects, topics } = content.system;
+  const [q, setQ] = useState("");
   useEffect(() => setPanel({ highlights: [] }), [setPanel]);
 
-  const groups = [...new Set(settings.map((s) => s.group))];
+  const shown = settings.filter((s) => matchSetting(s, q));
+  const groups = [...new Set(shown.map((s) => s.group))];
 
   return (
     <div className="space-y-6">
@@ -63,6 +66,8 @@ export function Sistema() {
 
       <section className="space-y-3">
         <h2 className="text-xl font-semibold">Configurações (códigos)</h2>
+        <SearchBox value={q} onChange={setQ} placeholder="Buscar por código ou palavra (ex.: 301, metrônomo, sync)…" />
+        {shown.length === 0 && <p className="text-sm text-te-ink/60">Nenhuma configuração encontrada.</p>}
         <Card className="overflow-x-auto p-0">
           <table className="w-full text-sm">
             <thead className="bg-te-ink/5 text-left text-xs uppercase tracking-wider text-te-ink/60">
@@ -74,7 +79,7 @@ export function Sistema() {
             </thead>
             {groups.map((g) => (
               <tbody key={g} className="border-t border-te-ink/10">
-                {settings
+                {shown
                   .filter((s) => s.group === g)
                   .map((s) => (
                     <tr key={s.code} className="align-top">
