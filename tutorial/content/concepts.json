@@ -2068,7 +2068,7 @@
     "term": "app de amostras da TE",
     "termEn": "EP Sample Tool",
     "summary": "O EP Sample Tool é o programa para passar arquivos de áudio entre o computador e o K.O. II.",
-    "body": "Conecte o K.O. II pelo USB-C e abra teenage.engineering/apps/ep-sample-tool. O programa converte qualquer combinação de taxa e profundidade com um resampler de alta qualidade, dá nome aos samples e é o único jeito de recuperar os sons de fábrica depois de formatar. Se a taxa do arquivo for menor que 46875, ela é mantida, o que economiza espaço e dá um som lo-fi. Ao exportar um sample e importar de volta, os pontos de trim são mantidos (OS 2.5). Nos samples importados, a primeira estimativa de BPM e do tamanho em compassos ficou melhor, principalmente com taxas de amostragem fora do comum (OS 2.0.2).",
+    "body": "Conecte o K.O. II pelo USB-C e abra teenage.engineering/apps/ep-sample-tool. O programa converte qualquer combinação de taxa e profundidade com um resampler de alta qualidade, dá nome aos samples e é o único jeito de recuperar os sons de fábrica depois de formatar. Se a taxa do arquivo for menor que 46875, ela é mantida, o que economiza espaço e dá um som lo-fi. Ao exportar um sample e importar de volta, os pontos de trim são mantidos (OS 2.5). Nos samples importados, a primeira estimativa de BPM e do tamanho em compassos ficou melhor, principalmente com taxas de amostragem fora do comum (OS 2.0.2). Em backup & restore, o app tem create local backup, que salva todos os samples e projetos num arquivo .pak no computador, e restore factory content, que apaga tudo e põe de volta o conteúdo de fábrica (o app pede para você digitar overwrite). O guia não descreve isso; vem do próprio app.",
     "numbers": [
       "cerca de 100 minutos de áudio mono 11,025 kHz/16 bits em 128 MB"
     ],
@@ -2101,6 +2101,11 @@
         "page": "whats-new",
         "anchor": null,
         "note": "Notas do OS 2.0.2, bloco 'sound editing'; o primeiro id 2.0.2 da página abre as notas do 2.0.5."
+      },
+      {
+        "page": "apps",
+        "anchor": "ep-sample-tool",
+        "note": "Os textos de backup & restore (create local backup, restore factory content, overwrite) vêm da interface do app, não do guia."
       }
     ],
     "provenance": "guide"
