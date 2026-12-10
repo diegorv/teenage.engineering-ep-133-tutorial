@@ -51,6 +51,7 @@
   "steps": [
     {
       "id": "o-que-e-keys",
+      "part": "Escolher os sons",
       "text": "Até agora, cada pad tocava um som diferente: bumbo, caixa, chimbal. No modo KEYS é diferente: um único som se espalha pelos 12 pads, cada pad numa nota, como um teclado. É assim que se toca uma linha de baixo ou uma melodia com um sample.",
       "controls": [],
       "tip": "O guia sugere organizar os grupos assim: A para bateria, B para baixo, C para melodias e D para samples. Esta lição segue essa ideia.",
@@ -260,6 +261,7 @@
     },
     {
       "id": "selecionar-baixo",
+      "part": "Tocar no KEYS",
       "text": "Aperte o grupo [B] e depois o pad [1], o do seu baixo. O modo KEYS usa o som do pad selecionado.",
       "controls": [
         {
@@ -453,6 +455,7 @@
     },
     {
       "id": "armar-gravacao",
+      "part": "Gravar o baixo ao vivo",
       "text": "Aperte e solte [RECORD] para armar a gravação. O que você tocar agora entra no pattern do grupo B, separado da bateria.",
       "controls": [
         {
@@ -576,6 +579,7 @@
     },
     {
       "id": "selecionar-melodia",
+      "part": "Melodia passo a passo",
       "text": "Agora a melodia. Aperte o grupo [C] e depois o pad [1], onde está o som melódico.",
       "controls": [
         {

@@ -46,6 +46,7 @@
   "steps": [
     {
       "id": "o-que-e-sample",
+      "part": "Preparar o modo de sample",
       "text": "Antes de começar: um sample é uma gravação curta de áudio que você usa como som na sua música. Samplear é gravar esse áudio direto num pad, pelo microfone embutido ou por um cabo ligado na entrada de áudio.",
       "controls": [],
       "tip": "Nesta lição você grava primeiro a sua voz pelo microfone. Depois, se tiver um cabo, grava uma música do celular.",
@@ -238,6 +239,7 @@
     },
     {
       "id": "gravar-mic",
+      "part": "Gravar pelo microfone",
       "text": "Segure um [PAD] vazio do grupo D e cante, fale ou bata palmas perto do microfone. A gravação dura enquanto você segurar o pad.",
       "controls": [
         {
@@ -458,6 +460,7 @@
     },
     {
       "id": "tocar-no-main",
+      "part": "Onde o sample fica",
       "text": "Aperte o [PAD] do seu sample. Agora ele é um som como qualquer outro, pronto para o seu beat.",
       "controls": [
         {
@@ -564,7 +567,8 @@
     },
     {
       "id": "ligar-celular",
-      "text": "Parte 2, com cabo: ligue o cabo P2 na saída de fone do celular e na entrada [INPUT], no topo do K.O. II. Assim o som do celular entra no aparelho.",
+      "part": "Gravar pela entrada de linha",
+      "text": "Agora, com cabo: ligue o cabo P2 na saída de fone do celular e na entrada [INPUT], no topo do K.O. II. Assim o som do celular entra no aparelho.",
       "controls": [
         {
           "control": "INPUT",

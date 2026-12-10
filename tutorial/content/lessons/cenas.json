@@ -22,6 +22,7 @@
   "steps": [
     {
       "id": "hierarquia",
+      "part": "Criar a scene 2",
       "text": "Antes de começar, entenda como uma música se organiza no K.O. II. Um projeto tem 4 grupos (A a D) e cada grupo pode ter até 99 patterns, que são sequências de notas. Uma scene é uma combinação de patterns dos grupos tocando juntos: é uma parte da música, como a introdução ou o refrão. A song é a ordem em que as scenes tocam.",
       "controls": [],
       "tip": "Cada projeto guarda até 99 scenes, e a song pode ter até 99 posições.",
@@ -141,6 +142,7 @@
     },
     {
       "id": "voltar-scene-1",
+      "part": "Trocar de scene",
       "text": "Segure [MAIN] e aperte [-]. Você volta para a scene 1.",
       "controls": [
         { "control": "MAIN", "intent": "hold" },
@@ -206,6 +208,7 @@
     },
     {
       "id": "abrir-song",
+      "part": "Montar a song",
       "text": "Segure [MAIN] e aperte [ENTER], o pad do canto de baixo à direita. Você entra no editor da song, a lista que diz qual scene toca em cada posição.",
       "controls": [
         { "control": "MAIN", "intent": "hold" },
@@ -304,6 +307,7 @@
     },
     {
       "id": "abrir-compasso",
+      "part": "Compasso e apagar",
       "text": "Segure [MAIN] e aperte [TEMPO]. Aqui você vê a fórmula de compasso da scene atual, ou seja, quantos tempos cabem em cada compasso.",
       "controls": [
         { "control": "MAIN", "intent": "hold" },

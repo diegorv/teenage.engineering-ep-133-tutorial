@@ -38,6 +38,7 @@
   "steps": [
     {
       "id": "o-que-e-chop",
+      "part": "Entrar no CHOP",
       "text": "Chop (fatiar) é cortar um sample em pedaços menores, as fatias, e colocar cada fatia num pad. Depois você toca os pedaços em outra ordem até achar um groove novo.",
       "controls": [],
       "tip": "Funciona melhor com um sample que tenha vários sons em sequência: uma batida, uma frase cantada ou alguns acordes.",
@@ -208,6 +209,7 @@
     },
     {
       "id": "modo-equ",
+      "part": "Fatiar e tocar",
       "text": "Segure [D] e aperte [+] ou [-] até o visor mostrar EQU. EQU é o corte em fatias de tamanho igual.",
       "controls": [
         {
@@ -402,6 +404,7 @@
     },
     {
       "id": "outro-jeito-de-refinar",
+      "part": "Ajustar uma fatia",
       "text": "Antes de ajustar uma fatia, saiba que o guia mostra dois caminhos. No primeiro, com o pad da fatia escolhido, você gira o knob X para o início e o knob Y para o fim; segurando SHIFT, o ajuste fica mais fino. O desenho do guia mostra esse ajuste com o visor em Cho, ou seja, no modo CHOP. Aqui você vai pelo segundo caminho, a página trim do SOUND EDIT, que o guia explica passo a passo.",
       "controls": [],
       "tip": "O guia não explica como escolher o pad no modo CHOP sem fazer um corte: no LIVE CHOP, apertar um pad enquanto o sample toca faz um corte novo. Se for testar o primeiro caminho, use um grupo que você possa refazer.",

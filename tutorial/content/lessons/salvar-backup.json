@@ -46,6 +46,7 @@
   "steps": [
     {
       "id": "o-que-e-um-projeto",
+      "part": "Projetos e commit",
       "text": "Antes de apertar qualquer coisa, entenda onde seu trabalho mora. O K.O. II tem 9 projetos; pense em cada projeto como uma música. Cada projeto tem 4 grupos (A–D) de 12 sons, até 99 patterns por grupo e até 99 scenes, e as configurações dos pads são guardadas por projeto.",
       "controls": [],
       "tip": "De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
@@ -146,6 +147,7 @@
     },
     {
       "id": "entrar-sound",
+      "part": "Editar o som",
       "text": "Aperte [SOUND]. Você entra no modo SOUND, onde escolhe qual sample toca em cada pad e onde apaga o que não precisa mais.",
       "controls": [
         {
@@ -418,6 +420,7 @@
     },
     {
       "id": "memoria-e-biblioteca",
+      "part": "Apagar samples",
       "text": "Agora, a memória. Cada sample que você grava vai sozinho para a biblioteca de sons, na próxima vaga livre. O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro, e um sample só sai dali se você apagá-lo no modo SOUND.",
       "controls": [],
       "tip": "Se faltar espaço para gravar 20 segundos, aparece o aviso \"disk low\" ao apertar [SAMPLE]. Gravar com taxa de amostragem mais baixa (configuração smp > rec: lo, mid ou hi) ocupa menos espaço.",
@@ -522,6 +525,7 @@
     },
     {
       "id": "conectar-usb",
+      "part": "Computador e backup",
       "text": "Ligue um cabo USB-C na porta [USB] do K.O. II e no computador. Pela USB você transfere samples nos dois sentidos e atualiza o firmware.",
       "controls": [
         {
@@ -675,6 +679,7 @@
     },
     {
       "id": "desligar-para-lock",
+      "part": "Lock mode e formatar",
       "text": "Agora o lock mode, que protege seu trabalho num show ou quando outra pessoa for tocar. Primeiro, deslize a chave [POWER] para desligar o aparelho.",
       "controls": [
         {
