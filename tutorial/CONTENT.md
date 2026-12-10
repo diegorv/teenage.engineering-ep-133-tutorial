@@ -43,6 +43,10 @@ everything (anchors, tokens, references, coverage).
 
 - All user-facing text is Brazilian Portuguese, written for someone who has never used a sampler: short sentences, one idea each, explaining jargon on first use.
 - Control and screen names stay exactly as printed on the device: SHIFT, MAIN, COMMIT, ENTER, FX, the screen strings such as `DEL` or `FMT`, and so on.
+- Display strings have one case each, because the 14-segment display does not distinguish case:
+  - messages and readouts are written as the guide's drawings show them, which is in capitals (`LOK`, `FMT`, `DEL`, `RSP`),
+    even where the guide text writes them in lowercase (`lok`, `rsp`);
+  - system menu paths are written in lowercase, as the guide text writes them (`syn`, `mid`, `seq`, `pad`, `vel`).
 - Glossary (keep it consistent): pad, pads; grupo A–D; knob X / knob Y; fader; visor; projeto;
   pattern (m.); scene (f.); song; commit / "dar commit"; compasso; passo (step); andamento (BPM);
   metrônomo; velocity (força da nota); som (sound); sample (m.), samplear; vaga (slot); fonte/entrada; chop/fatiar, fatia;
