@@ -11,7 +11,7 @@
   "steps": [
     {
       "id": "como-ler",
-      "text": "Este tour é feito no desenho ao lado: clique em cada controle que acender. Se tiver o K.O. II por perto, acompanhe olhando para ele. Nas lições, \"aperte\" quer dizer tocar e soltar, e \"segure\" quer dizer manter apertado. Quando dois controles vêm ligados por +, é uma combinação: os dois juntos. Quando vêm ligados por uma seta, é uma sequência: um depois do outro.",
+      "text": "Este tour é feito no desenho ao lado: clique em cada controle que acender. Se tiver o K.O. II por perto, acompanhe olhando para ele. Nas lições, \"aperte\" quer dizer tocar e soltar, e \"segure\" quer dizer manter apertado. Quando dois controles vêm ligados por +, é uma combinação: os dois juntos. Quando vêm ligados por uma seta, é uma sequência: um depois do outro. Nos desenhos do guia, o ícone HOLD! sobre uma tecla quer dizer \"segure\" e o ícone TAP! quer dizer \"aperte e solte\". Com dois HOLD! ligados por uma seta, segure o primeiro botão, solte e segure o segundo. Com TAP! e HOLD! ligados por uma seta, aperte o primeiro e depois segure o segundo.",
       "controls": [],
       "sources": [
         {
@@ -20,7 +20,8 @@
           "note": "Convenções: single press, hold, combination press e sequence press."
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "Na página de convenções, a legenda do desenho \"tap, then hold\" (TAP! e HOLD! ligados por uma seta) diz \"sequence hold\", o mesmo nome do desenho com dois HOLD!. Aqui seguimos os ícones de cada desenho."
     },
     {
       "id": "main",
