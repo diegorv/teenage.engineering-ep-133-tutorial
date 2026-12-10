@@ -63,8 +63,9 @@ for (const lesson of await lessons) {
   }
 }
 
-// Answer the first quiz question by clicking its combo on the panel.
+// Reveal the answer of the first combo question; questions are shuffled and concept ones have no such button.
 await visit("#/treino", null);
+for (let i = 0; i < 50 && !(await page.locator("text=mostrar resposta").count()); i++) await page.click("text=próxima →");
 await page.click("text=mostrar resposta");
 await page.waitForTimeout(800);
 await page.screenshot({ path: join(outDir, "treino-resposta.png"), fullPage: true });
