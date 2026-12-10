@@ -169,8 +169,8 @@
     "kind": "icon",
     "family": "modos",
     "name": "SAMPLE MODE",
-    "meaning": "Mostra que o aparelho está sampleando, isto é, gravando um som.",
-    "when": "Fica aceso enquanto você está sampleando. O desenho do tempo match ([SAMPLE] + [TEMPO]) também mostra esse ícone aceso enquanto o aparelho escuta o áudio, com o visor só com pontos, sem números.",
+    "meaning": "Mostra que o aparelho está no modo de sample, pronto para gravar um som ou já gravando.",
+    "when": "Acende assim que você aperta [SAMPLE], antes de gravar, e continua aceso enquanto você está sampleando. O desenho do tempo match ([SAMPLE] + [TEMPO]) também mostra esse ícone aceso enquanto o aparelho escuta o áudio, com o visor só com pontos, sem números.",
     "art": [115.8, 584.6, 57.3, 58],
     "paths": ["s-114-2", "s-114-3"],
     "controls": ["SAMPLE"],
@@ -184,6 +184,11 @@
         "page": "modes",
         "anchor": "8.4.2-tempo-match",
         "note": "O desenho 655682fa10a83aaf4eeed043 mostra o ícone aceso e o visor só com pontos."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "Os desenhos 6557336f465b920b145a1bfe (entrar no modo de sample, só [SAMPLE] apertado) e 6557336f465b920b145a1bfc (pad segurado) mostram o ícone aceso."
       }
     ],
     "provenance": "guide-image"
