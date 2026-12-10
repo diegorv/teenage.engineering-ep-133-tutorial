@@ -471,7 +471,7 @@
       },
       {
         "title": "Página sound: modo de tocar",
-        "text": "Gire [X] para escolher o modo de tocar: oneshot (monofônico, toca o sample inteiro, um por vez), key (polifônico, várias notas do mesmo sample ao mesmo tempo) ou legato (monofônico; ao trocar de nota segurando, continua do ponto onde estava).",
+        "text": "Gire [X] para escolher o modo de tocar: oneshot (monofônico, toca o sample inteiro, um por vez; no desenho do guia, apertar o pad de novo corta o som anterior), key (polifônico, várias notas do mesmo sample ao mesmo tempo) ou legato (monofônico; ao trocar de nota segurando, continua do ponto onde estava).",
         "comboIds": [
           "sound-edit-play-mode"
         ],

@@ -1218,7 +1218,7 @@
     "term": "modo de tocar / posição no estéreo",
     "termEn": "play mode / pan",
     "summary": "O modo de tocar define se um som toca inteiro, várias vezes ao mesmo tempo ou emendando; o pan o posiciona entre esquerda e direita.",
-    "body": "Na página sound do sound edit, o knob [X] escolhe entre oneshot, key e legato. Oneshot toca o sample inteiro, um de cada vez. Key deixa tocar várias cópias do mesmo sample ao mesmo tempo, ótimo para tocar o sample num teclado. Legato também toca um por vez, mas se a nota muda enquanto você segura, o som continua de onde parou. O knob [Y] é o pan: esquerda, direita ou centro.",
+    "body": "Na página sound do sound edit, o knob [X] escolhe entre oneshot, key e legato. Oneshot toca o sample inteiro, um de cada vez: no desenho do guia, apertar o pad de novo corta o som anterior. Key deixa tocar várias cópias do mesmo sample ao mesmo tempo, ótimo para tocar o sample num teclado. Legato também toca um por vez, mas se a nota muda enquanto você segura, o som continua de onde parou. O knob [Y] é o pan: esquerda, direita ou centro.",
     "numbers": [
       "3 modos: oneshot, key, legato"
     ],
@@ -1231,7 +1231,8 @@
     "sources": [
       {
         "page": "modes",
-        "anchor": "8.2.1-sound-mode"
+        "anchor": "8.2.1-sound-mode",
+        "note": "O desenho 655df0262b74bec4096e602d (ONE) mostra uma tesoura: cada novo toque do pad corta o anterior."
       }
     ],
     "provenance": "guide"

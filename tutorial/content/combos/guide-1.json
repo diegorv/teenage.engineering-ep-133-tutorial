@@ -1995,7 +1995,7 @@
       }
     ],
     "context": "No SOUND EDIT, página sound",
-    "action": "Gire o [X] para escolher o modo de tocar: oneshot (toca o sample inteiro, uma nota por vez), key (polifônico, várias notas do mesmo sample ao mesmo tempo, bom para tocar o sample como teclado) ou legato (uma nota por vez; ao mudar de nota segurando, continua do ponto em que estava).",
+    "action": "Gire o [X] para escolher o modo de tocar: oneshot (toca o sample inteiro, uma nota por vez; no desenho do guia, apertar o pad de novo corta o som anterior), key (polifônico, várias notas do mesmo sample ao mesmo tempo, bom para tocar o sample como teclado) ou legato (uma nota por vez; ao mudar de nota segurando, continua do ponto em que estava).",
     "category": "som",
     "sources": [
       {

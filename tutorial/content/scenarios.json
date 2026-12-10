@@ -1855,7 +1855,7 @@
         }
       },
       {
-        "text": "Gire [X] para o modo de tocar. ONE (oneshot) toca o sample inteiro, uma nota por vez. KEY deixa várias notas do mesmo sample soarem juntas. LEG (legato) toca uma por vez e, se você troca de nota segurando, continua do ponto onde estava.",
+        "text": "Gire [X] para o modo de tocar. ONE (oneshot) toca o sample inteiro, uma nota por vez; no desenho do guia, apertar o pad de novo corta o som anterior. KEY deixa várias notas do mesmo sample soarem juntas. LEG (legato) toca uma por vez e, se você troca de nota segurando, continua do ponto onde estava.",
         "controls": [
           {
             "control": "KNOB_X",
