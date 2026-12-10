@@ -916,7 +916,17 @@
             "control": "FADER_SLIDER",
             "intent": "slide"
           }
-        ]
+        ],
+        "expect": {
+          "icons": [
+            "icon.mode-main",
+            "icon.fader",
+            "icon.record",
+            "icon.play",
+            "icon.metronome"
+          ],
+          "text": "No desenho do guia, o visor mostra os ícones de MAIN, fader, gravação, play e metrônomo, sem número."
+        }
       },
       {
         "text": "No passo a passo, segure [RECORD] e mova o fader para gravar a posição dele no passo atual. Essa posição fica fixa, não é momentânea.",
@@ -4067,7 +4077,14 @@
               "GROUP_D"
             ]
           }
-        ]
+        ],
+        "expect": {
+          "display": "PTN",
+          "icons": [
+            "icon.erase"
+          ],
+          "text": "No desenho do guia, o visor mostra ERASE, PTN e também DEL."
+        }
       },
       {
         "text": "O pattern desse grupo fica vazio. Para gravar de novo, aperte [RECORD] e depois [PLAY]: você ouve a contagem e a gravação começa.",
@@ -4115,7 +4132,17 @@
             "control": "FADER",
             "intent": "hold"
           }
-        ]
+        ],
+        "expect": {
+          "display": "FDR",
+          "icons": [
+            "icon.mode-main",
+            "icon.fader",
+            "icon.erase",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+        }
       },
       {
         "text": "Com o beat tocando, o mesmo gesto apaga os movimentos do fader de todos os parâmetros.",

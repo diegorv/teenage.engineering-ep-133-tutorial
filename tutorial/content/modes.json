@@ -1889,7 +1889,16 @@
         "text": "Aperte [SHIFT] + [FADER] para levar a posição virtual do fader ao valor padrão em todas as funções do grupo atual; o visor mostra RES. Apertando de novo desfaz, e aparece SET. Não funciona durante a reprodução.",
         "comboIds": [
           "fader-reset-virtual"
-        ]
+        ],
+        "screen": {
+          "display": "RES",
+          "icons": [
+            "icon.mode-main",
+            "icon.fader",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o guarda-chuva e as palavras RES e SET lado a lado. O texto do guia diz que RES aparece primeiro e SET depois."
+        }
       },
       {
         "title": "Ajuste preciso",
@@ -1912,7 +1921,17 @@
           "fader-erase-automation-2s",
           "fader-erase-live",
           "fader-erase-individual"
-        ]
+        ],
+        "screen": {
+          "display": "FDR",
+          "icons": [
+            "icon.mode-main",
+            "icon.fader",
+            "icon.erase",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+        }
       }
     ],
     "sources": [
@@ -2065,7 +2084,14 @@
         "text": "Com o aparelho parado, segure [ERASE] e um pad até o visor piscar TRK, para apagar todas as notas desse pad no pattern.",
         "comboIds": [
           "erase-note-track"
-        ]
+        ],
+        "screen": {
+          "display": "TRK",
+          "icons": [
+            "icon.erase"
+          ],
+          "text": "No desenho do guia, o visor mostra ERASE, TRK e também DEL."
+        }
       },
       {
         "title": "Apagar enquanto toca",
@@ -2079,21 +2105,42 @@
         "text": "Segure [ERASE] e os grupos de [A] a [D] até o visor piscar PTN, para apagar os patterns atuais.",
         "comboIds": [
           "erase-pattern"
-        ]
+        ],
+        "screen": {
+          "display": "PTN",
+          "icons": [
+            "icon.erase"
+          ],
+          "text": "No desenho do guia, o visor mostra ERASE, PTN e também DEL."
+        }
       },
       {
         "title": "Apagar a scene",
         "text": "Segure [ERASE] + [MAIN] por 2 segundos. Se a scene está vazia e não está na song, ela é excluída (DEL); senão, o conteúdo é limpo (CLR).",
         "comboIds": [
           "erase-scene"
-        ]
+        ],
+        "screen": {
+          "display": "SCN",
+          "icons": [
+            "icon.erase"
+          ],
+          "text": "No desenho do guia, o visor mostra ERASE, SCN e DEL. O desenho não mostra CLR."
+        }
       },
       {
         "title": "Apagar um sample",
         "text": "Segure [ERASE] + [SOUND] até o visor piscar SND para remover para sempre da memória o sample selecionado.",
         "comboIds": [
           "sample-delete-permanent"
-        ]
+        ],
+        "screen": {
+          "display": "SND",
+          "icons": [
+            "icon.erase"
+          ],
+          "text": "No desenho do guia, o visor mostra ERASE, SND e também DEL."
+        }
       },
       {
         "title": "Apagar automação do fader",
@@ -2102,7 +2149,17 @@
           "fader-erase-automation-2s",
           "fader-erase-live",
           "fader-erase-individual"
-        ]
+        ],
+        "screen": {
+          "display": "FDR",
+          "icons": [
+            "icon.mode-main",
+            "icon.fader",
+            "icon.erase",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+        }
       },
       {
         "title": "Desfazer",
