@@ -1,13 +1,15 @@
 import { useEffect } from "react";
+import { highlightsFor } from "../lib/highlight";
+import { itemKeys } from "../lib/modes";
 import { Card, Keys, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { ComboRow } from "./Explorar";
 
 export function Modos({ focus }: { focus?: string }) {
-  const { content, setPanel, hover } = useApp();
+  const { content, reg, setPanel, hover } = useApp();
   const mode = content.modes.find((m) => m.id === focus) ?? content.modes[0];
 
-  useEffect(() => setPanel({ highlights: [] }), [setPanel]);
+  useEffect(() => setPanel({ highlights: mode ? highlightsFor(mode.enter, reg) : [] }), [mode, reg, setPanel]);
 
   if (!mode) return <Card>Nenhum modo cadastrado.</Card>;
   const combo = (id: string) => content.combos.find((c) => c.id === id);
@@ -44,7 +46,14 @@ export function Modos({ focus }: { focus?: string }) {
           <Trace item={mode} className="mt-3" />
         </Card>
         {mode.items.map((it, i) => (
-          <Card key={i}>
+          <Card
+            key={i}
+            onMouseEnter={() => {
+              const keys = itemKeys(it, content.combos);
+              hover(keys.length ? keys : null);
+            }}
+            onMouseLeave={() => hover(null)}
+          >
             <h3 className="font-semibold">
               <Rich text={it.title} />
             </h3>
