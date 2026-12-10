@@ -187,7 +187,7 @@
   },
   {
     "id": "q-032",
-    "question": "No modo KEYS, você quer que o teclado de pads comece em outra nota, transpondo a escala. Como?",
+    "question": "No modo KEYS, você quer transpor a escala escolhendo, no próprio teclado de pads, a nota em que ela começa. Como?",
     "comboId": "keys-root-note",
     "explanation": "Segure [KEYS] e aperte um [PAD] para escolher a nota base."
   },
@@ -403,7 +403,7 @@
   },
   {
     "id": "q-068",
-    "question": "No modo KEYS você quer mudar o tom, a nota de partida da escala. Qual combinação?",
+    "question": "No modo KEYS você quer mudar o tom (key), que fica salvo no projeto junto com a escala. Qual combinação?",
     "comboId": "keys-key",
     "explanation": "Segure [KEYS] e gire [X]. O tom e a escala ficam salvos em cada projeto."
   },
