@@ -1197,7 +1197,7 @@
       },
       {
         "context": "configurações do sistema",
-        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença."
+        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença. Segundo o cheat sheet, no scaling o controle responde na hora, sem pular: o resto do curso dele é esticado do valor salvo até o fim da faixa. No catch, o controle não faz nada até passar pelo valor salvo; depois, segue o seu movimento."
       }
     ],
     "sources": [
@@ -1437,7 +1437,7 @@
       },
       {
         "context": "configurações do sistema",
-        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença."
+        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença. Segundo o cheat sheet, no scaling o controle responde na hora, sem pular: o resto do curso dele é esticado do valor salvo até o fim da faixa. No catch, o controle não faz nada até passar pelo valor salvo; depois, segue o seu movimento."
       }
     ],
     "sources": [
@@ -1737,7 +1737,7 @@
       },
       {
         "context": "configurações do sistema",
-        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença."
+        "action": "Os códigos 330 e 331 escolhem o modo de takeover do knob e do fader: scaling (padrão) ou catch. O guia não explica a diferença. Segundo o cheat sheet, no scaling o controle responde na hora, sem pular: o resto do curso dele é esticado do valor salvo até o fim da faixa. No catch, o controle não faz nada até passar pelo valor salvo; depois, segue o seu movimento."
       }
     ],
     "sources": [

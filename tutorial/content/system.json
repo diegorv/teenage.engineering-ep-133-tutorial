@@ -615,7 +615,7 @@
       "code": "330",
       "group": "pad pot",
       "value": "sca",
-      "meaning": "Modo de takeover dos knobs e do fader: scaling (padrão).",
+      "meaning": "Modo de takeover dos knobs e do fader: scaling (padrão). Segundo o cheat sheet, o controle responde na hora, sem pular: o resto do curso dele é esticado do valor salvo até o fim da faixa.",
       "isDefault": true,
       "sources": [
         {
@@ -630,7 +630,7 @@
       "code": "331",
       "group": "pad pot",
       "value": "cat",
-      "meaning": "Modo de takeover dos knobs e do fader: catch.",
+      "meaning": "Modo de takeover dos knobs e do fader: catch. Segundo o cheat sheet, o controle não faz nada até passar pelo valor salvo; depois, segue o seu movimento.",
       "isDefault": false,
       "sources": [
         {
