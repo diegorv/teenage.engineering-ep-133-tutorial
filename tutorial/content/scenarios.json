@@ -4838,7 +4838,7 @@
         }
       }
     ],
-    "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Se quiser guardar algo antes, faça um create local backup no EP Sample Tool (veja “Dá para fazer backup de um projeto?”). Para recuperar os sons de fábrica, veja “Apaguei os sons de fábrica. Dá para recuperar?”. Para começar uma música nova, veja “Como começo um beat do zero?”.",
+    "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Se quiser guardar algo antes, faça um create local backup no EP Sample Tool (sugestão nossa: o guia não pede isso; veja “Dá para fazer backup de um projeto?”). Para recuperar os sons de fábrica, veja “Apaguei os sons de fábrica. Dá para recuperar?”. Para começar uma música nova, veja “Como começo um beat do zero?”.",
     "comboIds": [
       "format-drive"
     ],
@@ -4936,7 +4936,7 @@
         "controls": []
       }
     ],
-    "warning": "Isso apaga todos os samples e projetos do aparelho, inclusive os seus. Se quiser guardar algo, faça antes um create local backup (veja “Dá para fazer backup de um projeto?”). Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar.",
+    "warning": "Isso apaga todos os samples e projetos do aparelho, inclusive os seus. Se quiser guardar algo, faça antes um create local backup (sugestão nossa: o guia não pede isso; veja “Dá para fazer backup de um projeto?”). Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar.",
     "comboIds": [],
     "sources": [
       {
