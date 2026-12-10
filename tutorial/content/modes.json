@@ -601,7 +601,7 @@
       },
       {
         "title": "Página midi: canal e nota raiz",
-        "text": "MIDI é um protocolo para ligar o K.O. II a outros instrumentos. Gire [X] para o canal MIDI em que o pad envia e recebe notas e [Y] para a nota raiz (root note), que alinha a nota do aparelho com a do sample.",
+        "text": "MIDI é um protocolo para ligar o K.O. II a outros instrumentos. Gire [X] para o canal MIDI em que o pad envia e recebe notas e [Y] para a nota raiz (root note), que alinha a nota do aparelho com a do sample. Para configurar o MIDI e ver quais mensagens o K.O. II envia e recebe, veja o quadro de implementação MIDI do guia (14.1).",
         "comboIds": [
           "midi-channel-knob",
           "midi-root-note-knob"
@@ -665,6 +665,11 @@
       {
         "page": "modes",
         "anchor": "8.2.5-midi"
+      },
+      {
+        "page": "system",
+        "anchor": "14.-midi-implementation-chart",
+        "note": "O guia 8.2.5 manda ver o quadro de implementação MIDI para configurar o MIDI e saber quais mensagens são enviadas e recebidas."
       },
       {
         "page": "modes",
