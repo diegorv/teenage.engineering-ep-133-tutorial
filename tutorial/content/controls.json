@@ -673,6 +673,14 @@
       {
         "page": "power-on",
         "anchor": "on"
+      },
+      {
+        "page": "system",
+        "anchor": "14.3-lock-mode"
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
       }
     ],
     "provenance": "guide"
