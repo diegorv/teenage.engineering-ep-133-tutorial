@@ -217,7 +217,7 @@
   },
   {
     "id": "q-037",
-    "question": "Você quer que o fader controle outra coisa que não o volume do grupo. Como você escolhe a nova função?",
+    "question": "Você quer que o fader controle outra coisa que não o volume do pattern do grupo. Como você escolhe a nova função?",
     "comboId": "fader-hold-select-function",
     "explanation": "Segure o [FADER] e aperte um [PAD] com a opção impressa acima dele."
   },

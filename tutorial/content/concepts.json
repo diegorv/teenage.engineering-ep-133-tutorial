@@ -1578,7 +1578,7 @@
     "term": "controle deslizante",
     "termEn": "fader",
     "summary": "O fader é o controle deslizante que muda um parâmetro do grupo; por padrão, o volume.",
-    "body": "Por padrão o fader controla o volume do grupo (level). Segure [FADER] e aperte um pad para escolher outra função; as opções estão impressas acima dos pads. Segure [SHIFT] ao mover o fader para um ajuste mais preciso. Com o aparelho parado, [SHIFT] + [FADER] redefine a posição virtual do fader (o visor mostra RES) e, apertando de novo, desfaz o reset (SET). Segurando um pad de grupo e movendo o fader você muda o volume do grupo no projeto, que não pode ser automatizado e vale para todos os patterns e scenes do projeto. No modo [FX], o fader define a quantidade de efeito do grupo atual.",
+    "body": "Por padrão o fader controla o volume do pattern do grupo (level). Segure [FADER] e aperte um pad para escolher outra função; as opções estão impressas acima dos pads. Segure [SHIFT] ao mover o fader para um ajuste mais preciso. Com o aparelho parado, [SHIFT] + [FADER] redefine a posição virtual do fader (o visor mostra RES) e, apertando de novo, desfaz o reset (SET). Segurando um pad de grupo e movendo o fader você muda o volume do grupo no projeto, que não pode ser automatizado e vale para todos os patterns e scenes do projeto. No modo [FX], o fader define a quantidade de efeito do grupo atual.",
     "numbers": [],
     "related": [
       "automacao-do-fader",

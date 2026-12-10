@@ -474,7 +474,7 @@
     },
     {
       "id": "fader-level",
-      "text": "Segure [FADER] e aperte [7], o pad com \"LEVEL\" impresso acima. O fader volta a controlar o volume do grupo, que é a função padrão.",
+      "text": "Segure [FADER] e aperte [7], o pad com \"LEVEL\" impresso acima. O fader volta a controlar o volume do pattern do grupo, que é a função padrão.",
       "controls": [
         {
           "control": "FADER",

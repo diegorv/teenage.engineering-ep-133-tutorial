@@ -168,7 +168,7 @@
       },
       {
         "title": "Também no MAIN",
-        "text": "O guia também põe no MAIN o fader (de fábrica, ele controla o volume do grupo), o desfazer ([SHIFT] + [B]), o copiar ([SHIFT] + [C]) e o colar ([SHIFT] + [D]). Os detalhes estão nas fichas FADER e Copiar, colar e desfazer. A song também se monta a partir do MAIN: veja a ficha SONG MODE.",
+        "text": "O guia também põe no MAIN o fader (de fábrica, ele controla o volume do pattern do grupo), o desfazer ([SHIFT] + [B]), o copiar ([SHIFT] + [C]) e o colar ([SHIFT] + [D]). Os detalhes estão nas fichas FADER e Copiar, colar e desfazer. A song também se monta a partir do MAIN: veja a ficha SONG MODE.",
         "comboIds": [
           "fader-default-level",
           "undo",
@@ -197,6 +197,10 @@
         "page": "whats-new",
         "anchor": null,
         "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. Nota: 'sync live project switch to bar end'."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
       }
     ],
     "provenance": "guide",
@@ -220,7 +224,7 @@
       {
         "label": "fader",
         "comboId": "fader-default-level",
-        "text": "Volume do grupo atual"
+        "text": "Volume do pattern do grupo atual"
       },
       {
         "label": "pads",
@@ -1667,11 +1671,11 @@
         "intent": "hold"
       }
     ],
-    "summary": "O fader é uma forma rápida de mexer em parâmetros do grupo e de gravar esses movimentos no pattern. Por padrão, ele controla o volume do grupo (LEVEL).",
+    "summary": "O fader é uma forma rápida de mexer em parâmetros do grupo e de gravar esses movimentos no pattern. Por padrão, ele controla o volume do pattern do grupo (LEVEL).",
     "items": [
       {
         "title": "Nível do grupo",
-        "text": "Sem escolher nada, o [SLIDER] controla o volume (level) do grupo atual.",
+        "text": "Sem escolher nada, o [SLIDER] controla o volume (level) do pattern do grupo atual.",
         "comboIds": [
           "fader-default-level"
         ],

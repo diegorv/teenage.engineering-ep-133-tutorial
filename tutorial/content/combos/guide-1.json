@@ -135,7 +135,7 @@
       }
     ],
     "context": "Uso geral (função padrão do fader)",
-    "action": "Move o [SLIDER] para ajustar o volume (level) do grupo atual. É o que o fader faz se você não escolher outra função.",
+    "action": "Move o [SLIDER] para ajustar o volume (level) do pattern do grupo atual. É o que o fader faz se você não escolher outra função. Não é o volume do grupo no projeto, que se muda segurando o grupo e movendo o fader.",
     "category": "fader",
     "sources": [
       {
@@ -145,6 +145,10 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader"
       }
     ],
     "provenance": "guide",

@@ -1599,7 +1599,7 @@
       },
       {
         "context": "sozinho (padrão)",
-        "action": "Sem escolher nada, o fader controla o volume (level) do grupo.",
+        "action": "Sem escolher nada, o fader controla o volume (level) do pattern do grupo.",
         "comboId": "fader-default-level"
       },
       {
@@ -1672,11 +1672,11 @@
     ],
     "kind": "fader",
     "name": "Fader (controle deslizante)",
-    "summary": "Fader: o controle deslizante vertical à esquerda dos grupos. Por padrão controla o volume (level) do grupo; o botão [FADER] troca o que ele controla.",
+    "summary": "Fader: o controle deslizante vertical à esquerda dos grupos. Por padrão controla o volume (level) do pattern do grupo; o botão [FADER] troca o que ele controla.",
     "functions": [
       {
         "context": "sozinho (padrão)",
-        "action": "Controla o volume (level) do grupo atual.",
+        "action": "Controla o volume (level) do pattern do grupo atual.",
         "comboId": "fader-default-level"
       },
       {
@@ -2590,7 +2590,7 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [7] faz o fader controlar LEVEL, o nome impresso acima do pad. É o volume (level) do grupo, que é também a função padrão do fader.",
+        "action": "[FADER] + [7] faz o fader controlar LEVEL, o nome impresso acima do pad. É o volume (level) do pattern do grupo, que é também a função padrão do fader.",
         "comboId": "fader-hold-select-function",
         "provenance": "guide-image"
       },

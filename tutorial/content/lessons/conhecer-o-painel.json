@@ -198,7 +198,7 @@
     },
     {
       "id": "fader",
-      "text": "Deslize o fader [SLIDER]. Ele ajusta rápido um parâmetro do grupo atual; de fábrica, o volume do grupo. Para escolher outra função, segure [FADER] e aperte uma das opções impressas acima dos pads.",
+      "text": "Deslize o fader [SLIDER]. Ele ajusta rápido um parâmetro do grupo atual; de fábrica, o volume do pattern do grupo. Para escolher outra função, segure [FADER] e aperte uma das opções impressas acima dos pads.",
       "controls": [
         {
           "control": "FADER_SLIDER",
@@ -213,6 +213,10 @@
         {
           "page": "buttons-and-combos",
           "anchor": "4.5-fader"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.4-fader"
         }
       ],
       "provenance": "guide"
