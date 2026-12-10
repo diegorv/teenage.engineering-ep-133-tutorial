@@ -10,7 +10,8 @@ apply:
 
 Finding ids in brackets point to `research/gaps-review.json`. Section G lists what the fix run of
 `research/full-review.json` left open; its ids point to that file, and `research/full-review-status.json`
-has the status of every finding.
+has the status of every finding. Section H does the same for the fix run of
+`research/post-fix-review.json`, with `research/post-fix-review-status.json`.
 
 ## E. Other UX
 
@@ -136,7 +137,8 @@ awaited for each finding id, and the follow-ups.
   combo, the mode item, the controls, the quiz, the scenario and three lesson steps.
 - **The MIC chip in `samplear#achar-microfone`.** [`S-pages.hardware-overview:achar-microfone-mic-press`]
   The step only points at the microphone, but the schema has no intent for that, so it says `press`.
-  Accept it, add a `locate` intent (schema and UI), or drop the chip.
+  Accept it, add a `locate` intent (schema and UI), or drop the chip. The step that releases a pad (H1)
+  waits for the same decision.
 - **A card for syncing with a DAW.** [`cheatsheet:daw-clock-setup-missing`] The facts are in the cheat
   sheet only.
 
@@ -168,6 +170,47 @@ A fast model labelled 4,215 claims of the 358 edited items against the sections 
 supported, 238 uncited, 161 in a section the item does not cite and 35 contradicted. Only the labels inside
 text that a fix wrote were read by hand, and almost all were limits of the check (icon-map captions exist
 only as an image; quiz items have no sources). The labels on text that no fix touched were not examined.
+
+## H. Open after the post-fix-review fixes
+
+The fix run applied 63 of the 64 findings of `research/post-fix-review.json` and deferred one. The
+reviewers and a recheck of the applied fixes found 24 follow-up problems: 21 were fixed, one was a false
+lead and two stay open (H2). `research/post-fix-review-status.json` has the commit or what is awaited
+for each finding id, and the follow-ups.
+
+### H1. A step that releases a pad
+[`cross.lessons-a:soltar-pad-intent-press`]
+- **Now:** `samplear#soltar-pad` says "Solte o [PAD]" with intent `press`, because the schema has no
+  intent for releasing a control.
+- **Decide:** together with the `locate` intent of G2: accept `press` as the convention, add the intents
+  (schema, UI and tests), or merge the step into the one before it.
+
+### H2. One thing still written two ways
+The fixes made these agree in the places they touched. The rest was outside every finding:
+- **The PLAY icon.** "símbolo de play" in eight readouts of `lessons/baixo-e-melodia.json`,
+  `lessons/primeiro-beat.json` and `situations.json`; "ícone de play" in the eleven that the fixes wrote
+  or that already used it. Pick one.
+- **The TIMING drawing.** `lessons/primeiro-beat.json#abrir-timing` and `screen.json#msg.note-interval`
+  list MAIN, Q and FREE for drawing `65578b2d465b920b145a4eb2`. `situations.json#timing` lists only
+  `icon.mode-main` and says the guide does not tell which of Q and FREE is lit on entering.
+- **"pad de grupo" for a group button.** The chop, EQU and PTN texts now say "botão do grupo". The
+  concepts `efeitos`, `sidechain` and `fader` still say "pad de grupo" for other gestures.
+- **The case of the other source readouts.** `MIC` and `RSP` follow the drawings. `in` and `usb` stay
+  lowercase in the same lists: no drawing was compared for them. Check the drawings, then apply the
+  rule in `tutorial/CONTENT.md`.
+- **Pattern length, stopped or playing.** The conflict notes of `primeiro-beat#resumo` and
+  `baixo-e-melodia#gravar-baixo` now say the split is our reading; the tips of the same two steps give
+  it as plain advice.
+- **`sync` in a source note.** A source note of `scenarios.json#dois-ko2` describes the guide's steps as
+  "ir até sync"; the display string is `syn`.
+
+### H3. Not covered by this run
+- The 237 readouts that the first fix run did not touch are still unchecked, as
+  `research/post-fix-review.md` says.
+- `quiz.json#q-104` says the EP Sample Tool shows its backup tip only when restoring a project. The fix
+  marked the advice as ours; the claim about the app was not checked again in the app mirror.
+- `tutorial/content/coverage-exceptions/` is an empty folder, so git does not keep it and the coverage
+  test fails in a fresh checkout or worktree until the folder is created by hand.
 
 ## Known limitations left on purpose
 
@@ -209,4 +252,13 @@ The guide does not settle these; check them on a K.O. II before changing the tex
   group (cheat sheet only);
 - whether PLAY in the song list editor also leaves the editor (cheat sheet only);
 - whether the scissors icon also lights for a trimmed sound that was never chopped;
-- which of minus and plus raises the octave in KEYS.
+- which of minus and plus raises the octave in KEYS;
+- whether the display writes the lock message, the resample source and the microphone source in capitals
+  (the tutorial writes `LOK`, `RSP` and `MIC`, as the drawings do; the guide text writes `lok` and `rsp`);
+- what holding a pad and pressing minus or plus does in timing correct while the sequencer plays;
+- whether a slice count chosen in AUTO-CHOP is kept when the chop type is changed afterwards;
+- which of minus and plus reaches the stereo `in` source, and how the display tells the two `in` apart;
+- which group is selected after leaving CHOP when the slices went to another group;
+- what still works while the device is in lock mode;
+- whether the order of ERASE + FADER and the pad matters when erasing the fader automation of one pad;
+- whether erasing a pattern needs a mode or the sequencer stopped.
