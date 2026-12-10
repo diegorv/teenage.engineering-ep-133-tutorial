@@ -542,7 +542,7 @@
       "icons": [
         "icon.usb-midi"
       ],
-      "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado."
+      "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado e pisca quando há atividade."
     },
     "sources": [
       {
@@ -560,6 +560,6 @@
         "note": "Legenda do ícone USB MIDI no mapa de ícones (68b18e6515c8d9516a4fa88e): aceso com o USB conectado."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   }
 ]
