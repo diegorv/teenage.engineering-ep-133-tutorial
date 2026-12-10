@@ -2188,7 +2188,7 @@
         ]
       },
       {
-        "text": "Aperte [-] ou [+] para escolher quantas fatias. Para trocar o tipo de corte, segure o mesmo grupo e aperte [-] ou [+]: EQU corta em fatias iguais, bom para loops com tempo exato, e attack corta nas partes mais fortes, bom para sons percussivos.",
+        "text": "Aperte [-] ou [+] para escolher quantas fatias. Para trocar o tipo de corte, segure o mesmo grupo e aperte [-] ou [+]. EQU corta em fatias iguais e vai bem em loops com tempo exato. Attack corta nas partes mais fortes e vai bem em sons percussivos.",
         "controls": [
           {
             "control": "MINUS",
