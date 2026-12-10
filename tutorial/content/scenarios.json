@@ -57,6 +57,10 @@
       {
         "page": "get-started",
         "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       }
     ],
     "provenance": "guide"
@@ -1697,6 +1701,10 @@
         "page": "whats-new",
         "anchor": null,
         "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       }
     ],
     "provenance": "guide"

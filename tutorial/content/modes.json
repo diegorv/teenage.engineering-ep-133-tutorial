@@ -62,6 +62,10 @@
       {
         "page": "buttons-and-combos",
         "anchor": "4.6-x-and-y"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       }
     ],
     "provenance": "guide"
