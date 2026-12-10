@@ -81,6 +81,11 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
       rich(w, it.title, it.text);
       it.comboIds.forEach((id) => combo(w, id));
     }
+    for (const r of x.quickMap ?? []) {
+      if (!r.label) errors.push(`${w} quick map: empty label`);
+      combo(`${w} quick map`, r.comboId);
+      rich(`${w} quick map`, r.text);
+    }
   }
 
   unique("concept", c.concepts.map((x) => x.id));

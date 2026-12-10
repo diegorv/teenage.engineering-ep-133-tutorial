@@ -170,7 +170,34 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O guia não explica como o aparelho diferencia as duas coisas: em modes 8.3 e get-started 7.1 segurar [MAIN] e um pad de 1 a 9 troca de projeto, e em modes 8.3 (dica) e whats-new 2.0.2 segurar [MAIN] e digitar o número vai para a scene. A diferença (toque rápido = scene; segurar o pad cerca de 1 segundo = projeto) vem do cheat sheet. O desenho de get-started 7.1 mostra o pad segurado, o que combina com ele."
+    "conflictNote": "O guia não explica como o aparelho diferencia as duas coisas: em modes 8.3 e get-started 7.1 segurar [MAIN] e um pad de 1 a 9 troca de projeto, e em modes 8.3 (dica) e whats-new 2.0.2 segurar [MAIN] e digitar o número vai para a scene. A diferença (toque rápido = scene; segurar o pad cerca de 1 segundo = projeto) vem do cheat sheet. O desenho de get-started 7.1 mostra o pad segurado, o que combina com ele.",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "main-input-gain",
+        "text": "Volume da entrada (ganho do line in)"
+      },
+      {
+        "label": "Y",
+        "comboId": "main-fx-send",
+        "text": "Envio da entrada para o FX interno"
+      },
+      {
+        "label": "− e +",
+        "comboId": "main-step-navigate",
+        "text": "Andam pelos passos do pattern, com o aparelho parado"
+      },
+      {
+        "label": "fader",
+        "comboId": "fader-default-level",
+        "text": "Volume do grupo atual"
+      },
+      {
+        "label": "pads",
+        "comboId": "pad-play",
+        "text": "Tocam os sons do grupo"
+      }
+    ]
   },
   {
     "id": "song-mode",
@@ -325,7 +352,29 @@
         "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sound editing: numpad selection acts as a fresh load."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "sound-amp",
+        "text": "Volume do som (AMP)"
+      },
+      {
+        "label": "Y",
+        "comboId": "sound-pitch",
+        "text": "Afinação do som (PTC)"
+      },
+      {
+        "label": "− e +",
+        "comboId": "sound-change-sample",
+        "text": "Trocam o sample do pad selecionado"
+      },
+      {
+        "label": "pads",
+        "comboId": "sound-enter-number",
+        "text": "Com [SOUND] segurado, digitam o número do som"
+      }
+    ]
   },
   {
     "id": "sound-edit",
@@ -501,7 +550,29 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O guia usa o mesmo gesto [SHIFT] + [SOUND] para salvar as edições (8.2, seguro por 2 segundos) e, na página trim, para gravar o corte no arquivo (8.2.2); o tempo de segurar na trim não é informado."
+    "conflictNote": "O guia usa o mesmo gesto [SHIFT] + [SOUND] para salvar as edições (8.2, seguro por 2 segundos) e, na página trim, para gravar o corte no arquivo (8.2.2); o tempo de segurar na trim não é informado.",
+    "quickMap": [
+      {
+        "label": "− e +",
+        "comboId": "sound-edit-change-page",
+        "text": "Trocam de página: sound, trim, envelope, time, midi e mute group"
+      },
+      {
+        "label": "X",
+        "comboId": "sound-edit-play-mode",
+        "text": "Depende da página: modo de tocar, início do trim, attack, modo do time stretch ou canal MIDI"
+      },
+      {
+        "label": "Y",
+        "comboId": "sound-edit-pan",
+        "text": "Depende da página: pan, comprimento do trim, release, andamento do sample ou nota raiz"
+      },
+      {
+        "label": "pads",
+        "comboId": "mute-group-add-pad",
+        "text": "Na página mute group, põem o pad no grupo"
+      }
+    ]
   },
   {
     "id": "tempo",
@@ -578,7 +649,24 @@
         "anchor": "12.3-turn-on-metronome-while-playing"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "tempo-bpm-knob",
+        "text": "Andamento, de 60 a 180 BPM"
+      },
+      {
+        "label": "Y",
+        "comboId": "tempo-metronome-volume",
+        "text": "Volume do metrônomo de gravação"
+      },
+      {
+        "label": "pads",
+        "comboId": "tempo-type-bpm",
+        "text": "Com [TEMPO] segurado, digitam o BPM (de 40 a 399)"
+      }
+    ]
   },
   {
     "id": "sample",
@@ -696,7 +784,29 @@
         "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. Sampling: newly recorded samples no longer inherit pad settings."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "sample-input-level",
+        "text": "Nível de entrada"
+      },
+      {
+        "label": "Y",
+        "comboId": "sample-threshold",
+        "text": "Limiar: a gravação só começa quando o som passa dele"
+      },
+      {
+        "label": "− e +",
+        "comboId": "sample-source-select",
+        "text": "Escolhem a fonte do sample"
+      },
+      {
+        "label": "pads",
+        "comboId": "sample-hold-pad-record",
+        "text": "Segurados, gravam o sample no pad"
+      }
+    ]
   },
   {
     "id": "resample",
@@ -845,7 +955,19 @@
         "anchor": "2.0.1"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "− e +",
+        "comboId": "chop-slices",
+        "text": "Número de fatias do auto-chop"
+      },
+      {
+        "label": "pads",
+        "comboId": "chop-live",
+        "text": "No live chop, marcam os cortes enquanto o sample toca"
+      }
+    ]
   },
   {
     "id": "timing",
@@ -940,7 +1062,24 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.2 o guia lista só os intervalos 1/8, 1/8T, 1/16, 1/16T e 1/32 e diz que o valor padrão é 1/16; 4.7 e 10.4 incluem também 1/1, 1/2 e 1/4."
+    "conflictNote": "Em get-started 7.2 o guia lista só os intervalos 1/8, 1/8T, 1/16, 1/16T e 1/32 e diz que o valor padrão é 1/16; 4.7 e 10.4 incluem também 1/1, 1/2 e 1/4.",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "timing-note-interval",
+        "text": "Intervalo de nota"
+      },
+      {
+        "label": "Y",
+        "comboId": "timing-swing",
+        "text": "Swing (só em 1/8 e 1/16)"
+      },
+      {
+        "label": "− e +",
+        "comboId": "timing-quantize-free",
+        "text": "[-] grava quantizado, [+] grava em tempo livre"
+      }
+    ]
   },
   {
     "id": "timing-correct",
@@ -1004,7 +1143,29 @@
         "anchor": "9.7-offset-notes"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "timing-correct-interval",
+        "text": "Intervalo de nota da correção"
+      },
+      {
+        "label": "Y",
+        "comboId": "timing-correct-swing",
+        "text": "Swing da correção"
+      },
+      {
+        "label": "pads",
+        "comboId": "timing-correct-quantize-pad",
+        "text": "Com o aparelho parado, quantizam todas as notas do pad"
+      },
+      {
+        "label": "pad + − e +",
+        "comboId": "timing-correct-offset-all",
+        "text": "Empurram todas as notas do pad para trás ou para frente"
+      }
+    ]
   },
   {
     "id": "loop",
@@ -1057,7 +1218,19 @@
         "anchor": "10.5-loop"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "loop-slide",
+        "text": "Desliza a posição do loop"
+      },
+      {
+        "label": "Y",
+        "comboId": "loop-length",
+        "text": "Comprimento do loop"
+      }
+    ]
   },
   {
     "id": "live-record",
@@ -1292,7 +1465,34 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema; how-to 12.2 e whats-new descrevem segurar [KEYS] e girar [X] (tom) e [Y] (escala), que é o que vale aqui. Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
+    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema; how-to 12.2 e whats-new descrevem segurar [KEYS] e girar [X] (tom) e [Y] (escala), que é o que vale aqui. Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida.",
+    "quickMap": [
+      {
+        "label": "KEYS",
+        "comboId": "keys-enter",
+        "text": "Com um pad escolhido, liga o teclado: os 12 pads tocam o som dele, cada um numa nota"
+      },
+      {
+        "label": "KEYS + − e +",
+        "comboId": "keys-octave",
+        "text": "Oitava"
+      },
+      {
+        "label": "KEYS + X",
+        "comboId": "keys-key",
+        "text": "Tom"
+      },
+      {
+        "label": "KEYS + Y",
+        "comboId": "keys-scale",
+        "text": "Escala"
+      },
+      {
+        "label": "KEYS + pad",
+        "comboId": "keys-root-note",
+        "text": "Transpõe a escala"
+      }
+    ]
   },
   {
     "id": "fader",
@@ -1633,7 +1833,29 @@
         "anchor": "everything-else"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "− e +",
+        "comboId": "fx-choose",
+        "text": "Escolhem o efeito"
+      },
+      {
+        "label": "X e Y",
+        "comboId": "fx-delay-length",
+        "text": "Ajustam o efeito escolhido; veja a ficha Efeitos e seus knobs"
+      },
+      {
+        "label": "fader",
+        "comboId": "fx-level",
+        "text": "Quantidade de efeito no grupo atual"
+      },
+      {
+        "label": "FX + pads",
+        "comboId": "punch-in-fx",
+        "text": "Punch-in FX, tocando"
+      }
+    ]
   },
   {
     "id": "efeitos",
@@ -1785,7 +2007,19 @@
         "anchor": "midi-sidechain"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "quickMap": [
+      {
+        "label": "X",
+        "comboId": "output-drive",
+        "text": "Drive do compressor geral"
+      },
+      {
+        "label": "Y",
+        "comboId": "output-speed",
+        "text": "Velocidade do compressor geral"
+      }
+    ]
   },
   {
     "id": "sistema-resumo",

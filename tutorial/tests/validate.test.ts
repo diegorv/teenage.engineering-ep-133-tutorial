@@ -168,6 +168,19 @@ describe("validateContent", () => {
     expect(errors).toContain("quiz q6: needs either a comboId or a conceptId with choices");
   });
 
+  it("checks the quick map of a mode", () => {
+    const c = valid();
+    c.modes[0].quickMap = [{ label: "X", comboId: "commit", text: "faz [MAIN]" }];
+    expect(validateContent(c, anchors)).toEqual([]);
+    c.modes[0].quickMap = [
+      { label: "Y", comboId: "missing-quick", text: "t" },
+      { label: "", comboId: "commit", text: "t" },
+    ];
+    const errors = validateContent(c, anchors).join("\n");
+    expect(errors).toContain("missing-quick");
+    expect(errors).toContain("mode main quick map: empty label");
+  });
+
   it("reports dangling references", () => {
     const c = valid();
     c.quiz[0].comboId = "missing-combo";

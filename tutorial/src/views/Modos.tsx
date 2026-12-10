@@ -45,6 +45,30 @@ export function Modos({ focus }: { focus?: string }) {
           </p>
           <Trace item={mode} className="mt-3" />
         </Card>
+        {mode.quickMap && (
+          <Card>
+            <h3 className="font-semibold">Mapa rápido</h3>
+            <table className="mt-2 w-full text-sm">
+              <tbody>
+                {mode.quickMap.map((r) => (
+                  <tr
+                    key={r.label}
+                    className="border-t border-te-ink/10 hover:bg-te-orange/10"
+                    onMouseEnter={() => hover(combo(r.comboId)?.keys ?? null)}
+                    onMouseLeave={() => hover(null)}
+                  >
+                    <th scope="row" className="w-28 py-1.5 pr-3 text-left align-top font-semibold">
+                      {r.label}
+                    </th>
+                    <td className="py-1.5">
+                      <Rich text={r.text} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </Card>
+        )}
         {mode.items.map((it, i) => (
           <Card
             key={i}

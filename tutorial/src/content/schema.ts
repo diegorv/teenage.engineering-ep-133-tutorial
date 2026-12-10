@@ -131,12 +131,21 @@ export interface ModeItem {
   comboIds: string[];
 }
 
+/** One row of a mode's quick map: what a control does there, backed by a combo. */
+export interface QuickMapRow {
+  /** The control column, e.g. "X", "− e +", "KEYS + X". */
+  label: string;
+  comboId: string;
+  text: string;
+}
+
 export interface Mode extends Traceable {
   id: string;
   name: string;
   enter: KeyStep[];
   summary: string;
   items: ModeItem[];
+  quickMap?: QuickMapRow[];
 }
 
 export interface Concept extends Traceable {
