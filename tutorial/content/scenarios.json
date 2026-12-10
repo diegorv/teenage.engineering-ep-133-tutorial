@@ -275,6 +275,14 @@
       {
         "page": "play-and-record",
         "anchor": "9.4-fader"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.5-fader"
       }
     ],
     "provenance": "guide"
