@@ -1128,9 +1128,22 @@
       "provenance": "guide"
     },
     {
+      "id": "box-contents",
+      "title": "O que vem na caixa",
+      "body": "- O K.O. II (EP-133).\n- O guia rápido (quick start guide).\n- 4 knobs. No desenho do guia eles aparecem em quatro cores: cinza, branco, laranja e preto.\n- A própria caixa, feita de polpa de papel.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "index",
+          "anchor": "whats-in-the-box"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
       "id": "power-on-basics",
       "title": "Ligar o aparelho: pilhas e USB",
-      "body": "1. Levante a tampa de cima para ver o compartimento das pilhas.\n2. Coloque 4 pilhas AAA novas.\n3. Deslize a chave laranja de [POWER], no canto superior direito, para ligar.\n4. Quando ligado, o visor acende na hora.\nVocê também pode alimentar o aparelho por um cabo USB-C comum (5 V, mínimo 1 A). O guia recomenda um carregador de qualidade compatível com 'USB-IF'.\nSe a carga das pilhas ficar crítica, o aparelho desliga ou reinicia e o visor mostra BAT.",
+      "body": "1. Levante a tampa de cima para ver o compartimento das pilhas. No desenho do guia, a tampa é a placa com 'K.O. II' e '128 MB sampler composer' impressos.\n2. Coloque 4 pilhas AAA novas, todas do mesmo tipo, com o + e o − na posição marcada no compartimento.\n3. Deslize a chave laranja de [POWER], no canto superior direito, para ligar.\n4. Quando ligado, o visor acende na hora.\nVocê também pode alimentar o aparelho por um cabo USB-C comum (5 V, mínimo 1 A). O guia recomenda um carregador de qualidade compatível com 'USB-IF'.\nSe a carga das pilhas ficar crítica, o aparelho desliga ou reinicia e o visor mostra BAT.\nCuidados com as pilhas, segundo o aviso no início do guia: não misture pilhas velhas com novas, nem tipos diferentes (alcalina, comum de zinco-carbono, recarregável de níquel-cádmio ou de níquel-metal-hidreto). Não jogue pilhas no fogo; recicle ou descarte conforme as regras do seu lugar.",
       "comboIds": [],
       "sources": [
         {
@@ -1152,6 +1165,11 @@
         {
           "page": "power-on",
           "anchor": "usb"
+        },
+        {
+          "page": "index",
+          "anchor": null,
+          "note": "Aviso 'notice. read this first' na página inicial do guia (battery information); o trecho não tem id próprio."
         },
         {
           "page": "whats-new",
@@ -1400,15 +1418,55 @@
       "provenance": "guide"
     },
     {
+      "id": "factory-sounds-rights",
+      "title": "Sons de fábrica: o que você pode fazer com eles",
+      "body": "Os samples, sons, padrões e loops que vêm no K.O. II são material da teenage engineering. Resumo dos termos que aparecem no início do guia:\n- Pode: usar esse material para criar, tocar ao vivo, gravar e distribuir as suas próprias músicas originais.\n- Não pode: redistribuir, revender, alugar, compartilhar, reproduzir ou exibir em público o material, original ou modificado (inclusive em plataformas online, apresentações, transmissões ou obras derivadas), a menos que ele tenha sido transformado de forma substancial numa criação original.\nVocê também é responsável por não infringir direitos autorais de terceiros com o que gravar e tocar no aparelho.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "index",
+          "anchor": null,
+          "note": "Seção 'intellectual property rights' na página inicial do guia; o trecho não tem id próprio."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
       "id": "tech-specs",
       "title": "Especificações técnicas",
-      "body": "- Entrada de linha estéreo: 24 bits, SNR 96 dBA, impedância 6,5 kOhm, ganho analógico de 0 a 12 dB, nível máximo 8 dBu (2,0 Vrms).\n- Saída estéreo de fones/linha: 24 bits, SNR 98 dBA, nível máximo 5 dBu (1,4 Vrms).\n- Entrada MIDI: pinagem padrão MMA (tipo A), opto-acoplada.\n- Saída MIDI: pinagem padrão MMA (tipo A), 3,3 V.\n- Saída de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V.\n- Entrada de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V; nível máximo 10 V.\n- Resolução do clock e do sequenciador: 96 ticks (ppqn).",
+      "body": "Números principais:\n- Memória: até 999 samples ou 128 MB, o que acabar primeiro.\n- Gravação: até 20 segundos por sample em estéreo; em mono, até 40 segundos.\n- Polifonia: até 16 sons mono ou 12 estéreo ao mesmo tempo. Samples esticados no tempo (time stretch), estéreo ou com pitch alto podem reduzir esse número.\n- Taxa de amostragem padrão da gravação: 46,875 kHz.\nÁudio e conexões:\n- Entrada de linha estéreo: 24 bits, SNR 96 dBA, impedância 6,5 kOhm, ganho analógico de 0 a 12 dB, nível máximo 8 dBu (2,0 Vrms).\n- Saída estéreo de fones/linha: 24 bits, SNR 98 dBA, nível máximo 5 dBu (1,4 Vrms).\n- Entrada MIDI: pinagem padrão MMA (tipo A), opto-acoplada.\n- Saída MIDI: pinagem padrão MMA (tipo A), 3,3 V.\n- Saída de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V.\n- Entrada de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V; nível máximo 10 V.\n- Resolução do clock e do sequenciador: 96 ticks (ppqn).\nA página do K.O. II Supreme traz no cabeçalho '64 mb sampler'. O guia não explica se é outra edição do aparelho ou um rótulo antigo; as outras páginas falam em 128 MB.",
       "comboIds": [],
       "sources": [
         {
           "page": "tech-specs",
           "anchor": null,
           "note": "A página de especificações técnicas não tem ids."
+        },
+        {
+          "page": "modes",
+          "anchor": "8.1-sound"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "mono-samples"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2 (item 'hands-free sampling 20 seconds of stereo'); o primeiro id 2.0.2 da página abre as notas do 2.0.5."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "increased-polyphony"
+        },
+        {
+          "page": "whats-new",
+          "anchor": "choose-your-sample-rate"
+        },
+        {
+          "page": "supreme",
+          "anchor": null,
+          "note": "Cabeçalho da página do K.O. II Supreme ('64 mb sampler'); o trecho não tem id próprio."
         }
       ],
       "provenance": "guide"

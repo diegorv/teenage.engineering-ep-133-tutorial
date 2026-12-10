@@ -62,6 +62,7 @@
         }
       ],
       "tip": "No USB, use um carregador comum de 5 V com pelo menos 1 A.",
+      "warning": "Use 4 pilhas novas do mesmo tipo, com o + e o − na posição marcada no compartimento. Não misture pilhas velhas com novas, nem alcalinas com comuns ou recarregáveis.",
       "sources": [
         {
           "page": "power-on",
@@ -74,6 +75,11 @@
         {
           "page": "power-on",
           "anchor": "usb"
+        },
+        {
+          "page": "index",
+          "anchor": null,
+          "note": "Aviso 'notice. read this first' na página inicial do guia (battery information); o trecho não tem id próprio."
         }
       ],
       "provenance": "guide"
