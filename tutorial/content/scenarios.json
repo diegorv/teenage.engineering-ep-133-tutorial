@@ -291,7 +291,7 @@
         ]
       },
       {
-        "text": "Segure [MAIN] e ligue com [POWER]. O visor mostra lok por cerca de 1 segundo.",
+        "text": "Segure [MAIN] e ligue com [POWER].",
         "controls": [
           {
             "control": "MAIN",
