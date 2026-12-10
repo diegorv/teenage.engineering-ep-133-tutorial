@@ -1173,7 +1173,7 @@
     "term": "edição de som",
     "termEn": "sound edit",
     "summary": "O sound edit é o menu onde você ajusta como um som toca: modo de tocar, trim, envelope, tempo, MIDI e mute group.",
-    "body": "Escolha o som, depois aperte [SHIFT] + [SOUND]. Use [-] e [+] para passar pelas 6 páginas de edição: sound, trim, envelope, time, midi e mute group. Cada página usa os knobs [X] e [Y]. As edições valem só dentro do projeto selecionado e não regravam o sample em si, com uma exceção: o corte (crop) da página trim. Para salvar as edições do som atual, segure [SHIFT] + [SOUND] por dois segundos. Na página trim, esse mesmo gesto corta o arquivo do sample de vez e não dá para desfazer.",
+    "body": "Escolha o som, depois aperte [SHIFT] + [SOUND]. Use [-] e [+] para passar pelas 6 páginas de edição: sound, trim, envelope, time, midi e mute group. As páginas sound, trim, envelope, time e midi usam os knobs [X] e [Y]; a página mute group usa os pads. As edições valem só dentro do projeto selecionado e não regravam o sample em si, com uma exceção: o corte (crop) da página trim. Para salvar as edições do som atual, segure [SHIFT] + [SOUND] por dois segundos. Na página trim, esse mesmo gesto corta o arquivo do sample de vez e não dá para desfazer.",
     "numbers": [
       "6 páginas de edição",
       "salvar: segurar SHIFT + SOUND por 2 s"
@@ -1204,6 +1204,10 @@
         "page": "whats-new",
         "anchor": "everything-else",
         "note": "Lista do OS 2.5: 'Crop sample to trim points: Hold SHIFT+SOUND in the Trim page to permanently trim the file on disk.'"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
       }
     ],
     "provenance": "guide",
