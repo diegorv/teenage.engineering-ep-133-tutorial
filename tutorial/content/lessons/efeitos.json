@@ -91,9 +91,14 @@
         {
           "page": "effects",
           "anchor": "11.8-live-input-fx"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "O desenho do passo 4 (655529cd394417b679e2b14f) rotula os três campos do visor como BAR, BEAT e STEP."
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide-image"
     },
     {
       "id": "selecionar-grupo-a",
@@ -692,9 +697,14 @@
         {
           "page": "modes",
           "anchor": "8.3-main"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "O desenho do passo 4 (655529cd394417b679e2b14f) rotula os três campos do visor como BAR, BEAT e STEP."
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide-image"
     },
     {
       "id": "punch-in-beat-repeat",
