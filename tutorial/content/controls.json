@@ -689,6 +689,11 @@
       {
         "page": "screen",
         "anchor": "hardware-overview-illustration"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "Passos 4 e 5: no modo MAIN o visor mostra o passo atual, e SHIFT + MINUS leva ao 1.1.1."
       }
     ],
     "provenance": "guide"
@@ -2042,6 +2047,11 @@
         "page": "system",
         "anchor": null,
         "note": "A tabela de códigos de configuração fica no topo da página system, sem id próprio."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "Passo 5 'go to step 1': segure SHIFT e MINUS até o visor mostrar 1.1.1."
       }
     ],
     "provenance": "guide"
@@ -5563,6 +5573,11 @@
       {
         "page": "modes",
         "anchor": "8.4-tempo"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "Passo 5 'go to step 1': segure SHIFT e MINUS até o visor mostrar 1.1.1."
       }
     ],
     "provenance": "guide"
