@@ -222,7 +222,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Com o aparelho ligado",
     "action": "Aperte [TEMPO] para entrar no modo TEMPO, onde você ajusta o andamento (BPM) e o volume do metrônomo.",
     "category": "tempo",
     "sources": [
@@ -248,7 +248,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Com o aparelho ligado",
     "action": "Aperte [TEMPO] várias vezes, no ritmo que você quer, para definir o andamento batendo o tempo (tap tempo).",
     "category": "tempo",
     "sources": [
@@ -353,7 +353,7 @@
         "together": true
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Com o aparelho ligado",
     "action": "Aperte [MAIN] e [TEMPO] juntos para mudar a fórmula de compasso da scene atual (por exemplo 4/4). O desenho do guia mostra os dois botões como combinação, sem indicar que um deles fica segurado.",
     "category": "tempo",
     "sources": [
