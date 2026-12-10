@@ -977,7 +977,7 @@
     "family": "sequenciador",
     "name": "NEW PATTERN",
     "meaning": "Mostra a busca por um pattern vazio.",
-    "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]).",
+    "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]). No desenho do guia de [SHIFT] + [GROUP A] só o MAIN e o visor aparecem; já o desenho do desfazer ([SHIFT] + [GROUP B]) mostra este ícone aceso ao lado do guarda-chuva. O guia não explica a diferença.",
     "art": [791.2, 362, 51.8, 39.4],
     "paths": ["s-94-1", "s-95-0", "s-96-0", "s-99-1"],
     "controls": ["GROUP_A"],
