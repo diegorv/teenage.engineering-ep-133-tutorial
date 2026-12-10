@@ -255,7 +255,7 @@
     "id": "q-043",
     "question": "Você quer limpar ou apagar a scene atual. Qual combinação, mantida por 2 segundos?",
     "comboId": "erase-scene",
-    "explanation": "Segure [ERASE] e [MAIN] por 2 segundos. Se a scene está vazia e fora da song, ela é apagada (DEL); senão, só é limpada (CLR)."
+    "explanation": "Segure [ERASE] e [MAIN] por 2 segundos. Se a scene está vazia e fora da song, ela é apagada (DEL); senão, ela só é limpa (CLR)."
   },
   {
     "id": "q-044",
