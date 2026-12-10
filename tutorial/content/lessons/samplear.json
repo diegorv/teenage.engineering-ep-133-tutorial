@@ -535,7 +535,7 @@
         "text": "O visor mostra um número: a vaga do sample. Todo sample gravado é guardado sozinho na próxima vaga livre, sem você precisar salvar."
       },
       "tip": "Não aperte [-] ou [+] agora: no modo SOUND eles trocam o som do pad. Para gravar numa vaga escolhida, o guia sugere: segure [SOUND], digite o número nos pads, aperte [ENTER] e então [SAMPLE].",
-      "warning": "Segurar [ERASE] e apertar [SOUND] apaga do aparelho, para sempre, o sample selecionado. Só use se quiser mesmo apagar.",
+      "warning": "Segurar [ERASE] e [SOUND] até SND piscar no visor apaga do aparelho, para sempre, o sample selecionado. Só use se quiser mesmo apagar.",
       "sources": [
         {
           "page": "functions",
@@ -551,6 +551,11 @@
           "page": "modes",
           "anchor": "8.1-sound",
           "note": "minus/plus change the sound on the pad"
+        },
+        {
+          "page": "play-and-record",
+          "anchor": "9.6-erase-undo",
+          "note": "hold ERASE and SOUND until SND blinks"
         }
       ],
       "provenance": "guide"
