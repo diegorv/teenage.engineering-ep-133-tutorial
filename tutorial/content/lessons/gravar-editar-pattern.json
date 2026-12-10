@@ -514,6 +514,10 @@
         {
           "control": "GROUP_B",
           "intent": "press"
+        },
+        {
+          "control": "PLAY",
+          "intent": "press"
         }
       ],
       "expect": {
