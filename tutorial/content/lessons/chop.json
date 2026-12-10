@@ -479,13 +479,16 @@
       ],
       "expect": {
         "display": "SND",
-        "text": "O visor mostra SND, a primeira página do SOUND EDIT."
+        "icons": [
+          "icon.mode-sound"
+        ],
+        "text": "O visor mostra SND, a primeira página do SOUND EDIT, e o ícone SOUND acende."
       },
       "sources": [
         {
           "page": "modes",
           "anchor": "8.2-sound-edit",
-          "note": "O visor SND aparece no desenho 6556708410a83aaf4eeecbc6 (SHIFT + SOUND); o texto de 8.2 não escreve a palavra SND."
+          "note": "O visor SND aparece no desenho 6556708410a83aaf4eeecbc6 (SHIFT + SOUND), junto com o rótulo SOUND aceso; o texto de 8.2 não escreve a palavra SND."
         }
       ],
       "provenance": "guide"
