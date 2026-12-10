@@ -971,6 +971,11 @@
       {
         "page": "how-to",
         "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5."
       }
     ],
     "provenance": "guide",
@@ -4908,6 +4913,10 @@
       {
         "page": "whats-new",
         "anchor": "mono-samples"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1"
       }
     ],
     "provenance": "guide"
