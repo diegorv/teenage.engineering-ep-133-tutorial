@@ -341,6 +341,10 @@
         {
           "page": "modes",
           "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
         }
       ],
       "provenance": "guide"
@@ -386,6 +390,10 @@
         {
           "page": "modes",
           "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
         }
       ],
       "provenance": "guide"
