@@ -1391,7 +1391,8 @@
         "comboId": "loop-length",
         "text": "Comprimento do loop"
       }
-    ]
+    ],
+    "conflictNote": "No diagrama do loop (6a38f71e39f52d16ee834d4a) o guia rotula LENGTH com o knob X e SLIDE com o knob Y. Seguimos o texto de functions 10.5 e os desenhos de cada knob: [X] desliza a posição e [Y] define o comprimento."
   },
   {
     "id": "live-record",
