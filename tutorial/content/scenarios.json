@@ -1099,7 +1099,15 @@
             "control": "GROUP_D",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "GRP",
+          "text": "Nos sons do grupo inteiro, o visor mostra GRP e o ícone COPY acende. Não é a página mute group do sound edit, que também mostra GRP.",
+          "icons": [
+            "icon.mode-sound",
+            "icon.copy"
+          ]
+        }
       }
     ],
     "comboIds": [
@@ -1116,7 +1124,7 @@
       {
         "page": "play-and-record",
         "anchor": "9.5-copy-paste",
-        "note": "As letras BAR e PTN no visor foram lidas no desenho 655693d510a83aaf4eeed3cd."
+        "note": "As letras BAR e PTN no visor foram lidas no desenho 655693d510a83aaf4eeed3cd. GRP, na cópia dos sons do grupo, foi lido no desenho 655c525ee77e331eee9017ae."
       },
       {
         "page": "play-and-record",

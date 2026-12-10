@@ -1983,16 +1983,31 @@
     "kind": "message",
     "name": "BAR / PTN",
     "meaning": "Escopo da cópia: BAR copia só o compasso atual, PTN copia o pattern inteiro.",
-    "when": "Com [SHIFT] + [GROUP C]: uma vez copia o compasso (BAR) e duas vezes copia o pattern.",
+    "when": "Com [SHIFT] + [GROUP C]: uma vez copia o compasso (BAR) e duas vezes copia o pattern. Essa leitura é do modo [MAIN]; no modo [SOUND], duas vezes mostra GRP.",
     "sources": [
       {
         "page": "play-and-record",
         "anchor": "9.5-copy-paste",
-        "note": "O texto diz uma vez para BAR e duas para pattern; as letras no visor foram lidas no desenho 655693d510a83aaf4eeed3cd."
+        "note": "O texto diz uma vez para BAR e duas para pattern; as letras no visor foram lidas no desenho 655693d510a83aaf4eeed3cd. GRP, no modo SOUND, foi lido no desenho 655c525ee77e331eee9017ae."
       },
       {
         "page": "modes",
         "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "msg.grp-copy",
+    "kind": "message",
+    "name": "GRP",
+    "meaning": "Cópia de todos os sons de um grupo. O desenho do guia mostra GRP com o ícone COPY aceso. Não é a página GRP (mute group) do sound edit.",
+    "when": "No modo [SOUND], depois de apertar [SHIFT] + [C] duas vezes. Para colar, escolha o grupo de destino e aperte [SHIFT] + [D].",
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste",
+        "note": "O texto diz que no modo sound dois toques em SHIFT + C copiam todos os sons do grupo; GRP e os ícones SOUND, COPY e PASTE foram lidos no desenho 655c525ee77e331eee9017ae."
       }
     ],
     "provenance": "guide-image"
