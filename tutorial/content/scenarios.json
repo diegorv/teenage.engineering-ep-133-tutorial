@@ -1531,7 +1531,7 @@
         }
       }
     ],
-    "warning": "Com a velocity dos pads ligada, o note repeat responde à pressão no pad (veja “Todas as batidas saem com o mesmo volume”).",
+    "warning": "Com a velocity dos pads ligada, o note repeat responde à pressão no pad (veja “Todas as batidas saem iguais”).",
     "comboIds": [
       "note-repeat",
       "record-count-in",
@@ -5016,7 +5016,7 @@
   {
     "id": "pads-sensiveis",
     "group": "ajustes",
-    "title": "Todas as batidas saem com o mesmo volume. Os pads sentem a força?",
+    "title": "Todas as batidas saem iguais. Os pads sentem a força?",
     "summary": "Só se você ligar a sensibilidade dos pads (velocity). De fábrica ela vem desligada.",
     "steps": [
       {
