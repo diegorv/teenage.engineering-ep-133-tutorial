@@ -592,7 +592,7 @@
     },
     {
       "id": "se-nao-conectar",
-      "text": "Se o app não achar o aparelho, ele fica em looking for devices. Use o Chrome ou o Brave, permita o acesso MIDI quando o navegador perguntar (sem isso aparece web MIDI must be enabled) e deixe o EP Sample Tool aberto numa aba só.",
+      "text": "Se o app não achar o aparelho, ele fica em looking for devices. Use o Chrome ou o Brave, permita o acesso MIDI quando o navegador perguntar (sem isso aparece web MIDI must be enabled) e deixe o EP Sample Tool aberto numa aba só. Se o app mostrar your device needs an update, atualize o K.O. II pelo update utility, em teenage.engineering/apps/update. Num Mac com Chrome 152, o app pode mostrar o aviso chrome 152 introduced a bug in web midi: ele sugere atualizar o Google Chrome (antes de 10/09/2026 sugeria o Chrome beta).",
       "controls": [],
       "sources": [
         {
@@ -602,6 +602,10 @@
         {
           "page": "apps",
           "anchor": "ep-sample-tool"
+        },
+        {
+          "page": "apps",
+          "anchor": "update-utility"
         }
       ],
       "provenance": "app"
