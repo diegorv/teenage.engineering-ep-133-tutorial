@@ -381,7 +381,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz só para segurar RECORD e apertar PLUS, sem separar parado e tocando; seguimos play-and-record 9.1, mais específico. O visor mostra o comprimento como ln.1 em get-started 7.1 e len:1 em 7.2."
+    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz só para segurar RECORD e apertar PLUS, sem separar parado e tocando; seguimos play-and-record 9.1, mais específico: aperte RECORD e depois MINUS ou PLUS; segurar RECORD e apertar MINUS ou PLUS é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa. O visor mostra o comprimento como ln.1 em get-started 7.1 e len:1 em 7.2."
   },
   {
     "id": "scene",
