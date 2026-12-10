@@ -66,7 +66,12 @@
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
         { "page": "workflow", "anchor": "6.1-commit" },
-        { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" }
+        { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" },
+        {
+          "page": "workflow",
+          "anchor": "workflow",
+          "note": "Parágrafo 'scene' da página workflow, antes da seção 6.1: 'use the instant commit feature to experiment with variations without ever having to stop the music'."
+        }
       ],
       "provenance": "guide"
     },
@@ -76,7 +81,8 @@
       "controls": [],
       "sources": [
         { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" },
-        { "page": "modes", "anchor": "8.3-main" }
+        { "page": "modes", "anchor": "8.3-main" },
+        { "page": "workflow", "anchor": "6.1-commit" }
       ],
       "provenance": "inferred"
     },
