@@ -4607,10 +4607,11 @@
           "icons": [
             "icon.mode-main",
             "icon.fader",
+            "icon.auto-save",
             "icon.erase",
             "icon.umbrella"
           ],
-          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o ícone AUTO-SAVE (uma cabeça com cérebro), ERASE, o guarda-chuva e FDR."
         }
       },
       {

@@ -1641,9 +1641,10 @@
           "icons": [
             "icon.mode-main",
             "icon.record",
-            "icon.umbrella"
+            "icon.umbrella",
+            "icon.auto-save"
           ],
-          "text": "No desenho do guia, MAIN, o ícone de gravação e o guarda-chuva (undo) acendem, e o visor mostra 1.1.1."
+          "text": "No desenho do guia, MAIN, o ícone de gravação, o guarda-chuva (undo) e o ícone AUTO-SAVE (uma cabeça com cérebro) acendem, e o visor mostra 1.1.1."
         }
       },
       {
@@ -1913,9 +1914,10 @@
           "icons": [
             "icon.mode-main",
             "icon.fader",
+            "icon.auto-save",
             "icon.umbrella"
           ],
-          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o guarda-chuva e as palavras RES e SET lado a lado. O texto do guia diz que RES aparece primeiro e SET depois."
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o ícone AUTO-SAVE (uma cabeça com cérebro), o guarda-chuva e as palavras RES e SET lado a lado. O texto do guia diz que RES aparece primeiro e SET depois."
         }
       },
       {
@@ -1945,10 +1947,11 @@
           "icons": [
             "icon.mode-main",
             "icon.fader",
+            "icon.auto-save",
             "icon.erase",
             "icon.umbrella"
           ],
-          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o ícone AUTO-SAVE (uma cabeça com cérebro), ERASE, o guarda-chuva e FDR."
         }
       }
     ],
@@ -2174,10 +2177,11 @@
           "icons": [
             "icon.mode-main",
             "icon.fader",
+            "icon.auto-save",
             "icon.erase",
             "icon.umbrella"
           ],
-          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, ERASE, o guarda-chuva e FDR."
+          "text": "No desenho do guia, o visor mostra MAIN, o ícone do fader, o ícone AUTO-SAVE (uma cabeça com cérebro), ERASE, o guarda-chuva e FDR."
         }
       },
       {
