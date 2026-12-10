@@ -2301,7 +2301,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Com o aparelho ligado",
     "action": "Aperte [SHIFT] e [FX] para abrir os ajustes de saída (OUTPUT), que controlam o compressor geral da mistura.",
     "category": "fx",
     "sources": [
@@ -2383,7 +2383,7 @@
         "intent": "press"
       }
     ],
-    "context": "Nos ajustes de saída",
+    "context": "Para chegar ao sidechain",
     "action": "Aperte [SHIFT] e [FX] para abrir os ajustes de saída e depois [+] para abrir o sidechain (o som de um grupo abaixa o volume de outro).",
     "category": "fx",
     "os": "2.0",
