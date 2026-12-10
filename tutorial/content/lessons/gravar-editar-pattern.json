@@ -777,10 +777,14 @@
         {
           "control": "PAD_ANY",
           "intent": "press"
+        },
+        {
+          "control": "PLAY",
+          "intent": "press"
         }
       ],
       "expect": {
-        "text": "Toque o pattern: o bumbo agora cai certinho no tempo."
+        "text": "Aperte [PLAY] para ouvir: o bumbo agora cai certinho no tempo. Aperte [PLAY] de novo para parar antes do próximo passo."
       },
       "tip": "Neste modo, o knob [X] escolhe para qual intervalo as notas serão corrigidas, e o [Y] ajusta o swing quando o intervalo é 8 ou 16. Com o beat tocando, segurar um pad corrige só as notas que tocarem enquanto você segura.",
       "sources": [
