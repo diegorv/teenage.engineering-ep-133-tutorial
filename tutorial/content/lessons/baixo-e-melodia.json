@@ -558,7 +558,7 @@
         }
       ],
       "provenance": "guide",
-      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Nos passos do baixo (7.1 passo 8, 7.2 passo 14), quando você está tocando por cima do pattern, é o mesmo gesto que 9.1 dá para mudar o tamanho com o pattern tocando. Seguimos play-and-record 9.1, mais específico: parado, aperte RECORD e depois MINUS ou PLUS; tocando, segure RECORD e aperte MINUS ou PLUS. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
+      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Nos passos do baixo (7.1 passo 8, 7.2 passo 14), quando você está tocando por cima do pattern, é o mesmo gesto que 9.1 dá para mudar o tamanho com o pattern tocando. Seguimos play-and-record 9.1, mais específico: aperte RECORD (armar) e depois MINUS ou PLUS; segurar RECORD e apertar MINUS ou PLUS é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
     },
     {
       "id": "parar-gravacao",
