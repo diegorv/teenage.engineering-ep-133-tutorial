@@ -1147,14 +1147,18 @@
         "intent": "press"
       }
     ],
-    "context": "Antes de entrar no CHOP",
-    "action": "Fatia um sample de um grupo para outro. Exemplo do guia: aperte [A], escolha o som apertando um [PAD], aperte [B] e faça o CHOP ([SHIFT] + [SAMPLE]).",
+    "context": "Ao fatiar de um grupo para outro",
+    "action": "Fatia um sample de um grupo para outro. Exemplo do guia: aperte [A], escolha o som apertando um [PAD], aperte [B] e faça o CHOP ([SHIFT] + [SAMPLE]). A seção 10.3 do guia descreve a ordem inversa: primeiro entrar no CHOP e só depois apertar o grupo. O guia não diz qual ordem o aparelho exige; só o aparelho resolve.",
     "category": "chop",
     "os": "2.0.1",
     "sources": [
       {
         "page": "whats-new",
         "anchor": "2.0.1"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
       }
     ],
     "provenance": "guide",

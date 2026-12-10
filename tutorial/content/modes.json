@@ -1101,7 +1101,7 @@
       },
       {
         "title": "Fatiar de um grupo para outro",
-        "text": "Aperte [A], selecione um som com um pad, aperte [B] e depois use o CHOP: o sample do grupo A é fatiado dentro do grupo B.",
+        "text": "Aperte [A], selecione um som com um pad, aperte [B] e depois use o CHOP: o sample do grupo A é fatiado dentro do grupo B. A seção 10.3 do guia descreve a ordem inversa: primeiro entrar no CHOP e só depois apertar o grupo. O guia não diz qual ordem o aparelho exige; só o aparelho resolve.",
         "comboIds": [
           "chop-between-groups"
         ]

@@ -4621,8 +4621,8 @@
         "comboId": "chop-in-out-points"
       },
       {
-        "context": "no CHOP, entre grupos",
-        "action": "Para fatiar um sample de um grupo em outro: aperte o grupo de origem, escolha o som por um pad, aperte o grupo de destino e [SHIFT] + [SAMPLE].",
+        "context": "fatiar entre grupos",
+        "action": "Para fatiar um sample de um grupo em outro: aperte o grupo de origem, escolha o som por um pad, aperte o grupo de destino e [SHIFT] + [SAMPLE]. A seção 10.3 do guia descreve a ordem inversa: primeiro entrar no CHOP e só depois apertar o grupo. O guia não diz qual ordem o aparelho exige; só o aparelho resolve.",
         "comboId": "chop-between-groups"
       },
       {
