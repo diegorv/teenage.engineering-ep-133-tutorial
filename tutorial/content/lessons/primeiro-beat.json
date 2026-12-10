@@ -87,7 +87,7 @@
     },
     {
       "id": "ligar",
-      "text": "Deslize a chave laranja [POWER], no canto de cima à direita, para ligar.",
+      "text": "Deslize a chave laranja [POWER], no canto de cima à direita, para ligar. No desenho do guia, a seta SLIDE aponta para a direita.",
       "controls": [
         {
           "control": "POWER",

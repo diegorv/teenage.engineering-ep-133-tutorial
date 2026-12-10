@@ -462,11 +462,11 @@
     ],
     "kind": "other",
     "name": "Chave liga/desliga",
-    "summary": "Chave deslizante laranja, no canto superior direito. Deslize-a para ligar o aparelho; o visor acende na hora. A energia vem de 4 pilhas AAA ou de um cabo USB-C.",
+    "summary": "Chave deslizante laranja, no canto superior direito. Deslize-a para a direita para ligar o aparelho (é o que a seta SLIDE do desenho do guia mostra); o visor acende na hora. A energia vem de 4 pilhas AAA ou de um cabo USB-C.",
     "functions": [
       {
         "context": "sozinho",
-        "action": "Deslize a chave laranja para ligar. Quando liga, o visor acende imediatamente."
+        "action": "Deslize a chave laranja para a direita para ligar. Quando liga, o visor acende imediatamente."
       },
       {
         "context": "pilhas",
