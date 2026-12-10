@@ -4314,6 +4314,10 @@
         "page": "how-to",
         "anchor": "12.2-change-the-scale-in-keys-mode",
         "note": "Passo 1: aperte MAIN para entrar no modo MAIN de qualquer página do aparelho."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
       }
     ],
     "provenance": "guide"
