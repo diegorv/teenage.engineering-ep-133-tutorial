@@ -37,7 +37,7 @@
       "text": "Aperte [MAIN]. Você está no modo MAIN, a \"página inicial\" onde se controlam scenes, patterns e a song.",
       "controls": [{ "control": "MAIN", "intent": "press" }],
       "expect": { "text": "O rótulo MAIN acende no visor.", "icons": ["icon.mode-main"] },
-      "sources": [{ "page": "modes", "anchor": "8.3-main" }],
+      "sources": [{ "page": "modes", "anchor": "8.3-main" }, { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch", "note": "step 4" }],
       "provenance": "guide"
     },
     {

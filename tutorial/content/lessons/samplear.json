@@ -513,6 +513,11 @@
         {
           "page": "modes",
           "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 2"
         }
       ],
       "provenance": "guide"
@@ -569,6 +574,11 @@
         {
           "page": "modes",
           "anchor": "8.1-sound"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "step 4"
         }
       ],
       "provenance": "guide"
