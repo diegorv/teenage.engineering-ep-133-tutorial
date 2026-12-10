@@ -175,7 +175,8 @@
       "sources": [
         {
           "page": "functions",
-          "anchor": "10.3-chop"
+          "anchor": "10.3-chop",
+          "note": "O visor Cho e o ícone da tesoura aparecem no desenho 65578537465b920b145a4ca0 (SHIFT + SAMPLE); o texto do guia não escreve a palavra Cho."
         },
         {
           "page": "screen",
@@ -479,7 +480,8 @@
       "sources": [
         {
           "page": "modes",
-          "anchor": "8.2-sound-edit"
+          "anchor": "8.2-sound-edit",
+          "note": "O visor SND aparece no desenho 6556708410a83aaf4eeecbc6 (SHIFT + SOUND); o texto de 8.2 não escreve a palavra SND."
         }
       ],
       "provenance": "guide"
