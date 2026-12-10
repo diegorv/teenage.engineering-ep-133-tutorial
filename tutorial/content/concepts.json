@@ -2086,6 +2086,11 @@
       {
         "page": "erase-drive",
         "anchor": "15-factory-reset"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections",
+        "note": "Bloco 'file transfer' (EP SAMPLE TOOL e resampler), dentro da seção 1.3."
       }
     ],
     "provenance": "guide"
