@@ -54,6 +54,7 @@
   "steps": [
     {
       "id": "energia",
+      "part": "Ligar e ouvir",
       "text": "Dê energia ao aparelho: levante a tampa de cima e coloque 4 pilhas AAA novas, ou ligue um cabo USB-C na entrada [USB]. Qualquer uma das duas opções serve.",
       "controls": [
         {
@@ -151,6 +152,7 @@
     },
     {
       "id": "projeto-vazio",
+      "part": "Montar o kit",
       "text": "Segure [MAIN] e segure também o pad [6] por cerca de 1 segundo; depois solte os dois. Isso abre o projeto 6. Não toque o pad rápido: com [MAIN] segurado, um toque rápido num número troca de scene, não de projeto. Um projeto é como uma música: guarda os sons dos pads e os beats que você gravar.",
       "controls": [
         {
@@ -446,6 +448,7 @@
     },
     {
       "id": "abrir-timing",
+      "part": "Preparar a gravação",
       "text": "Aperte [TIMING]. Aqui você escolhe como as notas gravadas se encaixam no tempo.",
       "controls": [
         {
@@ -594,6 +597,7 @@
     },
     {
       "id": "armar-gravacao",
+      "part": "Gravar ao vivo",
       "text": "Aperte e solte [RECORD]. O K.O. II fica \"armado\": pronto para gravar, esperando o play. O que você gravar entra no pattern do grupo A, que é a sequência de notas desse grupo; um pattern novo tem 1 compasso (4 tempos).",
       "controls": [
         {
@@ -856,6 +860,7 @@
     },
     {
       "id": "ir-ao-inicio",
+      "part": "Passo a passo",
       "text": "Com o beat parado, segure [SHIFT] e segure [-] até o visor mostrar 1.1.1. Você está no primeiro passo do pattern; agora dá para colocar notas passo a passo, sem tocar no tempo.",
       "controls": [
         {

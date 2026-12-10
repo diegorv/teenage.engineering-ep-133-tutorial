@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Lesson, PanelId } from "../content/schema";
 import { highlightsFor } from "../lib/highlight";
-import { clickStep, type StepClick } from "../lib/lesson";
+import { clickStep, lessonParts, type StepClick } from "../lib/lesson";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
 import { Card, Chip, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
@@ -68,6 +68,9 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
   const step = lesson.steps[index];
   const last = index === lesson.steps.length - 1;
   const done = progress.completedLessons.includes(lesson.id);
+  const parts = useMemo(() => lessonParts(lesson.steps), [lesson.steps]);
+  const partIndex = parts.findIndex((p) => index >= p.start && index < p.end);
+  const part = parts[partIndex];
 
   const litPaths = useMemo(
     () => (step.expect?.icons ?? []).flatMap((id) => content.screen.find((s) => s.id === id)?.paths ?? []),
@@ -137,6 +140,11 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
         <Card className="border-te-orange/50" data-testid="step">
           <p className="text-xs uppercase tracking-wider text-te-ink/50">
+            {part && (
+              <>
+                Parte {partIndex + 1} de {parts.length}: {part.title} ·{" "}
+              </>
+            )}
             Passo {index + 1} de {lesson.steps.length}
           </p>
           <p className="mt-2 text-lg leading-relaxed">
@@ -192,6 +200,13 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
           <Trace key={step.id} item={step} className="mt-3" />
 
+          {part && !last && index === part.end - 1 && (
+            <p className="mt-3 rounded-md bg-paper p-3 text-sm">
+              Fim da parte "{part.title}". Se quiser, pare aqui: seu progresso fica salvo e a próxima parte é "
+              {parts[partIndex + 1].title}".
+            </p>
+          )}
+
           <div className="mt-4 flex items-center justify-between gap-2">
             <button
               type="button"
@@ -228,6 +243,9 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
         <ol className="max-h-[70vh] space-y-1 overflow-auto rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
           {lesson.steps.map((s, i) => (
             <li key={s.id}>
+              {s.part && (
+                <p className={`px-2 pb-1 text-xs font-semibold uppercase tracking-wider text-te-ink/50 ${i > 0 ? "mt-3" : ""}`}>{s.part}</p>
+              )}
               <button
                 type="button"
                 onClick={() => setIndex(i)}

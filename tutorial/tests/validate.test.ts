@@ -168,4 +168,12 @@ describe("validateContent", () => {
     c.lessons[0].steps = [];
     expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/first-beat.*no steps/));
   });
+
+  it("requires the first step to open a part when a lesson has parts", () => {
+    const c = valid();
+    c.lessons[0].steps[1].part = "Gravar";
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/first-beat: parts must start at the first step/));
+    c.lessons[0].steps[0].part = "Ligar";
+    expect(validateContent(c, anchors)).toEqual([]);
+  });
 });

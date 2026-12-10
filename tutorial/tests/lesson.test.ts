@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { KeyStep } from "../src/content/schema";
-import { clickStep } from "../src/lib/lesson";
+import { clickStep, lessonParts } from "../src/lib/lesson";
 import { createRegistry } from "../src/lib/registry";
 import { controls } from "./fixtures";
 
@@ -28,5 +28,20 @@ describe("clickStep", () => {
 
   it("treats any click as wrong on a step without controls", () => {
     expect(clickStep([], "MAIN", [], reg)).toEqual({ clicked: [], wrong: "MAIN", complete: false });
+  });
+});
+
+describe("lessonParts", () => {
+  const step = (id: string, part?: string) => ({ id, text: "", controls: [], sources: [], provenance: "guide" as const, ...(part ? { part } : {}) });
+
+  it("splits the steps where a part starts", () => {
+    expect(lessonParts([step("a", "Ligar"), step("b"), step("c", "Gravar"), step("d")])).toEqual([
+      { title: "Ligar", start: 0, end: 2 },
+      { title: "Gravar", start: 2, end: 4 },
+    ]);
+  });
+
+  it("has no parts when no step starts one", () => {
+    expect(lessonParts([step("a"), step("b")])).toEqual([]);
   });
 });

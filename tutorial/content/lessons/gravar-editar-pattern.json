@@ -55,6 +55,7 @@
   "steps": [
     {
       "id": "ir-para-main",
+      "part": "Preparar",
       "text": "Aperte [MAIN]. O MAIN é a \"página inicial\" do K.O. II: é daqui que você grava e edita os patterns. Um pattern é a sequência de notas que um grupo toca em loop.",
       "controls": [
         {
@@ -232,6 +233,7 @@
     },
     {
       "id": "armar-gravacao",
+      "part": "Gravar ao vivo",
       "text": "Com o K.O. II parado, aperte e solte [RECORD]. Isso \"arma\" a gravação: o aparelho fica pronto para gravar, mas ainda não começou.",
       "controls": [
         {
@@ -491,6 +493,7 @@
     },
     {
       "id": "ir-para-inicio",
+      "part": "Passo a passo",
       "text": "Com o beat parado, segure [SHIFT] e segure [−] até o visor mostrar 1.1.1. Assim você vai para o primeiro passo do pattern.",
       "controls": [
         {
@@ -679,6 +682,7 @@
     },
     {
       "id": "abrir-timing-correct",
+      "part": "Corrigir o tempo",
       "text": "Segure [SHIFT] e aperte [TIMING]. Abre o timing correct, que corrige o tempo de um pad só, sem mexer no resto do beat.",
       "controls": [
         {
@@ -792,6 +796,7 @@
     },
     {
       "id": "copiar-pattern",
+      "part": "Copiar e colar",
       "text": "Segure [SHIFT] e aperte [C] duas vezes. Uma vez copia só o compasso atual (BAR); duas vezes copia o pattern inteiro (PTN).",
       "controls": [
         {

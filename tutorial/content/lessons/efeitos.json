@@ -50,6 +50,7 @@
   "steps": [
     {
       "id": "como-funciona",
+      "part": "Começar",
       "text": "Antes de começar: um efeito muda o som depois que ele sai do pad, como um eco ou uma sala grande. O K.O. II tem 6 efeitos (delay, reverb, distortion, chorus, filter e compressor), mas só um fica ativo de cada vez: o efeito mestre.",
       "controls": [],
       "expect": {
@@ -151,6 +152,7 @@
     },
     {
       "id": "abrir-fx",
+      "part": "Delay e reverb",
       "text": "Aperte [FX]. Você abre o menu de efeitos.",
       "controls": [
         {
@@ -360,6 +362,7 @@
     },
     {
       "id": "solo-grupo",
+      "part": "Grupos e fader",
       "text": "Segure [FX] e aperte [A]. Isso faz solo do grupo A: só ele toca, para você ouvir o efeito sem o resto.",
       "controls": [
         {
@@ -500,6 +503,7 @@
     },
     {
       "id": "abrir-output",
+      "part": "Compressor e sidechain",
       "text": "Segure [SHIFT] e aperte [FX]. Você abre o output: o compressor mestre, que deixa as partes altas mais baixas e sobe o volume geral, dando mais punch à mistura.",
       "controls": [
         {
@@ -694,6 +698,7 @@
     },
     {
       "id": "punch-in-beat-repeat",
+      "part": "Punch-in FX",
       "text": "Segure [FX] e aperte [1]. Enquanto [FX] está segurado, os pads viram punch-in FX: efeitos rápidos que você \"aperta\" por cima do beat para tocar ao vivo. O pad 1 é o beat repeat, que repete um pedacinho do beat.",
       "controls": [
         {

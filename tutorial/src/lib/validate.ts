@@ -127,6 +127,7 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     rich(`lesson ${l.id}`, l.goal, ...l.prerequisites);
     if (!l.steps.length) errors.push(`lesson ${l.id}: no steps`);
     unique(`lesson ${l.id} step`, l.steps.map((s) => s.id));
+    if (l.steps.some((s) => s.part) && !l.steps[0]?.part) errors.push(`lesson ${l.id}: parts must start at the first step`);
     for (const s of l.steps) {
       const w = `lesson ${l.id}/${s.id}`;
       traceable(w, s);

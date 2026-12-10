@@ -216,6 +216,8 @@ export interface LessonStep extends Traceable {
   expect?: ExpectedScreen;
   tip?: string;
   warning?: string;
+  /** Title of the part of the lesson that starts at this step. */
+  part?: string;
 }
 
 export interface Lesson {

@@ -1,4 +1,4 @@
-import type { KeyStep, PanelId } from "../content/schema";
+import type { KeyStep, LessonStep, PanelId } from "../content/schema";
 import type { Registry } from "./registry";
 
 export interface StepClick {
@@ -15,4 +15,22 @@ export function clickStep(clicked: PanelId[], id: PanelId, controls: KeyStep[], 
   if (!keys.some((ids) => ids.includes(id))) return { clicked, wrong: id, complete: false };
   const next = clicked.includes(id) ? clicked : [...clicked, id];
   return { clicked: next, wrong: null, complete: keys.every((ids) => ids.some((x) => next.includes(x))) };
+}
+
+export interface LessonPart {
+  title: string;
+  /** First step index, inclusive. */
+  start: number;
+  /** Last step index, exclusive. */
+  end: number;
+}
+
+export function lessonParts(steps: LessonStep[]): LessonPart[] {
+  const parts: LessonPart[] = [];
+  steps.forEach((s, i) => {
+    if (!s.part) return;
+    if (parts.length) parts[parts.length - 1].end = i;
+    parts.push({ title: s.part, start: i, end: steps.length });
+  });
+  return parts;
 }
