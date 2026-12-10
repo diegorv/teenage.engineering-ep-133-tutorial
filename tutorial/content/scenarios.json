@@ -1236,7 +1236,14 @@
             "control": "KNOB_X",
             "intent": "turn"
           }
-        ]
+        ],
+        "expect": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra 16 enquanto você gira [X]; o número muda conforme o intervalo escolhido."
+        }
       },
       {
         "text": "[+] volta ao tempo livre, que grava exatamente como você tocou.",
@@ -1271,7 +1278,15 @@
             "control": "PAD_ANY",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "T.C.",
+          "icons": [
+            "icon.mode-main",
+            "icon.play"
+          ],
+          "text": "Com o beat tocando, na ilustração do guia o visor mostra T.C. e o ícone de play aceso; o visor também mostra quantas notas foram corrigidas."
+        }
       }
     ],
     "warning": "Intervalo de nota e swing valem para o que você grava depois de mudá-los, não para o que já está gravado. Para mexer no que já existe, use o TIMING CORRECT.",
@@ -1316,7 +1331,14 @@
             "control": "PAD_ANY",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra MAIN e 16 (o intervalo de nota padrão)."
+        }
       },
       {
         "text": "Para gravar assim, aperte e solte [RECORD], depois [PLAY], e use [TIMING] com o pad durante a gravação.",
@@ -1346,7 +1368,14 @@
             "control": "KNOB_X",
             "intent": "turn"
           }
-        ]
+        ],
+        "expect": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra 16 enquanto você gira [X]; o número muda conforme o intervalo escolhido."
+        }
       },
       {
         "text": "Para deixar repetindo sem segurar, aperte [TIMING], depois segure [SHIFT] e aperte o pad. Faça a mesma combinação no mesmo pad para parar.",
@@ -1363,7 +1392,14 @@
             "control": "PAD_ANY",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "Na ilustração do guia o visor mostra MAIN e 16 (o intervalo de nota padrão)."
+        }
       }
     ],
     "warning": "Com a velocity dos pads ligada, o note repeat responde à pressão no pad (veja “Todas as batidas saem com o mesmo volume”).",
