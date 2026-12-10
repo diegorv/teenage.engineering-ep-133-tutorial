@@ -355,7 +355,7 @@
       },
       {
         "title": "Ver o nome do sample",
-        "text": "Segure um pad no modo SOUND para ver o nome do sample. Só tem nome o sample importado ou renomeado pelo EP Sample Tool. Ao enviar ou renomear, o código do EP Sample Tool tira os acentos e escreve tudo em minúsculas. Letras sem acento, números, espaços e símbolos comuns ficam; o resto vira ?. Nomes com mais de 16 caracteres ficam com os 7 primeiros, um ponto e os 8 últimos (\"Bateria acústica 01\" vira \"bateria.stica 01\"). O guia só diz que a ferramenta trata caracteres não suportados (OS 2.0.1).",
+        "text": "Segure um pad no modo SOUND para ver o nome do sample. Só tem nome o sample importado ou renomeado pelo EP Sample Tool. Ao enviar ou renomear, o código do EP Sample Tool tira os acentos e escreve tudo em minúsculas. Letras sem acento, números, espaços e símbolos comuns ficam; as barras (/ e \\) e as aspas duplas são apagadas; o resto vira ?. Nomes com mais de 16 caracteres ficam com os 7 primeiros, um ponto e os 8 últimos (\"Bateria acústica 01\" vira \"bateria.stica 01\"). O guia só diz que a ferramenta trata caracteres não suportados (OS 2.0.1).",
         "comboIds": [
           "sound-preview-name"
         ]
