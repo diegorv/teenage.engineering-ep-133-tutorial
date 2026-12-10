@@ -66,6 +66,14 @@
       {
         "page": "modes",
         "anchor": "8.1-sound"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
       }
     ],
     "provenance": "guide"
