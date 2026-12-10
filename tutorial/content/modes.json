@@ -550,7 +550,7 @@
             "icon.mode-sound",
             "icon.sound-edit-trim"
           ],
-          "text": "O visor mostra TRI e, ao lado, CRP."
+          "text": "O desenho do guia mostra TRI e depois CRP, em dois visores lado a lado. Como o visor tem só três dígitos, entendemos que são dois momentos: TRI antes do gesto e CRP depois (leitura nossa)."
         }
       },
       {
