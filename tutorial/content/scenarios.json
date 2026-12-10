@@ -887,6 +887,69 @@
     "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Seguimos play-and-record 9.1, mais específico: aperte RECORD (armar) e depois MINUS ou PLUS. Segurar RECORD + MINUS/PLUS é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa."
   },
   {
+    "id": "mudar-andamento",
+    "group": "gravar",
+    "title": "Como mudo o andamento (BPM)?",
+    "summary": "O andamento é a velocidade do beat, medido em BPM (batidas por minuto). Dá para girar o knob, bater o tempo no botão ou digitar o valor.",
+    "steps": [
+      {
+        "text": "Aperte [TEMPO] para entrar no modo TEMPO. Para bater o andamento no dedo (tap tempo), aperte [TEMPO] várias vezes, no ritmo que você quer.",
+        "controls": [
+          {
+            "control": "TEMPO",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "text": "A palavra TEMPO acende e o visor mostra o andamento atual em BPM.",
+          "icons": [
+            "icon.mode-tempo"
+          ]
+        }
+      },
+      {
+        "text": "Gire [X] para mudar o BPM. O knob vai de 60 a 180 BPM.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Para um valor exato, segure [TEMPO] e digite o número nos pads, de 40 a 399. Use o pad [.] para casas decimais, por exemplo 120.51.",
+        "controls": [
+          {
+            "control": "TEMPO",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_DIGIT",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_DOT",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "tempo-enter",
+      "tempo-tap",
+      "tempo-bpm-knob",
+      "tempo-type-bpm"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo",
+        "note": "O desenho 6556812810a83aaf4eeecfcf mostra o rótulo TEMPO aceso e o andamento (120) no visor."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "gravar-fader",
     "group": "gravar",
     "title": "Quero gravar o movimento do fader",
@@ -1815,6 +1878,123 @@
     "provenance": "guide"
   },
   {
+    "id": "gravar-beat-num-pad",
+    "group": "som",
+    "title": "Quero gravar o meu beat (ou um acorde) num pad",
+    "summary": "É o resample: o K.O. II grava o próprio som dele num pad. Com a gravação de mãos livres você não precisa segurar o pad.",
+    "steps": [
+      {
+        "text": "Aperte [SAMPLE] e depois [-] ou [+] até o visor mostrar rsp. Essa é a fonte resample: o sample vem do som do próprio K.O. II.",
+        "controls": [
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          },
+          {
+            "control": "PLUS",
+            "intent": "press",
+            "or": [
+              "MINUS"
+            ]
+          }
+        ],
+        "expect": {
+          "display": "rsp",
+          "text": "O visor mostra rsp."
+        }
+      },
+      {
+        "text": "Aperte o [GROUP] de destino. Segure [SHIFT] e aperte um [PAD] vazio. O K.O. II segura o pad por você: é a gravação de mãos livres.",
+        "controls": [
+          {
+            "control": "GROUP_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se quiser escolher quantos compassos gravar, aperte [-] ou [+] agora. Depois que a gravação começa, o tamanho não muda mais.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Aperte [PLAY]. O K.O. II grava o comprimento do pattern selecionado, ou os compassos que você escolheu.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para parar a gravação de mãos livres, aperte [SAMPLE]. O guia não diz se a gravação do pattern para sozinha no fim.",
+        "controls": [
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Para gravar um acorde ou um som de outro grupo: com a fonte rsp e as mãos livres ligadas, aperte o [GROUP] do som, toque o que quiser e aperte [SAMPLE] para parar. A lição \"Resample: gravar o próprio K.O. II\" faz isso passo a passo.",
+        "controls": [
+          {
+            "control": "GROUP_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação de mãos livres não é mais permitida num pad que já tem gravação.",
+    "comboIds": [
+      "sample-resample-pattern",
+      "sample-hands-free-start",
+      "sample-resample-bars",
+      "sample-stop-hands-free",
+      "resample-chord-workflow"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "Blocos hands free sampling, resample pattern, resample bars e stop sampling. O desenho do bloco hands free sampling não foi usado."
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "2.0.1",
+        "note": "Notas do OS 2.0.1: mãos livres não é permitido em pad já gravado, e o tamanho fixo não muda depois que a gravação começa."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "esticar-ou-inverter",
     "group": "som",
     "title": "Quero que o sample siga o andamento, ou toque ao contrário",
@@ -1955,6 +2135,141 @@
         "page": "modes",
         "anchor": "8.4.2-tempo-match",
         "note": "O guia diz que o tempo match também ajusta o andamento do projeto. O desenho 6556772510a83aaf4eeecd71 (modes 8.2.4) mostra o visor sem números, só com dois pontos."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fatiar-sample",
+    "group": "som",
+    "title": "Quero fatiar um sample em vários pads (chop)",
+    "summary": "O CHOP corta um sample em pedaços, as fatias, e põe cada fatia num pad. O K.O. II pode cortar sozinho (AUTO-CHOP) ou você marca os cortes na mão (LIVE CHOP).",
+    "steps": [
+      {
+        "text": "Aperte o [GROUP] do sample e depois o [PAD] dele. Esse pad escolhido é o que vai ser fatiado.",
+        "controls": [
+          {
+            "control": "GROUP_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte [SAMPLE] para entrar no modo CHOP.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "Cho",
+          "text": "O visor mostra Cho e o ícone da tesoura (CHOP) acende.",
+          "icons": [
+            "icon.chop"
+          ]
+        }
+      },
+      {
+        "text": "AUTO-CHOP: aperte o [GROUP] que vai receber as fatias. O aparelho acha os pontos de corte sozinho e põe as fatias nos pads, de baixo à esquerda para cima à direita.",
+        "controls": [
+          {
+            "control": "GROUP_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [-] ou [+] para escolher quantas fatias. Para trocar o tipo de corte, segure o mesmo grupo e aperte [-] ou [+]: EQU corta em fatias iguais, bom para loops com tempo exato, e attack corta nas partes mais fortes, bom para sons percussivos.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "GROUP_ANY",
+            "intent": "hold"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "LIVE CHOP: no modo CHOP, com o sample tocando, aperte um pad a cada corte que quiser. O tamanho de cada fatia vem do tempo entre um toque e o seguinte.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Se um corte não ficou bom, escolha o pad da fatia e gire [X] (início) e [Y] (fim). Segure [SHIFT] enquanto gira para um ajuste mais fino.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [MAIN]: o sample está fatiado.",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "O AUTO-CHOP apaga o que estava nos pads do grupo que você escolher. Use um grupo vazio ou um em que você aceite sobrescrever.",
+    "comboIds": [
+      "chop-enter",
+      "chop-auto-select-group",
+      "chop-slices",
+      "chop-mode-switch",
+      "chop-live",
+      "chop-in-out-points",
+      "chop-in-out-fine"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop",
+        "note": "A palavra Cho e o ícone da tesoura foram lidos nos desenhos dessa seção."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "auto-chop",
+        "note": "Passo a passo do equal length auto chop: escolha o sample, SHIFT + SAMPLE, segure o grupo para EQU e volte ao main."
       }
     ],
     "provenance": "guide"
@@ -2573,6 +2888,87 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "tocar-punch-in-fx",
+    "group": "efeitos",
+    "title": "Quero tocar punch-in FX por cima do beat",
+    "summary": "Enquanto você segura [FX], os pads viram punch-in FX: efeitos rápidos para criar variações no beat e tocar ao vivo.",
+    "steps": [
+      {
+        "text": "Aperte [PLAY] para o beat tocar. Segure [FX] e aperte um [PAD] para disparar um punch-in FX.",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          },
+          {
+            "control": "FX",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Segure [FX] e aperte o pad [1]. Nas notas de versão do guia, FX+1 é o beat repeat (repetição da batida).",
+        "controls": [
+          {
+            "control": "FX",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_1",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte o pad de leve e depois com mais força. Os punch-in FX são sensíveis à pressão.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte vários pads ao mesmo tempo: os punch-in FX podem ser combinados.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "O guia não diz o que os outros pads fazem. O cheat sheet da comunidade lista o efeito de cada um dos 12 pads.",
+        "controls": []
+      }
+    ],
+    "comboIds": [
+      "punch-in-fx",
+      "punch-in-fx-beat-repeat"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "Passo 15: aperte play, segure FX e aperte os pads."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista do OS 2.5: cita 'Beat repeat (FX+1)'."
       }
     ],
     "provenance": "guide"
