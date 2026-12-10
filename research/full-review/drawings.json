@@ -4874,12 +4874,12 @@
    ],
    "kind": "panel-action",
    "display": {
-    "text": "S01",
+    "text": "S.01",
     "icons": [
      "icon.mode-main",
      "icon.numpad-active"
     ],
-    "notes": "Three character cells; decimal points unlit. Cell 1 lights upper-left, lower-right, top and bottom segments (5 or S); cell 2 lights the left and right outer bars plus top and bottom (0); cell 3 lights only the right outer bar (1)."
+    "notes": "Three character cells; the decimal point after cell 1 is lit and the one after cell 2 is unlit. Cell 1 lights upper-left, lower-right, top and bottom segments (5 or S); cell 2 lights the left and right outer bars plus top and bottom (0); cell 3 lights only the right outer bar (1)."
    },
    "pressed": [
     "MAIN (held)"
@@ -4910,12 +4910,12 @@
    ],
    "kind": "panel-action",
    "display": {
-    "text": "A01",
+    "text": "A.01",
     "icons": [
      "icon.mode-main",
      "icon.numpad-active"
     ],
-    "notes": "Three character cells; decimal points unlit. Cell 1 lights all four inner side segments plus top (A); cell 2 lights both outer bars, top and bottom (0); cell 3 lights only the right outer bar (1)."
+    "notes": "Three character cells; the decimal point after cell 1 is lit and the one after cell 2 is unlit. Cell 1 lights all four inner side segments plus top (A); cell 2 lights both outer bars, top and bottom (0); cell 3 lights only the right outer bar (1)."
    },
    "pressed": [
     "GROUP A (key labelled A..., stands for any of A-D)",
@@ -5001,11 +5001,11 @@
    ],
    "kind": "panel-action",
    "display": {
-    "text": "A02",
+    "text": "A.02",
     "icons": [
      "icon.mode-main"
     ],
-    "notes": "Three character cells; decimal points unlit. Cell 1 lights all four inner side segments plus top (A); cell 2 lights both outer bars, top and bottom (0); cell 3 lights top, upper-right, lower-left and bottom (2). Only the MAIN label is lit in the top bar."
+    "notes": "Three character cells; the decimal point after cell 1 is lit and the one after cell 2 is unlit. Cell 1 lights all four inner side segments plus top (A); cell 2 lights both outer bars, top and bottom (0); cell 3 lights top, upper-right, lower-left and bottom (2). Only the MAIN label is lit in the top bar."
    },
    "pressed": [
     "SHIFT (held)",
@@ -5157,11 +5157,11 @@
    ],
    "kind": "panel-action",
    "display": {
-    "text": "S02",
+    "text": "S.02",
     "icons": [
      "icon.mode-main"
     ],
-    "notes": "Three character cells; decimal points unlit. Cell 1 lights upper-left, lower-right, top and bottom (5 or S); cell 2 lights both outer bars, top and bottom (0); cell 3 lights top, upper-right, lower-left and bottom (2)."
+    "notes": "Three character cells; the decimal point after cell 1 is lit and the one after cell 2 is unlit. Cell 1 lights upper-left, lower-right, top and bottom (5 or S); cell 2 lights both outer bars, top and bottom (0); cell 3 lights top, upper-right, lower-left and bottom (2)."
    },
    "pressed": [
     "SHIFT (held)",

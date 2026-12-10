@@ -163,13 +163,6 @@ them. To use them, extend `sources/scraper/` and re-run it (needs network), then
   name the icon-map caption too. This one is content, left out because it was outside the finding's item.
   [`screen:keys-icon-caption-chromatic`]
 
-### G7. Display strings with or without dots
-The content writes pattern and scene readouts as `A.02` and `S.02`. The drawing transcriptions in
-`research/full-review/drawings.json` read `A02` and `S02`, with the decimal points unlit (for example
-drawings `659ea80cf9781fcc9bf7db7c` and `65567fb810a83aaf4eeecf55`). The dotted form was already in the
-content before the fix run and several fixes followed it. Check the drawings, or the device, and make all
-of them agree.
-
 ### G8. What the recheck did not settle
 A fast model labelled 4,215 claims of the 358 edited items against the sections they cite: 3,781
 supported, 238 uncited, 161 in a section the item does not cite and 35 contradicted. Only the labels inside
