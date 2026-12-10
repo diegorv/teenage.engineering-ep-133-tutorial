@@ -218,6 +218,10 @@
       {
         "page": "whats-new",
         "anchor": "2.0.1"
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
       }
     ],
     "provenance": "guide"
@@ -4296,6 +4300,10 @@
         "page": "system",
         "anchor": "midi",
         "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
       }
     ],
     "provenance": "guide",
@@ -4423,6 +4431,10 @@
         "page": "system",
         "anchor": "midi",
         "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
       }
     ],
     "provenance": "guide"

@@ -1532,6 +1532,10 @@
       {
         "page": "how-to",
         "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      },
+      {
+        "page": "erase-drive",
+        "anchor": "15-factory-reset"
       }
     ],
     "provenance": "guide",
