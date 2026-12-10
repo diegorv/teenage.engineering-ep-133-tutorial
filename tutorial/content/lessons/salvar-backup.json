@@ -171,7 +171,7 @@
     },
     {
       "id": "escolher-pad-editar",
-      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado. Sugestão nossa: prefira um sample que você mesmo gravou, porque o crop da página trim, mais adiante, sobrescreve o arquivo do sample.",
+      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado. Sugestão nossa: prefira um sample que você mesmo gravou e que não seja fatia de um chop (por exemplo, o acorde da lição de resample), porque o crop da página trim, mais adiante, sobrescreve o arquivo do sample.",
       "controls": [
         {
           "control": "PAD_ANY",
