@@ -255,8 +255,12 @@
     },
     {
       "id": "equal-vs-attack",
-      "text": "Ao segurar o grupo, [-] e [+] também levam ao modo attack. O EQU corta em pedaços iguais, bom para loops com tempo exato. O attack corta nas partes mais fortes do som, bom para batidas e sons percussivos.",
+      "text": "Ao segurar o grupo [D], [-] e [+] também levam ao modo attack. O EQU corta em pedaços iguais, bom para loops com tempo exato. O attack corta nas partes mais fortes do som, bom para batidas e sons percussivos.",
       "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "hold"
+        },
         {
           "control": "MINUS",
           "intent": "press",
