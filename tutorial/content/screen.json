@@ -1744,7 +1744,7 @@
     "kind": "message",
     "name": "1 / 2 / 4 / 8 / 8T / 16 / 16T / 32",
     "meaning": "Intervalo de nota: quantos passos cabem num compasso. O T indica tercina.",
-    "when": "No [TIMING], gire [X]. No desenho de entrada no TIMING, o visor mostra 16 com os ícones de quantizado (Q) e FREE.",
+    "when": "No [TIMING], gire [X]. No desenho de entrada no TIMING, o visor mostra MAIN, 16 e os ícones de quantizado (Q) e FREE.",
     "controls": ["TIMING", "KNOB_X"],
     "sources": [
       {
