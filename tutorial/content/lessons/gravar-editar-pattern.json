@@ -444,9 +444,11 @@
         }
       ],
       "expect": {
-        "text": "As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
+        "text": "Enquanto você segura, os ícones ERASE e PLAY ficam acesos. As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
         "icons": [
-          "icon.umbrella"
+          "icon.umbrella",
+          "icon.erase",
+          "icon.play"
         ]
       },
       "tip": "Dá para segurar vários pads ao mesmo tempo com [ERASE] para apagar todos de uma vez.",
