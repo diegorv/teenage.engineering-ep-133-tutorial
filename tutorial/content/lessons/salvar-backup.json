@@ -73,6 +73,10 @@
         {
           "control": "PAD_DIGIT",
           "intent": "hold"
+        },
+        {
+          "control": "PLAY",
+          "intent": "press"
         }
       ],
       "expect": {
