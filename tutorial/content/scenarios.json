@@ -4509,6 +4509,10 @@
       {
         "text": "Espere sem desconectar o cabo (esse conselho é nosso) até aparecer has been successfully updated.",
         "controls": []
+      },
+      {
+        "text": "Se a atualização não terminar, o app pode mostrar the update was declined on your … (a atualização foi recusada no aparelho), the update was not confirmed on your … (ela não foi confirmada) ou lost connection to your … (o app perdeu a conexão com o aparelho). Também pode mostrar device took a long time to reconnect (o aparelho demorou para voltar); num Mac, o app manda ver se existe um aviso do sistema para allow usb device. Nesses casos, confira o cabo e comece de novo (esse conselho é nosso).",
+        "controls": []
       }
     ],
     "warning": "Por precaução, faça um backup antes (veja “Dá para fazer backup de um projeto?”). No Windows, se a atualização não funcionar, o app mostra o link windows setup guide com instruções.",
