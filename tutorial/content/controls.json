@@ -806,7 +806,27 @@
       },
       {
         "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      },
+      {
+        "page": "modes",
         "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
       },
       {
         "page": "functions",
@@ -2108,6 +2128,10 @@
         "anchor": "7.1-make-a-beat-from-scratch"
       },
       {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
         "page": "screen",
         "anchor": "3.1-icon-map"
       },
@@ -2259,6 +2283,10 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       },
       {
         "page": "screen",
@@ -2439,6 +2467,10 @@
         "anchor": "7.1-make-a-beat-from-scratch"
       },
       {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
         "page": "screen",
         "anchor": "3.1-icon-map"
       },
@@ -2605,6 +2637,10 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       },
       {
         "page": "screen",

@@ -1839,6 +1839,11 @@
         "page": "modes",
         "anchor": "8.2-sound-edit",
         "note": "Lido no desenho 68a42834d66c33497caefced ('save sound edits'); o texto não escreve SAV."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim",
+        "note": "Lido no desenho 6a2fbe48066adb286dc79386 ('crop sample'): na página trim o visor mostra CRP; o texto não escreve CRP."
       }
     ],
     "provenance": "guide-image"
