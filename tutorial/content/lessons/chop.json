@@ -355,7 +355,8 @@
           "note": "A ilustração mostra as fatias nos pads ., 0, ENTER e 1, nessa ordem."
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "O desenho de functions 10.3 para o equal length auto chop mostra as fatias nos pads 1, 4, 6 e 9, com larguras bem diferentes. O texto de 10.3 fala em fatias iguais, preenchidas de baixo à esquerda para cima à direita. O desenho do attack mode em 10.3 e o de whats-new (EQUAL LENGTH AUTO CHOP) mostram os pads ., 0, ENTER e 1. Seguimos o texto e esses desenhos; o desenho do equal length em 10.3 parece só ilustrativo."
     },
     {
       "id": "fatias-em-ordem",
@@ -384,7 +385,8 @@
           "note": "Ordem dos pads vista na ilustração do equal length / attack mode."
         }
       ],
-      "provenance": "guide-image"
+      "provenance": "guide-image",
+      "conflictNote": "O desenho de functions 10.3 para o equal length auto chop mostra as fatias nos pads 1, 4, 6 e 9, com larguras bem diferentes. O texto de 10.3 fala em fatias iguais, preenchidas de baixo à esquerda para cima à direita. O desenho do attack mode em 10.3 e o de whats-new (EQUAL LENGTH AUTO CHOP) mostram os pads ., 0, ENTER e 1. Seguimos o texto e esses desenhos; o desenho do equal length em 10.3 parece só ilustrativo."
     },
     {
       "id": "tocar-fora-de-ordem",
