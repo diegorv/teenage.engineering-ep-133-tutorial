@@ -2605,14 +2605,14 @@
       },
       {
         "title": "Travar e formatar ao ligar",
-        "text": "Segurando [MAIN] ao ligar, o aparelho trava (aparece lok por cerca de 1 segundo); as mudanças se perdem ao reiniciar. Segurando [SHIFT] + [ERASE] ao ligar, o aparelho formata (aparece FMT por cerca de 10 segundos) e apaga todos os samples, patterns e sons de fábrica.",
+        "text": "Segurando [MAIN] ao ligar, o aparelho trava (aparece LOK por cerca de 1 segundo); as mudanças se perdem ao reiniciar. Segurando [SHIFT] + [ERASE] ao ligar, o aparelho formata (aparece FMT por cerca de 10 segundos) e apaga todos os samples, patterns e sons de fábrica.",
         "comboIds": [
           "lock-mode",
           "format-drive"
         ],
         "screen": {
           "display": "LOK",
-          "text": "Ao ligar segurando [MAIN] (lock mode), LOK aparece no visor por cerca de 1 segundo."
+          "text": "O visor mostra LOK."
         }
       }
     ],
