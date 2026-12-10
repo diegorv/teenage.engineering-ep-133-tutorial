@@ -4258,7 +4258,7 @@
         ]
       },
       {
-        "text": "Se estiver nas configurações do sistema: segure [SHIFT] e aperte [ENTER] para voltar uma página, ou aperte [MAIN] para sair.",
+        "text": "Se estiver nas configurações do sistema: segure [SHIFT] e aperte [ENTER] para voltar uma página.",
         "controls": [
           {
             "control": "SHIFT",
@@ -4267,7 +4267,12 @@
           {
             "control": "PAD_ENTER",
             "intent": "press"
-          },
+          }
+        ]
+      },
+      {
+        "text": "Para sair das configurações do sistema, aperte [MAIN].",
+        "controls": [
           {
             "control": "MAIN",
             "intent": "press"
