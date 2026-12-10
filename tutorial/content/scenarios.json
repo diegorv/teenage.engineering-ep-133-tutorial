@@ -343,7 +343,16 @@
             "control": "PLAY",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, ao lado da contagem 1, 2, 3, 4, o visor mostra MAIN, os ícones de gravação e de play e a posição 1.1.1."
+        }
       },
       {
         "text": "Toque nos pads no tempo do metrônomo.",
@@ -473,7 +482,16 @@
             "control": "PLUS",
             "intent": "press"
           }
-        ]
+        ],
+        "expect": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, os ícones de gravação e de play e a posição 1.1.1."
+        }
       },
       {
         "text": "Toque nos pads: o que você tocar substitui a gravação anterior.",
@@ -3719,7 +3737,16 @@
             "control": "PAD_ANY",
             "intent": "hold"
           }
-        ]
+        ],
+        "expect": {
+          "icons": [
+            "icon.mode-main",
+            "icon.erase",
+            "icon.umbrella",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, o visor mostra MAIN, ERASE, o guarda-chuva e o símbolo de play."
+        }
       },
       {
         "text": "Com o beat parado: segure [ERASE] e o [PAD] até TRK piscar no visor. Isso apaga todas as notas desse pad no pattern.",

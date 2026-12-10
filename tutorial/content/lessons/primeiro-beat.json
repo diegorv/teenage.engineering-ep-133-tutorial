@@ -816,7 +816,9 @@
         "text": "A palavra ERASE acende no visor enquanto você segura.",
         "icons": [
           "icon.erase",
-          "icon.play"
+          "icon.play",
+          "icon.mode-main",
+          "icon.umbrella"
         ]
       },
       "warning": "Isso apaga notas gravadas. Se apagar demais, daqui a dois passos você aprende a desfazer.",
