@@ -208,7 +208,7 @@
     },
     {
       "id": "subir-fader",
-      "text": "Deslize o fader [SLIDER] para cima. Ele define quanto do grupo atual (A) vai para o efeito.",
+      "text": "Deslize o fader [SLIDER] para cima, até o máximo (o desenho do guia marca MAX). Ele define quanto do grupo atual (A) vai para o efeito.",
       "controls": [
         {
           "control": "FADER_SLIDER",
@@ -226,7 +226,8 @@
         },
         {
           "page": "get-started",
-          "anchor": "7.1-make-a-beat-from-scratch"
+          "anchor": "7.1-make-a-beat-from-scratch",
+          "note": "O desenho do passo 14 (65553371394417b679e2b35e) mostra o fader no topo, com a marca MAX."
         },
         {
           "page": "whats-new",

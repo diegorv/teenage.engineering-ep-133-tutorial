@@ -1882,7 +1882,7 @@
       }
     ],
     "context": "No menu FX",
-    "action": "Mova o fader para ajustar a quantidade de efeito no grupo atual. Suba o fader para ouvir mais efeito.",
+    "action": "Mova o fader para ajustar a quantidade de efeito no grupo atual. Suba o fader para ouvir mais efeito. No passo 14 do guia, o desenho mostra o fader no topo, com a marca MAX.",
     "category": "fx",
     "sources": [
       {
@@ -1891,7 +1891,8 @@
       },
       {
         "page": "get-started",
-        "anchor": "7.1-make-a-beat-from-scratch"
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "O desenho do passo 14 (65553371394417b679e2b35e) mostra o fader no topo, com a marca MAX."
       },
       {
         "page": "get-started",
