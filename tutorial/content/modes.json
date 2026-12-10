@@ -2155,9 +2155,10 @@
         "screen": {
           "display": "SND",
           "icons": [
+            "icon.play",
             "icon.erase"
           ],
-          "text": "No desenho do guia, o visor mostra ERASE, SND e também DEL."
+          "text": "No desenho do guia, o visor mostra o ícone de play aceso, ERASE, SND e também DEL. O texto do guia não diz que o aparelho precisa estar tocando."
         }
       },
       {
