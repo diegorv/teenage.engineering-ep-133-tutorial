@@ -1942,7 +1942,7 @@
         ]
       },
       {
-        "text": "Para parar a gravação de mãos livres, aperte [SAMPLE]. O guia não diz se a gravação do pattern para sozinha no fim.",
+        "text": "Para parar a gravação de mãos livres antes da hora, aperte [SAMPLE].",
         "controls": [
           {
             "control": "SAMPLE",
