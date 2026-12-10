@@ -583,6 +583,11 @@
       {
         "page": "modes",
         "anchor": "8.3-main"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow",
+        "note": "Seção pattern: cada grupo guarda até 99 patterns por projeto."
       }
     ],
     "provenance": "guide"
@@ -3378,6 +3383,11 @@
       {
         "page": "workflow",
         "anchor": "6.1-commit"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow",
+        "note": "Seção scene: uma scene é um arranjo de patterns, as partes que formam uma composição."
       }
     ],
     "provenance": "guide"
