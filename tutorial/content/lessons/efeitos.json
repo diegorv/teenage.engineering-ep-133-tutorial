@@ -364,7 +364,8 @@
           "anchor": "11.6-compressor"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "No diagrama do filtro (6557d84a465b920b145a55f4) o guia rotula RESONANCE com o knob X e CUTOFF com o knob Y. Seguimos o texto de effects 11.5 e os desenhos de cada knob: [X] é o cutoff e [Y] é a ressonância."
     },
     {
       "id": "solo-grupo",
