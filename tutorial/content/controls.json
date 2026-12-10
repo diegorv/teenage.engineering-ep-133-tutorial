@@ -2153,7 +2153,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "O botão A traz impresso um asterisco (✳), o mesmo símbolo do ícone NEW PATTERN do visor. No desenho do guia para novo pattern, [SHIFT] + [A] mostra a tecla A com esse asterisco.",
+        "action": "O botão A traz impresso um asterisco (✳), o mesmo símbolo do ícone NEW PATTERN do visor. No desenho do guia para novo pattern, [SHIFT] + [A] mostra o botão [A] com esse asterisco.",
         "provenance": "guide-image"
       }
     ],
@@ -2310,7 +2310,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "O botão B traz impressa uma seta de retorno (↩). O visor mostra um guarda-chuva quando dá para desfazer. No desenho do guia para desfazer, [SHIFT] + [B] mostra a tecla B com essa seta.",
+        "action": "O botão B traz impressa uma seta de retorno (↩). O visor mostra um guarda-chuva quando dá para desfazer. No desenho do guia para desfazer, [SHIFT] + [B] mostra o botão [B] com essa seta.",
         "provenance": "guide-image"
       }
     ],
@@ -2492,7 +2492,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "O botão C traz impressa uma seta para cima sobre uma barra, parecida com o ícone COPY do visor. No desenho do guia para copiar, [SHIFT] + [C] mostra a tecla C com essa seta.",
+        "action": "O botão C traz impressa uma seta para cima sobre uma barra, parecida com o ícone COPY do visor. No desenho do guia para copiar, [SHIFT] + [C] mostra o botão [C] com essa seta.",
         "provenance": "guide-image"
       }
     ],
@@ -2664,7 +2664,7 @@
       },
       {
         "context": "ícone impresso",
-        "action": "O botão D traz impressa uma seta para baixo sobre uma barra, parecida com o ícone PASTE do visor. No desenho do guia para colar, [SHIFT] + [D] mostra a tecla D com essa seta.",
+        "action": "O botão D traz impressa uma seta para baixo sobre uma barra, parecida com o ícone PASTE do visor. No desenho do guia para colar, [SHIFT] + [D] mostra o botão [D] com essa seta.",
         "provenance": "guide-image"
       }
     ],
