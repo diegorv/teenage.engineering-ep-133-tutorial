@@ -965,7 +965,7 @@
     "id": "gravar-fader",
     "group": "gravar",
     "title": "Quero gravar o movimento do fader",
-    "summary": "O fader pode controlar volume, filtro, pitch e outros parâmetros, e o movimento dele pode ser gravado no beat.",
+    "summary": "O fader pode controlar volume, filtro, pitch e outros parâmetros, e o movimento dele pode ser gravado no beat. Os nomes dos parâmetros estão impressos acima dos pads, como LEVEL, PITCH, LPF e HPF. Segundo o cheat sheet, LPF e HPF são filtros.",
     "steps": [
       {
         "text": "Segure [FADER] e aperte um pad para escolher o que o fader controla no grupo atual. As opções estão impressas acima dos pads.",
@@ -1057,6 +1057,16 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista do OS 2.5: a automação do fader é por função (level, pitch, pan, etc.)."
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "hardware-overview-illustration",
+        "note": "Os nomes LEVEL, PITCH, TIME, LPF, HPF, ->FX, ATK, REL, PAN, TUNE, VEL e MOD foram lidos no desenho 69787b0bd130ba1b288b87cb. O guia não diz o que são LPF e HPF."
       }
     ],
     "provenance": "guide"
