@@ -374,14 +374,15 @@
     "sources": [
       {
         "page": "effects",
-        "anchor": "11.9-output"
+        "anchor": "11.9-output",
+        "note": "O desenho 655e07b40ef9e99c4401dbbc ('output settings') mostra OUT e o ícone do compressor; o texto não nomeia o visor."
       },
       {
         "page": "effects",
         "anchor": "11.6-compressor"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "song",
