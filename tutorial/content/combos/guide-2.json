@@ -573,7 +573,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar [RECORD] e apertar [+], e o desenho de play-and-record 9.1 mostra [RECORD] + [-]/[+] como combinação. Seguimos o texto de 9.1, mais específico: parado, aperte [RECORD] e depois [-] ou [+]. Segurar [RECORD] e apertar [-] ou [+] é o gesto que o guia descreve para mudar o tamanho com o pattern tocando.",
+    "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar [RECORD] e apertar [+], e o desenho de play-and-record 9.1 mostra [RECORD] + [-]/[+] como combinação. Seguimos play-and-record 9.1, mais específico: aperte [RECORD] (armar) e depois [-] ou [+]. Segurar [RECORD] e apertar [-] ou [+] é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa.",
     "inventoryIds": [
       "pattern-length-set"
     ]
