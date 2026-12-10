@@ -1487,7 +1487,7 @@
     "id": "step-sequencing",
     "name": "Sequenciar passo a passo",
     "enter": [],
-    "summary": "Em vez de tocar ao vivo, você pode colocar cada nota direto num passo, com o aparelho parado. Isso dá precisão com intervalos de nota pequenos e é muito rápido com intervalos grandes.",
+    "summary": "Em vez de tocar ao vivo, você pode colocar cada nota direto num passo, com o aparelho parado. Isso dá precisão com mais passos por compasso (como 1/32) e é muito rápido com menos passos (como 1/4).",
     "items": [
       {
         "title": "Ir ao primeiro passo",
@@ -1543,7 +1543,8 @@
         "anchor": "7.2-sequencing-a-beat-from-scratch"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em play-and-record 9.2 o guia diz que intervalos de nota menores dão mais precisão e intervalos maiores dão rapidez; em get-started 7.2 diz que um intervalo mais alto dá mais detalhe. Aqui usamos o número de passos por compasso: mais passos, mais detalhe; menos passos, mais rápido."
   },
   {
     "id": "keys",

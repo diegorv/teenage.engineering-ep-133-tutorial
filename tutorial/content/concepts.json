@@ -564,7 +564,7 @@
     "term": "passo",
     "termEn": "step",
     "summary": "Um passo é uma pequena divisão do tempo que mostra em que ponto da batida você está.",
-    "body": "O K.O. II sequencia por passo. Com o aparelho parado, [-] e [+] andam pelos passos do pattern. Para gravar um pad num passo, segure [RECORD] e aperte o pad; o pad acende quando está gravado naquele passo. Passos menores permitem sequências bem precisas, e passos maiores permitem gravar sequências simples muito rápido. O menor tempo que o sequenciador usa é o tick: são 96 ticks por tempo (96 ppqn), e um passo vale 24 ticks.",
+    "body": "O K.O. II sequencia por passo. Com o aparelho parado, [-] e [+] andam pelos passos do pattern. Para gravar um pad num passo, segure [RECORD] e aperte o pad; o pad acende quando está gravado naquele passo. Mais passos por compasso permitem sequências bem precisas, e menos passos permitem gravar sequências simples muito rápido. O menor tempo que o sequenciador usa é o tick: são 96 ticks por tempo (96 ppqn), e um passo vale 24 ticks.",
     "numbers": [
       "96 ticks por tempo (96 ppqn)",
       "24 ticks por passo"
@@ -585,12 +585,17 @@
         "anchor": "9.2-step-sequence"
       },
       {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
         "page": "tech-specs",
         "anchor": null,
         "note": "A página tech-specs não tem ids."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em play-and-record 9.2 o guia diz que intervalos de nota menores dão mais precisão e intervalos maiores dão rapidez; em get-started 7.2 diz que um intervalo mais alto dá mais detalhe. Aqui usamos o número de passos por compasso: mais passos, mais detalhe; menos passos, mais rápido."
   },
   {
     "id": "posicao-no-visor",
@@ -962,7 +967,7 @@
     "term": "sequenciamento por passo",
     "termEn": "step sequencing",
     "summary": "Em vez de tocar no tempo, você coloca cada nota em um passo exato do pattern.",
-    "body": "Com o aparelho parado, use [-] e [+] para andar pelos passos. Segure [RECORD] e aperte um pad para gravá-lo no passo atual; o pad acende naquele passo. Para tirar uma nota, segure [ERASE] e aperte o pad. Segure [SHIFT] e gire o knob [X] para mudar a velocity (força da nota) das notas do passo, ou o knob [Y] para mudar a duração. Com intervalos de nota pequenos o resultado é muito preciso.",
+    "body": "Com o aparelho parado, use [-] e [+] para andar pelos passos. Segure [RECORD] e aperte um pad para gravá-lo no passo atual; o pad acende naquele passo. Para tirar uma nota, segure [ERASE] e aperte o pad. Segure [SHIFT] e gire o knob [X] para mudar a velocity (força da nota) das notas do passo, ou o knob [Y] para mudar a duração. Com mais passos por compasso (como 1/32) o resultado é muito preciso.",
     "numbers": [
       "duração: de 1 tick a 1 compasso"
     ],
@@ -983,7 +988,8 @@
         "anchor": "7.2-sequencing-a-beat-from-scratch"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em play-and-record 9.2 o guia diz que intervalos de nota menores dão mais precisão e intervalos maiores dão rapidez; em get-started 7.2 diz que um intervalo mais alto dá mais detalhe. Aqui usamos o número de passos por compasso: mais passos, mais detalhe; menos passos, mais rápido."
   },
   {
     "id": "overdub",
