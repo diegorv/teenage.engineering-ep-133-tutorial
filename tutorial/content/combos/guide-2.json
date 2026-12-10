@@ -2753,7 +2753,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando",
     "action": "Aperte [PLAY] para tocar o pattern e aperte de novo para pausar.",
     "category": "basico",
     "sources": [
@@ -2783,7 +2783,7 @@
         "intent": "press"
       }
     ],
-    "context": "No modo MAIN",
+    "context": "Com um pad que tem som",
     "action": "Aperte um pad para tocar o som dele. Os 12 pads são os gatilhos de som e também servem de teclado numérico.",
     "category": "basico",
     "sources": [
@@ -2813,7 +2813,7 @@
         "intent": "press"
       }
     ],
-    "context": "No modo MAIN",
+    "context": "Para gravar um sample novo",
     "action": "Aperte um grupo (por exemplo o [D], vazio) e depois [SAMPLE] para entrar no modo sample. Os pads piscam para mostrar que podem receber um sample.",
     "category": "sample",
     "sources": [

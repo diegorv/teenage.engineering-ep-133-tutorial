@@ -7,7 +7,7 @@
   },
   {
     "id": "q-002",
-    "question": "Você quer ouvir o som que está guardado em um dos 12 botões grandes do aparelho, no modo MAIN. O que você aperta?",
+    "question": "Você quer ouvir o som que está guardado em um dos 12 botões grandes do aparelho. O que você aperta?",
     "comboId": "pad-play",
     "explanation": "Os 12 [PAD] são os gatilhos de som: cada um toca o som que foi colocado nele."
   },
