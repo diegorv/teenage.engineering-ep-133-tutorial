@@ -460,6 +460,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.2-step-sequence"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2 (o primeiro id 2.0.2 da página abre as notas do 2.0.5): \"After loading a project, erasing notes would not enable the undo umbrella\"."
         }
       ],
       "provenance": "guide"
@@ -514,6 +519,11 @@
         {
           "page": "modes",
           "anchor": "8.3-main"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2 (o primeiro id 2.0.2 da página abre as notas do 2.0.5): \"After loading a project, erasing notes would not enable the undo umbrella\"."
         }
       ],
       "provenance": "guide"
@@ -679,6 +689,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2 (o primeiro id 2.0.2 da página abre as notas do 2.0.5): \"After loading a project, erasing notes would not enable the undo umbrella\"."
         }
       ],
       "provenance": "guide"
@@ -703,6 +718,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.6-erase-undo"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2 (o primeiro id 2.0.2 da página abre as notas do 2.0.5): \"After loading a project, erasing notes would not enable the undo umbrella\"."
         }
       ],
       "provenance": "guide"
