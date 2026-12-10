@@ -396,6 +396,25 @@
     "provenance": "guide-image"
   },
   {
+    "id": "sidechain",
+    "title": "Sidechain (página dentro do OUTPUT)",
+    "screen": {
+      "display": "S.Ch",
+      "icons": [
+        "icon.compressor"
+      ],
+      "text": "O visor mostra S.Ch e o ícone do compressor acende. Você chega aqui com [SHIFT] + [FX] e depois [+]."
+    },
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9.1-sidechain",
+        "note": "O desenho 67e266051859743953e5b096 mostra S.Ch e o ícone do compressor; o texto não escreve a abreviação."
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
     "id": "song",
     "title": "Editor da song",
     "screen": {
