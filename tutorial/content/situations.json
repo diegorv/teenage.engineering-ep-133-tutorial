@@ -358,12 +358,13 @@
       "icons": [
         "icon.fx-mode"
       ],
-      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Com o efeito desligado, ele mostra OFF (segundo o cheat sheet)."
+      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Ao entrar no FX, o desenho do guia mostra OFF; segundo o cheat sheet, OFF é o efeito desligado."
     },
     "sources": [
       {
         "page": "effects",
-        "anchor": "11-effects"
+        "anchor": "11-effects",
+        "note": "Desenhos 6557cdb1465b920b145a53df (entrar no FX), com OFF no visor, e 6557cdb1465b920b145a53e1 (escolher o FX), com DLY: os dois mostram o rótulo FX."
       },
       {
         "page": "effects",
