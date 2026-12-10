@@ -482,7 +482,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em play-and-record 9.3 o guia diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
+    "conflictNote": "A legenda do mapa de ícones (screen 3.1) diz \"todos os 12 pads em modo cromático\" e play-and-record 9.3 diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
   },
   {
     "id": "icon.fader-value-low",
