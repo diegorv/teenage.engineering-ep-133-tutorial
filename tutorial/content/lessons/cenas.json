@@ -190,7 +190,7 @@
       ],
       "expect": { "text": "Você volta a ouvir a batida original." },
       "tip": "Para scenes acima de 9, digite os dois algarismos; por exemplo, 1 e 2 para a scene 12.",
-      "warning": "Não segure o pad. Segurar [MAIN] e um pad de 1 a 9 por cerca de 1 segundo troca de projeto.",
+      "warning": "Não segure o pad. Segundo o cheat sheet, segurar [MAIN] e um pad de 1 a 9 por cerca de 1 segundo troca de projeto.",
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
         { "page": "whats-new", "anchor": null, "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5." }

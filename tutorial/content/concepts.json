@@ -36,7 +36,7 @@
     "term": "projeto",
     "termEn": "project",
     "summary": "Um projeto é a composição em que você está trabalhando; pense nele como uma música.",
-    "body": "O K.O. II tem espaço para 9 projetos. Cada projeto tem 4 grupos, cada grupo tem até 99 patterns, e os patterns se organizam em até 99 scenes. Para trocar de projeto, segure [MAIN] e segure um dos pads de [1] a [9]. Um toque rápido no pad, em vez disso, vai para a scene com esse número (veja a nota sobre essa diferença). Quando o aparelho sai da caixa, os projetos 1 a 5 já vêm com sons e os projetos 6 a 9 estão vazios; use um vazio para começar do zero. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto.",
+    "body": "O K.O. II tem espaço para 9 projetos. Cada projeto tem 4 grupos, cada grupo tem até 99 patterns, e os patterns se organizam em até 99 scenes. Para trocar de projeto, segure [MAIN] e escolha um dos pads de [1] a [9]. Segundo o cheat sheet, é preciso segurar o pad; um toque rápido, em vez disso, vai para a scene com esse número (veja a nota sobre essa diferença). Quando o aparelho sai da caixa, os projetos 1 a 5 já vêm com sons e os projetos 6 a 9 estão vazios; use um vazio para começar do zero. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto.",
     "numbers": [
       "9 projetos",
       "4 grupos por projeto",
@@ -349,7 +349,7 @@
     "term": "cena",
     "termEn": "scene",
     "summary": "Uma scene é um arranjo de patterns: as seções que formam uma música.",
-    "body": "Cada projeto guarda até 99 scenes. Para escolher a scene, segure [MAIN] e aperte [-] ou [+] (de 01 a 99), ou segure [MAIN] e toque rapidamente o número nos pads (segurar um pad de [1] a [9] troca de projeto). Com scenes você monta a estrutura da música rápido e testa variações sem parar o som, usando o commit. Nas configurações do sistema (seq > scn) você escolhe quando a troca de scene acontece: na hora (padrão), no fim do compasso ou no fim do pattern.",
+    "body": "Cada projeto guarda até 99 scenes. Para escolher a scene, segure [MAIN] e aperte [-] ou [+] (de 01 a 99), ou segure [MAIN] e digite o número nos pads (segundo o cheat sheet, toque os pads rápido, porque segurar um pad de [1] a [9] troca de projeto). Com scenes você monta a estrutura da música rápido e testa variações sem parar o som, usando o commit. Nas configurações do sistema (seq > scn) você escolhe quando a troca de scene acontece: na hora (padrão), no fim do compasso ou no fim do pattern.",
     "numbers": [
       "99 scenes por projeto",
       "troca de scene: tic (imediata, padrão), bar ou ptn"
