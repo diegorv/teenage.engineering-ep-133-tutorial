@@ -185,6 +185,10 @@
         "anchor": "8.3-main"
       },
       {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
       },
@@ -1665,6 +1669,10 @@
       },
       {
         "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "play-and-record",
         "anchor": "9.7-offset-notes"
       },
       {
@@ -1762,6 +1770,10 @@
       {
         "page": "whats-new",
         "anchor": "everything-else"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "arpeggio"
       }
     ],
     "provenance": "guide",
