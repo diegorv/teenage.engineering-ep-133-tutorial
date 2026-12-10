@@ -1130,7 +1130,7 @@
     "term": "edição de som",
     "termEn": "sound edit",
     "summary": "O sound edit é o menu onde você ajusta como um som toca: modo de tocar, trim, envelope, tempo, MIDI e mute group.",
-    "body": "Escolha o som, depois aperte [SHIFT] + [SOUND]. Use [-] e [+] para passar pelas 6 páginas de edição: sound, trim, envelope, time, midi e mute group. Cada página usa os knobs [X] e [Y]. As edições valem só dentro do projeto selecionado e não regravam o sample em si. Para salvar as edições do som atual, segure [SHIFT] + [SOUND] por dois segundos.",
+    "body": "Escolha o som, depois aperte [SHIFT] + [SOUND]. Use [-] e [+] para passar pelas 6 páginas de edição: sound, trim, envelope, time, midi e mute group. Cada página usa os knobs [X] e [Y]. As edições valem só dentro do projeto selecionado e não regravam o sample em si, com uma exceção: o corte (crop) da página trim. Para salvar as edições do som atual, segure [SHIFT] + [SOUND] por dois segundos. Na página trim, esse mesmo gesto corta o arquivo do sample de vez e não dá para desfazer.",
     "numbers": [
       "6 páginas de edição",
       "salvar: segurar SHIFT + SOUND por 2 s"
@@ -1152,9 +1152,19 @@
       {
         "page": "modes",
         "anchor": "8.1-sound"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista do OS 2.5: 'Crop sample to trim points: Hold SHIFT+SOUND in the Trim page to permanently trim the file on disk.'"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em modes 8.1 o guia diz que as edições do sound edit não regravam o sample em si. Em modes 8.2.2 e nas notas do OS 2.5, segurar SHIFT + SOUND na página trim grava os pontos de corte no arquivo, sobrescreve e não dá para desfazer. Seguimos a passagem da página trim, mais específica e mais nova."
   },
   {
     "id": "modo-de-tocar",
@@ -1766,7 +1776,7 @@
     "term": "salvar",
     "termEn": "saving",
     "summary": "O guia não descreve um comando para salvar o projeto; o K.O. II guarda as mudanças sozinho.",
-    "body": "Os samples são guardados automaticamente. As mudanças são gravadas em disco, inclusive durante a reprodução de um sample. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto. Uma exceção é o sound edit: para salvar as edições de um som, segure [SHIFT] + [SOUND] por dois segundos.",
+    "body": "Os samples são guardados automaticamente. As mudanças são gravadas em disco, inclusive durante a reprodução de um sample. As configurações dos pads, o swing, a escala e o tom ficam salvos por projeto. Uma exceção é o sound edit: para salvar as edições de um som, segure [SHIFT] + [SOUND] por dois segundos. Na página trim, porém, esse gesto corta o arquivo do sample de vez e não dá para desfazer.",
     "numbers": [],
     "related": [
       "projeto",

@@ -1853,7 +1853,7 @@
       }
     ],
     "context": "Com o som que você quer editar já selecionado",
-    "action": "Entra no SOUND EDIT, que tem 6 páginas de edição. As edições valem só para o som dentro do projeto atual e não alteram o sample original.",
+    "action": "Entra no SOUND EDIT, que tem 6 páginas de edição. As edições valem só para o som dentro do projeto atual e não alteram o sample original, exceto o corte (crop) da página trim.",
     "category": "som",
     "sources": [
       {
@@ -1875,12 +1875,22 @@
       {
         "page": "how-to",
         "anchor": "12.9-sequence-external-midi-with-k.o.ii "
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista do OS 2.5: 'Crop sample to trim points: Hold SHIFT+SOUND in the Trim page to permanently trim the file on disk.'"
       }
     ],
     "provenance": "guide",
     "inventoryIds": [
       "sound-edit-enter"
-    ]
+    ],
+    "conflictNote": "Em modes 8.1 o guia diz que as edições do sound edit não regravam o sample em si. Em modes 8.2.2 e nas notas do OS 2.5, segurar SHIFT + SOUND na página trim grava o corte no arquivo e não dá para desfazer. Seguimos a passagem da página trim."
   },
   {
     "id": "sound-edit-change-page",

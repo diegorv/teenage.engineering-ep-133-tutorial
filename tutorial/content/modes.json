@@ -433,7 +433,7 @@
         "intent": "press"
       }
     ],
-    "summary": "O SOUND EDIT mexe em como um sample toca. Ele tem 6 páginas: sound, trim, envelope, time, midi e mute group. Escolha o pad, aperte [SHIFT] + [SOUND] e use [-] e [+] para trocar de página. Essas edições afetam o som só dentro do projeto selecionado.",
+    "summary": "O SOUND EDIT mexe em como um sample toca. Ele tem 6 páginas: sound, trim, envelope, time, midi e mute group. Escolha o pad, aperte [SHIFT] + [SOUND] e use [-] e [+] para trocar de página. Essas edições afetam o som só dentro do projeto selecionado, exceto o corte (crop) da página trim, que grava no arquivo do sample.",
     "items": [
       {
         "title": "Entrar e trocar de página",
@@ -678,7 +678,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O guia usa o mesmo gesto [SHIFT] + [SOUND] para salvar as edições (8.2, seguro por 2 segundos) e, na página trim, para gravar o corte no arquivo (8.2.2); o tempo de segurar na trim não é informado.",
+    "conflictNote": "O guia usa o mesmo gesto [SHIFT] + [SOUND] para salvar as edições (8.2, seguro por 2 segundos) e, na página trim, para gravar o corte no arquivo (8.2.2); o tempo de segurar na trim não é informado. Em 8.1 o guia diz que essas edições não regravam o sample; o corte da trim (8.2.2 e OS 2.5) grava no arquivo, e seguimos essa passagem, mais específica.",
     "quickMap": [
       {
         "label": "− e +",
