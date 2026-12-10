@@ -1232,7 +1232,23 @@
       },
       {
         "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      },
+      {
+        "page": "modes",
         "anchor": "8.2.2-trim"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi"
       },
       {
         "page": "whats-new",
