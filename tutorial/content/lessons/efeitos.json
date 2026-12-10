@@ -314,7 +314,11 @@
         }
       ],
       "expect": {
-        "text": "Para um lado a sala fica pequena; para o outro, o som se espalha como numa igreja."
+        "text": "Para um lado a sala fica pequena; para o outro, o som se espalha como numa igreja.",
+        "display": "LEN",
+        "icons": [
+          "icon.fx-mode"
+        ]
       },
       "tip": "O knob [Y] muda a color do reverb: deixa o reverb mais escuro ou mais brilhante.",
       "sources": [
@@ -551,7 +555,11 @@
         }
       ],
       "expect": {
-        "text": "O beat inteiro fica mais apertado e mais alto."
+        "text": "O beat inteiro fica mais apertado e mais alto.",
+        "display": "DRV",
+        "icons": [
+          "icon.compressor"
+        ]
       },
       "warning": "O compressor mestre afeta tudo o que sai do aparelho. Abaixe o volume do fone antes de subir muito o drive.",
       "sources": [
@@ -572,7 +580,11 @@
         }
       ],
       "expect": {
-        "text": "O ataque das batidas muda. O guia sugere girar até o máximo para ouvir a diferença."
+        "text": "O ataque das batidas muda. O guia sugere girar até o máximo para ouvir a diferença.",
+        "display": "SPD",
+        "icons": [
+          "icon.compressor"
+        ]
       },
       "sources": [
         {
@@ -592,7 +604,11 @@
         }
       ],
       "expect": {
-        "text": "O visor muda para a página do sidechain."
+        "text": "O visor muda para a página do sidechain.",
+        "display": "S.Ch",
+        "icons": [
+          "icon.compressor"
+        ]
       },
       "sources": [
         {
@@ -665,7 +681,11 @@
         }
       ],
       "expect": {
-        "text": "O baixo volta mais rápido ou mais devagar depois de cada bumbo."
+        "text": "O baixo volta mais rápido ou mais devagar depois de cada bumbo.",
+        "display": "LEN",
+        "icons": [
+          "icon.compressor"
+        ]
       },
       "tip": "O knob [Y] muda o shape, o formato dessa abaixada.",
       "sources": [
