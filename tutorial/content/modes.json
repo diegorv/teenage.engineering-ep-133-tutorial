@@ -1129,7 +1129,7 @@
       },
       {
         "title": "Tamanho igual ou ataque",
-        "text": "Segure o mesmo pad de grupo e aperte [-] ou [+] para alternar entre tamanho igual (EQU) e ataque. Tamanho igual divide em fatias idênticas e vai bem em loops com tempo exato. Ataque corta nas partes mais fortes e vai bem em sons percussivos.",
+        "text": "Segure o botão do mesmo grupo e aperte [-] ou [+] para alternar entre tamanho igual (EQU) e ataque. Tamanho igual divide em fatias idênticas e vai bem em loops com tempo exato. Ataque corta nas partes mais fortes e vai bem em sons percussivos.",
         "comboIds": [
           "chop-mode-switch"
         ]

@@ -1530,7 +1530,7 @@
     "term": "fatiar",
     "termEn": "chop",
     "summary": "Chop fatia um sample em pedaços e distribui as fatias pelos pads para você tocá-las em outra ordem.",
-    "body": "Aperte [SHIFT] + [SAMPLE] para entrar em CHOP. O AUTO-CHOP divide o sample sozinho: aperte um grupo, de [A] a [D], para escolher onde as fatias vão (isso apaga os pads daquele grupo) e use [-] e [+] para o número de fatias; elas ocupam quantos pads o sample precisar. Segure o pad do mesmo grupo e use [-] e [+] para alternar entre EQU (fatias de tamanho igual) e ataque (corta nas partes mais fortes). No LIVE CHOP você aperta um pad enquanto o sample toca e cada corte é feito no momento do toque. Para refinar, escolha o pad e gire os knobs [X] e [Y] (início e fim); [SHIFT] dá ajuste mais fino.",
+    "body": "Aperte [SHIFT] + [SAMPLE] para entrar em CHOP. O AUTO-CHOP divide o sample sozinho: aperte um grupo, de [A] a [D], para escolher onde as fatias vão (isso apaga os pads daquele grupo) e use [-] e [+] para o número de fatias; elas ocupam quantos pads o sample precisar. Segure o botão do mesmo grupo e use [-] e [+] para alternar entre EQU (fatias de tamanho igual) e ataque (corta nas partes mais fortes). No LIVE CHOP você aperta um pad enquanto o sample toca e cada corte é feito no momento do toque. Para refinar, escolha o pad e gire os knobs [X] e [Y] (início e fim); [SHIFT] dá ajuste mais fino.",
     "numbers": [
       "fatias distribuídas de baixo à esquerda para cima à direita"
     ],
