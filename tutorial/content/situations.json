@@ -240,7 +240,7 @@
         "anchor": "7.2-sequencing-a-beat-from-scratch"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "timing-correct",
@@ -264,7 +264,7 @@
         "note": "O desenho 65578f1d465b920b145a4f7c mostra T.C."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "sampleando",
@@ -420,9 +420,14 @@
       {
         "page": "functions",
         "anchor": "10.5-loop"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): LOOP \"lit when looping\"."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "apagando",

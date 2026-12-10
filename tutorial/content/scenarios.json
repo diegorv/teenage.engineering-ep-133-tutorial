@@ -2099,6 +2099,11 @@
       {
         "page": "functions",
         "anchor": "10.5-loop"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): LOOP \"lit when looping\"."
       }
     ],
     "provenance": "guide"
