@@ -204,6 +204,11 @@
         {
           "page": "functions",
           "anchor": "10.4-timing"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): FREE \"lit when in free time mode\" e QUANTIZE \"lit when in quantize mode\". O desenho de 10.4 mostra os dois ícones juntos."
         }
       ],
       "provenance": "guide"
@@ -252,6 +257,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.1-live-record"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones: RECORD \"blinks when armed to record and lit when recording\"."
         }
       ],
       "provenance": "guide"
@@ -386,6 +396,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.1-live-record"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones: RECORD \"blinks when armed to record and lit when recording\"; PLAY \"lit when playing\"."
         }
       ],
       "provenance": "guide"
@@ -463,6 +478,11 @@
         {
           "page": "play-and-record",
           "anchor": "9.1-live-record"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones: PLAY \"lit when playing\"."
         }
       ],
       "provenance": "guide"

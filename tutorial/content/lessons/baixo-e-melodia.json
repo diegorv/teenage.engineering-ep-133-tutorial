@@ -482,6 +482,11 @@
         {
           "page": "get-started",
           "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones: RECORD \"blinks when armed to record and lit when recording\"."
         }
       ],
       "provenance": "guide"
