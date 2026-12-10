@@ -832,7 +832,7 @@
         }
       ],
       "expect": {
-        "text": "No desenho do guia, o visor mostra MAIN, ERASE, o guarda-chuva e o símbolo de play.",
+        "text": "No desenho do guia, o visor mostra MAIN, ERASE, o guarda-chuva e o ícone de play.",
         "icons": [
           "icon.erase",
           "icon.play",
@@ -850,7 +850,7 @@
         {
           "page": "play-and-record",
           "anchor": "9.2-step-sequence",
-          "note": "O desenho 6556891710a83aaf4eeed19f (apagar enquanto toca) mostra MAIN, ERASE, o guarda-chuva e o símbolo de play. O desenho de 9.6 para o mesmo gesto mostra só play e ERASE."
+          "note": "O desenho 6556891710a83aaf4eeed19f (apagar enquanto toca) mostra MAIN, ERASE, o guarda-chuva e o ícone de play. O desenho de 9.6 para o mesmo gesto mostra só play e ERASE."
         }
       ],
       "provenance": "guide"
