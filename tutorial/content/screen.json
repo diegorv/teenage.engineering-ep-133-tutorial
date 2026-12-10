@@ -1489,7 +1489,7 @@
     "kind": "readout",
     "name": "LEDs dos pads",
     "meaning": "Os pads têm LEDs. Pad aceso quer dizer nota gravada no passo, sample gravado no pad ou pad dentro de um mute group. Pad piscando tem outros significados.",
-    "when": "Os pads piscam no modo SAMPLE (podem receber um sample), no mute group quando nenhum pad está selecionado e, segurando [FADER], nas atribuições com automação. Nas ilustrações do guia, pads piscando aparecem como pontinhos vermelhos acima dos pads.",
+    "when": "Os pads piscam no modo SAMPLE (podem receber um sample), no mute group quando nenhum pad está selecionado e, segurando [FADER], nas atribuições com automação. Nas ilustrações do guia, pads piscando aparecem como pontinhos acima dos pads. O texto do guia diz que eles são vermelhos; no desenho eles são vermelho-alaranjados.",
     "sources": [
       {
         "page": "guide-conventions",
