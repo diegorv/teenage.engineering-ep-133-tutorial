@@ -2190,7 +2190,7 @@
     "id": "msg.lok",
     "kind": "message",
     "name": "LOK",
-    "meaning": "Modo de bloqueio (lock mode) ativo: projetos, patterns, scenes, pads e configurações não mudam.",
+    "meaning": "Modo de bloqueio (lock mode) ativo. O guia diz que ele serve para impedir mudanças em projetos, patterns, scenes, pads e configurações, e que qualquer mudança feita no aparelho é desfeita quando ele é reiniciado.",
     "when": "Aparece por cerca de 1 segundo ao ligar o aparelho segurando [MAIN].",
     "sources": [
       {
