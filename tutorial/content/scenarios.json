@@ -187,7 +187,7 @@
         ]
       },
       {
-        "text": "Depois segure [ERASE] e [MAIN] por 2 segundos para limpar a scene atual.",
+        "text": "Depois segure [ERASE] e [MAIN] por 2 segundos. Se a scene atual estiver vazia e fora da lista da song, ela é apagada e DEL pisca no visor. Senão, o conteúdo dela é limpo e o visor mostra CLR. O guia não diz qual dos dois aparece aqui.",
         "controls": [
           {
             "control": "ERASE",
