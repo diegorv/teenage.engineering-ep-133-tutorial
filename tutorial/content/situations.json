@@ -424,14 +424,16 @@
     "title": "Loop ao vivo",
     "screen": {
       "icons": [
+        "icon.play",
         "icon.loop"
       ],
-      "text": "O ícone LOOP acende."
+      "text": "O ícone LOOP acende. Nos desenhos do guia, o ícone de play também aparece aceso."
     },
     "sources": [
       {
         "page": "functions",
-        "anchor": "10.5-loop"
+        "anchor": "10.5-loop",
+        "note": "Os desenhos 65648cc3bbc8c729e64fa41b, 655791b0465b920b145a5001 e 655791b0465b920b145a5005 mostram play e LOOP acesos; o texto não fala em play."
       },
       {
         "page": "screen",

@@ -2173,8 +2173,9 @@
           }
         ],
         "expect": {
-          "text": "O ícone LOOP acende.",
+          "text": "O ícone LOOP acende. No desenho do guia, o ícone de play também aparece aceso.",
           "icons": [
+            "icon.play",
             "icon.loop"
           ]
         }
@@ -2199,7 +2200,18 @@
             "control": "KNOB_X",
             "intent": "turn"
           }
-        ]
+        ],
+        "expect": {
+          "text": "No desenho do guia, o visor mostra os ícones de play e LOOP e o anel X LEVEL. Também aparece um campo de três caracteres. O guia só diz que o visor mostra a posição do loop.",
+          "icons": [
+            "icon.play",
+            "icon.loop",
+            "icon.x-level-tl",
+            "icon.x-level-tr",
+            "icon.x-level-bl",
+            "icon.x-level-br"
+          ]
+        }
       },
       {
         "text": "Gire [Y] para mudar o comprimento do loop.",
@@ -2208,7 +2220,18 @@
             "control": "KNOB_Y",
             "intent": "turn"
           }
-        ]
+        ],
+        "expect": {
+          "text": "No desenho do guia, o visor mostra os ícones de play e LOOP e o anel Y LEVEL. Também aparece um campo de três caracteres, que o guia não explica.",
+          "icons": [
+            "icon.play",
+            "icon.loop",
+            "icon.y-level-tl",
+            "icon.y-level-tr",
+            "icon.y-level-bl",
+            "icon.y-level-br"
+          ]
+        }
       },
       {
         "text": "Para sair, aperte [TEMPO] (sai na hora) ou [MAIN] (sai no próximo compasso).",
@@ -2234,7 +2257,8 @@
     "sources": [
       {
         "page": "functions",
-        "anchor": "10.5-loop"
+        "anchor": "10.5-loop",
+        "note": "Os desenhos 65648cc3bbc8c729e64fa41b, 655791b0465b920b145a5001 e 655791b0465b920b145a5005 mostram play e LOOP acesos; o texto não fala em play."
       },
       {
         "page": "screen",

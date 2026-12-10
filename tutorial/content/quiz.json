@@ -279,7 +279,7 @@
     "id": "q-047",
     "question": "O beat está tocando e você quer criar um loop, repetindo um trecho da música. Qual combinação?",
     "comboId": "loop-enter",
-    "explanation": "Aperte [SHIFT] e [TEMPO]. Dica: se você segurar os dois, o trecho do loop começa quando você segura e termina quando solta, o que define o comprimento."
+    "explanation": "Aperte [SHIFT] e [TEMPO]. Dica: se você segurar os dois, o trecho do loop começa quando você segura e termina quando solta, o que define o comprimento. O guia não diz que o beat precisa estar tocando; só os desenhos do loop mostram o ícone de play aceso."
   },
   {
     "id": "q-048",
