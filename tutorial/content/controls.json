@@ -1298,6 +1298,10 @@
       },
       {
         "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "functions",
         "anchor": "10.5-loop"
       },
       {
@@ -1563,6 +1567,10 @@
       {
         "page": "functions",
         "anchor": "10.4-timing"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
       },
       {
         "page": "functions",
