@@ -2440,8 +2440,8 @@
   {
     "id": "msg.fx-params",
     "kind": "message",
-    "name": "LEN / FDB / COL / DRV / MOD / CUT / RES / SPD / SHP",
-    "meaning": "Nomes dos parâmetros dos efeitos, ajustados com [X] e [Y]: tamanho (length), feedback, cor (color), drive, modulação, corte (cutoff), ressonância, velocidade (speed) e forma (shape).",
+    "name": "LEN / FDB / COL / DRV / MOD / CUT / RES / SPD / ShP",
+    "meaning": "Nomes dos parâmetros dos efeitos, ajustados com [X] e [Y]: tamanho (length), feedback, cor (color), drive, modulação, corte (cutoff), ressonância, velocidade (speed) e forma (shape, que aparece como ShP, só na página do sidechain).",
     "when": "Aparecem ao girar [X] ou [Y] dentro de um efeito.",
     "sources": [
       {
