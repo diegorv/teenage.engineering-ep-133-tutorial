@@ -1343,7 +1343,7 @@
     {
       "id": "sync-settings",
       "title": "Configurações de sync (syn)",
-      "body": "O K.O. II tem entrada e saída de sync para tocar junto com outros aparelhos (Pocket Operators, baterias eletrônicas antigas, outro K.O. II). Na página syn:\n- in (entrada): 8 (1/8 de nota), 16 (1/16 de nota, padrão) ou 24 (24 pulsos por semínima, sync24). Códigos 200 a 202.\n- out (saída): as mesmas três taxas, com 16 como padrão. Códigos 210 a 212.\nExemplos do guia: para sincronizar um Pocket Operator, use a taxa 8 (saída para ele, ou entrada vinda dele); para uma bateria eletrônica antiga com sync24, use 24 (cabo 3,5 mm para DIN sync; um cabo MIDI não funciona). Depois, aperte [PLAY] nos dois aparelhos.\nEspecificações técnicas do sync: saída e entrada com sync de 8ª, 16ª ou 24 ppqn na ponta (tip) e start/stop no anel (ring); 3,3 V; entrada com nível máximo de 10 V.",
+      "body": "O K.O. II tem entrada e saída de sync para tocar junto com outros aparelhos (Pocket Operators, baterias eletrônicas antigas, outro K.O. II). Na página syn:\n- in (entrada): 8 (1/8 de nota), 16 (1/16 de nota, padrão) ou 24 (24 pulsos por semínima, sync24). Códigos 200 a 202.\n- out (saída): as mesmas três taxas, com 16 como padrão. Códigos 210 a 212.\nExemplos do guia: para sincronizar um Pocket Operator, use a taxa 8 (saída para ele, ou entrada vinda dele); para uma bateria eletrônica antiga com sync24, use 24 (cabo 3,5 mm para DIN sync; um cabo MIDI não funciona). Depois, aperte [PLAY] nos dois aparelhos. Para dois K.O. II, deixe os dois em 16 na entrada e na saída. Em seguida, ligue um cabo de 3,5 mm entre o sync out de um e o sync in do outro.\nEspecificações técnicas do sync: saída e entrada com sync de 8ª, 16ª ou 24 ppqn na ponta (tip) e start/stop no anel (ring); 3,3 V; entrada com nível máximo de 10 V.",
       "comboIds": [
         "sync-setting-path",
         "system-code-entry"
@@ -1364,6 +1364,10 @@
         {
           "page": "how-to",
           "anchor": "12.7-sync-koii-to-a-vintage-drum-machine"
+        },
+        {
+          "page": "how-to",
+          "anchor": "12.4-sync-two-koii-units"
         },
         {
           "page": "hardware-overview",
