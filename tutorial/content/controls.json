@@ -181,17 +181,17 @@
       },
       {
         "context": "mandar sync para um Pocket Operator",
-        "action": "Ligue o sync out do EP-133 à entrada do Pocket Operator (no painel esquerdo dele). Ponha o PO em SY2. Em [SHIFT] + [ERASE], vá em sync, out e escolha 8. Aperte [PLAY] nos dois.",
+        "action": "Ligue o sync out do EP-133 à entrada do Pocket Operator (no painel esquerdo dele). Ponha o PO em SY2. Em [SHIFT] + [ERASE], vá em syn (sync), out e escolha 8. Aperte [PLAY] nos dois.",
         "comboId": "sync-setting-path"
       },
       {
         "context": "receber sync de um Pocket Operator",
-        "action": "Use um cabo de 3,5 mm estéreo (TRS) para dois de 3,5 mm mono (TS). Ligue o canal direito (anel) à [INPUT] e o esquerdo (ponta) ao sync in do EP-133. Ponha o PO em SY1. Em [SHIFT] + [ERASE], vá em sync, in e escolha 8. Assim dá para aplicar os efeitos internos ao áudio do PO.",
+        "action": "Use um cabo de 3,5 mm estéreo (TRS) para dois de 3,5 mm mono (TS). Ligue o canal direito (anel) à [INPUT] e o esquerdo (ponta) ao sync in do EP-133. Ponha o PO em SY1. Em [SHIFT] + [ERASE], vá em syn (sync), in e escolha 8. Assim dá para aplicar os efeitos internos ao áudio do PO.",
         "comboId": "sync-setting-path"
       },
       {
         "context": "bateria eletrônica antiga",
-        "action": "Ligue o sync out da bateria eletrônica ao sync in do EP-133 e escolha sync, in, 24 nas configurações. Algumas baterias eletrônicas usam DIN sync e precisam de adaptador ou cabo especial. Para o caminho inverso, escolha sync, out, 24."
+        "action": "Ligue o sync out da bateria eletrônica ao sync in do EP-133 e escolha syn, in, 24 nas configurações. Algumas baterias eletrônicas usam DIN sync e precisam de adaptador ou cabo especial. Para o caminho inverso, escolha syn, out, 24."
       },
       {
         "context": "configurações",
@@ -290,7 +290,7 @@
       },
       {
         "context": "clock MIDI",
-        "action": "Em [SHIFT] + [ERASE], vá em MIDI, Clock e escolha off, in (só recebe) ou out (só envia). Códigos 100 a 102.",
+        "action": "Em [SHIFT] + [ERASE], vá em mid (MIDI), clk (clock) e escolha off, in (só recebe) ou out (só envia). Códigos 100 a 102.",
         "comboId": "midi-clock-setting-path"
       },
       {
@@ -1056,7 +1056,7 @@
       },
       {
         "context": "metrônomo durante a reprodução",
-        "action": "Para o metrônomo tocar também durante a reprodução, mude em [SHIFT] + [ERASE], sequencer, met, e depois aumente o volume com [Y] no modo TEMPO.",
+        "action": "Para o metrônomo tocar também durante a reprodução, mude em [SHIFT] + [ERASE], seq (sequencer), met, e depois aumente o volume com [Y] no modo TEMPO.",
         "comboId": "metronome-setting-path"
       }
     ],
