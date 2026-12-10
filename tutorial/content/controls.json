@@ -627,7 +627,7 @@
     "functions": [
       {
         "context": "ícones",
-        "action": "Cada um dos 66 ícones representa uma função do aparelho e tem um lugar fixo no visor, em volta da área de letras e números: à esquerda, à direita e na fileira de baixo. O ícone acende quando a função dele está em uso, como o grupo ativo, o modo, o fader, o microfone, a entrada de linha e as pilhas. A tabela completa está na página do visor do guia.",
+        "action": "Cada um dos 66 ícones representa uma função do aparelho e tem um lugar fixo no visor, em volta da área de letras e números: à esquerda, à direita e na fileira de baixo. O ícone acende quando a função dele está em uso, como o grupo ativo, o modo, o valor e a automação do fader, o microfone, a entrada de linha e as pilhas. A tabela completa está na página do visor do guia.",
         "provenance": "guide-image"
       },
       {
@@ -681,6 +681,10 @@
       {
         "page": "erase-drive",
         "anchor": "15-factory-reset"
+      },
+      {
+        "page": "screen",
+        "anchor": "hardware-overview-illustration"
       }
     ],
     "provenance": "guide"
