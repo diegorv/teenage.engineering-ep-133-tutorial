@@ -107,8 +107,9 @@
       "text": "Aperte e solte [RECORD]. A gravação fica armada, esperando você dar o play.",
       "controls": [{ "control": "RECORD", "intent": "press" }],
       "expect": { "text": "O ícone de gravação pisca.", "icons": ["icon.record"] },
-      "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }],
-      "provenance": "guide"
+      "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }, { "page": "functions", "anchor": "10.4-timing" }],
+      "provenance": "guide",
+      "tip": "Se você deixou o tempo livre ligado na lição anterior, esta gravação pode sair solta, sem encaixar nos passos. O guia não diz se essa escolha fica guardada. Para gravar quantizado, antes deste passo aperte [TIMING] e depois [-]."
     },
     {
       "id": "contagem",
