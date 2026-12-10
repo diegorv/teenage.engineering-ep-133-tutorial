@@ -1,0 +1,553 @@
+[
+  {
+    "id": "parado",
+    "title": "Parado no MAIN",
+    "screen": {
+      "display": "1.1.1",
+      "icons": [
+        "icon.mode-main"
+      ],
+      "text": "O visor mostra a posição no pattern: compasso, tempo e passo. 1.1.1 é o primeiro passo."
+    },
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record",
+        "note": "O desenho 'stop recording' mostra MAIN aceso e a posição 1.1.4."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "tocando",
+    "title": "Tocando",
+    "screen": {
+      "icons": [
+        "icon.play"
+      ],
+      "text": "O símbolo de play acende enquanto o beat toca."
+    },
+    "sources": [
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "gravacao-armada",
+    "title": "Gravação armada",
+    "screen": {
+      "icons": [
+        "icon.record"
+      ],
+      "text": "A bolinha de gravação pisca: o aparelho espera você apertar [PLAY]."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "gravando",
+    "title": "Gravando",
+    "screen": {
+      "icons": [
+        "icon.record",
+        "icon.play"
+      ],
+      "text": "Acendem a bolinha de gravação e o símbolo de play, e a posição anda."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.1-live-record"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "keys",
+    "title": "Modo KEYS",
+    "screen": {
+      "icons": [
+        "icon.mode-main",
+        "icon.keys-mode"
+      ],
+      "text": "MAIN e o ícone KEYS MODE ficam acesos. No desenho do guia, ao mudar a oitava, o visor mostra C 4."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.3-keys"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sound",
+    "title": "Modo SOUND",
+    "screen": {
+      "icons": [
+        "icon.mode-sound"
+      ],
+      "text": "SOUND acende e o visor mostra o número do sample do pad selecionado."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sound-edit",
+    "title": "SOUND EDIT",
+    "screen": {
+      "display": "SND",
+      "icons": [
+        "icon.mode-sound"
+      ],
+      "text": "O visor abre em SND, a primeira página. Com [-] e [+] ele passa por SND, TRI, ENV, TIM, MID e GRP."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "trim",
+    "title": "SOUND EDIT, página trim",
+    "screen": {
+      "display": "TRI",
+      "icons": [
+        "icon.mode-sound",
+        "icon.sound-edit-trim"
+      ],
+      "text": "O visor mostra TRI e o ícone TRIM acende."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "tempo",
+    "title": "Modo TEMPO",
+    "screen": {
+      "display": "120",
+      "icons": [
+        "icon.mode-tempo"
+      ],
+      "text": "TEMPO acende e o visor mostra o andamento em BPM; o desenho do guia mostra 120."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo",
+        "note": "Desenhos 'tempo' e 'bpm' (6556812810a83aaf4eeecfcf, 6556812810a83aaf4eeecfcb): TEMPO aceso e 120 no visor."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "metronomo",
+    "title": "Volume do metrônomo",
+    "screen": {
+      "display": "MET",
+      "icons": [
+        "icon.mode-tempo"
+      ],
+      "text": "O visor mostra MET enquanto você gira o knob [Y] no modo TEMPO."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.4-tempo"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.3-turn-on-metronome-while-playing"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "timing",
+    "title": "Página TIMING",
+    "screen": {
+      "display": "16",
+      "icons": [
+        "icon.quantize"
+      ],
+      "text": "O visor mostra o intervalo de nota (16 é o padrão) e o ícone de quantizado acende."
+    },
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "timing-correct",
+    "title": "Timing correct",
+    "screen": {
+      "display": "T.C.",
+      "text": "O visor mostra T.C."
+    },
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.7-offset-notes"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4.2-timing-correct",
+        "note": "O desenho 65578f1d465b920b145a4f7c mostra T.C."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sampleando",
+    "title": "Sampleando pelo microfone",
+    "screen": {
+      "display": "MIC",
+      "icons": [
+        "icon.sample-mode",
+        "icon.mic"
+      ],
+      "text": "O ícone de sample (a onda vermelha) e o ícone MIC acendem, e o visor mostra MIC."
+    },
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample",
+        "note": "stereo/mono/l/r source list"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "MIC icon: lit when the microphone is in use"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "resample",
+    "title": "Resample",
+    "screen": {
+      "display": "rsp",
+      "icons": [
+        "icon.sample-mode"
+      ],
+      "text": "No modo de sample, com o resample como fonte, o visor mostra rsp."
+    },
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.10-resample-a-chord"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "chop",
+    "title": "Modo CHOP",
+    "screen": {
+      "display": "Cho",
+      "icons": [
+        "icon.chop"
+      ],
+      "text": "O visor mostra Cho e o ícone da tesoura (CHOP) acende."
+    },
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.3-chop"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "fx",
+    "title": "Menu FX",
+    "screen": {
+      "display": "DLY",
+      "icons": [
+        "icon.fx-mode"
+      ],
+      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Sem efeito, ele mostra OFF."
+    },
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.1-delay"
+      }
+    ],
+    "provenance": "guide-image"
+  },
+  {
+    "id": "output",
+    "title": "Compressor mestre (OUTPUT)",
+    "screen": {
+      "display": "OUT",
+      "icons": [
+        "icon.compressor"
+      ],
+      "text": "O visor mostra OUT e o ícone do compressor acende."
+    },
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9-output"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "song",
+    "title": "Editor da song",
+    "screen": {
+      "display": "L.01",
+      "text": "O visor mostra a posição da song: L.01 é a posição 1."
+    },
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.3.1-song-mode",
+        "note": "O desenho 6b0d964b50c9b805615e2e08 mostra L.01."
+      },
+      {
+        "page": "workflow",
+        "anchor": "6.2-song-mode"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "song-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "loop",
+    "title": "Loop ao vivo",
+    "screen": {
+      "icons": [
+        "icon.loop"
+      ],
+      "text": "O ícone LOOP acende."
+    },
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "apagando",
+    "title": "Apagando as notas de um pad",
+    "screen": {
+      "display": "TRK",
+      "icons": [
+        "icon.erase"
+      ],
+      "text": "TRK pisca no visor e o ícone ERASE acende."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "desfazer",
+    "title": "Dá para desfazer",
+    "screen": {
+      "icons": [
+        "icon.umbrella"
+      ],
+      "text": "O guarda-chuva acende quando existe algo para desfazer."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "copiar",
+    "title": "Copiando",
+    "screen": {
+      "display": "BAR",
+      "icons": [
+        "icon.copy"
+      ],
+      "text": "O ícone COPY acende e o visor mostra BAR (um toque) ou PTN (dois toques)."
+    },
+    "sources": [
+      {
+        "page": "play-and-record",
+        "anchor": "9.5-copy-paste",
+        "note": "As letras BAR e PTN no visor foram lidas no desenho 655693d510a83aaf4eeed3cd."
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.4-fader",
+        "note": "A cópia das notas de um pad está em 9.4 (per-pad pattern copy and paste)."
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Ícones COPY e PASTE, lidos na imagem do mapa de ícones."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "lock",
+    "title": "Ligando travado (lock mode)",
+    "screen": {
+      "display": "LOK",
+      "text": "LOK aparece no visor por cerca de 1 segundo."
+    },
+    "sources": [
+      {
+        "page": "system",
+        "anchor": "14.3-lock-mode"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "midi",
+    "title": "Recebendo notas MIDI",
+    "screen": {
+      "icons": [
+        "icon.midi-activity"
+      ],
+      "text": "O ícone MIDI acende quando chegam notas pela entrada MIDI; pela USB, acende o ícone USB."
+    },
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.8-control-koii-with-a-midi-keyboard"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "usb",
+    "title": "Cabo USB conectado",
+    "screen": {
+      "icons": [
+        "icon.usb-midi"
+      ],
+      "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado."
+    },
+    "sources": [
+      {
+        "page": "hardware-overview",
+        "anchor": "sync-connections",
+        "note": "Seções usb-c, firmware e file transfer."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.2-sample-tool"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Legenda do ícone USB MIDI no mapa de ícones (68b18e6515c8d9516a4fa88e): aceso com o USB conectado."
+      }
+    ],
+    "provenance": "guide"
+  }
+]

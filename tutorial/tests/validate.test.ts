@@ -30,6 +30,7 @@ function valid(): Content {
       },
     ],
     quiz: [{ id: "q1", question: "Como entrar no SOUND EDIT?", comboId: "sound-edit" }],
+    situations: [{ id: "tocando", title: "Tocando", screen: { icons: ["icon.rec"], text: "o play acende" }, sources: src, provenance: "guide" }],
   } satisfies Content);
 }
 
@@ -166,6 +167,15 @@ describe("validateContent", () => {
     expect(errors).toContain("quiz q4: duplicate choice a");
     expect(errors).toContain("quiz q5: needs either a comboId or a conceptId with choices");
     expect(errors).toContain("quiz q6: needs either a comboId or a conceptId with choices");
+  });
+
+  it("checks the display situations", () => {
+    const c = valid();
+    c.situations.push({ ...c.situations[0], screen: { icons: ["icon.missing-situation"], text: "[NOPE]" } });
+    const errors = validateContent(c, anchors).join("\n");
+    expect(errors).toContain("duplicate situation id: tocando");
+    expect(errors).toContain("situation tocando: unknown screen item icon.missing-situation");
+    expect(errors).toContain("NOPE");
   });
 
   it("checks the screen of a mode item", () => {

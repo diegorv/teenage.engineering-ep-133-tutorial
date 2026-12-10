@@ -44,6 +44,7 @@ const content: Content = {
   lessons: loadDir("lessons"),
   scenarios: load("scenarios"),
   quiz: load("quiz"),
+  situations: load("situations"),
 };
 
 describe("content", () => {
@@ -113,6 +114,11 @@ describe("content", () => {
     const lessons = [...content.lessons].sort((a, b) => a.order - b.order);
     expect(lessons[0].id).toBe("conhecer-o-painel");
     expect(lessons.map((l) => l.order)).toEqual(lessons.map((_, i) => i + 1));
+  });
+
+  it("has the display situations of the Visor tab", () => {
+    const ids = content.situations.map((s) => s.id);
+    for (const id of ["parado", "tocando", "gravacao-armada", "gravando", "sound", "sound-edit", "tempo", "keys", "sampleando", "fx"]) expect(ids).toContain(id);
   });
 
   it("has the basic scenario cards", () => {

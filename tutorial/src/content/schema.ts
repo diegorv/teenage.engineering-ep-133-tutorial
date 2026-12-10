@@ -270,6 +270,13 @@ export interface Scenario extends Traceable {
   comboIds: string[];
 }
 
+/** A typical moment ("tocando", "gravação armada") and what the display shows then. */
+export interface Situation extends Traceable {
+  id: string;
+  title: string;
+  screen: ExpectedScreen;
+}
+
 export interface Content {
   controls: Control[];
   combos: Combo[];
@@ -280,4 +287,5 @@ export interface Content {
   lessons: Lesson[];
   scenarios: Scenario[];
   quiz: QuizItem[];
+  situations: Situation[];
 }

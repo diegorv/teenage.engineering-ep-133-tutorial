@@ -163,6 +163,14 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     });
   }
 
+  unique("situation", c.situations.map((x) => x.id));
+  for (const x of c.situations) {
+    const w = `situation ${x.id}`;
+    traceable(w, x);
+    rich(w, x.title, x.screen.text);
+    for (const icon of x.screen.icons ?? []) if (!screenIds.has(icon)) errors.push(`${w}: unknown screen item ${icon}`);
+  }
+
   unique("quiz", c.quiz.map((x) => x.id));
   for (const q of c.quiz) {
     const w = `quiz ${q.id}`;
