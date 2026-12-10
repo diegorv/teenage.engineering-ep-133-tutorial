@@ -342,7 +342,8 @@
       "text": "Aperte [MAIN] para voltar ao modo MAIN.",
       "controls": [{ "control": "MAIN", "intent": "press" }],
       "expect": { "text": "O rótulo MAIN acende no visor.", "icons": ["icon.mode-main"] },
-      "sources": [{ "page": "modes", "anchor": "8.3-main" }],
+      "tip": "O guia não diz como sair da página da fórmula de compasso; voltar com [MAIN] é a nossa dedução.",
+      "sources": [{ "page": "modes", "anchor": "8.3-main", "note": "O guia não diz como sair da página da fórmula de compasso; usamos o MAIN, a 'tela inicial'." }],
       "provenance": "inferred"
     },
     {
