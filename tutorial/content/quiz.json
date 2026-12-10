@@ -331,7 +331,7 @@
   },
   {
     "id": "q-056",
-    "question": "No modo de sample, com a fonte resample (rsp) já escolhida, você quer gravar o pattern selecionado como um novo sample, sem segurar o pad. Qual sequência?",
+    "question": "No modo de sample, com a fonte resample (RSP) já escolhida, você quer gravar o pattern selecionado como um novo sample, sem segurar o pad. Qual sequência?",
     "comboId": "sample-resample-pattern",
     "explanation": "Aperte [SHIFT] e um [PAD] e depois [PLAY]. O aparelho grava o tamanho do pattern atual."
   },

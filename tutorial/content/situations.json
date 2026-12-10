@@ -305,11 +305,11 @@
     "id": "resample",
     "title": "Resample",
     "screen": {
-      "display": "rsp",
+      "display": "RSP",
       "icons": [
         "icon.sample-mode"
       ],
-      "text": "No modo de sample, com o resample como fonte, o visor mostra rsp."
+      "text": "No modo de sample, com o resample como fonte, o visor mostra RSP."
     },
     "sources": [
       {
@@ -326,7 +326,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O texto de functions 10.1 escreve a fonte como rsp, em minúsculas. O desenho de resample da mesma seção e as notas do OS 2.0 (whats-new, resampling) escrevem RSP, em maiúsculas. Seguimos a lista de fontes do texto. Só o aparelho confirma se o visor mostra maiúsculas ou minúsculas."
+    "conflictNote": "O texto de functions 10.1 escreve a fonte como rsp, em minúsculas. O desenho de resample da mesma seção e as notas do OS 2.0 (whats-new, resampling) escrevem RSP, em maiúsculas. Escrevemos RSP, como no desenho. Só o aparelho confirma se o visor mostra maiúsculas ou minúsculas."
   },
   {
     "id": "chop",

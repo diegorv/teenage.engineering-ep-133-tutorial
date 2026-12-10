@@ -4849,7 +4849,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "[-] e [+] escolhem a fonte: mic, line in mono ou estéreo (in), resample mono ou estéreo (rsp), line in esquerdo (L.IN) ou direito (R.IN), usb mono ou estéreo.",
+        "action": "[-] e [+] escolhem a fonte: mic, line in mono ou estéreo (in), resample mono ou estéreo (RSP), line in esquerdo (L.IN) ou direito (R.IN), usb mono ou estéreo.",
         "comboId": "sample-source-select"
       },
       {

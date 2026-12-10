@@ -363,7 +363,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (rsp), resample estéreo (rsp), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor. Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono (até 40 segundos).",
+    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (RSP), resample estéreo (RSP), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor. Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono (até 40 segundos).",
     "category": "sample",
     "sources": [
       {
@@ -510,7 +510,7 @@
       }
     ],
     "context": "No modo SAMPLE, com a fonte resample (RSP)",
-    "action": "Ative o sampling de mãos livres ([SHIFT] + [PAD]) e aperte [PLAY]: o KO II samplea o comprimento do pattern selecionado. Dica do guia: com o pattern tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. O guia não diz se a fonte rsp é escolhida sozinha.",
+    "action": "Ative o sampling de mãos livres ([SHIFT] + [PAD]) e aperte [PLAY]: o KO II samplea o comprimento do pattern selecionado. Dica do guia: com o pattern tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. O guia não diz se a fonte RSP é escolhida sozinha.",
     "category": "sample",
     "os": "2.0",
     "sources": [

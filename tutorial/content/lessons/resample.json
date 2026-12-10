@@ -57,7 +57,7 @@
     },
     {
       "id": "modo-main",
-      "text": "Aperte [MAIN]. Se o beat ainda estiver tocando, aperte [PLAY] para pará-lo: a fonte rsp grava o que o K.O. II está tocando, e o beat entraria no acorde.",
+      "text": "Aperte [MAIN]. Se o beat ainda estiver tocando, aperte [PLAY] para pará-lo: a fonte RSP grava o que o K.O. II está tocando, e o beat entraria no acorde.",
       "controls": [
         {
           "control": "MAIN",
@@ -181,7 +181,7 @@
     },
     {
       "id": "fonte-rsp",
-      "text": "Aperte [+] até o visor mostrar rsp. Essa é a fonte resample: em vez do microfone ou da entrada, o sample vem do som do próprio K.O. II.",
+      "text": "Aperte [+] até o visor mostrar RSP. Essa é a fonte resample: em vez do microfone ou da entrada, o sample vem do som do próprio K.O. II.",
       "controls": [
         {
           "control": "PLUS",
@@ -189,10 +189,10 @@
         }
       ],
       "expect": {
-        "display": "rsp",
-        "text": "O visor mostra rsp."
+        "display": "RSP",
+        "text": "O visor mostra RSP."
       },
-      "tip": "Existem duas fontes rsp, mono e estéreo. O guia não diz como diferenciá-las no visor.",
+      "tip": "Existem duas fontes RSP, mono e estéreo. O guia não diz como diferenciá-las no visor.",
       "sources": [
         {
           "page": "how-to",
@@ -345,7 +345,7 @@
     },
     {
       "id": "fonte-rsp-de-novo",
-      "text": "Agora você vai gravar o beat inteiro num pad. Ainda no modo SAMPLE, confira que o visor mostra rsp. Se não mostrar, aperte [-] ou [+] até aparecer.",
+      "text": "Agora você vai gravar o beat inteiro num pad. Ainda no modo SAMPLE, confira que o visor mostra RSP. Se não mostrar, aperte [-] ou [+] até aparecer.",
       "controls": [
         {
           "control": "MINUS",
@@ -356,8 +356,8 @@
         }
       ],
       "expect": {
-        "display": "rsp",
-        "text": "O visor mostra rsp."
+        "display": "RSP",
+        "text": "O visor mostra RSP."
       },
       "sources": [
         {
@@ -366,7 +366,7 @@
         }
       ],
       "provenance": "guide",
-      "tip": "Outro caminho, que o guia sugere: com o pattern já tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. Nesta lição o beat está parado, então siga os passos abaixo. O guia não diz se a fonte rsp é escolhida sozinha; confira no visor."
+      "tip": "Outro caminho, que o guia sugere: com o pattern já tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. Nesta lição o beat está parado, então siga os passos abaixo. O guia não diz se a fonte RSP é escolhida sozinha; confira no visor."
     },
     {
       "id": "maos-livres-pattern",
@@ -499,7 +499,7 @@
     },
     {
       "id": "resumo",
-      "text": "Pronto! Você gravou um acorde e depois o beat inteiro em pads do grupo D, usando a fonte rsp e a gravação com mãos livres (SHIFT + pad). Na próxima lição, \"Salvar, organizar e fazer backup\", você vê onde o seu trabalho fica guardado.",
+      "text": "Pronto! Você gravou um acorde e depois o beat inteiro em pads do grupo D, usando a fonte RSP e a gravação com mãos livres (SHIFT + pad). Na próxima lição, \"Salvar, organizar e fazer backup\", você vê onde o seu trabalho fica guardado.",
       "controls": [],
       "sources": [
         {

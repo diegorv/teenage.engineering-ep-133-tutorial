@@ -1658,13 +1658,14 @@
   {
     "id": "msg.rsp",
     "kind": "message",
-    "name": "rsp",
+    "name": "RSP",
     "meaning": "Fonte do sample: resample, mono ou estéreo. Resample grava o que o próprio K.O. II toca, para juntar samples ou empilhar efeitos.",
-    "when": "Em [SAMPLE], aperte [+] até aparecer rsp (o changelog escreve RSP).",
+    "when": "Em [SAMPLE], aperte [+] até aparecer RSP.",
     "sources": [
       {
         "page": "functions",
-        "anchor": "10.1-sample"
+        "anchor": "10.1-sample",
+        "note": "O texto escreve rsp; o desenho 67f688b44976540bb802b513 e as notas do OS 2.0 (whats-new, resampling) mostram RSP."
       },
       {
         "page": "whats-new",

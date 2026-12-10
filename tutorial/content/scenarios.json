@@ -1919,7 +1919,7 @@
     "summary": "É o resample: o K.O. II grava o próprio som dele num pad. Com a gravação de mãos livres você não precisa segurar o pad.",
     "steps": [
       {
-        "text": "Aperte [SAMPLE] e depois [-] ou [+] até o visor mostrar rsp. Essa é a fonte resample: o sample vem do som do próprio K.O. II.",
+        "text": "Aperte [SAMPLE] e depois [-] ou [+] até o visor mostrar RSP. Essa é a fonte resample: o sample vem do som do próprio K.O. II.",
         "controls": [
           {
             "control": "SAMPLE",
@@ -1934,8 +1934,8 @@
           }
         ],
         "expect": {
-          "display": "rsp",
-          "text": "O visor mostra rsp."
+          "display": "RSP",
+          "text": "O visor mostra RSP."
         }
       },
       {
@@ -1986,7 +1986,7 @@
         ]
       },
       {
-        "text": "Para gravar um acorde ou um som de outro grupo: com a fonte rsp e a gravação de mãos livres já ligada, aperte o [GROUP] do som, toque o que quiser e aperte [SAMPLE] para parar. A lição \"Resample: gravar o próprio K.O. II\" faz isso passo a passo.",
+        "text": "Para gravar um acorde ou um som de outro grupo: com a fonte RSP e a gravação de mãos livres já ligada, aperte o [GROUP] do som, toque o que quiser e aperte [SAMPLE] para parar. A lição \"Resample: gravar o próprio K.O. II\" faz isso passo a passo.",
         "controls": [
           {
             "control": "GROUP_ANY",
@@ -2025,9 +2025,15 @@
         "page": "whats-new",
         "anchor": "2.0.1",
         "note": "Notas do OS 2.0.1: mãos livres não é permitido em pad já gravado, e o tamanho fixo não muda depois que a gravação começa."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "resampling",
+        "note": "As notas do OS 2.0 escrevem RSP: 'until RSP shows on screen'."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O texto de functions 10.1 escreve a fonte como rsp, em minúsculas. O desenho de resample da mesma seção (67f688b44976540bb802b513) e as notas do OS 2.0 (whats-new, resampling) escrevem RSP, em maiúsculas. Escrevemos RSP, como no desenho. Só o aparelho confirma se o visor mostra maiúsculas ou minúsculas."
   },
   {
     "id": "esticar-ou-inverter",
