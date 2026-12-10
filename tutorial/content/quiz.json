@@ -235,9 +235,9 @@
   },
   {
     "id": "q-040",
-    "question": "Você quer um pattern vazio, o próximo disponível no grupo atual. Qual combinação?",
+    "question": "Você quer um pattern vazio, o próximo disponível. Qual combinação?",
     "comboId": "main-new-pattern",
-    "explanation": "[SHIFT] e [A] procuram o próximo pattern vazio."
+    "explanation": "[SHIFT] e [A] procuram o próximo pattern vazio. O guia não diz de qual grupo ele é; o desenho mostra A.02 no visor."
   },
   {
     "id": "q-041",
