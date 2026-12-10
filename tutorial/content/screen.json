@@ -1083,7 +1083,7 @@
     "family": "niveis",
     "name": "CLIP",
     "meaning": "Aviso de clipping: o sinal de entrada está alto demais e distorce.",
-    "when": "Acende quando a entrada estoura (clipa). Abaixe o nível de entrada.",
+    "when": "Acende quando a entrada estoura (clipa).",
     "art": [498.7, 936.6, 58, 49.9],
     "paths": ["s-172-0", "s-172-1", "s-173-0", "s-174-0"],
     "controls": ["INPUT"],
@@ -1344,7 +1344,7 @@
     "kind": "readout",
     "name": "Visor de segmentos",
     "meaning": "É a área de letras e números do visor. O desenho do guia mostra três caracteres, cada um com um ponto decimal. Mostra números (número do sample, BPM, scene, pattern), códigos de três letras e a posição do sequenciador.",
-    "when": "Fica sempre ligado. O que aparece depende do modo em que você está.",
+    "when": "O que aparece depende do modo em que você está.",
     "sources": [
       {
         "page": "screen",
