@@ -4031,11 +4031,15 @@
         "controls": []
       },
       {
-        "text": "Para guardar um projeto só, use a área PROJECT BACKUP to local file: ela gera um arquivo .ppak com o projeto e só os sons que ele usa.",
+        "text": "Para guardar um projeto só, clique no botão project (o app abre em system) para ir à área PROJECT BACKUP to local file. Escolha o projeto com os botões de seta e clique em DOWNLOAD: o app gera um arquivo .ppak com o projeto e só os sons que ele usa. O app mostra \"empty project\" quando o projeto está vazio. DOWNLOAD ALL PROJECTS guarda um arquivo por projeto que não esteja vazio (vários arquivos vêm juntos num zip). Se todos estiverem vazios, o app avisa \"nothing to backup - all projects are empty\".",
+        "controls": []
+      },
+      {
+        "text": "Para restaurar um projeto, escolha o projeto de destino com os botões de seta, clique em UPLOAD e escolha um arquivo .ppak. Se o projeto de destino já tiver sons, o app pede confirmação; se estiver vazio, restaura direto.",
         "controls": []
       }
     ],
-    "warning": "Restaurar substitui o que está no aparelho. O restore local backup apaga o conteúdo atual e põe o do arquivo (o app pede para você digitar overwrite para confirmar). Restaurar um projeto sobrescreve o projeto de destino sem volta; o próprio app sugere fazer backup dele antes.",
+    "warning": "Restaurar substitui o que está no aparelho. O restore local backup apaga o conteúdo atual e põe o do arquivo (o app pede para você digitar overwrite para confirmar). Restaurar um projeto sobrescreve o projeto de destino sem volta; o próprio app sugere fazer backup dele antes. Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar. O app só restaura um backup feito por um aparelho do mesmo modelo; se não for, ele mostra \"skus does not match\".",
     "comboIds": [],
     "sources": [
       {
@@ -4077,7 +4081,7 @@
         "controls": []
       }
     ],
-    "warning": "Isso apaga todos os samples e projetos do aparelho, inclusive os seus. Se quiser guardar algo, faça antes um create local backup (veja “Dá para fazer backup de um projeto?”).",
+    "warning": "Isso apaga todos os samples e projetos do aparelho, inclusive os seus. Se quiser guardar algo, faça antes um create local backup (veja “Dá para fazer backup de um projeto?”). Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar.",
     "comboIds": [],
     "sources": [
       {

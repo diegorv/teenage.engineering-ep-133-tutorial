@@ -644,8 +644,8 @@
       "id": "backup-projetos",
       "text": "Backup: o guia não descreve, mas o próprio EP Sample Tool tem. Clique em backup & restore e escolha create local backup: todos os samples e projetos vão para um arquivo .pak no computador. Para trazer tudo de volta, use restore local backup com esse arquivo.",
       "controls": [],
-      "tip": "Também dá para guardar um projeto só, num arquivo .ppak com os sons que ele usa, na área PROJECT BACKUP to local file do app.",
-      "warning": "Restaurar substitui o que está no aparelho. Para o restore completo, o app pede para você digitar overwrite.",
+      "tip": "Também dá para guardar um projeto só, num arquivo .ppak com os sons que ele usa, na área PROJECT BACKUP to local file do app. Para chegar lá, clique no botão project dentro de backup & restore; o app abre em system. Nessa área, UPLOAD restaura um arquivo .ppak no projeto escolhido.",
+      "warning": "Restaurar substitui o que está no aparelho. Para o restore completo, o app pede para você digitar overwrite. Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar. O app só restaura um backup feito por um aparelho do mesmo modelo; se não for, ele mostra \"skus does not match\".",
       "sources": [
         {
           "page": "functions",
