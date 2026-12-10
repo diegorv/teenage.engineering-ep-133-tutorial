@@ -724,7 +724,7 @@
       "Nada: ele restaura sem pedir confirmação",
       "Que você precisa segurar SHIFT e ERASE no aparelho para confirmar"
     ],
-    "explanation": "O app pergunta se você quer apagar de forma permanente todo o conteúdo e sobrescrevê-lo com o conteúdo de fábrica, e só segue depois que você digita overwrite. Se quiser guardar seus projetos, faça antes um create local backup. O guia não descreve isso; vem do próprio app."
+    "explanation": "O app pergunta se você quer apagar de forma permanente todo o conteúdo e sobrescrevê-lo com o conteúdo de fábrica, e só segue depois que você digita overwrite. Se quiser guardar seus projetos, faça antes um create local backup (sugestão nossa: o app só dá essa dica ao restaurar um projeto, não ao restaurar o conteúdo de fábrica). O guia não descreve a confirmação nem o create local backup; vêm do próprio app."
   },
   {
     "id": "q-105",
