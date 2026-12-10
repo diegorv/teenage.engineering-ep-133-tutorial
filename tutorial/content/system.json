@@ -1475,6 +1475,10 @@
         {
           "page": "erase-drive",
           "anchor": "15-factory-reset"
+        },
+        {
+          "page": "system",
+          "anchor": "14.4-error-codes"
         }
       ],
       "provenance": "guide"
