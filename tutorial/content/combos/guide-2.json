@@ -68,7 +68,7 @@
       }
     ],
     "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [A] para adicionar uma scene nova à lista. Na primeira vez que você monta uma song, a lista tem só uma scene. Fora do editor, essa mesma combinação cria um pattern novo.",
+    "action": "Segure [SHIFT] e aperte [A] para adicionar uma posição à lista da song. O guia diz que entra uma scene nova; segundo o cheat sheet, entra a scene atual. Na primeira vez que você monta uma song, a lista tem só uma scene. Fora do editor, essa mesma combinação cria um pattern novo.",
     "category": "song",
     "sources": [
       {

@@ -236,7 +236,7 @@
     },
     {
       "id": "adicionar-posicao",
-      "text": "Segure [SHIFT] e aperte [A]. Uma nova scene entra na lista da song.",
+      "text": "Segure [SHIFT] e aperte [A]. Uma nova posição entra na lista da song.",
       "controls": [
         { "control": "SHIFT", "intent": "hold" },
         { "control": "GROUP_A", "intent": "press" }

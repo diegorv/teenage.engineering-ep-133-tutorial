@@ -3470,7 +3470,7 @@
         ]
       },
       {
-        "text": "Segure [SHIFT] e aperte [A] para adicionar uma scene nova à lista.",
+        "text": "Segure [SHIFT] e aperte [A] para adicionar uma posição à lista da song. Segundo o cheat sheet, ela vem com a scene atual.",
         "controls": [
           {
             "control": "SHIFT",

@@ -264,7 +264,7 @@
       },
       {
         "title": "Adicionar uma scene à lista",
-        "text": "Segure [SHIFT] e aperte [A] para adicionar uma scene nova. Quando você monta uma song pela primeira vez, a lista tem só uma scene.",
+        "text": "Segure [SHIFT] e aperte [A] para adicionar uma posição à lista. O guia diz que entra uma scene nova; segundo o cheat sheet, entra a scene atual. Quando você monta uma song pela primeira vez, a lista tem só uma scene.",
         "comboIds": [
           "song-add-scene"
         ]

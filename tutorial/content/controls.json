@@ -1789,7 +1789,7 @@
       },
       {
         "context": "com [A]",
-        "action": "Novo pattern (o próximo vazio). Na lista da song, adiciona uma scene nova.",
+        "action": "Novo pattern (o próximo vazio). Na lista da song, adiciona uma posição.",
         "comboId": "main-new-pattern"
       },
       {
@@ -2012,7 +2012,7 @@
       },
       {
         "context": "com [SHIFT], na lista da song",
-        "action": "Adiciona uma scene nova à lista da song.",
+        "action": "Adiciona uma posição à lista da song (segundo o cheat sheet, com a scene atual).",
         "comboId": "song-add-scene"
       },
       {
