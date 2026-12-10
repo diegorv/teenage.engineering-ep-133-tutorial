@@ -27,6 +27,10 @@
       {
         "page": "functions",
         "anchor": "10.1-sample"
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow"
       }
     ],
     "provenance": "guide"
@@ -56,6 +60,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "workflow",
+        "anchor": "215-headline",
+        "note": "Definições de project, group, pattern e scene (o id 215-headline se repete na página; o primeiro abre estas definições)."
       },
       {
         "page": "get-started",
@@ -100,6 +109,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "workflow",
+        "anchor": "215-headline",
+        "note": "Definições de project, group, pattern e scene (o id 215-headline se repete na página; o primeiro abre estas definições)."
       },
       {
         "page": "buttons-and-combos",
@@ -306,6 +320,11 @@
         "anchor": "workflow"
       },
       {
+        "page": "workflow",
+        "anchor": "215-headline",
+        "note": "Definições de project, group, pattern e scene (o id 215-headline se repete na página; o primeiro abre estas definições)."
+      },
+      {
         "page": "modes",
         "anchor": "8.3-main"
       },
@@ -365,6 +384,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "workflow",
+        "anchor": "215-headline",
+        "note": "Definições de project, group, pattern e scene (o id 215-headline se repete na página; o primeiro abre estas definições)."
       },
       {
         "page": "modes",
@@ -1811,6 +1835,11 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "workflow",
+        "anchor": "215-headline",
+        "note": "Definições de project, group, pattern e scene (o id 215-headline se repete na página; o primeiro abre estas definições)."
       },
       {
         "page": "whats-new",
