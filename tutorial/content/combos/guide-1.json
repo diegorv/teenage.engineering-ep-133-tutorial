@@ -2306,7 +2306,7 @@
       }
     ],
     "context": "No SOUND EDIT, página midi, com o pad escolhido",
-    "action": "Segure [SOUND] e digite 000 no valor do pad: ele vira um pad vazio, que pode guardar MIDI sem roubar vozes de som.",
+    "action": "Segure [SOUND] e digite 000 no valor do pad: ele vira um pad vazio, que pode guardar MIDI sem roubar vozes de som. Segundo o cheat sheet, o pad só fica sem sample atribuído: o sample da biblioteca e as notas do pattern não são apagados. Enquanto o pad está vazio, as notas não tocam nenhum som interno e o pad não acende; elas voltam a tocar quando você atribui um sample de novo. Com [-] e [+] você não chega ao 000, só até o 001.",
     "category": "midi-sync",
     "sources": [
       {
