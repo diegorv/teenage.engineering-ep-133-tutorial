@@ -1134,6 +1134,10 @@
       {
         "page": "whats-new",
         "anchor": "everything-else"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch"
       }
     ],
     "provenance": "guide",
