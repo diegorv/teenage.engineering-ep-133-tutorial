@@ -2759,7 +2759,8 @@
         "anchor": "1.3-sync-connections"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Em how-to 12.6 o texto manda o canal direito (anel, vermelho) para a INPUT e o esquerdo (ponta, marrom ou branco) para o sync in, mas o desenho do passo 1 mostra o plugue marrom na INPUT e o vermelho no sync in. Este item segue o texto, que combina com o passo 2 (SY1 manda o pulso de sync no canal esquerdo, a ponta). Confira com os seus cabos."
   },
   {
     "id": "bateria-antiga",
