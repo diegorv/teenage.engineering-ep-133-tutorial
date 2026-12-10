@@ -2916,7 +2916,7 @@
         ]
       },
       {
-        "text": "Segure [FX] e aperte o pad [1]. Nas notas de versão do guia, FX+1 é o beat repeat (repetição da batida).",
+        "text": "Segure [FX] e aperte o pad [1]. Nas notas de versão do guia, [FX] + [1] é o beat repeat (repetição da batida).",
         "controls": [
           {
             "control": "FX",
