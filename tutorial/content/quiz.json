@@ -749,5 +749,41 @@
       "A posição do som entre esquerda e direita (pan)"
     ],
     "explanation": "Segure [FADER] e aperte um [PAD] para escolher outra função; as opções estão impressas acima dos pads."
+  },
+  {
+    "id": "q-107",
+    "question": "Na página time do SOUND EDIT, qual knob escolhe se o sample é esticado por BPM, esticado por BAR ou tocado ao contrário (REV)?",
+    "comboId": "time-stretch-mode",
+    "explanation": "Gire o [KNOBX]. BPM estica o sample até o andamento do projeto (você informa o BPM do sample). BAR estica para caber no número de compassos escolhido. REV toca de trás para frente."
+  },
+  {
+    "id": "q-108",
+    "question": "No modo SOUND, você quer pular os números dos sons de dez em dez, em vez de um a um. Qual combinação faz isso?",
+    "comboId": "sound-jump-tens",
+    "explanation": "Segure [SHIFT] e aperte [-] ou [+]."
+  },
+  {
+    "id": "q-109",
+    "question": "Na página sound do SOUND EDIT, você quer tocar várias cópias do mesmo sample ao mesmo tempo, como num teclado. Qual modo de tocar escolher?",
+    "conceptId": "modo-de-tocar",
+    "answer": "Key: é polifônico e deixa soar várias notas do mesmo sample juntas",
+    "wrong": [
+      "Oneshot: toca o sample inteiro, mas só um por vez",
+      "Legato: toca um por vez e, ao mudar de nota, continua do ponto em que estava",
+      "Reverse: toca o sample de trás para frente"
+    ],
+    "explanation": "O knob [KNOBX] escolhe entre oneshot, key e legato."
+  },
+  {
+    "id": "q-110",
+    "question": "De fábrica, em quais números de som ficam os chimbais (hi-hats)?",
+    "conceptId": "vaga-de-sample",
+    "answer": "De 200 a 299",
+    "wrong": [
+      "De 1 a 99",
+      "De 100 a 199",
+      "De 300 a 399"
+    ],
+    "explanation": "Bumbos de 1 a 99, caixas de 100 a 199, chimbais de 200 a 299, percussão de 300 a 399, baixos de 400 a 499 e sons melódicos de 500 a 599."
   }
 ]
