@@ -517,7 +517,7 @@
       },
       {
         "title": "Página trim: início e comprimento",
-        "text": "O trim ajusta o ponto de início e o de fim do sample. Gire [X] para o ponto de início e [Y] para o comprimento. Em sons mono, o início se encaixa no ponto em que a onda passa pelo zero (zero crossing), o que evita estalos; por isso ele anda aos saltos. Enquanto você segura um pad, o visor TRI mostra a posição em segundos.",
+        "text": "O trim ajusta o ponto de início e o de fim do sample. Gire [X] para o ponto de início e [Y] para o comprimento. Em sons mono, o início se encaixa no ponto em que a onda passa pelo zero (zero crossing). Dedução nossa: por isso o início pode andar aos saltos, e o encaixe serve para evitar estalos. O guia não diz nenhuma das duas coisas. Enquanto você segura um pad, o visor TRI mostra a posição em segundos.",
         "comboIds": [
           "trim-start",
           "trim-length"
