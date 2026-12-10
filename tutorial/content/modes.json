@@ -2477,7 +2477,13 @@
           "system-settings-navigate",
           "system-settings-back",
           "system-settings-exit"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-system"
+          ],
+          "text": "O ícone SYSTEM acende. Nos desenhos do guia, o visor mostra só um traço embaixo, na terceira posição; o guia não diz o que ele significa."
+        }
       },
       {
         "title": "Digitar um código",
