@@ -171,7 +171,7 @@
     },
     {
       "id": "escolher-pad-editar",
-      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado.",
+      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado. Sugestão nossa: prefira um sample que você mesmo gravou, porque o crop da página trim, mais adiante, sobrescreve o arquivo do sample.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -381,7 +381,7 @@
           "icon.sound-edit-trim"
         ]
       },
-      "warning": "O crop é permanente: o trecho cortado some do arquivo e não há como desfazer. Na dúvida, não segure [SHIFT] e [SOUND] na página trim.",
+      "warning": "O crop é permanente: o trecho cortado some do arquivo e não há como desfazer. Dedução nossa: o arquivo fica na biblioteca de sons, então o corte deve valer para todo pad e projeto que usa esse sample, inclusive sons de fábrica e fatias do chop. O guia não detalha isso. Na dúvida, não segure [SHIFT] e [SOUND] na página trim.",
       "tip": "Dedução nossa: para salvar outras edições sem cortar nada, volte antes para uma página diferente de trim.",
       "sources": [
         {
