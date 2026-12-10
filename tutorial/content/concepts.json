@@ -1926,9 +1926,9 @@
     "term": "modo travado",
     "termEn": "lock mode",
     "summary": "O modo travado impede que você mude projetos, patterns, scenes, pads e configurações por engano.",
-    "body": "Segure [MAIN] ao ligar o aparelho; o visor mostra lok por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando o aparelho é reiniciado.",
+    "body": "Segure [MAIN] ao ligar o aparelho; o visor mostra LOK por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando o aparelho é reiniciado.",
     "numbers": [
-      "lok no visor por cerca de 1 s"
+      "LOK no visor por cerca de 1 s"
     ],
     "related": [
       "salvar",

@@ -369,7 +369,7 @@
     "id": "q-062",
     "question": "Você vai tocar ao vivo e quer que nada do que mudar fique salvo depois de reiniciar. O que você segura ao ligar o aparelho?",
     "comboId": "lock-mode",
-    "explanation": "Segure [MAIN] ao ligar: lok aparece no visor por cerca de 1 segundo. As mudanças feitas nesse modo são desfeitas quando você reinicia."
+    "explanation": "Segure [MAIN] ao ligar: LOK aparece no visor por cerca de 1 segundo. As mudanças feitas nesse modo são desfeitas quando você reinicia."
   },
   {
     "id": "q-063",

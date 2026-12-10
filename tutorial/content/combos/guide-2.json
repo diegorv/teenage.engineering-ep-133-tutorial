@@ -1741,7 +1741,7 @@
       }
     ],
     "context": "Ao ligar o aparelho",
-    "action": "Segure [MAIN] ao ligar para travar o aparelho: lok aparece no visor por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando você reinicia.",
+    "action": "Segure [MAIN] ao ligar para travar o aparelho: LOK aparece no visor por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando você reinicia.",
     "category": "sistema",
     "sources": [
       {

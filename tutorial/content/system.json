@@ -1192,7 +1192,7 @@
     {
       "id": "lock-mode",
       "title": "Modo lock (travar o aparelho)",
-      "body": "O modo lock impede qualquer mudança em projetos, patterns, scenes, pads e configurações.\nPara travar, segure [MAIN] ao ligar o aparelho. O visor mostra 'lok' por cerca de 1 segundo.\nQualquer mudança feita enquanto estiver travado é desfeita quando você reinicia o aparelho.",
+      "body": "O modo lock impede qualquer mudança em projetos, patterns, scenes, pads e configurações.\nPara travar, segure [MAIN] ao ligar o aparelho. O visor mostra 'LOK' por cerca de 1 segundo.\nQualquer mudança feita enquanto estiver travado é desfeita quando você reinicia o aparelho.",
       "comboIds": [
         "lock-mode"
       ],
