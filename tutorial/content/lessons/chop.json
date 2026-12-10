@@ -194,7 +194,7 @@
         ],
         "text": "O visor mostra um número: a quantidade de fatias (no desenho do guia aparece 12)."
       },
-      "warning": "Isso apaga tudo o que estava nos pads desse grupo. Escolha um grupo vazio ou um que você aceite perder. Os samples continuam guardados na memória: só somem dela com [ERASE] + [SOUND]. O guia não diz como desfazer um chop.",
+      "warning": "Isso apaga tudo o que estava nos pads desse grupo. Escolha um grupo vazio ou um que você aceite perder. Os samples continuam guardados na memória: segundo o texto do guia, só somem dela com [ERASE] + [SOUND]. O guia não diz como desfazer um chop.",
       "tip": "O destino pode ser outro grupo: desde o OS 2.0.1 dá para fatiar um sample de um grupo para outro. Aperte [B], por exemplo, para mandar as fatias para o grupo B.",
       "sources": [
         {
@@ -210,7 +210,8 @@
           "anchor": "2.0.1"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
     },
     {
       "id": "modo-equ",

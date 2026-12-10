@@ -421,7 +421,7 @@
     {
       "id": "memoria-e-biblioteca",
       "part": "Apagar samples",
-      "text": "Agora, a memória. Cada sample que você grava vai sozinho para a biblioteca de sons, na próxima vaga livre. O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro, e um sample só sai dali se você apagá-lo no modo SOUND.",
+      "text": "Agora, a memória. Cada sample que você grava vai sozinho para a biblioteca de sons, na próxima vaga livre. O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro, e, segundo o texto do guia, um sample só sai dali se você apagá-lo no modo SOUND.",
       "controls": [],
       "tip": "Se faltar espaço para gravar 20 segundos, aparece o aviso \"disk low\" ao apertar [SAMPLE]. Gravar com taxa de amostragem mais baixa (configuração smp > rec: lo, mid ou hi) ocupa menos espaço.",
       "sources": [
@@ -442,11 +442,12 @@
           "anchor": "choose-your-sample-rate"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
     },
     {
       "id": "sound-para-apagar",
-      "text": "Aperte [SOUND] para voltar ao modo SOUND. É só nele que dá para apagar samples.",
+      "text": "Aperte [SOUND] para voltar ao modo SOUND. O guia diz que é só nele que dá para apagar samples no aparelho.",
       "controls": [
         {
           "control": "SOUND",
@@ -465,7 +466,8 @@
           "anchor": "10.1-sample"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
     },
     {
       "id": "escolher-pad-apagar",

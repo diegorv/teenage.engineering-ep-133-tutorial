@@ -632,7 +632,7 @@
       }
     ],
     "context": "Com um sample selecionado",
-    "action": "Segure [ERASE] e [SOUND] até SND piscar no visor: o sample selecionado é apagado de vez da memória do aparelho. Os samples são guardados automaticamente e só saem assim.",
+    "action": "Segure [ERASE] e [SOUND] até SND piscar no visor: o sample selecionado é apagado de vez da memória do aparelho. Os samples são guardados automaticamente e, segundo o texto do guia, só saem assim.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -647,7 +647,8 @@
     "provenance": "guide",
     "inventoryIds": [
       "sample-delete-permanent"
-    ]
+    ],
+    "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
   },
   {
     "id": "sample-explicit-destination",

@@ -1582,7 +1582,7 @@
         ]
       }
     ],
-    "warning": "Os samples ficam guardados automaticamente na biblioteca e só saem dela quando você os apaga no SOUND (veja “Quero apagar um sample que não uso”). O guia não diz se a nova gravação substitui a anterior na biblioteca.",
+    "warning": "Os samples ficam guardados automaticamente na biblioteca e, segundo o texto do guia, só saem dela quando você os apaga no SOUND (veja “Quero apagar um sample que não uso”). O guia não diz se a nova gravação substitui a anterior na biblioteca.",
     "comboIds": [
       "sample-retake",
       "sample-input-level",
@@ -1601,7 +1601,8 @@
         "anchor": "8.2.2-trim"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
   },
   {
     "id": "pad-ocupado",
@@ -3880,7 +3881,8 @@
         "anchor": "9.6-erase-undo"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
   },
   {
     "id": "perdido-nos-menus",
