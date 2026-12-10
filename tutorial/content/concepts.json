@@ -166,6 +166,10 @@
       {
         "page": "play-and-record",
         "anchor": "9.2-step-sequence"
+      },
+      {
+        "page": "system",
+        "anchor": "12-how-to"
       }
     ],
     "provenance": "guide"
@@ -1917,6 +1921,10 @@
       {
         "page": "how-to",
         "anchor": "12.1-enable-velocity-sensitivity"
+      },
+      {
+        "page": "system",
+        "anchor": "12-how-to"
       }
     ],
     "provenance": "guide"
@@ -1956,6 +1964,10 @@
         "page": "tech-specs",
         "anchor": null,
         "note": "A página tech-specs não tem ids."
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
       }
     ],
     "provenance": "guide",
@@ -1999,6 +2011,10 @@
       {
         "page": "hardware-overview",
         "anchor": "sync-connections"
+      },
+      {
+        "page": "system",
+        "anchor": "midi"
       }
     ],
     "provenance": "guide"
