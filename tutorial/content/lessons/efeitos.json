@@ -580,7 +580,7 @@
         }
       ],
       "expect": {
-        "text": "O ataque das batidas muda. O guia sugere girar até o máximo para ouvir a diferença.",
+        "text": "Ouça o que o speed faz com o beat. O guia sugere girar bastante para ouvir a diferença.",
         "display": "SPD",
         "icons": [
           "icon.compressor"
@@ -828,7 +828,7 @@
         }
       ],
       "expect": {
-        "text": "Os dois efeitos soam juntos. Ao soltar, o beat volta ao normal."
+        "text": "Os dois efeitos soam juntos."
       },
       "tip": "Segure [FX] e experimente os outros [PAD]. O guia não diz o nome de cada um: descubra de ouvido.",
       "sources": [
