@@ -1951,7 +1951,7 @@
         ]
       },
       {
-        "text": "Para gravar um acorde ou um som de outro grupo: com a fonte rsp e as mãos livres ligadas, aperte o [GROUP] do som, toque o que quiser e aperte [SAMPLE] para parar. A lição \"Resample: gravar o próprio K.O. II\" faz isso passo a passo.",
+        "text": "Para gravar um acorde ou um som de outro grupo: com a fonte rsp e a gravação de mãos livres já ligada, aperte o [GROUP] do som, toque o que quiser e aperte [SAMPLE] para parar. A lição \"Resample: gravar o próprio K.O. II\" faz isso passo a passo.",
         "controls": [
           {
             "control": "GROUP_ANY",
