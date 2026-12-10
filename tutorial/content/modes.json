@@ -1260,7 +1260,7 @@
           "icons": [
             "icon.mode-main"
           ],
-          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia não explica o 16; pela nossa leitura, é o intervalo de nota padrão (1/16)."
+          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia diz que o intervalo de nota padrão é 1/16, ou seja, 16 passos por compasso. Pela nossa leitura, o 16 deste desenho é esse intervalo; o guia não diz isso."
         }
       }
     ],
@@ -1792,7 +1792,7 @@
           "icons": [
             "icon.mode-main"
           ],
-          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia não explica o 16; pela nossa leitura, é o intervalo de nota padrão (1/16)."
+          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia diz que o intervalo de nota padrão é 1/16, ou seja, 16 passos por compasso. Pela nossa leitura, o 16 deste desenho é esse intervalo; o guia não diz isso."
         }
       }
     ],
@@ -1816,6 +1816,14 @@
       {
         "page": "whats-new",
         "anchor": "arpeggio"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4-timing"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
       }
     ],
     "provenance": "guide",
