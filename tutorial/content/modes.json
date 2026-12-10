@@ -2127,7 +2127,14 @@
         "comboIds": [
           "fx-enter",
           "fx-choose"
-        ]
+        ],
+        "screen": {
+          "display": "DLY",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende. No desenho de entrar no FX o visor mostra OFF; com [-] e [+] ele passa pelos efeitos, como DLY (delay)."
+        }
       },
       {
         "title": "Quantidade de efeito",
@@ -2230,7 +2237,14 @@
         "comboIds": [
           "fx-delay-length",
           "fx-delay-feedback"
-        ]
+        ],
+        "screen": {
+          "display": "DLY",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende e o visor mostra DLY. Girando [X] aparece LEN; girando [Y], FDB."
+        }
       },
       {
         "title": "Reverb",
@@ -2238,7 +2252,14 @@
         "comboIds": [
           "fx-reverb-length",
           "fx-reverb-color"
-        ]
+        ],
+        "screen": {
+          "display": "RVB",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende e o visor mostra RVB. Girando [X] aparece LEN; girando [Y], COL."
+        }
       },
       {
         "title": "Distortion",
@@ -2246,7 +2267,14 @@
         "comboIds": [
           "fx-distortion-drive",
           "fx-distortion-color"
-        ]
+        ],
+        "screen": {
+          "display": "DST",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende e o visor mostra DST. Girando [X] aparece DRV; girando [Y], COL."
+        }
       },
       {
         "title": "Chorus",
@@ -2254,7 +2282,13 @@
         "comboIds": [
           "fx-chorus-modulation",
           "fx-chorus-feedback"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende. No desenho do guia o visor mostra CXO (a leitura mais provável é CHO). Girando [X] aparece MOD; girando [Y], FDB."
+        }
       },
       {
         "title": "Filter",
@@ -2262,7 +2296,14 @@
         "comboIds": [
           "fx-filter-cutoff",
           "fx-filter-resonance"
-        ]
+        ],
+        "screen": {
+          "display": "FLT",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende e o visor mostra FLT. Girando [X] aparece CUT; girando [Y], RES."
+        }
       },
       {
         "title": "Compressor",
@@ -2270,7 +2311,14 @@
         "comboIds": [
           "fx-compressor-drive",
           "fx-compressor-speed"
-        ]
+        ],
+        "screen": {
+          "display": "CMP",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende e o visor mostra CMP. Girando [X] aparece DRV; girando [Y], SPD."
+        }
       }
     ],
     "sources": [
@@ -2327,14 +2375,28 @@
           "output-settings",
           "output-drive",
           "output-speed"
-        ]
+        ],
+        "screen": {
+          "display": "OUT",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "O visor mostra OUT e o ícone do compressor acende. Girando [X] ele mostra DRV; girando [Y], SPD."
+        }
       },
       {
         "title": "Abrir o sidechain",
         "text": "Com o output aberto, aperte [+] para abrir o sidechain. Ele usa notas como gatilho, então funciona mesmo sem som e você escolhe o comprimento e a forma.",
         "comboIds": [
           "sidechain-open"
-        ]
+        ],
+        "screen": {
+          "display": "S.Ch",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "O visor mostra S.Ch, a página do sidechain, com o ícone do compressor aceso. As letras foram lidas no desenho do guia."
+        }
       },
       {
         "title": "Fonte e destino",
@@ -2350,7 +2412,14 @@
         "comboIds": [
           "sidechain-length",
           "sidechain-shape"
-        ]
+        ],
+        "screen": {
+          "display": "LEN",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "Girando [X] o visor mostra LEN; girando [Y], ShP."
+        }
       }
     ],
     "sources": [
