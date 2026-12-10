@@ -1680,7 +1680,7 @@
     "id": "msg.lvl-thr",
     "kind": "message",
     "name": "LVL / THR",
-    "meaning": "Em [SAMPLE], LVL é o nível de entrada (knob [X]) e THR é o limiar (threshold, knob [Y]), que só começa a gravar quando o som passa de certo volume.",
+    "meaning": "Em [SAMPLE], LVL é o nível de entrada (knob [X]) e THR é o limiar (threshold, knob [Y]), que só começa a gravar quando o som passa de certo volume. Nos desenhos do guia, o caractere do meio de cada palavra não é nítido. LVL e THR são a leitura provável.",
     "when": "Aparecem no modo [SAMPLE] ao girar [X] ou [Y].",
     "sources": [
       {
