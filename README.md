@@ -57,9 +57,12 @@ SysEx protocol, project export to a DAW and a firmware flasher.
 - `inventory/`: every control, combo, concept, screen element and procedure extracted from the guide,
   with anchors. The tutorial's coverage test reads `inventory/combos.json`.
 - `gaps-review.md` / `.json`: the review of what the tutorial was missing, with a verdict per finding.
+- `full-review.md` / `.json`: the review of the tutorial against every source, with a verifier's
+  verdict per finding. `full-review/` holds its reusable data: a transcription of every guide drawing
+  and the facts taken from the open-source projects.
 - `next-steps.md`: the work still open.
-- `prompts/`: the brief the tutorial was built from, and the brief for a full review against every
-  source (`full-review.md`).
+- `prompts/`: the brief the tutorial was built from (`guided-tutorial.md`), the brief for the full
+  review (`full-review.md`) and the brief for applying its findings (`apply-fixes.md`).
 
 ### `tutorial/`: our tutorial
 - How to build and use it: [`tutorial/README.md`](tutorial/README.md).
