@@ -118,7 +118,7 @@
           "intent": "plug"
         }
       ],
-      "tip": "Sem fones? O desenho do guia mostra uma grade ao lado do visor [SPEAKER], que parece ser um alto-falante, mas o texto do guia não fala dele. Se não ouvir nada por ali, use fones.",
+      "tip": "Sem fones? No desenho anotado do guia, a grade do canto de cima à direita, ao lado da etiqueta K.O. II, está marcada [SPEAKER] (alto-falante). O texto do guia não fala desse alto-falante. Se não ouvir nada por ali, use fones.",
       "sources": [
         {
           "page": "hardware-overview",
@@ -127,6 +127,11 @@
         {
           "page": "hardware-overview",
           "anchor": "output-example"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "hardware-overview-illustration",
+          "note": "Desenho anotado: a chamada SPEAKER aponta para a grade do canto superior direito."
         }
       ],
       "provenance": "guide"
