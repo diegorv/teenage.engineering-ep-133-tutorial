@@ -2305,7 +2305,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo, com o pad escolhido",
+    "context": "No SOUND EDIT, página midi, com o pad escolhido",
     "action": "Segure [SOUND] e digite 000 no valor do pad: ele vira um pad vazio, que pode guardar MIDI sem roubar vozes de som.",
     "category": "midi-sync",
     "sources": [
