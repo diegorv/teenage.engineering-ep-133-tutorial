@@ -1584,7 +1584,7 @@
       },
       {
         "title": "Tom e escala",
-        "text": "Segure [KEYS] e gire [X] para mudar o tom (key) e [Y] para mudar a escala. Há três escalas novas: Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI). O guia não lista as outras; segundo o cheat sheet, são maior, menor, dórica, frígia, lídia, mixolídia, lócria, pentatônica maior e pentatônica menor. Tom e escala são salvos por projeto.",
+        "text": "Segure [KEYS] e gire [X] para mudar o tom (key) e [Y] para mudar a escala. Há três escalas novas: Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI). O guia não lista as outras; segundo o cheat sheet, os antigos códigos de sistema 311 a 319 (de antes do OS 2.5) escolhiam entre maior, menor, dórica, frígia, lídia, mixolídia, lócria, pentatônica maior e pentatônica menor. O cheat sheet não diz se o [Y] ainda passa por todas elas; só o aparelho confirma. Tom e escala são salvos por projeto.",
         "comboIds": [
           "keys-key",
           "keys-scale"
