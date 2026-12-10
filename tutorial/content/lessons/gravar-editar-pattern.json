@@ -171,7 +171,7 @@
         "text": "O número no visor muda a cada clique do knob. Termine com 16 no visor.",
         "display": "16"
       },
-      "tip": "Intervalo maior (32) dá mais detalhe; intervalo menor (8, 4) deixa a gravação passo a passo mais rápida. O knob [Y] ajusta o swing, que só vale para 8 e 16. Intervalo e swing valem para o que você gravar depois, não para o que já está gravado.",
+      "tip": "Mais passos por compasso (32) dão mais detalhe; menos passos (8, 4) deixam a gravação passo a passo mais rápida. O knob [Y] ajusta o swing, que só vale para 8 e 16. Intervalo e swing valem para o que você gravar depois, não para o que já está gravado.",
       "sources": [
         {
           "page": "functions",
