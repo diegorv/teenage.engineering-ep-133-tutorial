@@ -201,7 +201,7 @@
         "text": "O visor mostra um número: a quantidade de fatias (no desenho do guia aparece 12)."
       },
       "warning": "Isso apaga tudo o que estava nos pads desse grupo. Escolha um grupo vazio ou um que você aceite perder. Os samples continuam guardados na memória: segundo o texto do guia, só somem dela com [ERASE] + [SOUND]. O guia não diz como desfazer um chop.",
-      "tip": "O destino pode ser outro grupo: desde o OS 2.0.1 dá para fatiar um sample de um grupo para outro. Aperte [B], por exemplo, para mandar as fatias para o grupo B.",
+      "tip": "O destino pode ser outro grupo: desde o OS 2.0.1 dá para fatiar um sample de um grupo para outro. Aperte [B], por exemplo, para mandar as fatias para o grupo B. Nesse caso, depois do [MAIN], aperte o grupo B antes de tocar os pads.",
       "sources": [
         {
           "page": "functions",
@@ -335,8 +335,12 @@
     },
     {
       "id": "primeira-fatia",
-      "text": "Aperte [.]. As fatias são colocadas de baixo para cima e da esquerda para a direita, então a primeira fica no pad de baixo à esquerda.",
+      "text": "Aperte o grupo que recebeu as fatias (o [D], se você seguiu o caminho principal) e depois aperte [.]. As fatias são colocadas de baixo para cima e da esquerda para a direita, então a primeira fica no pad de baixo à esquerda.",
       "controls": [
+        {
+          "control": "GROUP_D",
+          "intent": "press"
+        },
         {
           "control": "PAD_DOT",
           "intent": "press"
