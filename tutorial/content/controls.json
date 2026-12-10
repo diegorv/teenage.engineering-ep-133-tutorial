@@ -449,6 +449,11 @@
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch",
         "note": "step 12: o exemplo é com microfone ou entrada de linha"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): USB MIDI \"lit when USB is connected, blinking when there is activity\"."
       }
     ],
     "provenance": "guide"

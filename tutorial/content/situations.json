@@ -65,9 +65,14 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): RECORD \"blinks when armed to record and lit when recording\"."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "gravando",

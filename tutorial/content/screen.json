@@ -1539,6 +1539,11 @@
       {
         "page": "system",
         "anchor": "14.2-midi-note-map"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): NUMPAD ACTIVE \"lit when you can type a value on the numpad\"."
       }
     ],
     "provenance": "guide-image"
