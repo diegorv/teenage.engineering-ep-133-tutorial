@@ -1140,6 +1140,11 @@
         {
           "page": "index",
           "anchor": "whats-in-the-box"
+        },
+        {
+          "page": "index",
+          "anchor": "215",
+          "note": "A lista do conteúdo e o desenho dos knobs ficam sob este id. As cores dos knobs aparecem só no desenho 654a4c453325caa716baef5f."
         }
       ],
       "provenance": "guide"
