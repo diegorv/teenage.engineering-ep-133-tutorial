@@ -257,7 +257,7 @@
       "id": "ir-posicao-2",
       "text": "Aperte [+] para ir para a próxima posição da song, a posição 2.",
       "controls": [{ "control": "PLUS", "intent": "press" }],
-      "expect": { "text": "O visor mostra a nova posição da song. O desenho do guia chama a posição 2 de L.02.", "display": "L.02" },
+      "expect": { "text": "O visor mostra a nova posição da song. O desenho do guia chama a posição 2 de L.02." },
       "tip": "No editor da song, [-] volta uma posição.",
       "sources": [{ "page": "modes", "anchor": "8.3.1-song-mode" }, { "page": "workflow", "anchor": "6.2-song-mode", "note": "O diagrama 67f6576fa83b625d845c6643 nomeia a posição 2 como SONG POS 2 (L.02). É um diagrama, não um visor desenhado." }],
       "provenance": "guide"
