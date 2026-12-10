@@ -672,7 +672,7 @@
           "icon.line-in"
         ]
       },
-      "tip": "Segundo o cheat sheet, in só aparece enquanto o cabo está ligado em [INPUT]. O guia não diz qual ícone confirma mono ou estéreo nessa hora. Achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
+      "tip": "Segundo o cheat sheet, in só aparece enquanto o cabo está ligado em [INPUT]. Segundo o cheat sheet, ícones do visor mostram se a fonte escolhida grava em mono ou em estéreo. O guia não diz quais; achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
       "sources": [
         {
           "page": "functions",
