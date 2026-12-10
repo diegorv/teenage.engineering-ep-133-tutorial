@@ -1452,7 +1452,16 @@
         "comboIds": [
           "record-count-in",
           "transport-play"
-        ]
+        ],
+        "screen": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de gravação e o de play acendem, e o visor mostra 1.1.1."
+        }
       },
       {
         "title": "Parar de gravar",
@@ -1467,28 +1476,64 @@
         "text": "Aperte [RECORD] e [PLAY] juntos para começar a gravar sem a contagem.",
         "comboIds": [
           "record-no-count-in"
-        ]
+        ],
+        "screen": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de gravação e o de play acendem, e o visor mostra 1.1.1."
+        }
       },
       {
         "title": "Gravar desde o início do pattern",
         "text": "Aperte [RECORD] para armar a gravação e depois [SHIFT] + [PLAY], para gravar desde o começo do pattern e não do compasso atual.",
         "comboIds": [
           "record-from-pattern-start"
-        ]
+        ],
+        "screen": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de gravação e o de play acendem, e o visor mostra 1.1.1."
+        }
       },
       {
         "title": "Overdub",
         "text": "Para gravar por cima de um pattern, aperte [PLAY], segure [RECORD] e toque os pads.",
         "comboIds": [
           "overdub"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play",
+            "icon.metronome"
+          ],
+          "text": "No desenho do guia, MAIN, gravação, play e metrônomo acendem. O desenho não mostra dígitos no visor."
+        }
       },
       {
         "title": "Sobrescrever a gravação",
         "text": "Segure [RECORD] e aperte [ERASE] e [+] para apagar a gravação existente e gravar uma nova no lugar.",
         "comboIds": [
           "overwrite-record"
-        ]
+        ],
+        "screen": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.play"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de gravação e o de play acendem, e o visor mostra 1.1.1."
+        }
       },
       {
         "title": "Tamanho do pattern",
@@ -1496,14 +1541,30 @@
         "comboIds": [
           "pattern-length-set",
           "pattern-length-while-playing"
-        ]
+        ],
+        "screen": {
+          "display": "Ln.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record"
+          ],
+          "text": "Com o aparelho parado, o desenho do guia mostra Ln.1 no visor, com MAIN e o ícone de gravação acesos. Tocando, o desenho mostra Ln.2, com o play e o metrônomo também acesos."
+        }
       },
       {
         "title": "Dobrar o pattern",
         "text": "Aperte [RECORD] para armar e segure [SHIFT] e [+]. As notas do pattern são duplicadas e o tamanho dobra.",
         "comboIds": [
           "pattern-length-duplicate"
-        ]
+        ],
+        "screen": {
+          "display": "Ln.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record"
+          ],
+          "text": "No desenho do guia, o visor mostra Ln.1, com MAIN e o ícone de gravação acesos."
+        }
       }
     ],
     "sources": [
@@ -1542,7 +1603,16 @@
         "text": "Segure [RECORD] e aperte um pad para gravar esse som no passo atual. O pad acende quando há nota nesse passo. Um exemplo do guia: bumbo nos passos 1.1.1, 1.2.1, 1.3.1 e 1.4.1 (four on the floor) e caixa em 1.2.1 e 1.4.1 (back beat).",
         "comboIds": [
           "step-record-pad"
-        ]
+        ],
+        "screen": {
+          "display": "1.1.1",
+          "icons": [
+            "icon.mode-main",
+            "icon.record",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de gravação e o guarda-chuva (undo) acendem, e o visor mostra 1.1.1."
+        }
       },
       {
         "title": "Apagar uma nota",
@@ -1550,7 +1620,15 @@
         "comboIds": [
           "erase-note-step",
           "erase-note-track"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-main",
+            "icon.erase",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, MAIN, o ícone de apagar (ERASE) e o guarda-chuva acendem. O desenho não mostra dígitos no visor."
+        }
       },
       {
         "title": "Empurrar uma nota",
@@ -1558,7 +1636,10 @@
         "comboIds": [
           "nudge-free",
           "nudge-quantized"
-        ]
+        ],
+        "screen": {
+          "text": "No desenho do guia, o ajuste livre acende TIC e FREE; o ajuste quantizado acende BAR e Q, e o visor mostra 1.1.2."
+        }
       },
       {
         "title": "Velocity e duração do passo",
@@ -1566,7 +1647,15 @@
         "comboIds": [
           "note-velocity-step",
           "note-duration-step"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-main",
+            "icon.bar-mode",
+            "icon.umbrella"
+          ],
+          "text": "No desenho do guia, MAIN, BAR e o guarda-chuva acendem. O visor mostra VEL ao girar [X] e DUR ao girar [Y]."
+        }
       }
     ],
     "sources": [
@@ -1602,7 +1691,14 @@
         "text": "Selecione o pad que quer tocar e aperte [KEYS]. O som é espalhado pelos 12 pads, seguindo a escala e o tom do projeto.",
         "comboIds": [
           "keys-enter"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-main",
+            "icon.keys-mode"
+          ],
+          "text": "No desenho do guia, MAIN e o ícone do KEYS (um teclado) acendem. O desenho não mostra dígitos no visor."
+        }
       },
       {
         "title": "Oitava",
