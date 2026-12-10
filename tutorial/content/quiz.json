@@ -151,7 +151,7 @@
   },
   {
     "id": "q-026",
-    "question": "Com um som selecionado, você quer editar como ele toca (corte, envelope, tempo...). Como você entra no SOUND EDIT?",
+    "question": "Com um som selecionado, você quer editar como ele toca (trim, envelope, time...). Como você entra no SOUND EDIT?",
     "comboId": "sound-edit-enter",
     "explanation": "[SHIFT] e [SOUND] abrem o SOUND EDIT, que tem 6 páginas de edição. Use [-] e [+] para trocar de página."
   },
