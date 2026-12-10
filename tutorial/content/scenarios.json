@@ -4706,6 +4706,11 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound",
+        "note": "Modo SOUND: o guia diz para escolher um grupo (A a D) e depois um pad para carregar um sample num pad."
       }
     ],
     "provenance": "guide",
