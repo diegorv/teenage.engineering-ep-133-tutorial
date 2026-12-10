@@ -956,7 +956,8 @@
         "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. O changelog cita um \"brain icon\" que antes mostrava alterações não salvas e diz que ele deixou de ser necessário; é provável, mas não certo, que seja este ícone da cabeça."
       }
     ],
-    "provenance": "guide-image"
+    "provenance": "guide-image",
+    "conflictNote": "O mapa de ícones do guia (screen 3.1) legenda o ícone como aceso ao salvar automaticamente. Já as notas da OS 2.0 (whats-new) dizem que as mudanças agora são salvas também durante a reprodução de samples e que o \"brain icon\" não é mais necessário para mostrar mudanças não salvas. É provável, mas não certo, que seja este ícone; o guia não diz quando ele acende na OS 2.6. Seguimos a legenda do mapa."
   },
   {
     "id": "icon.mode-main",
