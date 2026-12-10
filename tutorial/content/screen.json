@@ -2028,7 +2028,7 @@
     "id": "msg.ptn",
     "kind": "message",
     "name": "PTN",
-    "meaning": "Apagar o pattern atual (ou os patterns dos grupos apertados).",
+    "meaning": "Apagar o pattern atual (segundo o cheat sheet, vale para cada grupo que você segurar).",
     "when": "Segure [ERASE] e os pads de grupo [A]-[D] até PTN piscar.",
     "sources": [
       {

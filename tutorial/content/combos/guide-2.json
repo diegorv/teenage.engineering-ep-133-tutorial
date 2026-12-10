@@ -1446,7 +1446,7 @@
       }
     ],
     "context": "No modo MAIN",
-    "action": "Segure [ERASE] e o botão do grupo ([A] a [D]) até PTN piscar no visor para apagar o pattern atual desse grupo. Segure vários grupos para apagar vários patterns.",
+    "action": "Segure [ERASE] e o botão do grupo ([A] a [D]) até PTN piscar no visor para apagar o pattern atual desse grupo. Segundo o cheat sheet, se você segurar vários grupos, apaga o pattern atual de cada um.",
     "category": "apagar-desfazer",
     "sources": [
       {

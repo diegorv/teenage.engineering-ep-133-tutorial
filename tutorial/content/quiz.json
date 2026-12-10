@@ -459,7 +459,7 @@
     "id": "q-077",
     "question": "Você quer apagar o pattern atual de um grupo inteiro. Qual combinação?",
     "comboId": "erase-pattern",
-    "explanation": "Segure [ERASE] e o botão do grupo até PTN piscar no visor. Segurando vários grupos, você apaga vários patterns."
+    "explanation": "Segure [ERASE] e o botão do grupo até PTN piscar no visor. Segundo o cheat sheet, segurando vários grupos você apaga o pattern atual de cada um."
   },
   {
     "id": "q-078",
