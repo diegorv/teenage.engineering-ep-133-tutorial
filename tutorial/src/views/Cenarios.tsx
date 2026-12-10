@@ -37,7 +37,7 @@ export function Cenarios() {
 }
 
 function ScenarioCard({ scenario: s }: { scenario: Scenario }) {
-  const { hover } = useApp();
+  const { hover, content } = useApp();
   return (
     <details id={`cenario-${s.id}`} className="group rounded-lg border border-te-ink/10 bg-white open:border-te-orange">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 font-semibold select-none [&::-webkit-details-marker]:hidden">
@@ -59,6 +59,23 @@ function ScenarioCard({ scenario: s }: { scenario: Scenario }) {
               <span className="font-semibold text-te-orange">{i + 1}.</span>
               <span>
                 <Rich text={st.text} />
+                {st.expect && (
+                  <span className="mt-1 flex items-start gap-2 rounded bg-te-ink px-2 py-1 text-xs text-white">
+                    {st.expect.display && (
+                      <span className="font-[TenSegTeen] text-lg leading-tight tracking-wider" aria-label={`visor: ${st.expect.display}`}>
+                        {st.expect.display}
+                      </span>
+                    )}
+                    <span className="py-0.5">
+                      <Rich text={st.expect.text} />
+                      {(st.expect.icons ?? []).length > 0 && (
+                        <span className="block text-white/70">
+                          Ícones acesos: {st.expect.icons!.map((id) => content.screen.find((x) => x.id === id)?.name ?? id).join(", ")}
+                        </span>
+                      )}
+                    </span>
+                  </span>
+                )}
               </span>
             </li>
           ))}

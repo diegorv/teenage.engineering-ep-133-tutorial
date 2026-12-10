@@ -145,7 +145,8 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     x.steps.forEach((s, i) => {
       const ws = `${w}/step ${i + 1}`;
       keys(ws, s.controls);
-      rich(ws, s.text);
+      rich(ws, s.text, s.expect?.text);
+      for (const icon of s.expect?.icons ?? []) if (!screenIds.has(icon)) errors.push(`${ws}: unknown screen item ${icon}`);
       const lit = new Set(s.controls.flatMap((k) => [k.control, ...(k.or ?? [])]));
       for (const id of controlsInText(s.text, resolve)) if (!lit.has(id)) errors.push(`${ws}: ${id} is named but not highlighted`);
     });

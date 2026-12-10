@@ -242,7 +242,7 @@ export interface Scenario extends Traceable {
   /** The situation, phrased as the beginner would ask it. */
   title: string;
   summary: string;
-  steps: { text: string; controls: KeyStep[] }[];
+  steps: { text: string; controls: KeyStep[]; expect?: ExpectedScreen }[];
   warning?: string;
   comboIds: string[];
 }

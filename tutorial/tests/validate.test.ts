@@ -93,6 +93,16 @@ describe("validateContent", () => {
     expect(errors).toContainEqual(expect.stringMatching(/scenario undo: unknown group nope/));
   });
 
+  it("checks what the screen shows on a scenario step", () => {
+    const c = valid();
+    c.scenarios[0].steps[0].expect = { display: "SAV", text: "o visor mostra SAV", icons: ["icon.rec"] };
+    expect(validateContent(c, anchors)).toEqual([]);
+    c.scenarios[0].steps[0].expect = { text: "aperte [BANANA]", icons: ["icon.nope"] };
+    const errors = validateContent(c, anchors);
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo\/step 1: unknown screen item icon\.nope/));
+    expect(errors).toContainEqual(expect.stringMatching(/scenario undo\/step 1: unknown control token \[BANANA\]/));
+  });
+
   it("reports unknown controls on screen items", () => {
     const c = valid();
     c.screen[0].controls = ["RECORD"];
