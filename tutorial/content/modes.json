@@ -135,6 +135,18 @@
           "main-input-gain",
           "main-fx-send"
         ]
+      },
+      {
+        "title": "Também no MAIN",
+        "text": "O guia também põe no MAIN o fader (de fábrica, ele controla o volume do grupo), o desfazer ([SHIFT] + [B]), o copiar ([SHIFT] + [C]) e o colar ([SHIFT] + [D]). Os detalhes estão nas fichas FADER e Copiar, colar e desfazer. A song também se monta a partir do MAIN: veja a ficha SONG MODE.",
+        "comboIds": [
+          "fader-default-level",
+          "undo",
+          "copy-bar",
+          "copy-pattern",
+          "paste",
+          "song-editor-enter"
+        ]
       }
     ],
     "sources": [
