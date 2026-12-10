@@ -1233,7 +1233,14 @@
         "text": "Aperte [KEYS], segure [TIMING] e aperte vários pads: se o som for oneshot ou legato, as notas tocam em arpejo, na ordem em que você apertou.",
         "comboIds": [
           "arpeggio"
-        ]
+        ],
+        "screen": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia não explica o 16; pela nossa leitura, é o intervalo de nota padrão (1/16)."
+        }
       }
     ],
     "sources": [
@@ -1751,7 +1758,14 @@
         "text": "No KEYS, segure [TIMING] e aperte vários pads: os sons oneshot ou legato tocam em arpejo.",
         "comboIds": [
           "arpeggio"
-        ]
+        ],
+        "screen": {
+          "display": "16",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "No desenho do guia, o visor mostra o rótulo MAIN e o número 16. O guia não explica o 16; pela nossa leitura, é o intervalo de nota padrão (1/16)."
+        }
       }
     ],
     "sources": [
