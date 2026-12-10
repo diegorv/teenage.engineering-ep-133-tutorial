@@ -31,6 +31,10 @@
       {
         "page": "workflow",
         "anchor": "workflow"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound"
       }
     ],
     "provenance": "guide"
