@@ -972,7 +972,7 @@
     },
     {
       "id": "ouvir-final",
-      "text": "Aperte [PLAY] e ouça. O bumbo agora tem uma batida a mais, no meio do caminho entre o 3º e o 4º tempo: este é o seu primeiro beat!",
+      "text": "Aperte [PLAY] e ouça. O bumbo agora tem uma batida a mais, no meio do caminho entre o 3º e o 4º tempo: este é o seu primeiro beat! Depois aperte [PLAY] de novo para parar.",
       "controls": [
         {
           "control": "PLAY",
