@@ -2152,6 +2152,11 @@
         "page": "apps",
         "anchor": "ep-sample-tool",
         "note": "Os textos de backup & restore (create local backup, restore factory content, overwrite) vêm da interface do app, não do guia."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.1-sound",
+        "note": "Um sample só tem nome se foi importado ou renomeado pelo EP Sample Tool."
       }
     ],
     "provenance": "guide"
