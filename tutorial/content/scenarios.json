@@ -2081,6 +2081,462 @@
     "provenance": "guide"
   },
   {
+    "id": "eco-reverb",
+    "group": "efeitos",
+    "title": "Quero pôr eco ou reverb no beat",
+    "summary": "Escolha o efeito no menu [FX] e suba o fader do grupo. A lição “Efeitos e punch-in FX” passa por todos os efeitos com calma.",
+    "steps": [
+      {
+        "text": "Aperte o grupo que vai receber o efeito, por exemplo [A]. O fader do efeito age sempre no grupo atual.",
+        "controls": [
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [PLAY] e depois [FX].",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          },
+          {
+            "control": "FX",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "OFF",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "O ícone FX acende. No desenho do guia o visor mostra OFF ao entrar: nenhum efeito escolhido."
+        }
+      },
+      {
+        "text": "Aperte [+] até o visor mostrar DLY (delay, o eco) ou RVB (reverb, o som de uma sala).",
+        "controls": [
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "DLY",
+          "text": "Delay escolhido."
+        }
+      },
+      {
+        "text": "Suba o fader [SLIDER]: ele define quanto do grupo atual vai para o efeito.",
+        "controls": [
+          {
+            "control": "FADER_SLIDER",
+            "intent": "slide"
+          }
+        ]
+      },
+      {
+        "text": "No delay, gire [X] para o tempo entre as repetições e [Y] para quantas vezes o eco se repete.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "No reverb, gire [X] para o tamanho da sala e [Y] para a cor: mais escura ou mais brilhante.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      }
+    ],
+    "warning": "Só existe um efeito mestre por vez, e todos os grupos mandam para ele. O que muda de um grupo para outro é a quantidade, no fader.",
+    "comboIds": [
+      "group-select",
+      "fx-enter",
+      "fx-choose",
+      "fx-level",
+      "fx-delay-length",
+      "fx-delay-feedback",
+      "fx-reverb-length",
+      "fx-reverb-color"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.1-delay"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.2-reverb"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.1-groups"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "nao-ouco-efeito",
+    "group": "efeitos",
+    "title": "Liguei o efeito e não ouço diferença",
+    "summary": "Confira três coisas, nesta ordem: se há um efeito escolhido, qual é o grupo atual e onde está o fader desse grupo.",
+    "steps": [
+      {
+        "text": "Deixe o beat tocando: aperte [PLAY].",
+        "controls": [
+          {
+            "control": "PLAY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [FX] e olhe o visor. Se mostrar OFF, o efeito está desligado: aperte [-] ou [+] até um efeito, por exemplo DLY.",
+        "controls": [
+          {
+            "control": "FX",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ],
+        "expect": {
+          "display": "OFF",
+          "icons": [
+            "icon.fx-mode"
+          ],
+          "text": "OFF: nenhum efeito escolhido."
+        }
+      },
+      {
+        "text": "O fader do efeito age só no grupo atual. Aperte [MAIN], aperte o grupo que você quer ouvir com efeito, por exemplo [A], e volte com [FX].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          },
+          {
+            "control": "GROUP_A",
+            "intent": "press"
+          },
+          {
+            "control": "FX",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Suba o fader [SLIDER]. Cada grupo tem a sua quantidade: com o fader embaixo, o grupo não manda nada para o efeito.",
+        "controls": [
+          {
+            "control": "FADER_SLIDER",
+            "intent": "slide"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "fx-enter",
+      "fx-off",
+      "fx-choose",
+      "main-enter",
+      "group-select",
+      "fx-level"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11-effects",
+        "note": "O desenho 'enter fx' (6557cdb1465b920b145a53df) mostra FX OFF no visor."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      },
+      {
+        "page": "buttons-and-combos",
+        "anchor": "4.1-groups"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "efeito-entrada",
+    "group": "efeitos",
+    "title": "Quero pôr efeito no som que entra pelo cabo",
+    "summary": "O que entra pelo [INPUT] pode passar ao vivo pelo mesmo efeito mestre dos grupos.",
+    "steps": [
+      {
+        "text": "Ligue o instrumento ou o celular na entrada [INPUT].",
+        "controls": [
+          {
+            "control": "INPUT",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [FX] e escolha um efeito com [-] e [+]. A entrada usa o efeito escolhido aqui.",
+        "controls": [
+          {
+            "control": "FX",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Aperte [MAIN].",
+        "controls": [
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Gire [X] para o volume da entrada.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Gire [Y] para o nível de envio: quanto do som da entrada passa pelo efeito.",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "fx-enter",
+      "fx-choose",
+      "main-enter",
+      "main-input-gain",
+      "main-fx-send"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.8-live-input-fx"
+      },
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.3-main"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "sidechain",
+    "group": "efeitos",
+    "title": "O bumbo e o baixo se embolam (sidechain)",
+    "summary": "O sidechain abaixa o volume de um grupo, como o baixo, cada vez que um som escolhido, como o bumbo, toca. Ele é disparado pelas notas da fonte, então funciona até sem som.",
+    "steps": [
+      {
+        "text": "Segure [SHIFT] e aperte [FX] para abrir os ajustes de saída.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "FX",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "OUT",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "Ajustes de saída: o compressor mestre."
+        }
+      },
+      {
+        "text": "Aperte [+] para ir ao sidechain.",
+        "controls": [
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "S.Ch",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "Página do sidechain."
+        }
+      },
+      {
+        "text": "Segure o grupo do bumbo, por exemplo [A], e aperte o pad do bumbo. Esse som vira a fonte do sidechain.",
+        "controls": [
+          {
+            "control": "GROUP_A",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Segure [SHIFT] e aperte o grupo que deve abaixar, por exemplo [B]. Dá para escolher mais de um grupo.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "GROUP_B",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Gire [X] para quanto tempo o volume fica abaixado e [Y] para a forma da abaixada.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "output-settings",
+      "sidechain-open",
+      "sidechain-source",
+      "sidechain-destination",
+      "sidechain-length",
+      "sidechain-shape"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9.1-sidechain"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "midi-sidechain"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "compressor-master",
+    "group": "efeitos",
+    "title": "Quero o beat mais encorpado (compressor master)",
+    "summary": "O compressor de saída age na mistura inteira: segura as partes altas e sobe o volume geral, dando mais punch.",
+    "steps": [
+      {
+        "text": "Segure [SHIFT] e aperte [FX] para abrir os ajustes de saída.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "FX",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "OUT",
+          "icons": [
+            "icon.compressor"
+          ],
+          "text": "Ajustes de saída: o compressor mestre."
+        }
+      },
+      {
+        "text": "Gire [X] para o drive: quanto mais alto o som entra no compressor, mais forte a compressão.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Gire [Y] para o speed: a rapidez com que o compressor reage. O guia sugere aumentar bastante para ouvir o que ele faz no beat.",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      }
+    ],
+    "warning": "Não confunda com o CMP do menu [FX]: aquele é o efeito mestre que cada grupo recebe pelo fader. O compressor de saída vale para a mistura toda.",
+    "comboIds": [
+      "output-settings",
+      "output-drive",
+      "output-speed"
+    ],
+    "sources": [
+      {
+        "page": "effects",
+        "anchor": "11.9-output"
+      },
+      {
+        "page": "effects",
+        "anchor": "11-effects"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "criar-scene",
     "group": "scenes",
     "title": "Como crio uma scene nova?",
