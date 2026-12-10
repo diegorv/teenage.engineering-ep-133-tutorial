@@ -17,11 +17,12 @@
         {
           "page": "guide-conventions",
           "anchor": "buttons-and-combos",
-          "note": "Convenções: single press, hold, combination press e sequence press."
+          "note": "Convenções: single press, hold, combination press e sequence press. A dica usa as convenções pads, PRESS pads, X / Y PARAMETER e fader positions; MAX, MIN e MID foram lidos no desenho 6552ab52569637633b712f31."
         }
       ],
       "provenance": "guide",
-      "conflictNote": "Na página de convenções, a legenda do desenho \"tap, then hold\" (TAP! e HOLD! ligados por uma seta) diz \"sequence hold\", o mesmo nome do desenho com dois HOLD!. Aqui seguimos os ícones de cada desenho."
+      "conflictNote": "Na página de convenções, a legenda do desenho \"tap, then hold\" (TAP! e HOLD! ligados por uma seta) diz \"sequence hold\", o mesmo nome do desenho com dois HOLD!. Aqui seguimos os ícones de cada desenho.",
+      "tip": "Outros símbolos dos desenhos do guia: um bloco de pads desenhado quer dizer que dá para apertar qualquer pad ou digitar um valor neles. Uma mão sobre os pads quer dizer que você aperta os pads para começar a ação. Um knob desenhado sozinho quer dizer que é para girar o knob. O ícone do fader aparece em uma de três posições: em cima (MAX, máximo), embaixo (MIN, mínimo) ou no meio (MID)."
     },
     {
       "id": "main",
