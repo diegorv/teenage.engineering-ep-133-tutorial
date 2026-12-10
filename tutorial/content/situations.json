@@ -53,14 +53,16 @@
     "title": "Gravação armada",
     "screen": {
       "icons": [
+        "icon.mode-main",
         "icon.record"
       ],
-      "text": "A bolinha de gravação pisca: o aparelho espera você apertar [PLAY]."
+      "text": "MAIN fica aceso e a bolinha de gravação pisca: o aparelho espera você apertar [PLAY]."
     },
     "sources": [
       {
         "page": "play-and-record",
-        "anchor": "9.1-live-record"
+        "anchor": "9.1-live-record",
+        "note": "O desenho 655686b810a83aaf4eeed11c (RECORD armado, com o comprimento do pattern) mostra MAIN e a bolinha de gravação."
       },
       {
         "page": "get-started",
@@ -79,22 +81,24 @@
     "title": "Gravando",
     "screen": {
       "icons": [
+        "icon.mode-main",
         "icon.record",
         "icon.play"
       ],
-      "text": "Acendem a bolinha de gravação e o símbolo de play, e a posição anda."
+      "text": "Acendem MAIN, a bolinha de gravação e o símbolo de play, e a posição anda."
     },
     "sources": [
       {
         "page": "play-and-record",
-        "anchor": "9.1-live-record"
+        "anchor": "9.1-live-record",
+        "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1."
       },
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide-image"
   },
   {
     "id": "keys",

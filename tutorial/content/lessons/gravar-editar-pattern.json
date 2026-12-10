@@ -308,17 +308,19 @@
         }
       ],
       "expect": {
-        "text": "Depois da contagem, os ícones de gravação e de play ficam acesos e a posição no visor avança.",
+        "text": "Depois da contagem, MAIN e os ícones de gravação e de play ficam acesos e a posição no visor avança.",
         "icons": [
           "icon.record",
-          "icon.play"
+          "icon.play",
+          "icon.mode-main"
         ]
       },
       "tip": "Se quiser gravar sem contagem, da próxima vez aperte [RECORD] e [PLAY] juntos.",
       "sources": [
         {
           "page": "play-and-record",
-          "anchor": "9.1-live-record"
+          "anchor": "9.1-live-record",
+          "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1."
         }
       ],
       "provenance": "guide"

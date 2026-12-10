@@ -122,11 +122,11 @@
       "text": "Aperte [PLAY]. Você ouve uma contagem de 4 tempos e, em seguida, a gravação começa.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
       "expect": {
-        "text": "Depois da contagem, os ícones de gravação e de play ficam acesos.",
-        "icons": ["icon.record", "icon.play"]
+        "text": "Depois da contagem, MAIN e os ícones de gravação e de play ficam acesos.",
+        "icons": ["icon.record", "icon.play", "icon.mode-main"]
       },
       "sources": [
-        { "page": "play-and-record", "anchor": "9.1-live-record" },
+        { "page": "play-and-record", "anchor": "9.1-live-record", "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1." },
         { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" }
       ],
       "provenance": "guide"

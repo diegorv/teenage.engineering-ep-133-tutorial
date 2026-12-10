@@ -505,16 +505,18 @@
         }
       ],
       "expect": {
-        "text": "Acendem a bolinha de gravação e o símbolo de play, e a posição começa a andar.",
+        "text": "Acendem MAIN, a bolinha de gravação e o símbolo de play, e a posição começa a andar.",
         "icons": [
           "icon.record",
-          "icon.play"
+          "icon.play",
+          "icon.mode-main"
         ]
       },
       "sources": [
         {
           "page": "play-and-record",
-          "anchor": "9.1-live-record"
+          "anchor": "9.1-live-record",
+          "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1."
         },
         {
           "page": "get-started",
