@@ -365,7 +365,8 @@
           "anchor": "10.1-sample"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "tip": "Dica do guia: com o pattern tocando, vá direto para o sampling para começar a samplear o pattern com a fonte resample. O guia não diz se a fonte rsp é escolhida sozinha; confira no visor."
     },
     {
       "id": "maos-livres-pattern",
