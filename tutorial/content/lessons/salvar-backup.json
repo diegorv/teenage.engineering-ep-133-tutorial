@@ -440,6 +440,11 @@
         {
           "page": "whats-new",
           "anchor": "choose-your-sample-rate"
+        },
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. disk low warning"
         }
       ],
       "provenance": "guide",
