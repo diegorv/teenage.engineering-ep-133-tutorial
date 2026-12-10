@@ -122,7 +122,7 @@
           "icon.keys-mode"
         ]
       },
-      "tip": "Se o ícone KEYS MODE já estava aceso, os pads já são um teclado; o guia não explica o que apertar [KEYS] de novo faz.",
+      "tip": "Se o ícone KEYS MODE já estava aceso, os pads provavelmente já são um teclado (dedução nossa); o guia não explica o que apertar [KEYS] de novo faz.",
       "sources": [
         {
           "page": "how-to",
