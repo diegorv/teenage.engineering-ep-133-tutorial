@@ -671,6 +671,11 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.5-loop",
+        "note": "O guia diz que [SHIFT] + [TEMPO] criam um loop."
       }
     ],
     "provenance": "guide-image"
@@ -850,6 +855,11 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "functions",
+        "anchor": "10.4-timing",
+        "note": "O guia diz que [-] e [+] alternam entre quantizado e tempo livre, e que o tempo livre grava exatamente como você tocou."
       }
     ],
     "provenance": "guide-image"
