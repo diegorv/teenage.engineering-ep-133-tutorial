@@ -668,7 +668,7 @@
     },
     {
       "id": "tocar-bumbo",
-      "text": "Toque o pad [1] (bumbo) junto com cada clique do metrônomo: 1, 2, 3, 4. Depois do 4º tempo o pattern volta ao começo e você ouve o bumbo que gravou, enquanto a gravação continua.",
+      "text": "Toque o pad [1] (bumbo) junto com cada clique do metrônomo: 1, 2, 3, 4. Esse desenho, o bumbo em todos os tempos, se chama four on the floor. Depois do 4º tempo o pattern volta ao começo e você ouve o bumbo que gravou, enquanto a gravação continua.",
       "controls": [
         {
           "control": "PAD_1",
@@ -687,6 +687,10 @@
         {
           "page": "play-and-record",
           "anchor": "9.1-live-record"
+        },
+        {
+          "page": "get-started",
+          "anchor": "7.2-sequencing-a-beat-from-scratch"
         }
       ],
       "provenance": "inferred"
