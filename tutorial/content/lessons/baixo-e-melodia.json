@@ -121,7 +121,7 @@
     },
     {
       "id": "carregar-baixo",
-      "text": "Segure [SOUND], digite 4, 0, 0 nos pads [4] e [0] e solte [SOUND]. O pad recebe o sample 400: os baixos ficam nos números 400 a 499.",
+      "text": "Segure [SOUND], digite 4, 0, 0 nos pads [4] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad recebe o sample 400: os baixos ficam nos números 400 a 499.",
       "controls": [
         {
           "control": "SOUND",
@@ -205,7 +205,7 @@
     },
     {
       "id": "carregar-melodia",
-      "text": "Segure [SOUND], digite 5, 0, 0 nos pads [5] e [0] e solte [SOUND]. O pad recebe o sample 500: os sons melódicos ficam nos números 500 a 599.",
+      "text": "Segure [SOUND], digite 5, 0, 0 nos pads [5] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad recebe o sample 500: os sons melódicos ficam nos números 500 a 599.",
       "controls": [
         {
           "control": "SOUND",

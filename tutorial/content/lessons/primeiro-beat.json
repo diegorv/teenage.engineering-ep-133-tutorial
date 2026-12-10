@@ -273,7 +273,7 @@
     },
     {
       "id": "carregar-bumbo",
-      "text": "Segure [SOUND], aperte o pad [1] e solte [SOUND]. Enquanto [SOUND] está segurado, os pads viram números: você escolheu o sample número 1. Os bumbos (kick) ficam nos números 1 a 99.",
+      "text": "Segure [SOUND], aperte o pad [1] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). Enquanto [SOUND] está segurado, os pads viram números: você escolheu o sample número 1. Os bumbos (kick) ficam nos números 1 a 99.",
       "controls": [
         {
           "control": "SOUND",
@@ -319,7 +319,7 @@
     },
     {
       "id": "carregar-caixa",
-      "text": "Segure [SOUND], digite 1, 0, 0 nos pads [1] e [0] e solte [SOUND]. O pad 2 recebe o sample 100: as caixas (snare) ficam nos números 100 a 199.",
+      "text": "Segure [SOUND], digite 1, 0, 0 nos pads [1] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad 2 recebe o sample 100: as caixas (snare) ficam nos números 100 a 199.",
       "controls": [
         {
           "control": "SOUND",
@@ -364,7 +364,7 @@
     },
     {
       "id": "carregar-chimbal",
-      "text": "Segure [SOUND], digite 2, 0, 0 nos pads [2] e [0] e solte [SOUND]. O pad 3 recebe o sample 200: os chimbais (hi-hat) ficam nos números 200 a 299.",
+      "text": "Segure [SOUND], digite 2, 0, 0 nos pads [2] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad 3 recebe o sample 200: os chimbais (hi-hat) ficam nos números 200 a 299.",
       "controls": [
         {
           "control": "SOUND",
