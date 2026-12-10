@@ -1723,7 +1723,7 @@
         ]
       },
       {
-        "text": "BPM estica o sample para o andamento do projeto: gire [Y] para informar o andamento do sample. Para descobrir o andamento de um áudio que entra, segure [SAMPLE] e [TEMPO].",
+        "text": "BPM estica o sample para o andamento do projeto: gire [Y] para informar o andamento do sample. Para descobrir o andamento de um áudio que entra, segure [SAMPLE] e [TEMPO] e toque o áudio pela entrada de linha ou pelo microfone. Atenção: o aparelho também muda o andamento do projeto para o valor que ele achar.",
         "controls": [
           {
             "control": "KNOB_Y",
@@ -1737,7 +1737,14 @@
             "control": "TEMPO",
             "intent": "hold"
           }
-        ]
+        ],
+        "expect": {
+          "text": "Ao girar [Y], o visor mostra o andamento do sample. Ao segurar [SAMPLE] e [TEMPO], o desenho do guia mostra o visor sem números, só com dois pontos acesos.",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-time"
+          ]
+        }
       },
       {
         "text": "BAR estica o sample para durar o número de compassos que você escolhe com [Y].",
@@ -1799,6 +1806,11 @@
       {
         "page": "modes",
         "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.4.2-tempo-match",
+        "note": "O guia diz que o tempo match também ajusta o andamento do projeto. O desenho 6556772510a83aaf4eeecd71 (modes 8.2.4) mostra o visor sem números, só com dois pontos."
       }
     ],
     "provenance": "guide"
