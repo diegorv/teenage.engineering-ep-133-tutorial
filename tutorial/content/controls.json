@@ -572,7 +572,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "Escolha o microfone (mic) como fonte com [-] e [+]; mic é a primeira opção da lista de fontes.",
+        "action": "Escolha o microfone (MIC) como fonte com [-] e [+]; MIC é a primeira opção da lista de fontes.",
         "comboId": "sample-source-select",
         "provenance": "guide"
       },
@@ -4925,7 +4925,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "[-] e [+] escolhem a fonte: mic, line in mono ou estéreo (in), resample mono ou estéreo (RSP), line in esquerdo (L.IN) ou direito (R.IN), usb mono ou estéreo.",
+        "action": "[-] e [+] escolhem a fonte: MIC, line in mono ou estéreo (in), resample mono ou estéreo (RSP), line in esquerdo (L.IN) ou direito (R.IN), usb mono ou estéreo.",
         "comboId": "sample-source-select"
       },
       {

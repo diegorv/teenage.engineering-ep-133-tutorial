@@ -923,7 +923,7 @@
       },
       {
         "title": "Escolher a fonte",
-        "text": "Com [-] e [+] você escolhe a fonte: mic, line in mono (in), line in estéreo (in), resample mono (RSP), resample estéreo (RSP), line in esquerda (L.IN), line in direita (R.IN), usb mono (usb) ou usb estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono.",
+        "text": "Com [-] e [+] você escolhe a fonte: MIC, line in mono (in), line in estéreo (in), resample mono (RSP), resample estéreo (RSP), line in esquerda (L.IN), line in direita (R.IN), usb mono (usb) ou usb estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono.",
         "comboIds": [
           "sample-source-select"
         ]

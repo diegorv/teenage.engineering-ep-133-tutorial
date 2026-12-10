@@ -1446,7 +1446,7 @@
     "summary": "A fonte diz de onde vem o som que você vai gravar; o nível e o limiar controlam o volume e quando a gravação começa.",
     "body": "No modo [SAMPLE], [-] e [+] trocam a fonte: microfone, line in mono (in), line in estéreo (in), resample mono ou estéreo (RSP), line in esquerda (L.IN), line in direita (R.IN), USB mono ou estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono, então vale o limite de 40 segundos. O knob [X] é o nível de entrada. O knob [Y] é o limiar (threshold): a gravação só começa quando o som passa de determinado volume. Em MAIN, o knob [X] também ajusta o volume da entrada.",
     "numbers": [
-      "fontes: mic, in, in estéreo, RSP, RSP estéreo, L.IN, R.IN, usb, usb estéreo"
+      "fontes: MIC, in, in estéreo, RSP, RSP estéreo, L.IN, R.IN, usb, usb estéreo"
     ],
     "related": [
       "samplear",
