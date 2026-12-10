@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { KeyStep } from "../src/content/schema";
-import { checkAnswer } from "../src/lib/quiz";
+import { checkAnswer, clickCount, matchingCombos, shuffle } from "../src/lib/quiz";
 import { createRegistry } from "../src/lib/registry";
 import { combos, controls } from "./fixtures";
 
@@ -47,5 +47,35 @@ describe("checkAnswer", () => {
     expect(checkAnswer(["SOUND", "SHIFT"], k, reg)).toBe("correct");
     expect(checkAnswer(["SOUND"], k, reg)).toBe("incomplete");
     expect(checkAnswer(["SOUND", "SOUND"], k, reg)).toBe("wrong");
+  });
+});
+
+describe("matchingCombos", () => {
+  it("finds the combos that the clicks complete", () => {
+    expect(matchingCombos(["SHIFT", "SOUND"], combos, reg).map((c) => c.id)).toEqual(["sound-edit"]);
+    expect(matchingCombos(["ERASE", "PAD_7"], combos, reg).map((c) => c.id)).toEqual(["erase-sound"]);
+  });
+
+  it("ignores combos the clicks only start", () => {
+    expect(matchingCombos(["SHIFT"], combos, reg)).toEqual([]);
+    expect(matchingCombos(["MAIN"], combos, reg)).toEqual([]);
+  });
+});
+
+describe("clickCount", () => {
+  it("counts a double press as two clicks", () => {
+    expect(clickCount(keys("sound-edit"))).toBe(2);
+    expect(clickCount(keys("commit"))).toBe(2);
+    expect(clickCount(keys("gain"))).toBe(1);
+  });
+});
+
+describe("shuffle", () => {
+  it("returns every item once, in an order set by the random source", () => {
+    const items = ["a", "b", "c", "d"];
+    const out = shuffle(items, () => 0);
+    expect([...out].sort()).toEqual(items);
+    expect(out).not.toEqual(items);
+    expect(items).toEqual(["a", "b", "c", "d"]);
   });
 });

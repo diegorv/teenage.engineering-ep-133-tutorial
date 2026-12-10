@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { PanelId } from "../content/schema";
 import { highlightsFor } from "../lib/highlight";
-import { checkAnswer, type AnswerState } from "../lib/quiz";
+import { checkAnswer, clickCount, matchingCombos, shuffle, type AnswerState } from "../lib/quiz";
 import { Card, Keys, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
@@ -9,7 +9,7 @@ import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
 /** "How do you do X?" — answered by clicking the controls on the panel, in order. */
 export function Treino() {
   const { content, reg, setPanel, setPanelClick } = useApp();
-  const items = useMemo(() => content.quiz.filter((q) => content.combos.some((c) => c.id === q.comboId)), [content]);
+  const items = useMemo(() => shuffle(content.quiz.filter((q) => content.combos.some((c) => c.id === q.comboId))), [content]);
   const [index, setIndex] = useState(0);
   const [pressed, setPressed] = useState<PanelId[]>([]);
   const [revealed, setRevealed] = useState(false);
@@ -19,6 +19,7 @@ export function Treino() {
   const combo = item && content.combos.find((c) => c.id === item.comboId)!;
   const state: AnswerState = combo ? checkAnswer(pressed, combo.keys, reg) : "incomplete";
   const finished = state === "correct" || revealed;
+  const elsewhere = state === "wrong" ? matchingCombos(pressed, content.combos, reg).filter((c) => c.id !== combo.id).slice(0, 3) : [];
 
   useEffect(() => {
     const highlights: ControlHighlight[] = pressed.map((id, i) => ({
@@ -72,11 +73,27 @@ export function Treino() {
         <p className="text-lg leading-relaxed">
           <Rich text={item.question} />
         </p>
-        <p className="mt-3 min-h-6 text-sm" aria-live="polite">
+        <div className="mt-3 min-h-6 text-sm" aria-live="polite">
           {state === "correct" && <span className="font-semibold text-good">✓ Isso mesmo!</span>}
-          {state === "wrong" && <span className="font-semibold text-red-700">✗ Não é isso. Clique de novo para recomeçar.</span>}
+          {state === "wrong" && (
+            <>
+              <p>
+                <span className="font-semibold text-red-700">✗ Não é isso. Clique de novo para recomeçar.</span> A resposta tem{" "}
+                {clickCount(combo.keys)} {clickCount(combo.keys) === 1 ? "clique" : "cliques"}.
+              </p>
+              {elsewhere.length > 0 && (
+                <ul className="mt-1 space-y-1 text-te-ink/70">
+                  {elsewhere.map((c) => (
+                    <li key={c.id}>
+                      O que você apertou faz outra coisa ({c.context}): <Rich text={c.action} />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </>
+          )}
           {state === "incomplete" && pressed.length > 0 && !revealed && <span className="text-te-ink/60">Continue…</span>}
-        </p>
+        </div>
         {finished && (
           <div className="mt-2 rounded-md bg-paper p-3 text-sm">
             <p>
