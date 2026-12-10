@@ -1349,9 +1349,13 @@
         "expect": {
           "display": "16",
           "icons": [
-            "icon.mode-main"
+            "icon.mode-main",
+            "icon.x-level-tl",
+            "icon.x-level-tr",
+            "icon.x-level-bl",
+            "icon.x-level-br"
           ],
-          "text": "Na ilustração do guia o visor mostra 16 enquanto você gira [X]; o número muda conforme o intervalo escolhido."
+          "text": "Na ilustração do guia o visor mostra MAIN, 16 e o anel X LEVEL aceso enquanto você gira [X]; o número muda conforme o intervalo escolhido."
         }
       },
       {
@@ -1396,9 +1400,13 @@
           "display": "T.C.",
           "icons": [
             "icon.mode-main",
-            "icon.play"
+            "icon.play",
+            "icon.x-level-tl",
+            "icon.x-level-tr",
+            "icon.x-level-bl",
+            "icon.x-level-br"
           ],
-          "text": "Com o beat tocando, na ilustração do guia o visor mostra T.C. e o ícone de play aceso; o visor também mostra quantas notas foram corrigidas."
+          "text": "Com o beat tocando, na ilustração do guia o visor mostra MAIN, T.C., o ícone de play e o anel X LEVEL acesos; o visor também mostra quantas notas foram corrigidas."
         }
       }
     ],
@@ -1489,9 +1497,13 @@
         "expect": {
           "display": "16",
           "icons": [
-            "icon.mode-main"
+            "icon.mode-main",
+            "icon.x-level-tl",
+            "icon.x-level-tr",
+            "icon.x-level-bl",
+            "icon.x-level-br"
           ],
-          "text": "Na ilustração do guia o visor mostra 16 enquanto você gira [X]; o número muda conforme o intervalo escolhido."
+          "text": "Na ilustração do guia o visor mostra MAIN, 16 e o anel X LEVEL aceso enquanto você gira [X]; o número muda conforme o intervalo escolhido."
         }
       },
       {
