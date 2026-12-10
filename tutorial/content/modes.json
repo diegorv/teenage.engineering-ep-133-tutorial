@@ -323,7 +323,13 @@
           "sound-enter",
           "group-select",
           "sound-change-sample"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-sound"
+          ],
+          "text": "No desenho do guia para este passo, SOUND acende e os três dígitos aparecem só com um sublinhado embaixo de cada um (___). O guia não explica o que esses sublinhados significam."
+        }
       },
       {
         "title": "Digitar o número do som",
@@ -336,7 +342,7 @@
             "icon.mode-sound",
             "icon.numpad-active"
           ],
-          "text": "SOUND e o ícone NUMPAD ACTIVE (a mão) acendem enquanto você digita."
+          "text": "SOUND e o ícone NUMPAD ACTIVE (a mão) acendem enquanto você digita. No desenho do guia, o visor aparece só com um sublinhado no terceiro dígito; o guia não explica o que ele significa."
         }
       },
       {
