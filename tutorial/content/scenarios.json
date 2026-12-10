@@ -140,7 +140,7 @@
     "summary": "O guia diz que o ERASE apaga projetos inteiros, mas não mostra o gesto. Estes são os caminhos que ele garante.",
     "steps": [
       {
-        "text": "Para começar do zero sem apagar nada, use um projeto vazio: segure [MAIN] e segure um pad de [6] a [9]. De fábrica, esses projetos vêm vazios. Se você já usou um deles, aperte um [PAD] para conferir: se não sai som, está vazio (dica nossa).",
+        "text": "Para começar do zero sem apagar nada, use um projeto vazio: segure [MAIN] e segure um pad de [6] a [9]. De fábrica, esses projetos vêm vazios. Se você já usou um deles, aperte um [PAD] para conferir: se não sai som, está vazio (sugestão nossa).",
         "controls": [
           {
             "control": "MAIN",
