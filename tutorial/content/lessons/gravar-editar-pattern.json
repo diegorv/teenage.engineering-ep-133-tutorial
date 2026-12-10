@@ -916,10 +916,14 @@
         {
           "control": "GROUP_D",
           "intent": "press"
+        },
+        {
+          "control": "PLAY",
+          "intent": "press"
         }
       ],
       "expect": {
-        "text": "O ícone de colar acende. Aperte [PLAY]: você ouve o mesmo beat, agora numa cópia.",
+        "text": "O ícone de colar acende. Aperte [PLAY]: você ouve o mesmo beat, agora numa cópia. Aperte [PLAY] de novo para parar.",
         "icons": [
           "icon.paste"
         ]

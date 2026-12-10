@@ -110,8 +110,8 @@
     },
     {
       "id": "armar-gravacao",
-      "text": "Aperte e solte [RECORD]. A gravação fica armada, esperando você dar o play.",
-      "controls": [{ "control": "RECORD", "intent": "press" }],
+      "text": "Com o K.O. II parado (se a música estiver tocando, aperte [PLAY] para parar), aperte e solte [RECORD]. A gravação fica armada, esperando você dar o play.",
+      "controls": [{ "control": "PLAY", "intent": "press" }, { "control": "RECORD", "intent": "press" }],
       "expect": { "text": "O ícone de gravação pisca.", "icons": ["icon.record"] },
       "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }, { "page": "functions", "anchor": "10.4-timing" }],
       "provenance": "guide",
