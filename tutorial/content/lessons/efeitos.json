@@ -808,6 +808,30 @@
       "provenance": "guide"
     },
     {
+      "id": "parar-beat",
+      "text": "Aperte [PLAY] para parar o beat. A próxima lição grava o som que o K.O. II toca, então ela começa com o beat parado.",
+      "controls": [
+        {
+          "control": "PLAY",
+          "intent": "press"
+        }
+      ],
+      "expect": {
+        "text": "O beat para de tocar."
+      },
+      "sources": [
+        {
+          "page": "get-started",
+          "anchor": "7.1-make-a-beat-from-scratch"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
       "id": "recap",
       "text": "Pronto! Você aprendeu que existe um só efeito mestre: FX abre o menu, − e + escolhem o efeito, os knobs X e Y ajustam, e o fader define quanto cada grupo recebe. SHIFT + FX abre o compressor de saída e, com +, o sidechain. Segurar FX e apertar os pads toca punch-in FX ao vivo. A próxima lição, \"Resample: gravar o próprio K.O. II\", mostra como gravar um acorde ou o beat inteiro, com efeitos, num pad só.",
       "controls": [],

@@ -57,10 +57,14 @@
     },
     {
       "id": "modo-main",
-      "text": "Aperte [MAIN].",
+      "text": "Aperte [MAIN]. Se o beat ainda estiver tocando, aperte [PLAY] para pará-lo: a fonte rsp grava o que o K.O. II está tocando, e o beat entraria no acorde.",
       "controls": [
         {
           "control": "MAIN",
+          "intent": "press"
+        },
+        {
+          "control": "PLAY",
           "intent": "press"
         }
       ],
@@ -74,6 +78,10 @@
         {
           "page": "how-to",
           "anchor": "12.10-resample-a-chord"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
         }
       ],
       "provenance": "guide"
