@@ -303,6 +303,11 @@
       {
         "page": "how-to",
         "anchor": "12.3-turn-on-metronome-while-playing"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -1629,6 +1634,11 @@
       {
         "page": "play-and-record",
         "anchor": "9.6-erase-undo"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -1710,6 +1720,11 @@
       {
         "page": "whats-new",
         "anchor": "midi-thru"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -2533,6 +2548,11 @@
       {
         "page": "system",
         "anchor": "12-how-to"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -2591,6 +2611,11 @@
       {
         "page": "system",
         "anchor": "12-how-to"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -2640,6 +2665,11 @@
       {
         "page": "system",
         "anchor": "12-how-to"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
@@ -2681,6 +2711,11 @@
       {
         "page": "system",
         "anchor": "12-how-to"
+      },
+      {
+        "page": "system",
+        "anchor": "midi",
+        "note": "Tabela de configurações do sistema; o contêiner da tabela tem o id 'midi'."
       }
     ],
     "provenance": "guide",
