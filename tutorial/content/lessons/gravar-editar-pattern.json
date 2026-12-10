@@ -181,7 +181,8 @@
           "anchor": "7.2-sequencing-a-beat-from-scratch"
         }
       ],
-      "provenance": "guide"
+      "provenance": "guide",
+      "conflictNote": "Em get-started 7.2 o guia lista só os intervalos 1/8, 1/8T, 1/16, 1/16T e 1/32; buttons-and-combos 4.7 inclui também 1/1, 1/2 e 1/4."
     },
     {
       "id": "tempo-livre",
