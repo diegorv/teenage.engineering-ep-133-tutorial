@@ -127,7 +127,7 @@
       }
     ],
     "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [C] para recortar a scene atual para a área de transferência.",
+    "action": "Segure [SHIFT] e aperte [C] para recortar a scene atual para a área de transferência. Segundo o cheat sheet, só a posição sai da lista da song: a scene continua no projeto.",
     "category": "song",
     "sources": [
       {
@@ -153,7 +153,7 @@
       }
     ],
     "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [D] para inserir uma scene na posição da song que está selecionada.",
+    "action": "Segure [SHIFT] e aperte [D] para inserir uma scene na posição da song que está selecionada. Segundo o cheat sheet, é também assim que você cola uma posição recortada com [SHIFT] + [C].",
     "category": "song",
     "sources": [
       {
@@ -175,7 +175,7 @@
       }
     ],
     "context": "No editor da lista de song",
-    "action": "Aperte [PLAY] para tocar a song a partir da posição selecionada.",
+    "action": "Aperte [PLAY] para tocar a song a partir da posição selecionada. Segundo o cheat sheet, isso também sai do editor da song.",
     "category": "song",
     "sources": [
       {

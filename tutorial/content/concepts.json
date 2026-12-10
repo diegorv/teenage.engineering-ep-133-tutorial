@@ -421,7 +421,7 @@
     "term": "editor da lista da música",
     "termEn": "song list editor",
     "summary": "O editor de song é onde você diz qual scene toca em cada posição da song.",
-    "body": "Para abrir, segure [MAIN] e aperte o pad [ENTER]; o visor mostra a posição atual. [+] vai para a próxima posição e [-] volta uma. [SHIFT] + [A] adiciona uma scene à lista, [SHIFT] com [-] ou [+] troca a scene da posição atual, [SHIFT] + [C] corta a scene e [SHIFT] + [D] insere uma scene. [PLAY] toca a partir da posição escolhida e [SHIFT] + [PLAY] toca desde o início.",
+    "body": "Para abrir, segure [MAIN] e aperte o pad [ENTER]; o visor mostra a posição atual. [+] vai para a próxima posição e [-] volta uma. [SHIFT] + [A] adiciona uma scene à lista, [SHIFT] com [-] ou [+] troca a scene da posição atual, [SHIFT] + [C] recorta a scene da posição atual e [SHIFT] + [D] insere uma scene. Segundo o cheat sheet, recortar tira só a posição da lista: a scene continua no projeto. [PLAY] toca a partir da posição escolhida e [SHIFT] + [PLAY] toca desde o início.",
     "numbers": [
       "99 posições na song"
     ],

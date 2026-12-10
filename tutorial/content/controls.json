@@ -1790,7 +1790,7 @@
       },
       {
         "context": "com [C]",
-        "action": "Copiar: uma vez copia o compasso, duas vezes copia o pattern. Na lista da song, recorta a scene.",
+        "action": "Copiar: uma vez copia o compasso, duas vezes copia o pattern. Na lista da song, recorta a scene da posição atual (segundo o cheat sheet, a scene continua no projeto).",
         "comboId": "copy-bar"
       },
       {
@@ -2324,7 +2324,7 @@
       },
       {
         "context": "com [SHIFT], na lista da song",
-        "action": "Recorta a scene atual para a área de transferência.",
+        "action": "Recorta a scene atual para a área de transferência. Segundo o cheat sheet, só a posição sai da lista da song: a scene continua no projeto.",
         "comboId": "song-cut-scene"
       },
       {
