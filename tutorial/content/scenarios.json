@@ -1277,6 +1277,10 @@
           {
             "control": "PAD_ANY",
             "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
           }
         ],
         "expect": {
@@ -1354,6 +1358,10 @@
           {
             "control": "TIMING",
             "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
           }
         ]
       },
