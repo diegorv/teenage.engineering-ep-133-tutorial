@@ -1321,6 +1321,766 @@
     "provenance": "guide"
   },
   {
+    "id": "samplear-celular",
+    "group": "som",
+    "title": "Quero samplear do celular ou de um synth",
+    "summary": "Ligue o aparelho na entrada [INPUT] e grave segurando um pad. A lição “Samplear do microfone ou da entrada” mostra tudo com calma.",
+    "steps": [
+      {
+        "text": "Ligue o celular ou o synth na entrada [INPUT] com um cabo de 3,5 mm.",
+        "controls": [
+          {
+            "control": "INPUT",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "Aperte um grupo (o guia sugere deixar o [D] para samples) e depois [SAMPLE]. Os pads piscam para mostrar que podem receber um sample.",
+        "controls": [
+          {
+            "control": "GROUP_D",
+            "intent": "press"
+          },
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "MIC",
+          "text": "O visor mostra a fonte do sample. No desenho do guia, ao entrar, ela é o microfone."
+        }
+      },
+      {
+        "text": "Aperte [-] ou [+] até a fonte da entrada: in (mono ou estéreo), L.IN ou R.IN. Segundo o cheat sheet, essas fontes só aparecem com um cabo ligado na entrada.",
+        "controls": [
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          }
+        ],
+        "expect": {
+          "display": "in",
+          "text": "A fonte agora é a entrada de linha."
+        }
+      },
+      {
+        "text": "Gire [X] para o nível de entrada e [Y] para o limiar: a gravação só começa quando o som passa do limiar.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Toque o som e segure um pad que pisca. Quando você solta, a gravação para, e o pad fica aceso.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Aperte o pad de novo para ouvir. Aperte [MAIN] para sair do modo SAMPLE.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Num toca-discos, use um pré-amplificador RIAA ou um toca-discos com amplificador embutido.",
+    "comboIds": [
+      "group-then-sample",
+      "sample-source-select",
+      "sample-input-level",
+      "sample-threshold",
+      "sample-hold-pad-record",
+      "sample-audition-pad",
+      "sample-exit"
+    ],
+    "sources": [
+      {
+        "page": "hardware-overview",
+        "anchor": "input-example"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "input-example-ii"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "samplear-usb",
+    "group": "som",
+    "title": "Quero samplear um som do computador pelo USB",
+    "summary": "Com o cabo USB-C, o computador ou o celular manda áudio direto para o K.O. II, sem cabo de áudio.",
+    "steps": [
+      {
+        "text": "Ligue o K.O. II ao computador ou ao celular com um cabo USB-C.",
+        "controls": [
+          {
+            "control": "USB",
+            "intent": "plug"
+          }
+        ]
+      },
+      {
+        "text": "No computador ou no celular, escolha o ko2 como dispositivo de saída de áudio.",
+        "controls": []
+      },
+      {
+        "text": "Aperte [SAMPLE] e depois [+] até o visor mostrar usb. Há usb mono e usb estéreo.",
+        "controls": [
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          },
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "usb",
+          "text": "A fonte agora é o áudio que chega pelo USB."
+        }
+      },
+      {
+        "text": "Toque o som no computador e segure um pad para gravar. Quando você solta, a gravação para.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Aperte o pad de novo para ouvir.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz que a gravação dura enquanto o pad fica segurado e para quando você solta. Seguimos 10.1, que descreve o gesto em detalhe.",
+    "comboIds": [
+      "sample-usb-source",
+      "sample-hold-pad-record",
+      "sample-audition-pad"
+    ],
+    "sources": [
+      {
+        "page": "how-to",
+        "anchor": "12.11-record-a-sample-using-usb-audio"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "usb-audio"
+      },
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "refazer-sample",
+    "group": "som",
+    "title": "O sample ficou ruim. Como gravo de novo?",
+    "summary": "O guia dá uma segunda chance no próprio modo SAMPLE. Se só o começo ou o fim ficou ruim, dá para cortar sem regravar.",
+    "steps": [
+      {
+        "text": "Ainda no modo SAMPLE, aperte [SAMPLE] de novo e grave outra vez, segurando o pad.",
+        "controls": [
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Se o volume não ficou bom, gire [X] para ajustar o nível de entrada antes de gravar.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Só o começo ou o fim ficou ruim? Escolha o pad, segure [SHIFT] e aperte [SOUND], e aperte [+] até a página trim.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          },
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "TRI",
+          "text": "Página trim do SOUND EDIT.",
+          "icons": [
+            "icon.sound-edit-trim"
+          ]
+        }
+      },
+      {
+        "text": "Gire [X] para mudar o início e [Y] para mudar o comprimento.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          },
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      }
+    ],
+    "warning": "Os samples ficam guardados automaticamente na biblioteca e só saem dela quando você os apaga no SOUND (veja “Quero apagar um sample que não uso”). O guia não diz se a nova gravação substitui a anterior na biblioteca.",
+    "comboIds": [
+      "sample-retake",
+      "sample-input-level",
+      "sound-edit-enter",
+      "sound-edit-change-page",
+      "trim-start",
+      "trim-length"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.2-trim"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "pad-ocupado",
+    "group": "som",
+    "title": "Quero samplear num pad que já tem som",
+    "summary": "Dá para gravar por cima do som de um pad. O som antigo sai do pad, mas não é apagado do aparelho.",
+    "steps": [
+      {
+        "text": "Antes, se quiser voltar ao som antigo depois, anote o número dele: no modo [SOUND], com o pad escolhido, o visor mostra o número do som.",
+        "controls": [
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "No modo [SAMPLE], segure o pad e grave normalmente. Segundo o cheat sheet, o pad ocupado não pisca, mas aceita a gravação.",
+        "controls": [
+          {
+            "control": "SAMPLE",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Segundo o cheat sheet, as notas já gravadas nesse pad passam a tocar o sample novo, e o sample antigo continua na biblioteca.",
+        "controls": []
+      },
+      {
+        "text": "Para voltar ao som antigo, em [SOUND] segure [SOUND] e digite o número dele nos pads.",
+        "controls": [
+          {
+            "control": "SOUND",
+            "intent": "hold"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "warning": "Desde o OS 2.0.2, o sample novo não herda os ajustes (como pan e pitch) que o pad tinha.",
+    "comboIds": [
+      "sample-hold-pad-record",
+      "sound-change-sample",
+      "sound-enter-number"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.2-sequencing-a-beat-from-scratch",
+        "note": "O passo 2 diz que o visor mostra o número do sample no pad."
+      },
+      {
+        "page": "whats-new",
+        "anchor": null,
+        "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "esticar-ou-inverter",
+    "group": "som",
+    "title": "Quero que o sample siga o andamento, ou toque ao contrário",
+    "summary": "A página time do SOUND EDIT estica o sample para o andamento do projeto ou o inverte.",
+    "steps": [
+      {
+        "text": "Aperte o pad do sample, segure [SHIFT] e aperte [SOUND] para abrir o SOUND EDIT.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [+] até a página tim.",
+        "controls": [
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "TIM",
+          "text": "Página time do SOUND EDIT.",
+          "icons": [
+            "icon.sound-edit-time"
+          ]
+        }
+      },
+      {
+        "text": "Gire [X] para escolher o modo: BPM, BAR ou REV.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "BPM estica o sample para o andamento do projeto: gire [Y] para informar o andamento do sample. Para descobrir o andamento de um áudio que entra, segure [SAMPLE] e [TEMPO].",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          },
+          {
+            "control": "SAMPLE",
+            "intent": "hold"
+          },
+          {
+            "control": "TEMPO",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "BAR estica o sample para durar o número de compassos que você escolhe com [Y].",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "REV toca o sample de trás para frente. Aperte o pad para ouvir.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "REV",
+          "text": "O sample toca invertido."
+        }
+      },
+      {
+        "text": "Para guardar as edições do som, segure [SHIFT] e [SOUND] por dois segundos.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "hold"
+          }
+        ],
+        "expect": {
+          "display": "SAV",
+          "text": "As edições foram salvas."
+        }
+      }
+    ],
+    "comboIds": [
+      "sound-edit-enter",
+      "sound-edit-change-page",
+      "time-stretch-mode",
+      "time-sample-tempo",
+      "tempo-match-listen",
+      "sound-edit-save"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.4-time"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "reverse"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "som-longo-ou-cortado",
+    "group": "som",
+    "title": "O som toca demais, corta cedo ou não deixa outra nota soar",
+    "summary": "Isso depende do modo de tocar do sample e do envelope, as duas primeiras páginas de som do SOUND EDIT.",
+    "steps": [
+      {
+        "text": "Aperte o pad, segure [SHIFT] e aperte [SOUND]. O SOUND EDIT abre na página sound.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "SND",
+          "text": "Página sound do SOUND EDIT.",
+          "icons": [
+            "icon.sound-edit-sound"
+          ]
+        }
+      },
+      {
+        "text": "Gire [X] para o modo de tocar. ONE (oneshot) toca o sample inteiro, uma nota por vez. KEY deixa várias notas do mesmo sample soarem juntas. LEG (legato) toca uma por vez e, se você troca de nota segurando, continua do ponto onde estava.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [+] até a página do envelope.",
+        "controls": [
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "ENV",
+          "text": "Página envelope do SOUND EDIT.",
+          "icons": [
+            "icon.sound-edit-envelope"
+          ]
+        }
+      },
+      {
+        "text": "Gire [Y] (release) para escolher se o som continua depois que você solta o pad ou se corta na hora.",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Gire [X] (attack) se quiser que o som entre aos poucos em vez de tocar como foi gravado.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Para guardar as edições do som, segure [SHIFT] e [SOUND] por dois segundos.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "hold"
+          }
+        ],
+        "expect": {
+          "display": "SAV",
+          "text": "As edições foram salvas."
+        }
+      }
+    ],
+    "comboIds": [
+      "sound-edit-enter",
+      "sound-edit-play-mode",
+      "sound-edit-change-page",
+      "envelope-release",
+      "envelope-attack",
+      "sound-edit-save"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.1-sound-mode"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.3-envelope"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "mute-group",
+    "group": "som",
+    "title": "Quero que um som corte o outro (chimbal aberto e fechado)",
+    "summary": "Num mute group só o último som apertado toca, e ele corta os que vieram antes.",
+    "steps": [
+      {
+        "text": "Aperte um dos pads, segure [SHIFT] e aperte [SOUND].",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          }
+        ]
+      },
+      {
+        "text": "Aperte [+] até a última página, mute group.",
+        "controls": [
+          {
+            "control": "PLUS",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "display": "GRP",
+          "text": "Página mute group do SOUND EDIT."
+        }
+      },
+      {
+        "text": "Aperte os pads que devem se cortar, por exemplo o chimbal aberto e o fechado. Cada pad do mute group fica aceso.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "text": "Com dois ou mais pads no mute group, o ícone MUTE acende.",
+          "icons": [
+            "icon.mute"
+          ]
+        }
+      },
+      {
+        "text": "Toque os pads: o último apertado corta o anterior.",
+        "controls": [
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "sound-edit-enter",
+      "sound-edit-change-page",
+      "mute-group-add-pad"
+    ],
+    "sources": [
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2-sound-edit"
+      },
+      {
+        "page": "screen",
+        "anchor": "3.1-icon-map",
+        "note": "Ícone MUTE e a letra GRP da página, lidos nos desenhos do guia."
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
+    "id": "loop",
+    "group": "som",
+    "title": "Quero repetir um pedaço do beat ao vivo (LOOP)",
+    "summary": "O LOOP repete um trecho do que está tocando. Dá para deslizar e mudar o tamanho dele com os knobs.",
+    "steps": [
+      {
+        "text": "Segure [SHIFT] e aperte [TEMPO] para criar um loop.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "TEMPO",
+            "intent": "press"
+          }
+        ],
+        "expect": {
+          "text": "O ícone LOOP acende.",
+          "icons": [
+            "icon.loop"
+          ]
+        }
+      },
+      {
+        "text": "Para escolher o tamanho na hora, segure [SHIFT] e [TEMPO] juntos: o loop começa quando você segura e termina quando solta.",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "TEMPO",
+            "intent": "hold"
+          }
+        ]
+      },
+      {
+        "text": "Gire [X] para deslizar o loop para a frente ou para trás, sempre no andamento. O visor mostra a posição.",
+        "controls": [
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Gire [Y] para mudar o comprimento do loop.",
+        "controls": [
+          {
+            "control": "KNOB_Y",
+            "intent": "turn"
+          }
+        ]
+      },
+      {
+        "text": "Para sair, aperte [TEMPO] (sai na hora) ou [MAIN] (sai no próximo compasso).",
+        "controls": [
+          {
+            "control": "TEMPO",
+            "intent": "press"
+          },
+          {
+            "control": "MAIN",
+            "intent": "press"
+          }
+        ]
+      }
+    ],
+    "comboIds": [
+      "loop-enter",
+      "loop-slide",
+      "loop-length",
+      "loop-exit-direct",
+      "loop-exit-bar"
+    ],
+    "sources": [
+      {
+        "page": "functions",
+        "anchor": "10.5-loop"
+      }
+    ],
+    "provenance": "guide"
+  },
+  {
     "id": "criar-scene",
     "group": "scenes",
     "title": "Como crio uma scene nova?",

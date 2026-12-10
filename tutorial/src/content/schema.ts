@@ -233,7 +233,7 @@ export interface QuizItem {
   explanation?: string;
 }
 
-export const SCENARIO_GROUPS = ["projetos", "gravar", "scenes", "desfazer", "ajustes", "computador"] as const;
+export const SCENARIO_GROUPS = ["projetos", "gravar", "som", "scenes", "desfazer", "ajustes", "computador"] as const;
 
 /** A short how-to card for an everyday situation ("como começo do zero?"), shown beside the lessons. */
 export interface Scenario extends Traceable {
