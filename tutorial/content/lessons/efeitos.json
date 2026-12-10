@@ -453,7 +453,7 @@
     },
     {
       "id": "fader-fx-send",
-      "text": "Segure [FADER] e aperte [6], o pad com \"→FX\" impresso acima. Segundo o cheat sheet da comunidade, o fader passa a controlar o envio do grupo para o efeito (FX send). O guia só mostra a etiqueta e não descreve essa opção.",
+      "text": "Segure [FADER] e aperte [6], o pad com \"→FX\" impresso acima. Segundo o cheat sheet da comunidade, essa opção faz do envio para o efeito (FX send) a função do fader neste grupo, o mesmo tipo de ajuste que você fez no menu FX. O guia só mostra a etiqueta e não descreve essa opção.",
       "controls": [
         {
           "control": "FADER",
@@ -465,7 +465,7 @@
         }
       ],
       "expect": {
-        "text": "O fader agora deve agir como envio para o efeito."
+        "text": "O fader passa a ter a função →FX."
       },
       "tip": "Movimentos do fader podem ser gravados no beat: segure [RECORD] e mova o fader.",
       "sources": [
