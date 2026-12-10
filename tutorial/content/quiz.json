@@ -399,7 +399,7 @@
     "id": "q-067",
     "question": "No modo KEYS as notas estão graves demais. Como você sobe uma oitava?",
     "comboId": "keys-octave",
-    "explanation": "Segure [KEYS] e aperte [+] para subir ou [-] para descer. Passando da oitava mais alta, as notas da mesma oitava se repetem."
+    "explanation": "Segure [KEYS] e aperte [-] ou [+] para mudar a oitava. O guia não diz o sentido; por convenção, [+] sobe e [-] desce (dedução nossa). Passando da oitava mais alta, as notas da mesma oitava se repetem."
   },
   {
     "id": "q-068",

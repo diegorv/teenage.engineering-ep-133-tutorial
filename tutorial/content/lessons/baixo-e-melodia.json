@@ -343,7 +343,7 @@
     },
     {
       "id": "oitava",
-      "text": "Segure [KEYS] e aperte [-] para descer uma oitava, ou [+] para subir. Uma oitava é o mesmo conjunto de notas, mais grave ou mais agudo. Para um baixo, experimente descer.",
+      "text": "Segure [KEYS] e aperte [-] ou [+] para mudar a oitava. O guia não diz qual dos dois desce e qual sobe; por convenção, [-] desce e [+] sobe (dedução nossa). Uma oitava é o mesmo conjunto de notas, mais grave ou mais agudo. Para um baixo, experimente descer.",
       "controls": [
         {
           "control": "KEYS",
@@ -652,7 +652,7 @@
     },
     {
       "id": "oitava-melodia",
-      "text": "Se quiser, segure [KEYS] e aperte [+] para subir uma oitava. Uma melodia costuma ficar mais aguda que o baixo.",
+      "text": "Se quiser, segure [KEYS] e aperte [+] para mudar a oitava; por convenção [+] sobe, mas o guia não diz o sentido (dedução nossa). Uma melodia costuma ficar mais aguda que o baixo.",
       "controls": [
         {
           "control": "KEYS",

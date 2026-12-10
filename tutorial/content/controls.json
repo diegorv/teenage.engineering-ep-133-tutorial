@@ -5452,8 +5452,9 @@
       },
       {
         "context": "segurando [KEYS]",
-        "action": "Oitava mais baixa.",
-        "comboId": "keys-octave"
+        "action": "Muda a oitava; por convenção, para baixo (dedução nossa: o guia não diz o sentido).",
+        "comboId": "keys-octave",
+        "provenance": "inferred"
       },
       {
         "context": "com [RECORD]",
@@ -5629,8 +5630,9 @@
       },
       {
         "context": "segurando [KEYS]",
-        "action": "Oitava mais alta.",
-        "comboId": "keys-octave"
+        "action": "Muda a oitava; por convenção, para cima (dedução nossa: o guia não diz o sentido).",
+        "comboId": "keys-octave",
+        "provenance": "inferred"
       },
       {
         "context": "com [RECORD]",
