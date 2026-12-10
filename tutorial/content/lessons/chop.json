@@ -113,6 +113,11 @@
         {
           "page": "whats-new",
           "anchor": "2.0.1"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): GROUP D \"group d active\"."
         }
       ],
       "provenance": "guide"
