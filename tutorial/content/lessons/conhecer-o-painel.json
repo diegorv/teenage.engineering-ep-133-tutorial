@@ -224,14 +224,14 @@
     },
     {
       "id": "play-record",
-      "text": "Aperte [PLAY] e depois [RECORD]. O PLAY faz o beat tocar e, apertado de novo, parar. O RECORD prepara a gravação. Você usa os dois já na próxima lição, \"Seu primeiro beat\", onde liga o aparelho e grava um beat com estes controles.",
+      "text": "Aperte [RECORD] e depois [PLAY]. O RECORD prepara a gravação. O PLAY faz o beat tocar e, apertado de novo, parar. Você usa os dois já na próxima lição, \"Seu primeiro beat\", onde liga o aparelho e grava um beat com estes controles.",
       "controls": [
         {
-          "control": "PLAY",
+          "control": "RECORD",
           "intent": "press"
         },
         {
-          "control": "RECORD",
+          "control": "PLAY",
           "intent": "press"
         }
       ],
