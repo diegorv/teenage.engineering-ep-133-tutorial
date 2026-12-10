@@ -170,11 +170,10 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra MIC: a fonte é o microfone embutido.",
+        "text": "O visor mostra MIC: a fonte é o microfone embutido. No desenho do guia aparecem também os ícones MONO e STEREO e um segundo texto, L R, que o guia não explica. Pelo mapa de ícones, o ícone MIC acende quando o microfone está em uso. O guia não diz se ele já acende quando você escolhe a fonte.",
         "display": "MIC",
         "icons": [
-          "icon.sample-mode",
-          "icon.mic"
+          "icon.sample-mode"
         ]
       },
       "sources": [
