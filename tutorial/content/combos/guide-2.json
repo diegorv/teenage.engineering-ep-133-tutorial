@@ -1145,7 +1145,7 @@
         "intent": "hold"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando (o guia não restringe)",
     "action": "Segure [FADER] para ver as automações de fader já gravadas: os pads dos parâmetros que têm automação piscam.",
     "category": "fader",
     "sources": [
@@ -1289,7 +1289,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando (o guia não restringe)",
     "action": "Segure [ERASE] e [FADER] e aperte o pad do parâmetro para apagar só a automação daquele parâmetro (nível, pitch, pan e outros).",
     "category": "apagar-desfazer",
     "os": "2.5",
@@ -1321,7 +1321,7 @@
         "intent": "slide"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando (o guia não restringe)",
     "action": "Segure [SHIFT] enquanto mexe o fader para ajustar o valor com mais precisão.",
     "category": "fader",
     "sources": [
@@ -1347,7 +1347,7 @@
         "intent": "slide"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando (o guia não restringe)",
     "action": "Segure um botão de grupo ([A] a [D]) e mova o fader para mudar o volume do grupo no projeto. Ele vale para todos os patterns e scenes do projeto, é independente do parâmetro LEVEL do fader e não pode ser automatizado.",
     "category": "fader",
     "sources": [
@@ -1470,7 +1470,7 @@
         "intent": "hold"
       }
     ],
-    "context": "Em qualquer momento",
+    "context": "Parado ou tocando (o guia não restringe)",
     "action": "Segure [ERASE] e [MAIN] por 2 segundos. Se a scene atual está vazia e fora da lista da song, ela é apagada (visor DEL). Senão, o conteúdo dela é limpo (visor CLR).",
     "category": "apagar-desfazer",
     "os": "2.0.1",
