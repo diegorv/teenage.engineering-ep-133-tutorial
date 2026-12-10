@@ -658,7 +658,7 @@
     },
     {
       "id": "escolher-fonte-linha",
-      "text": "Aperte [-] ou [+] até o visor mostrar in, a entrada de linha. Na lista do guia, a primeira opção in é mono e a seguinte é estéreo.",
+      "text": "Aperte [-] ou [+] até o visor mostrar in, a entrada de linha. Na lista do guia, a primeira opção in é mono e a seguinte é estéreo. Para música, você precisa da estéreo, a segunda: talvez seja preciso apertar mais uma vez. O guia não diz em que sentido a lista anda nem como o visor diferencia as duas; veja a dica.",
       "controls": [
         {
           "control": "MINUS",
