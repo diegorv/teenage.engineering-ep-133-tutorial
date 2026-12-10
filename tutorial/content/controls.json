@@ -236,7 +236,8 @@
         "note": "Ilustração do lado de cima do aparelho: mostra um I e um O pequenos acima do par SYNC e do par MIDI. O texto do guia não explica essas marcas."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "Sobre o anel (ring) do cabo de sync, o guia diz coisas diferentes. Em tech-specs, o anel leva start/stop, na entrada e na saída. Em hardware-overview 1.2, a saída dual 8th note manda clock na ponta e no anel, e o sync de 16 avos usa start/reset no anel. As linhas dual 8th note e 16th note seguem a seção 1.2, mais específica; a linha da especificação segue tech-specs. Em how-to 12.6 o texto manda o canal direito (anel, vermelho) para a INPUT e o esquerdo (ponta, marrom ou branco) para o sync in, mas o desenho do passo 1 mostra o plugue marrom na INPUT e o vermelho no sync in. Este item segue o texto, que combina com o passo 2 (SY1 manda o pulso de sync no canal esquerdo, a ponta). Confira com os seus cabos."
   },
   {
     "id": "MIDI",

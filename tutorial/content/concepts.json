@@ -1971,7 +1971,7 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em tech-specs o anel (ring) leva start/stop, mas em hardware-overview a saída dual 8th note (para dois Pocket Operators) manda clock na ponta e no anel. Mostramos a especificação técnica."
+    "conflictNote": "Em tech-specs o anel (ring) leva start/stop, mas em hardware-overview a saída dual 8th note (para dois Pocket Operators) manda clock na ponta e no anel. Na mesma seção, o sync de 16 avos usa start/reset no anel, e não start/stop. Mostramos a especificação técnica."
   },
   {
     "id": "midi",

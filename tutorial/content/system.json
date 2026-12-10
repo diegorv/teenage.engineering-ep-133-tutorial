@@ -1365,7 +1365,7 @@
         }
       ],
       "provenance": "guide",
-      "conflictNote": "Em tech-specs o anel (ring) do sync é start/stop, mas em hardware-overview o guia diz que a saída 'dual 8th note' envia clock na ponta e no anel. Mostramos a especificação técnica."
+      "conflictNote": "Em tech-specs o anel (ring) do sync é start/stop, mas em hardware-overview o guia diz que a saída 'dual 8th note' envia clock na ponta e no anel. Na mesma seção, o sync de 16 avos usa start/reset no anel, e não start/stop. Mostramos a especificação técnica."
     },
     {
       "id": "usb-audio",
