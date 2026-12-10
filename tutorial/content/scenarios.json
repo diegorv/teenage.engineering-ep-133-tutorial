@@ -3036,8 +3036,32 @@
         }
       },
       {
-        "text": "Para tocar bateria e melodia ao mesmo tempo, ajuste o teclado para o canal MIDI do pad.",
-        "controls": []
+        "text": "Para tocar bateria e melodia ao mesmo tempo, ajuste o teclado para o canal MIDI do pad. Para ver ou mudar o canal do pad: segure [SHIFT] e aperte [SOUND], escolha o pad, vá com [-] e [+] até a página midi e gire [X].",
+        "controls": [
+          {
+            "control": "SHIFT",
+            "intent": "hold"
+          },
+          {
+            "control": "SOUND",
+            "intent": "press"
+          },
+          {
+            "control": "PAD_ANY",
+            "intent": "press"
+          },
+          {
+            "control": "MINUS",
+            "intent": "press",
+            "or": [
+              "PLUS"
+            ]
+          },
+          {
+            "control": "KNOB_X",
+            "intent": "turn"
+          }
+        ]
       },
       {
         "text": "Para tocar um pad só, transposto ao longo do teclado, aperte [KEYS].",
@@ -3050,7 +3074,8 @@
       }
     ],
     "comboIds": [
-      "keys-midi-keyboard-single-pad"
+      "keys-midi-keyboard-single-pad",
+      "midi-channel-knob"
     ],
     "sources": [
       {
@@ -3060,6 +3085,11 @@
       {
         "page": "hardware-overview",
         "anchor": "1.3-sync-connections"
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.5-midi",
+        "note": "A página midi do SOUND EDIT: o knob X escolhe o canal MIDI em que o pad manda e recebe notas."
       }
     ],
     "provenance": "guide"
