@@ -1281,7 +1281,7 @@
     {
       "id": "midi-implementation",
       "title": "O que o K.O. II envia e recebe por MIDI",
-      "body": "O quadro de implementação MIDI do guia (14.1) diz o que o K.O. II envia e o que ele reconhece. Na tabela, o \"sim\" é um ícone de visto e o \"não\" é um x.\n- Canal: 1 por padrão, de 1 a 16. O canal escolhido fica memorizado. Modo 1 (OMNI ON, POLY).\n- Notas: envia e recebe note on com velocity; a velocity do note off não é usada. As notas vão de 36 a 83, 12 por grupo. Num pad com canal próprio, vão de 0 a 127, e no modo KEYS ele recebe de 0 a 127.\n- Aftertouch: não envia nem recebe.\n- Pitch bend: só recebe.\n- Bank select (CC 0 e 32): envia e recebe.\n- Mod wheel (CC 1): só recebe.\n- Program change (0 a 127): o quadro diz que envia e recebe. Desde o OS 2.0.2, o K.O. II só grava e repassa essa mensagem. Ela não é mais mapeada no aparelho, então não conte com ela para trocar o som. O quadro ainda traz a nota \"use bank select to reach all sounds 1-999\" (use bank select para chegar a todos os sons de 1 a 999); as notas do OS 2.0.2 não falam de bank select.\n- System exclusive: envia e recebe identity request e reply, e mensagens próprias do fabricante.\n- Song position, clock e os comandos de transporte (commands): envia e recebe. Song select e tune request: não.\n- All sound off e active sensing: só envia. Reset all controllers, local on/off, all notes off e system reset: nem envia nem recebe.\nA tabela marca reset all controllers como não enviado, mas a configuração 141 reinicia os controladores MIDI quando o sequenciador para. O guia não diz se isso sai pela saída MIDI.",
+      "body": "O quadro de implementação MIDI do guia (14.1) diz o que o K.O. II envia e o que ele reconhece. Na tabela, o \"sim\" é um ícone de visto e o \"não\" é um x.\n- Canal: 1 por padrão, de 1 a 16. O canal escolhido fica memorizado. Modo 1 (OMNI ON, POLY).\n- Notas: envia e recebe note on com velocity; a velocity do note off não é usada. As notas vão de 36 a 83, 12 por grupo. Num pad com canal próprio, vão de 0 a 127, e no modo KEYS ele recebe de 0 a 127.\n- Aftertouch: não envia nem recebe.\n- Pitch bend: só recebe. Desde o OS 2.0, o pitch bend que chega de um controlador externo afeta como o sample toca. O guia não diz exatamente o que muda.\n- Bank select (CC 0 e 32): envia e recebe.\n- Mod wheel (CC 1): só recebe.\n- Program change (0 a 127): o quadro diz que envia e recebe. Desde o OS 2.0.2, o K.O. II só grava e repassa essa mensagem. Ela não é mais mapeada no aparelho, então não conte com ela para trocar o som. O quadro ainda traz a nota \"use bank select to reach all sounds 1-999\" (use bank select para chegar a todos os sons de 1 a 999); as notas do OS 2.0.2 não falam de bank select.\n- System exclusive: envia e recebe identity request e reply, e mensagens próprias do fabricante.\n- Song position, clock e os comandos de transporte (commands): envia e recebe. Song select e tune request: não.\n- All sound off e active sensing: só envia. Reset all controllers, local on/off, all notes off e system reset: nem envia nem recebe.\nA tabela marca reset all controllers como não enviado, mas a configuração 141 reinicia os controladores MIDI quando o sequenciador para. O guia não diz se isso sai pela saída MIDI.",
       "comboIds": [],
       "sources": [
         {
@@ -1298,6 +1298,11 @@
           "page": "whats-new",
           "anchor": null,
           "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. A nota 'midi and sync' do OS 2.0.2 diz que o program change deixou de ser mapeado no aparelho."
+        },
+        {
+          "page": "whats-new",
+          "anchor": "midi-thru",
+          "note": "Lista de melhorias de MIDI do OS 2.0: 'incoming pitch bend and mod wheel messages now affect sample playback'."
         }
       ],
       "provenance": "guide",
