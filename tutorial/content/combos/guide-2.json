@@ -1449,7 +1449,7 @@
         "intent": "hold"
       }
     ],
-    "context": "No modo MAIN",
+    "context": "O guia não diz o modo nem se o aparelho precisa estar parado",
     "action": "Segure [ERASE] e o botão do grupo ([A] a [D]) até PTN piscar no visor para apagar o pattern atual desse grupo. Segundo o cheat sheet, se você segurar vários grupos, apaga o pattern atual de cada um.",
     "category": "apagar-desfazer",
     "sources": [
