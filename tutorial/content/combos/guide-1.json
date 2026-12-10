@@ -907,7 +907,7 @@
         "intent": "hold"
       }
     ],
-    "context": "Em qualquer modo, com áudio entrando pelo line in ou pelo microfone",
+    "context": "Uso geral (o guia não diz em quais modos funciona), com áudio entrando pelo line in ou pelo microfone",
     "action": "Segure [SAMPLE] e [TEMPO] para o aparelho escutar o áudio que entra. Ele descobre o andamento, mostra no visor e ajusta o andamento do projeto para combinar.",
     "category": "tempo",
     "sources": [
