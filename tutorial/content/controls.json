@@ -943,6 +943,14 @@
       {
         "page": "functions",
         "anchor": "10.5-loop"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.2-change-the-scale-in-keys-mode"
+      },
+      {
+        "page": "how-to",
+        "anchor": "12.1-enable-velocity-sensitivity"
       }
     ],
     "provenance": "guide",
