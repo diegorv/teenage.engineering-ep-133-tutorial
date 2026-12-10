@@ -3487,7 +3487,7 @@
         ]
       },
       {
-        "text": "Aperte [-] ou [+] para andar pelas posições e repita o passo 2 em cada uma. A mesma scene pode aparecer em várias posições, então não precisa copiar uma parte para repeti-la.",
+        "text": "Aperte [-] ou [+] para andar pelas posições e repita o passo 2 em cada uma. O desenho do guia mostra a mesma scene em várias posições; por dedução nossa, não precisa copiar uma parte para repeti-la.",
         "controls": [
           {
             "control": "MINUS",
