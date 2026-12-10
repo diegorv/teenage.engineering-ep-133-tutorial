@@ -1,5 +1,5 @@
 import { PANEL_IDS } from "./panel";
-import { GUIDE_PAGES, PROVENANCES, SCENARIO_GROUPS, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
+import { GUIDE_PAGES, PROVENANCES, SCENARIO_GROUPS, SCREEN_FAMILIES, type Content, type KeyStep, type SourceRef, type Traceable } from "../content/schema";
 import { controlsInText } from "./chips";
 import { createRegistry, isWildcard } from "./registry";
 
@@ -97,6 +97,10 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     traceable(w, x);
     rich(w, x.meaning, x.when);
     for (const id of x.controls ?? []) if (!PANEL_IDS.includes(id)) errors.push(`${w}: unknown control ${id}`);
+    if (x.kind !== "icon") {
+      if (x.family) errors.push(`${w}: only icons have a family`);
+    } else if (!x.family) errors.push(`${w}: icon needs a family`);
+    else if (!SCREEN_FAMILIES.includes(x.family)) errors.push(`${w}: unknown family ${x.family}`);
   }
 
   unique("setting", c.system.settings.map((x) => x.code));

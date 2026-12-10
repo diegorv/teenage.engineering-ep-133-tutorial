@@ -12,7 +12,7 @@ function valid(): Content {
     combos,
     modes: [{ id: "main", name: "MAIN", enter: [{ control: "MAIN", intent: "press" }], summary: "aperte [MAIN]", items: [{ title: "t", text: "x", comboIds: ["commit"] }], sources: src, provenance: "guide" }],
     concepts: [{ id: "pattern", term: "pattern", termEn: "pattern", summary: "s", body: "b", numbers: [], related: [], sources: src, provenance: "guide" }],
-    screen: [{ id: "icon.rec", kind: "icon", name: "REC", meaning: "m", when: "w", sources: src, provenance: "guide-image" }],
+    screen: [{ id: "icon.rec", kind: "icon", family: "sequenciador", name: "REC", meaning: "m", when: "w", sources: src, provenance: "guide-image" }],
     system: { settings: [], effects: [], topics: [{ id: "t", title: "t", body: "b", comboIds: ["commit"], sources: src, provenance: "guide" }] },
     lessons: [
       {
@@ -109,6 +109,16 @@ describe("validateContent", () => {
     expect(validateContent(c, anchors)).toEqual([]);
     c.screen[0].controls = ["BANANA" as never];
     expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/screen icon\.rec.*BANANA/));
+  });
+
+  it("requires a known family on icons and none on other screen items", () => {
+    const c = valid();
+    delete c.screen[0].family;
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/screen icon\.rec: icon needs a family/));
+    c.screen[0].family = "banana" as never;
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/screen icon\.rec: unknown family banana/));
+    c.screen[0] = { ...c.screen[0], kind: "message", family: "modos" };
+    expect(validateContent(c, anchors)).toContainEqual(expect.stringMatching(/screen icon\.rec: only icons have a family/));
   });
 
   it("reports unknown control tokens in rich text", () => {

@@ -151,9 +151,14 @@ export interface Concept extends Traceable {
   related: string[];
 }
 
+/** How the Visor tab groups the icons; a reading aid, not something the guide defines. */
+export const SCREEN_FAMILIES = ["modos", "grupos", "sequenciador", "som", "niveis", "efeitos", "conexoes"] as const;
+
 export interface ScreenItem extends Traceable {
   id: string;
   kind: "icon" | "readout" | "message";
+  /** Icons only: the family the Visor tab lists it under. */
+  family?: (typeof SCREEN_FAMILIES)[number];
   /** As shown on the device (icon caption or display text). */
   name: string;
   meaning: string;

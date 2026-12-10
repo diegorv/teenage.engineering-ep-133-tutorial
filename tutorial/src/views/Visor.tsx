@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import iconMap from "../assets/icon-map.svg";
-import type { PanelId, ScreenItem } from "../content/schema";
+import { SCREEN_FAMILIES, type PanelId, type ScreenItem } from "../content/schema";
 import { fold } from "../lib/combos";
 import { Card, Chip, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
@@ -10,6 +10,16 @@ const KINDS: { kind: ScreenItem["kind"]; title: string; intro: string }[] = [
   { kind: "readout", title: "Leituras", intro: "As áreas do visor que mostram números e níveis." },
   { kind: "message", title: "Mensagens", intro: "Textos que aparecem nos três caracteres do visor." },
 ];
+
+const FAMILY_TITLE: Record<(typeof SCREEN_FAMILIES)[number], string> = {
+  modos: "Modos",
+  grupos: "Grupos",
+  sequenciador: "Sequenciador e gravação",
+  som: "Som e sample",
+  niveis: "Fader e níveis",
+  efeitos: "Efeitos",
+  conexoes: "Conexões e energia",
+};
 
 export function Visor() {
   const { content, setPanel, setPanelClick } = useApp();
@@ -51,6 +61,40 @@ export function Visor() {
   const terms = fold(q).split(/\s+/).filter(Boolean);
   const match = (s: ScreenItem) => terms.every((t) => fold([s.name, s.meaning, s.when].join(" ")).includes(t));
 
+  const item = (s: ScreenItem) => (
+    <li
+      key={s.id}
+      ref={(el) => {
+        if (el) cards.current.set(s.id, el);
+        else cards.current.delete(s.id);
+      }}
+      onMouseEnter={() => hover(s)}
+      onFocus={() => hover(s)}
+      tabIndex={0}
+      className={`rounded-md border bg-white p-3 ${active.some((a) => a.id === s.id) ? "border-te-orange" : "border-te-ink/10"}`}
+    >
+      <div className="flex items-center gap-3">
+        {s.art && (
+          <svg viewBox={s.art.join(" ")} className="h-10 w-auto max-w-40 shrink-0 rounded bg-black" aria-hidden>
+            <image href={iconMap} width={866} height={1033} />
+          </svg>
+        )}
+        <p className={s.kind === "message" ? "font-[TenSegTeen] text-2xl tracking-wider" : "font-mono text-sm font-semibold"}>
+          {s.name}
+        </p>
+      </div>
+      <p className="mt-1 text-sm">
+        <Rich text={s.meaning} />
+      </p>
+      {s.when && (
+        <p className="mt-1 text-xs text-te-ink/60">
+          <Rich text={s.when} />
+        </p>
+      )}
+      <Trace item={s} className="mt-1" />
+    </li>
+  );
+
   return (
     <div className="space-y-4">
       <Card>
@@ -84,41 +128,22 @@ export function Visor() {
               {title} <span className="text-sm font-normal text-te-ink/50">({items.length})</span>
             </h3>
             <p className="text-sm text-te-ink/70">{intro}</p>
-            <ul className="grid gap-2 md:grid-cols-2">
-              {items.map((s) => (
-                <li
-                  key={s.id}
-                  ref={(el) => {
-                    if (el) cards.current.set(s.id, el);
-                    else cards.current.delete(s.id);
-                  }}
-                  onMouseEnter={() => hover(s)}
-                  onFocus={() => hover(s)}
-                  tabIndex={0}
-                  className={`rounded-md border bg-white p-3 ${active.some((a) => a.id === s.id) ? "border-te-orange" : "border-te-ink/10"}`}
-                >
-                  <div className="flex items-center gap-3">
-                    {s.art && (
-                      <svg viewBox={s.art.join(" ")} className="h-10 w-auto max-w-40 shrink-0 rounded bg-black" aria-hidden>
-                        <image href={iconMap} width={866} height={1033} />
-                      </svg>
-                    )}
-                    <p className={kind === "message" ? "font-[TenSegTeen] text-2xl tracking-wider" : "font-mono text-sm font-semibold"}>
-                      {s.name}
-                    </p>
+            {kind === "icon" ? (
+              SCREEN_FAMILIES.map((f) => {
+                const inFamily = items.filter((s) => s.family === f);
+                if (!inFamily.length) return null;
+                return (
+                  <div key={f} className="space-y-2 pt-2">
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-te-ink/60">
+                      {FAMILY_TITLE[f]} <span className="font-normal">({inFamily.length})</span>
+                    </h4>
+                    <ul className="grid gap-2 md:grid-cols-2">{inFamily.map(item)}</ul>
                   </div>
-                  <p className="mt-1 text-sm">
-                    <Rich text={s.meaning} />
-                  </p>
-                  {s.when && (
-                    <p className="mt-1 text-xs text-te-ink/60">
-                      <Rich text={s.when} />
-                    </p>
-                  )}
-                  <Trace item={s} className="mt-1" />
-                </li>
-              ))}
-            </ul>
+                );
+              })
+            ) : (
+              <ul className="grid gap-2 md:grid-cols-2">{items.map(item)}</ul>
+            )}
           </section>
         );
       })}

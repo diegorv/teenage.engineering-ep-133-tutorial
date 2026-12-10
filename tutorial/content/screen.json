@@ -2,6 +2,7 @@
   {
     "id": "icon.battery",
     "kind": "icon",
+    "family": "conexoes",
     "name": "BATTERY",
     "meaning": "Mostra que o aparelho está funcionando com pilhas.",
     "when": "Fica aceso enquanto o aparelho usa pilhas e pisca quando elas estão fracas.",
@@ -19,6 +20,7 @@
   {
     "id": "icon.fader-value-highest",
     "kind": "icon",
+    "family": "niveis",
     "name": "FADER VALUE (HIGHEST)",
     "meaning": "Mostra o valor do [FADER]: o nível mais alto. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível mais alto. O guia traz só a legenda \"HIGHEST\" e não explica em que situações isso aparece.",
@@ -37,6 +39,7 @@
   {
     "id": "icon.group-a",
     "kind": "icon",
+    "family": "grupos",
     "name": "GROUP A",
     "meaning": "Mostra que o grupo A está ativo. Um grupo é um conjunto de 12 pads com seus sons.",
     "when": "Acende quando o grupo A é o grupo ativo.",
@@ -55,6 +58,7 @@
   {
     "id": "icon.sync-activity",
     "kind": "icon",
+    "family": "conexoes",
     "name": "SYNC ACTIVITY",
     "meaning": "Mostra que o aparelho está recebendo sinal de sync (relógio de outro aparelho).",
     "when": "Acende enquanto um sinal de sync está sendo recebido.",
@@ -73,6 +77,7 @@
   {
     "id": "icon.midi-activity",
     "kind": "icon",
+    "family": "conexoes",
     "name": "MIDI ACTIVITY",
     "meaning": "Mostra que mensagens MIDI estão sendo enviadas ou recebidas.",
     "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende. Nos desenhos do guia, ele também aparece na página MID do SOUND EDIT, ao lado de MID, Ch. e da nota raiz.",
@@ -101,6 +106,7 @@
   {
     "id": "icon.usb-midi",
     "kind": "icon",
+    "family": "conexoes",
     "name": "USB MIDI",
     "meaning": "Mostra que o USB está conectado e se há atividade USB MIDI.",
     "when": "Fica aceso quando o USB está conectado e pisca quando há atividade. Também acende ao receber notas de um teclado MIDI ligado por USB.",
@@ -124,6 +130,7 @@
   {
     "id": "icon.bar-mode",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "BAR MODE",
     "meaning": "Mostra que você está se movendo na grade quantizada, ou seja, por compassos e passos encaixados no tempo.",
     "when": "Fica aceso quando você navega pela grade quantizada.",
@@ -141,6 +148,7 @@
   {
     "id": "icon.bpm",
     "kind": "icon",
+    "family": "modos",
     "name": "BPM",
     "meaning": "Mostra que o visor está exibindo o andamento (BPM, batidas por minuto).",
     "when": "Acende quando o número do visor é o BPM.",
@@ -159,6 +167,7 @@
   {
     "id": "icon.sample-mode",
     "kind": "icon",
+    "family": "modos",
     "name": "SAMPLE MODE",
     "meaning": "Mostra que o aparelho está sampleando, isto é, gravando um som.",
     "when": "Fica aceso enquanto você está sampleando. O desenho do tempo match ([SAMPLE] + [TEMPO]) também mostra esse ícone aceso enquanto o aparelho escuta o áudio, com o visor só com pontos, sem números.",
@@ -182,6 +191,7 @@
   {
     "id": "icon.time-stretch-enabled",
     "kind": "icon",
+    "family": "som",
     "name": "TIME",
     "meaning": "Mostra se o som ativo tem time stretch ligado. Time stretch estica ou encolhe o som para acompanhar o andamento.",
     "when": "Acende quando o som ativo está com time stretch ligado.",
@@ -199,6 +209,7 @@
   {
     "id": "icon.stereo",
     "kind": "icon",
+    "family": "som",
     "name": "STEREO",
     "meaning": "Mostra que o sample é estéreo (dois canais, esquerdo e direito).",
     "when": "Acende quando o sample é estéreo.",
@@ -216,6 +227,7 @@
   {
     "id": "icon.mute",
     "kind": "icon",
+    "family": "som",
     "name": "MUTE",
     "meaning": "Mostra um mute group: pads do mesmo mute group se cortam, e só o último som tocado continua soando.",
     "when": "Indica que dois ou mais pads estão em um mute group, ou que um grupo está mudo.",
@@ -233,6 +245,7 @@
   {
     "id": "icon.fader-value-high",
     "kind": "icon",
+    "family": "niveis",
     "name": "FADER VALUE (HIGH)",
     "meaning": "Mostra o valor do [FADER]: nível alto. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível alto. O guia traz só a legenda \"HIGH\" e não explica em que situações isso aparece.",
@@ -251,6 +264,7 @@
   {
     "id": "icon.group-b",
     "kind": "icon",
+    "family": "grupos",
     "name": "GROUP B",
     "meaning": "Mostra que o grupo B está ativo.",
     "when": "Acende quando o grupo B é o grupo ativo.",
@@ -269,6 +283,7 @@
   {
     "id": "icon.copy",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "COPY",
     "meaning": "Mostra que algo foi copiado.",
     "when": "Aparece quando um compasso, um pattern ou um som é copiado.",
@@ -287,6 +302,7 @@
   {
     "id": "icon.paste",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "PASTE",
     "meaning": "Mostra que algo foi colado.",
     "when": "Aparece quando um compasso, um pattern ou um som é colado.",
@@ -305,6 +321,7 @@
   {
     "id": "icon.floppy",
     "kind": "icon",
+    "family": "conexoes",
     "name": "FLOPPY!",
     "meaning": "O disquete mostra que dados estão sendo salvos.",
     "when": "Fica aceso enquanto os dados são salvos. Depois de apagar um som, o disquete pisca.",
@@ -322,6 +339,7 @@
   {
     "id": "icon.tic-mode",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "TIC MODE",
     "meaning": "Mostra que você está se movendo em tempo livre, medido em ticks (a menor unidade de tempo do sequenciador).",
     "when": "Fica aceso quando você navega em tempo livre (ticks). O guia explica que um tick é a menor unidade de tempo do sequenciador, com 96 ticks por batida.",
@@ -344,6 +362,7 @@
   {
     "id": "icon.metronome",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "METRONOME",
     "meaning": "Mostra o metrônomo.",
     "when": "Pisca no tempo do metrônomo.",
@@ -362,6 +381,7 @@
   {
     "id": "icon.chop",
     "kind": "icon",
+    "family": "modos",
     "name": "CHOP",
     "meaning": "Mostra que você está fatiando (chop) um sample.",
     "when": "Acende enquanto você fatia um sample.",
@@ -380,6 +400,7 @@
   {
     "id": "icon.umbrella",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "UMBRELLA",
     "meaning": "O guarda-chuva mostra que dá para desfazer (undo) a última ação.",
     "when": "Acende quando um undo é possível. Para desfazer, use [SHIFT] + [GROUP B].",
@@ -408,6 +429,7 @@
   {
     "id": "icon.mono",
     "kind": "icon",
+    "family": "som",
     "name": "MONO",
     "meaning": "Mostra que o sample é mono (um único canal).",
     "when": "Acende quando o sample é mono.",
@@ -425,6 +447,7 @@
   {
     "id": "icon.keys-mode",
     "kind": "icon",
+    "family": "modos",
     "name": "KEYS MODE",
     "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado (uma nota por pad) com o som selecionado, seguindo a escala escolhida.",
     "when": "Acende no modo [KEYS].",
@@ -453,6 +476,7 @@
   {
     "id": "icon.fader-value-low",
     "kind": "icon",
+    "family": "niveis",
     "name": "FADER VALUE (LOW)",
     "meaning": "Mostra o valor do [FADER]: nível baixo. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível baixo. O guia traz só a legenda \"LOW\" e não explica em que situações isso aparece.",
@@ -471,6 +495,7 @@
   {
     "id": "icon.group-c",
     "kind": "icon",
+    "family": "grupos",
     "name": "GROUP C",
     "meaning": "Mostra que o grupo C está ativo.",
     "when": "Acende quando o grupo C é o grupo ativo.",
@@ -489,6 +514,7 @@
   {
     "id": "icon.sound-edit-sound",
     "kind": "icon",
+    "family": "som",
     "name": "SOUND (sample sound page)",
     "meaning": "Mostra a página SOUND do sound edit, onde se ajusta o modo de tocar (oneshot, key, legato) e o pan do sample.",
     "when": "Aparece no modo sound edit, na página SOUND do sample.",
@@ -512,6 +538,7 @@
   {
     "id": "icon.sound-edit-trim",
     "kind": "icon",
+    "family": "som",
     "name": "TRIM",
     "meaning": "Mostra a página TRIM do sound edit, onde se ajustam o início e o fim do sample.",
     "when": "Aparece no sound edit, na página TRIM do sample.",
@@ -535,6 +562,7 @@
   {
     "id": "icon.sound-edit-envelope",
     "kind": "icon",
+    "family": "som",
     "name": "ENVELOPE",
     "meaning": "Mostra a página ENVELOPE do sound edit, onde se ajustam o ataque e a liberação do som.",
     "when": "Aparece no sound edit, na página ENVELOPE do sample.",
@@ -558,6 +586,7 @@
   {
     "id": "icon.sound-edit-time",
     "kind": "icon",
+    "family": "som",
     "name": "TIME (sample time stretch)",
     "meaning": "Mostra a página TIME do sound edit, onde se ajusta o time stretch do sample.",
     "when": "Aparece no sound edit, na página TIME do sample.",
@@ -581,6 +610,7 @@
   {
     "id": "icon.record",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "RECORD",
     "meaning": "Mostra o estado de gravação do sequenciador.",
     "when": "Pisca quando o aparelho está armado para gravar e fica aceso enquanto grava.",
@@ -599,6 +629,7 @@
   {
     "id": "icon.play",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "PLAY",
     "meaning": "Mostra que o sequenciador está tocando.",
     "when": "Fica aceso enquanto toca.",
@@ -617,6 +648,7 @@
   {
     "id": "icon.loop",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "LOOP",
     "meaning": "Mostra que o loop está ativo.",
     "when": "Fica aceso enquanto está em loop.",
@@ -635,6 +667,7 @@
   {
     "id": "icon.numpad-active",
     "kind": "icon",
+    "family": "modos",
     "name": "NUMPAD ACTIVE",
     "meaning": "Mostra que os pads estão funcionando como teclado numérico.",
     "when": "Acende quando dá para digitar um valor nos pads (teclado numérico).",
@@ -652,6 +685,7 @@
   {
     "id": "icon.fx-send-a",
     "kind": "icon",
+    "family": "efeitos",
     "name": "FX (red bars, variant 1)",
     "meaning": "Barras vermelhas que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões das barras.",
     "when": "Acende quando o FX está ativo.",
@@ -670,6 +704,7 @@
   {
     "id": "icon.fx-mode",
     "kind": "icon",
+    "family": "modos",
     "name": "FX (white letters)",
     "meaning": "As letras brancas FX mostram o modo FX.",
     "when": "Acende no modo FX.",
@@ -688,6 +723,7 @@
   {
     "id": "icon.fx-send-b",
     "kind": "icon",
+    "family": "efeitos",
     "name": "FX (red bars, variant 2)",
     "meaning": "Barras vermelhas (segunda versão) que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões.",
     "when": "Acende quando o FX está ativo.",
@@ -706,6 +742,7 @@
   {
     "id": "icon.compressor",
     "kind": "icon",
+    "family": "efeitos",
     "name": "COMPRESSOR",
     "meaning": "Mostra que o compressor de saída (mestre) está ligado. O compressor segura os picos de volume e dá mais punch.",
     "when": "Acende quando o compressor de saída está ativo.",
@@ -728,6 +765,7 @@
   {
     "id": "icon.mic",
     "kind": "icon",
+    "family": "som",
     "name": "MIC",
     "meaning": "Mostra que o microfone está em uso.",
     "when": "Acende enquanto o microfone é usado.",
@@ -746,6 +784,7 @@
   {
     "id": "icon.line-in",
     "kind": "icon",
+    "family": "som",
     "name": "LINE-IN",
     "meaning": "Mostra que uma entrada de linha está em uso.",
     "when": "Acende quando uma entrada de linha é usada.",
@@ -764,6 +803,7 @@
   {
     "id": "icon.quantize",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "QUANTIZE",
     "meaning": "Mostra o modo quantizado: as notas gravadas se encaixam na grade de tempo.",
     "when": "Acende quando você está no modo quantizado.",
@@ -787,6 +827,7 @@
   {
     "id": "icon.free-time",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "FREE",
     "meaning": "Mostra o modo de tempo livre: as notas não são encaixadas na grade.",
     "when": "Acende quando você está no modo de tempo livre.",
@@ -805,6 +846,7 @@
   {
     "id": "icon.fader",
     "kind": "icon",
+    "family": "niveis",
     "name": "FADER",
     "meaning": "Mostra a automação do fader, ou seja, movimentos do [FADER] gravados no pattern.",
     "when": "Aparece em conexão com a automação do fader.",
@@ -828,6 +870,7 @@
   {
     "id": "icon.fader-value-lowest",
     "kind": "icon",
+    "family": "niveis",
     "name": "FADER VALUE (LOWEST)",
     "meaning": "Mostra o valor do [FADER]: o nível mais baixo. É uma de quatro versões do ícone de valor do fader.",
     "when": "Acende quando o fader está no nível mais baixo. O guia traz só a legenda \"LOWEST\" e não explica em que situações isso aparece.",
@@ -846,6 +889,7 @@
   {
     "id": "icon.group-d",
     "kind": "icon",
+    "family": "grupos",
     "name": "GROUP D",
     "meaning": "Mostra que o grupo D está ativo.",
     "when": "Acende quando o grupo D é o grupo ativo.",
@@ -864,6 +908,7 @@
   {
     "id": "icon.mode-sound",
     "kind": "icon",
+    "family": "modos",
     "name": "SOUND",
     "meaning": "Mostra que você está no modo SOUND.",
     "when": "Acende no modo [SOUND].",
@@ -882,6 +927,7 @@
   {
     "id": "icon.auto-save",
     "kind": "icon",
+    "family": "conexoes",
     "name": "AUTO-SAVE",
     "meaning": "Mostra que o aparelho está salvando automaticamente.",
     "when": "Acende durante o salvamento automático.",
@@ -904,6 +950,7 @@
   {
     "id": "icon.mode-main",
     "kind": "icon",
+    "family": "modos",
     "name": "MAIN",
     "meaning": "Mostra que você está no modo MAIN.",
     "when": "Acende no modo [MAIN].",
@@ -922,6 +969,7 @@
   {
     "id": "icon.new-pattern",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "NEW PATTERN",
     "meaning": "Mostra a busca por um pattern vazio.",
     "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]).",
@@ -945,6 +993,7 @@
   {
     "id": "icon.mode-tempo",
     "kind": "icon",
+    "family": "modos",
     "name": "TEMPO",
     "meaning": "Mostra que você está mudando o andamento, no modo TEMPO.",
     "when": "Acende quando você muda o andamento.",
@@ -963,6 +1012,7 @@
   {
     "id": "icon.erase",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "ERASE",
     "meaning": "Mostra que algo está sendo apagado.",
     "when": "Acende enquanto algo está sendo apagado.",
@@ -981,6 +1031,7 @@
   {
     "id": "icon.mode-system",
     "kind": "icon",
+    "family": "modos",
     "name": "SYSTEM",
     "meaning": "Mostra que você está nas configurações do sistema.",
     "when": "Acende nas configurações do sistema.",
@@ -999,6 +1050,7 @@
   {
     "id": "icon.computer",
     "kind": "icon",
+    "family": "conexoes",
     "name": "COMPUTER",
     "meaning": "Mostra que o aparelho está conectado a um computador e transferindo dados.",
     "when": "Acende quando o aparelho está conectado e transferindo dados de ou para um computador. A legenda do mapa está cortada na borda da imagem; o texto foi completado a partir das palavras visíveis.",
@@ -1017,6 +1069,7 @@
   {
     "id": "icon.clip",
     "kind": "icon",
+    "family": "niveis",
     "name": "CLIP",
     "meaning": "Aviso de clipping: o sinal de entrada está alto demais e distorce.",
     "when": "Acende quando a entrada estoura (clipa). Abaixe o nível de entrada.",
@@ -1035,6 +1088,7 @@
   {
     "id": "icon.swing",
     "kind": "icon",
+    "family": "sequenciador",
     "name": "SWING",
     "meaning": "Mostra que o swing está ligado. Swing atrasa algumas notas para dar um balanço ao ritmo.",
     "when": "Acende quando o swing foi ativado.",
@@ -1053,6 +1107,7 @@
   {
     "id": "icon.level-high",
     "kind": "icon",
+    "family": "niveis",
     "name": "HIGH LEVEL",
     "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH.",
     "when": "Acende para mostrar o volume da faixa atual.",
@@ -1070,6 +1125,7 @@
   {
     "id": "icon.level-high-mid",
     "kind": "icon",
+    "family": "niveis",
     "name": "HIGH MID LEVEL",
     "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH MID.",
     "when": "Acende para mostrar o volume da faixa atual.",
@@ -1087,6 +1143,7 @@
   {
     "id": "icon.level-low-mid",
     "kind": "icon",
+    "family": "niveis",
     "name": "LOW MID LEVEL",
     "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW MID.",
     "when": "Acende para mostrar o volume da faixa atual.",
@@ -1104,6 +1161,7 @@
   {
     "id": "icon.level-low",
     "kind": "icon",
+    "family": "niveis",
     "name": "LOW LEVEL",
     "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW.",
     "when": "Acende para mostrar o volume da faixa atual.",
@@ -1121,6 +1179,7 @@
   {
     "id": "icon.x-level-tl",
     "kind": "icon",
+    "family": "niveis",
     "name": "X LEVEL (segmento superior esquerdo, vermelho)",
     "meaning": "Segmento vermelho (superior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1139,6 +1198,7 @@
   {
     "id": "icon.x-level-tr",
     "kind": "icon",
+    "family": "niveis",
     "name": "X LEVEL (segmento superior direito, magenta)",
     "meaning": "Segmento magenta (superior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1157,6 +1217,7 @@
   {
     "id": "icon.x-level-bl",
     "kind": "icon",
+    "family": "niveis",
     "name": "X LEVEL (segmento inferior esquerdo, laranja)",
     "meaning": "Segmento laranja (inferior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1175,6 +1236,7 @@
   {
     "id": "icon.x-level-br",
     "kind": "icon",
+    "family": "niveis",
     "name": "X LEVEL (segmento inferior direito, azul)",
     "meaning": "Segmento azul (inferior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
     "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1193,6 +1255,7 @@
   {
     "id": "icon.y-level-tl",
     "kind": "icon",
+    "family": "niveis",
     "name": "Y LEVEL (segmento superior esquerdo, vermelho)",
     "meaning": "Segmento vermelho (superior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1211,6 +1274,7 @@
   {
     "id": "icon.y-level-tr",
     "kind": "icon",
+    "family": "niveis",
     "name": "Y LEVEL (segmento superior direito, magenta)",
     "meaning": "Segmento magenta (superior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1229,6 +1293,7 @@
   {
     "id": "icon.y-level-bl",
     "kind": "icon",
+    "family": "niveis",
     "name": "Y LEVEL (segmento inferior esquerdo, laranja)",
     "meaning": "Segmento laranja (inferior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
@@ -1247,6 +1312,7 @@
   {
     "id": "icon.y-level-br",
     "kind": "icon",
+    "family": "niveis",
     "name": "Y LEVEL (segmento inferior direito, azul)",
     "meaning": "Segmento azul (inferior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
     "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
