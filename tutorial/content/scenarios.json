@@ -4092,7 +4092,11 @@
       },
       {
         "text": "FMT aparece no visor por uns 10 segundos e o aparelho liga sem nada.",
-        "controls": []
+        "controls": [],
+        "expect": {
+          "display": "FMT",
+          "text": "O visor mostra FMT por cerca de 10 segundos."
+        }
       }
     ],
     "warning": "Não tem volta pelo aparelho: os sons de fábrica só voltam com o EP Sample Tool, no computador. Se quiser guardar algo antes, faça um create local backup no EP Sample Tool (veja “Dá para fazer backup de um projeto?”). Para recuperar os sons de fábrica, veja “Apaguei os sons de fábrica. Dá para recuperar?”. Para começar uma música nova, veja “Como começo um beat do zero?”.",
