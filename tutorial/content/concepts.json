@@ -738,6 +738,10 @@
       {
         "page": "whats-new",
         "anchor": "larger-note-intervals"
+      },
+      {
+        "page": "play-and-record",
+        "anchor": "9.2-step-sequence"
       }
     ],
     "provenance": "guide",
