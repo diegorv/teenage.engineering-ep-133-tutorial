@@ -4783,7 +4783,7 @@
         ]
       },
       {
-        "text": "FMT aparece no visor por uns 10 segundos e o aparelho liga sem nada.",
+        "text": "Espere. Depois o aparelho liga sem nada.",
         "controls": [],
         "expect": {
           "display": "FMT",
