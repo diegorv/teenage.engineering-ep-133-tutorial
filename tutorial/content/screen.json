@@ -1471,8 +1471,8 @@
     "sources": [
       {
         "page": "guide-conventions",
-        "anchor": null,
-        "note": "Seções TIME CODE VIEW e icon view, sem id próprio."
+        "anchor": "buttons-and-combos",
+        "note": "Seções TIME CODE VIEW e icon view, da página de convenções."
       }
     ],
     "provenance": "guide"
@@ -1486,7 +1486,7 @@
     "sources": [
       {
         "page": "guide-conventions",
-        "anchor": null,
+        "anchor": "buttons-and-combos",
         "note": "Pads piscando são desenhados como pontinhos vermelhos."
       },
       {

@@ -1768,11 +1768,6 @@
         "anchor": "8.3-main"
       },
       {
-        "page": "guide-conventions",
-        "anchor": null,
-        "note": "A página de convenções não tem ids de seção."
-      },
-      {
         "page": "system",
         "anchor": null,
         "note": "Códigos 330 e 331 na tabela de configurações, sem id próprio."
@@ -2105,8 +2100,8 @@
       },
       {
         "page": "guide-conventions",
-        "anchor": null,
-        "note": "A página de convenções não tem ids de seção."
+        "anchor": "440",
+        "note": "Seção GROUP KEYS: as teclas de grupo aparecem com seus ícones nas combinações."
       },
       {
         "page": "get-started",
@@ -2258,8 +2253,8 @@
       },
       {
         "page": "guide-conventions",
-        "anchor": null,
-        "note": "A página de convenções não tem ids de seção."
+        "anchor": "440",
+        "note": "Seção GROUP KEYS: as teclas de grupo aparecem com seus ícones nas combinações."
       },
       {
         "page": "get-started",
@@ -2436,8 +2431,8 @@
       },
       {
         "page": "guide-conventions",
-        "anchor": null,
-        "note": "A página de convenções não tem ids de seção."
+        "anchor": "440",
+        "note": "Seção GROUP KEYS: as teclas de grupo aparecem com seus ícones nas combinações."
       },
       {
         "page": "get-started",
@@ -2604,8 +2599,8 @@
       },
       {
         "page": "guide-conventions",
-        "anchor": null,
-        "note": "A página de convenções não tem ids de seção."
+        "anchor": "440",
+        "note": "Seção GROUP KEYS: as teclas de grupo aparecem com seus ícones nas combinações."
       },
       {
         "page": "get-started",

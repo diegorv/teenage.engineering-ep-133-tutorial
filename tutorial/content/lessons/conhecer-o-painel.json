@@ -16,7 +16,7 @@
       "sources": [
         {
           "page": "guide-conventions",
-          "anchor": null,
+          "anchor": "buttons-and-combos",
           "note": "Convenções: single press, hold, combination press e sequence press."
         }
       ],
@@ -255,7 +255,7 @@
     },
     {
       "page": "guide-conventions",
-      "anchor": null,
+      "anchor": "buttons-and-combos",
       "note": "Convenções de aperto: single press, hold, combination press e sequence press."
     }
   ]
