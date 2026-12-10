@@ -725,5 +725,29 @@
       "Que você precisa segurar SHIFT e ERASE no aparelho para confirmar"
     ],
     "explanation": "O app pergunta se você quer apagar de forma permanente todo o conteúdo e sobrescrevê-lo com o conteúdo de fábrica, e só segue depois que você digita overwrite. Se quiser guardar seus projetos, faça antes um create local backup."
+  },
+  {
+    "id": "q-105",
+    "question": "No intervalo de nota, o que significa o T em 1/8T e 1/16T?",
+    "conceptId": "intervalo-de-nota",
+    "answer": "Tercina (triplet): 1/8T tem 12 passos por compasso e 1/16T tem 24",
+    "wrong": [
+      "Tempo livre: as notas não são quantizadas",
+      "Terminar: a gravação para no fim do compasso",
+      "Tripla velocidade: o andamento fica três vezes mais rápido"
+    ],
+    "explanation": "O T é de tercina. Aperte [TIMING] e gire o [KNOBX] para escolher o intervalo."
+  },
+  {
+    "id": "q-106",
+    "question": "Sem escolher nenhuma outra função, o que o fader controla?",
+    "conceptId": "fader",
+    "answer": "O volume (level) do pattern do grupo atual",
+    "wrong": [
+      "O andamento (BPM)",
+      "O swing do pattern",
+      "A posição do som entre esquerda e direita (pan)"
+    ],
+    "explanation": "Segure [FADER] e aperte um [PAD] para escolher outra função; as opções estão impressas acima dos pads."
   }
 ]
