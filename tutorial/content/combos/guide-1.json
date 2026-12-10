@@ -230,7 +230,7 @@
         ]
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Em vários modos e páginas",
     "action": "Os knobs [X] e [Y] controlam os parâmetros da página atual, desde o nível dos FX até andamento, swing e velocidade do compressor. O que cada um faz muda conforme o modo.",
     "category": "basico",
     "sources": [
@@ -1672,7 +1672,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Para entrar no modo SOUND",
     "action": "Entra no modo SOUND: aqui você escolhe qual sample fica em cada pad, apaga o que não precisa e ajusta volume (AMP) e afinação (PTC).",
     "category": "som",
     "sources": [
@@ -1739,7 +1739,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "No modo SOUND, ou antes de samplear para escolher a vaga do sample",
     "action": "Segure [SOUND] e digite nos pads o número do som que você quer. Digitar o número age como um carregamento novo do som. Segundo o cheat sheet, os ajustes do pad voltam ao padrão; o guia não diz isso. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2). Segundo o cheat sheet, para confirmar o número solte [SOUND] ou aperte [ENTER].",
     "category": "som",
     "sources": [
