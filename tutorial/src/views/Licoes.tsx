@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Lesson, PanelId } from "../content/schema";
 import { highlightsFor } from "../lib/highlight";
+import { clickStep, type StepClick } from "../lib/lesson";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
-import { Card, Rich, Trace } from "../ui/bits";
+import { Card, Chip, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { Cenarios } from "./Cenarios";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
@@ -63,7 +64,7 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
   const { content, reg, setPanel, setPanelClick, hover } = useApp();
   const saved = progress.lessonStep[lesson.id] ?? 0;
   const [index, setIndex] = useState(Math.min(saved, lesson.steps.length - 1));
-  const [clicked, setClicked] = useState<PanelId[]>([]);
+  const [click, setClick] = useState<StepClick>({ clicked: [], wrong: null, complete: false });
   const step = lesson.steps[index];
   const last = index === lesson.steps.length - 1;
   const done = progress.completedLessons.includes(lesson.id);
@@ -75,22 +76,20 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
   useEffect(() => {
     setProgress((p) => setStep(p, lesson.id, index));
-    setClicked([]);
+    setClick({ clicked: [], wrong: null, complete: false });
   }, [index, lesson.id, setProgress]);
 
   useEffect(() => {
     const highlights: ControlHighlight[] = highlightsFor(step.controls, reg).map((h) =>
-      clicked.includes(h.id as PanelId) ? { ...h, intent: "verified", label: "✓" } : h,
+      click.clicked.includes(h.id as PanelId) ? { ...h, intent: "verified", label: "✓" } : h,
     );
+    if (click.wrong) highlights.push({ id: click.wrong as ControlHighlight["id"], intent: "hold", label: "✗" });
     setPanel({ highlights, litPaths, segmentText: step.expect?.display ?? "" });
-  }, [step, clicked, litPaths, reg, setPanel]);
+  }, [step, click, litPaths, reg, setPanel]);
 
   useEffect(() => {
     // Clicking the controls of the step ticks them off; it does not check order.
-    setPanelClick((id) => {
-      const expected = new Set(step.controls.flatMap((k) => reg.expandStep(k)));
-      if (expected.has(id)) setClicked((c) => (c.includes(id) ? c : [...c, id]));
-    });
+    setPanelClick((id) => setClick((c) => clickStep(c.clicked, id as PanelId, step.controls, reg)));
     return () => setPanelClick(null);
   }, [step, reg, setPanelClick]);
 
@@ -181,6 +180,15 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
               Pratique no desenho: clique nos controles acesos — eles ficam verdes quando você acerta.
             </p>
           )}
+          <p className="mt-1 min-h-5 text-sm" aria-live="polite">
+            {click.complete && <span className="font-semibold text-good">✓ Isso.</span>}
+            {click.wrong && (
+              <span className="text-red-700">
+                Esse é o <Chip control={click.wrong} />
+                {step.controls.length > 0 ? "; procure os controles acesos." : ". Este passo não usa o painel."}
+              </span>
+            )}
+          </p>
 
           <Trace key={step.id} item={step} className="mt-3" />
 
