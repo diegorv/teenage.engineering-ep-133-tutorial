@@ -899,9 +899,11 @@
         "screen": {
           "display": "MIC",
           "icons": [
-            "icon.sample-mode"
+            "icon.sample-mode",
+            "icon.mono",
+            "icon.stereo"
           ],
-          "text": "No desenho do guia, o ícone de sample acende e o visor mostra MIC."
+          "text": "No desenho do guia, o ícone de sample acende e o visor mostra MIC. Os ícones MONO e STEREO também acendem, e aparece um segundo texto, L R. O guia não explica esses extras."
         }
       },
       {

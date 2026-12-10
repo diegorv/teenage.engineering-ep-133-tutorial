@@ -131,10 +131,12 @@
         }
       ],
       "expect": {
-        "text": "Os pads piscam e o ícone de sample (uma onda sonora vermelha) acende. Na ilustração do guia o visor mostra MIC, o microfone embutido.",
+        "text": "Os pads piscam e o ícone de sample (uma onda sonora vermelha) acende. Na ilustração do guia o visor mostra MIC, o microfone embutido. O desenho também acende os ícones MONO e STEREO e mostra um segundo texto, L R, que o guia não explica.",
         "display": "MIC",
         "icons": [
-          "icon.sample-mode"
+          "icon.sample-mode",
+          "icon.mono",
+          "icon.stereo"
         ]
       },
       "tip": "Se aparecer um aviso de disco baixo (disk low), falta espaço para gravar 20 segundos.",
@@ -173,7 +175,9 @@
         "text": "O visor mostra MIC: a fonte é o microfone embutido. No desenho do guia aparecem também os ícones MONO e STEREO e um segundo texto, L R, que o guia não explica. Pelo mapa de ícones, o ícone MIC acende quando o microfone está em uso. O guia não diz se ele já acende quando você escolhe a fonte.",
         "display": "MIC",
         "icons": [
-          "icon.sample-mode"
+          "icon.sample-mode",
+          "icon.mono",
+          "icon.stereo"
         ]
       },
       "sources": [

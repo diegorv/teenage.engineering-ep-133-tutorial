@@ -283,7 +283,9 @@
     "screen": {
       "display": "MIC",
       "icons": [
-        "icon.sample-mode"
+        "icon.sample-mode",
+        "icon.mono",
+        "icon.stereo"
       ],
       "text": "No desenho do guia, o visor mostra o ícone de sample (a onda vermelha) e o texto MIC. O desenho também mostra os ícones MONO e STEREO e um segundo texto, L R, que o guia não explica. Pelo mapa de ícones, o ícone MIC acende quando o microfone está em uso. O guia não diz se ele já acende quando você escolhe a fonte."
     },
