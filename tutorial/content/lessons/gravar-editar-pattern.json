@@ -96,6 +96,11 @@
         {
           "page": "buttons-and-combos",
           "anchor": "4.1-groups"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): GROUP A, com a legenda \"GROUP A ACTIVE\". O desenho de 4.1 mostra o visor vazio."
         }
       ],
       "provenance": "guide"

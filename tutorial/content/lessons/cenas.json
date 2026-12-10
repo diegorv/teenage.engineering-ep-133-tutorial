@@ -91,7 +91,7 @@
       "text": "Aperte [A] para selecionar o grupo A, onde está a sua bateria.",
       "controls": [{ "control": "GROUP_A", "intent": "press" }],
       "expect": { "text": "O ícone do grupo A acende no visor.", "icons": ["icon.group-a"] },
-      "sources": [{ "page": "buttons-and-combos", "anchor": "4.1-groups" }],
+      "sources": [{ "page": "buttons-and-combos", "anchor": "4.1-groups" }, { "page": "screen", "anchor": "3.1-icon-map", "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): GROUP A, com a legenda \"GROUP A ACTIVE\". O desenho de 4.1 mostra o visor vazio." }],
       "provenance": "guide"
     },
     {
