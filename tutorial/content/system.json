@@ -1440,6 +1440,11 @@
           "anchor": "update-utility"
         },
         {
+          "page": "apps",
+          "anchor": null,
+          "note": "A palavra 'web' vem da lista de apps no topo da página (EP sample tool e update utility: 'app', 'web', 'go to the web app'), que não tem id."
+        },
+        {
           "page": "power-on",
           "anchor": "update-device"
         },
