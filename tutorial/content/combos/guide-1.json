@@ -252,7 +252,7 @@
         "intent": "press"
       }
     ],
-    "context": "Em qualquer modo",
+    "context": "Para gravar um som",
     "action": "Entra no modo SAMPLE: todos os botões acendem e os LEDs piscam para avisar que você está no sampler.",
     "category": "sample",
     "sources": [

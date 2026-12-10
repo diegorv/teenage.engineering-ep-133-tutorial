@@ -447,7 +447,7 @@
         }
       ],
       "expect": {
-        "text": "Os pads param de piscar e você está de volta ao modo MAIN.",
+        "text": "Você está de volta ao modo MAIN.",
         "icons": [
           "icon.mode-main"
         ]
@@ -758,7 +758,7 @@
         }
       ],
       "expect": {
-        "text": "Os pads param de piscar e você volta ao modo MAIN.",
+        "text": "Você volta ao modo MAIN.",
         "icons": [
           "icon.mode-main"
         ]
