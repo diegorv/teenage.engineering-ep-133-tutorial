@@ -2348,9 +2348,9 @@
   {
     "id": "msg.error-codes",
     "kind": "message",
-    "name": "E.01 a E.12",
+    "name": "E.01, E.02, E.03, E.05, E.10, E.11, E.12",
     "meaning": "Códigos de erro mostrados no visor. E.01 (erro de sram), E.02 (erro de flash) e E.03 (erro de codec) pedem reparo do aparelho. E.05 (sample_fs), E.10 (LFS INVALID), E.11 (LFS CORRUPT) e E.12 (OTHER LFS ERROR) são erros do sistema de arquivos e pedem formatar a memória.",
-    "when": "Aparecem ao ligar quando há falha. Para formatar: desligue, segure [SHIFT] + [ERASE] e ligue. Isso apaga todos os sons.",
+    "when": "Aparecem no visor quando há falha. O guia não diz em que momento; nos erros de sistema de arquivos ele diz que formatar ajuda o aparelho a ligar de novo, então é provável que apareçam ao ligar. Para formatar: desligue, segure [SHIFT] + [ERASE] e ligue. Isso apaga todos os sons.",
     "sources": [
       {
         "page": "system",
@@ -2381,7 +2381,7 @@
     "id": "msg.menu-labels",
     "kind": "message",
     "name": "mid clk chn thr rst / syn in out / pad vel aud led pot / seq met scn lop ply / smp rec usb",
-    "meaning": "Rótulos de três letras da árvore de configurações do sistema (mid, syn, pad, seq e smp são os grupos). Os valores de cada configuração estão no conteúdo de sistema.",
+    "meaning": "Rótulos curtos (até três letras) da árvore de configurações do sistema (mid, syn, pad, seq e smp são os grupos). Os valores de cada configuração estão no conteúdo de sistema.",
     "when": "Aparecem ao abrir as configurações com [SHIFT] + [ERASE] e navegar com [-], [+] e [ENTER].",
     "sources": [
       {

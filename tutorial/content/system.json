@@ -1219,7 +1219,7 @@
     },
     {
       "id": "error-codes",
-      "title": "Códigos de erro E.01 a E.12",
+      "title": "Códigos de erro do visor",
       "body": "Se o visor mostrar um código de erro, veja a tabela:\n- E.01: erro de SRAM. A unidade precisa de reparo.\n- E.02: erro de flash. A unidade precisa de reparo.\n- E.03: erro de codec. A unidade precisa de reparo.\n- E.05: erro de sample_fs (sistema de arquivos dos samples). A flash precisa ser formatada.\n- E.10: LFS INVALID. A flash precisa ser formatada.\n- E.11: LFS CORRUPT. A flash precisa ser formatada.\n- E.12: OTHER LFS ERROR (outro erro de LFS). A flash precisa ser formatada.\nO guia não lista E.04 e E.06 a E.09. Se o erro for de sistema de arquivos (E.05, E.10, E.11, E.12), desligue o aparelho, segure [SHIFT] + [ERASE] e ligue de novo. Isso formata a memória, APAGA todos os sons e ajuda o aparelho a ligar de novo, removendo os arquivos que causavam o problema. Mantenha o OS atualizado, porque a Teenage Engineering sempre corrige bugs que podem causar esses erros.",
       "comboIds": [
         "format-drive"
