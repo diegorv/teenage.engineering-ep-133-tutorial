@@ -4140,7 +4140,7 @@
     "id": "atualizar-sistema",
     "group": "computador",
     "title": "Como atualizo o sistema do K.O. II?",
-    "summary": "Pelo update utility, um app web da Teenage Engineering. O guia só diz para usá-lo; os passos vêm do próprio app.",
+    "summary": "Pelo update utility, um app web da Teenage Engineering. O guia só diz para usá-lo; os passos vêm do próprio app. Na seção sync connections, o guia diz que a USB também serve para atualizar o firmware. Os conselhos de precaução são nossos.",
     "steps": [
       {
         "text": "Ligue o K.O. II ao computador com um cabo USB-C na porta [USB].",
@@ -4164,7 +4164,7 @@
         "controls": []
       },
       {
-        "text": "Espere sem desconectar o cabo até aparecer has been successfully updated.",
+        "text": "Espere sem desconectar o cabo (esse conselho é nosso) até aparecer has been successfully updated.",
         "controls": []
       }
     ],
@@ -4178,6 +4178,10 @@
       {
         "page": "apps",
         "anchor": "update-utility"
+      },
+      {
+        "page": "hardware-overview",
+        "anchor": "1.3-sync-connections"
       }
     ],
     "provenance": "app"

@@ -682,7 +682,7 @@
     },
     {
       "id": "atualizar-firmware",
-      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB, com o update utility: abra teenage.engineering/apps/update no computador. Ele mostra version … is available quando há uma versão nova. Clique para atualizar, confirme no próprio K.O. II quando o app pedir e espere, sem desconectar o cabo, até aparecer has been successfully updated.",
+      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB, com o update utility: abra teenage.engineering/apps/update no computador. Ele mostra version … is available quando há uma versão nova. Clique para atualizar, confirme no próprio K.O. II quando o app pedir e espere até aparecer has been successfully updated. Nesse tempo, não desconecte o cabo: esse conselho é nosso.",
       "controls": [],
       "tip": "Por precaução, faça o backup completo antes de atualizar. No Windows, se a atualização não funcionar, o app mostra o link windows setup guide com instruções.",
       "sources": [
@@ -693,6 +693,10 @@
         {
           "page": "apps",
           "anchor": "update-utility"
+        },
+        {
+          "page": "hardware-overview",
+          "anchor": "1.3-sync-connections"
         }
       ],
       "provenance": "app"
