@@ -526,6 +526,12 @@
           "intent": "turn"
         }
       ],
+      "expect": {
+        "text": "O número do andamento muda no visor enquanto você gira. No desenho do guia ele mostra 120.",
+        "icons": [
+          "icon.mode-tempo"
+        ]
+      },
       "tip": "Para o primeiro beat, um andamento tranquilo, perto de 90 a 100 BPM, facilita tocar no tempo. Esta é só uma sugestão nossa.",
       "sources": [
         {
@@ -544,6 +550,13 @@
           "intent": "turn"
         }
       ],
+      "expect": {
+        "display": "MET",
+        "text": "O visor mostra MET, o volume do metrônomo de gravação.",
+        "icons": [
+          "icon.mode-tempo"
+        ]
+      },
       "sources": [
         {
           "page": "modes",
@@ -721,6 +734,12 @@
           "intent": "press"
         }
       ],
+      "expect": {
+        "text": "No desenho do guia, MAIN fica aceso e o visor mostra uma posição do beat (1.1.4).",
+        "icons": [
+          "icon.mode-main"
+        ]
+      },
       "tip": "Se apertasse [RECORD] em vez de [PLAY], o beat continuaria tocando, mas sem gravar.",
       "sources": [
         {

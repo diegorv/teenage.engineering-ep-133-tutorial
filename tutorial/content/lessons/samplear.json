@@ -323,6 +323,12 @@
           "intent": "press"
         }
       ],
+      "expect": {
+        "text": "O ícone de sample (uma onda sonora vermelha) continua aceso. O guia não mostra outra mudança no visor.",
+        "icons": [
+          "icon.sample-mode"
+        ]
+      },
       "sources": [
         {
           "page": "functions",

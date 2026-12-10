@@ -314,6 +314,13 @@
           "intent": "turn"
         }
       ],
+      "expect": {
+        "text": "O visor continua em SOUND com o ícone TRIM. No desenho do guia, os pontos de início (X) e de fim (Y) aparecem com valores como 0.42 e 3.88.",
+        "icons": [
+          "icon.mode-sound",
+          "icon.sound-edit-trim"
+        ]
+      },
       "tip": "Segure [SHIFT] enquanto gira para um ajuste mais fino.",
       "sources": [
         {
@@ -336,6 +343,13 @@
           "intent": "turn"
         }
       ],
+      "expect": {
+        "text": "O visor continua em SOUND com o ícone TRIM.",
+        "icons": [
+          "icon.mode-sound",
+          "icon.sound-edit-trim"
+        ]
+      },
       "sources": [
         {
           "page": "modes",
@@ -357,6 +371,14 @@
           "intent": "hold"
         }
       ],
+      "expect": {
+        "display": "CRP",
+        "text": "Se você fizer o crop, o visor mostra TRI e, ao lado, CRP.",
+        "icons": [
+          "icon.mode-sound",
+          "icon.sound-edit-trim"
+        ]
+      },
       "warning": "O crop é permanente: o trecho cortado some do arquivo e não há como desfazer. Na dúvida, não segure [SHIFT] e [SOUND] na página trim.",
       "tip": "Dedução nossa: para salvar outras edições sem cortar nada, volte antes para uma página diferente de trim.",
       "sources": [
@@ -507,6 +529,12 @@
           "intent": "plug"
         }
       ],
+      "expect": {
+        "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado.",
+        "icons": [
+          "icon.usb-midi"
+        ]
+      },
       "tip": "Pela mesma USB o K.O. II também funciona como dispositivo MIDI e como placa de áudio.",
       "sources": [
         {
@@ -517,6 +545,11 @@
         {
           "page": "functions",
           "anchor": "10.2-sample-tool"
+        },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Legenda do ícone USB MIDI no mapa de ícones (68b18e6515c8d9516a4fa88e): aceso com o USB conectado."
         }
       ],
       "provenance": "guide"

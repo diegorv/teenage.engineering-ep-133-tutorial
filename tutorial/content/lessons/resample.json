@@ -153,6 +153,12 @@
           "intent": "press"
         }
       ],
+      "expect": {
+        "text": "Os botões acendem e os LEDs piscam: é o aviso de que você está no modo de sample. O ícone de sample (uma onda sonora vermelha) acende.",
+        "icons": [
+          "icon.sample-mode"
+        ]
+      },
       "sources": [
         {
           "page": "how-to",

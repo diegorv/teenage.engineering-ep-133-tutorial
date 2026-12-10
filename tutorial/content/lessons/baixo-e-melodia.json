@@ -355,6 +355,13 @@
           ]
         }
       ],
+      "expect": {
+        "text": "No desenho do guia, o visor mostra MAIN, o ícone KEYS MODE e C 4: a nota C (dó) e, pelo que deduzimos, a oitava.",
+        "icons": [
+          "icon.mode-main",
+          "icon.keys-mode"
+        ]
+      },
       "tip": "Passando da oitava mais alta, as notas da mesma oitava se repetem, para você continuar tocando.",
       "sources": [
         {
@@ -637,6 +644,13 @@
           "intent": "press"
         }
       ],
+      "expect": {
+        "text": "No desenho do guia, o visor mostra MAIN, o ícone KEYS MODE e C 4: a nota C (dó) e, pelo que deduzimos, a oitava.",
+        "icons": [
+          "icon.mode-main",
+          "icon.keys-mode"
+        ]
+      },
       "sources": [
         {
           "page": "play-and-record",
