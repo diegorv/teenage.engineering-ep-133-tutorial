@@ -129,6 +129,8 @@ export interface ModeItem {
   title: string;
   text: string;
   comboIds: string[];
+  /** What the guide's drawing for this action shows on the display. */
+  screen?: ExpectedScreen;
 }
 
 /** One row of a mode's quick map: what a control does there, backed by a combo. */

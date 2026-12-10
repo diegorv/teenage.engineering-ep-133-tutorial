@@ -84,6 +84,24 @@ export function Modos({ focus }: { focus?: string }) {
             <p className="mt-1 text-sm leading-relaxed">
               <Rich text={it.text} />
             </p>
+            {it.screen && (
+              <div className="mt-2 rounded-md bg-te-ink p-3 text-sm text-white">
+                <p className="text-xs uppercase tracking-wider text-white/50">No visor</p>
+                {it.screen.display && (
+                  <p className="my-1 font-[TenSegTeen] text-3xl tracking-wider" aria-label={`visor: ${it.screen.display}`}>
+                    {it.screen.display}
+                  </p>
+                )}
+                <p>
+                  <Rich text={it.screen.text} />
+                </p>
+                {(it.screen.icons ?? []).length > 0 && (
+                  <p className="mt-1 text-xs text-white/70">
+                    Ícones acesos: {it.screen.icons!.map((id) => content.screen.find((x) => x.id === id)?.name ?? id).join(", ")}
+                  </p>
+                )}
+              </div>
+            )}
             {it.comboIds.length > 0 && (
               <ul className="mt-2 space-y-2">
                 {it.comboIds.map((id) => {

@@ -168,6 +168,16 @@ describe("validateContent", () => {
     expect(errors).toContain("quiz q6: needs either a comboId or a conceptId with choices");
   });
 
+  it("checks the screen of a mode item", () => {
+    const c = valid();
+    c.modes[0].items[0].screen = { display: "S.01", icons: ["icon.rec"], text: "o visor mostra a scene" };
+    expect(validateContent(c, anchors)).toEqual([]);
+    c.modes[0].items[0].screen = { icons: ["icon.missing-mode"], text: "[NOPE]" };
+    const errors = validateContent(c, anchors).join("\n");
+    expect(errors).toContain("mode main: unknown screen item icon.missing-mode");
+    expect(errors).toContain("NOPE");
+  });
+
   it("checks the quick map of a mode", () => {
     const c = valid();
     c.modes[0].quickMap = [{ label: "X", comboId: "commit", text: "faz [MAIN]" }];

@@ -78,8 +78,9 @@ export function validateContent(c: Content, anchors: Record<string, Set<string>>
     keys(w, x.enter);
     rich(w, x.summary);
     for (const it of x.items) {
-      rich(w, it.title, it.text);
+      rich(w, it.title, it.text, it.screen?.text);
       it.comboIds.forEach((id) => combo(w, id));
+      for (const icon of it.screen?.icons ?? []) if (!screenIds.has(icon)) errors.push(`${w}: unknown screen item ${icon}`);
     }
     for (const r of x.quickMap ?? []) {
       if (!r.label) errors.push(`${w} quick map: empty label`);

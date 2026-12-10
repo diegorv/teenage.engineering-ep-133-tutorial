@@ -105,28 +105,58 @@
         "comboIds": [
           "main-select-scene-step",
           "main-select-scene-number"
-        ]
+        ],
+        "screen": {
+          "display": "S.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra a scene: S e o número, de S.01 a S.99."
+        }
       },
       {
         "title": "Escolher o pattern",
         "text": "Segure um grupo, de [A] a [D], e aperte [-] ou [+], ou digite o número nos pads. Segurando vários grupos ao mesmo tempo, você muda o pattern de todos eles de uma vez.",
         "comboIds": [
           "main-select-pattern"
-        ]
+        ],
+        "screen": {
+          "display": "A.01",
+          "icons": [
+            "icon.mode-main",
+            "icon.numpad-active"
+          ],
+          "text": "O visor mostra o pattern: a letra do grupo e o número, como A.01."
+        }
       },
       {
         "title": "Novo pattern",
         "text": "Aperte [SHIFT] + [A] para ir ao próximo pattern vazio disponível.",
         "comboIds": [
           "main-new-pattern"
-        ]
+        ],
+        "screen": {
+          "display": "A.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "O visor mostra o pattern vazio encontrado; o desenho do guia mostra A.02."
+        }
       },
       {
         "title": "Dar commit",
         "text": "Aperte [SHIFT] + [MAIN] para dar commit. Isso duplica a scene atual, e você guarda a ideia e segue para a próxima sem sobrescrever a anterior.",
         "comboIds": [
           "commit"
-        ]
+        ],
+        "screen": {
+          "display": "S.02",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "O visor mostra a scene nova; o desenho do guia mostra S.02."
+        }
       },
       {
         "title": "Entrada de áudio e envio de FX",
@@ -296,7 +326,14 @@
         "text": "Como alternativa, segure [SOUND] e digite o número do som nos pads. Digitar o número carrega o som do zero: os ajustes do pad voltam ao padrão. Já navegar com [-] e [+] e voltar ao som original mantém os ajustes (OS 2.0.2).",
         "comboIds": [
           "sound-enter-number"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-sound",
+            "icon.numpad-active"
+          ],
+          "text": "SOUND e o ícone NUMPAD ACTIVE (a mão) acendem enquanto você digita."
+        }
       },
       {
         "title": "Ver o nome do sample",
@@ -311,7 +348,14 @@
         "comboIds": [
           "sound-amp",
           "sound-pitch"
-        ]
+        ],
+        "screen": {
+          "display": "AMP",
+          "icons": [
+            "icon.mode-sound"
+          ],
+          "text": "Girando [X] o visor mostra AMP; girando [Y], PTC."
+        }
       },
       {
         "title": "Pular de dez em dez",
@@ -397,28 +441,58 @@
         "comboIds": [
           "sound-edit-enter",
           "sound-edit-change-page"
-        ]
+        ],
+        "screen": {
+          "display": "SND",
+          "icons": [
+            "icon.mode-sound"
+          ],
+          "text": "O visor abre em SND. Com [-] e [+] ele passa por SND, TRI, ENV, TIM, MID e GRP."
+        }
       },
       {
         "title": "Salvar as edições",
         "text": "Segure [SHIFT] + [SOUND] por dois segundos para salvar o que você editou no som atual. Isso também funciona durante a reprodução.",
         "comboIds": [
           "sound-edit-save"
-        ]
+        ],
+        "screen": {
+          "display": "SAV",
+          "icons": [
+            "icon.mode-sound"
+          ],
+          "text": "O visor mostra SAV quando as edições são salvas."
+        }
       },
       {
         "title": "Página sound: modo de tocar",
         "text": "Gire [X] para escolher o modo de tocar: oneshot (monofônico, toca o sample inteiro, um por vez), key (polifônico, várias notas do mesmo sample ao mesmo tempo) ou legato (monofônico; ao trocar de nota segurando, continua do ponto onde estava).",
         "comboIds": [
           "sound-edit-play-mode"
-        ]
+        ],
+        "screen": {
+          "display": "ONE",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-sound"
+          ],
+          "text": "O visor mostra ONE, KEY ou LEG, conforme o modo escolhido."
+        }
       },
       {
         "title": "Página sound: pan",
         "text": "Gire [Y] para o pan, que decide se o som sai pela esquerda, pela direita ou pelo centro.",
         "comboIds": [
           "sound-edit-pan"
-        ]
+        ],
+        "screen": {
+          "display": "PAN",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-sound"
+          ],
+          "text": "O visor mostra PAN."
+        }
       },
       {
         "title": "Página trim: início e comprimento",
@@ -426,7 +500,15 @@
         "comboIds": [
           "trim-start",
           "trim-length"
-        ]
+        ],
+        "screen": {
+          "display": "TRI",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-trim"
+          ],
+          "text": "O visor mostra TRI. No desenho do guia, os pontos de início (X) e fim (Y) aparecem com valores como 0.42 e 3.88."
+        }
       },
       {
         "title": "Página trim: ajuste fino",
@@ -440,7 +522,15 @@
         "text": "Segure [SHIFT] + [SOUND] na página trim para salvar os pontos de corte no próprio sample. Isso sobrescreve o arquivo e não tem como desfazer.",
         "comboIds": [
           "trim-crop"
-        ]
+        ],
+        "screen": {
+          "display": "CRP",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-trim"
+          ],
+          "text": "O visor mostra TRI e, ao lado, CRP."
+        }
       },
       {
         "title": "Página envelope",
@@ -448,14 +538,30 @@
         "comboIds": [
           "envelope-attack",
           "envelope-release"
-        ]
+        ],
+        "screen": {
+          "display": "ENV",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-envelope"
+          ],
+          "text": "O visor mostra ENV."
+        }
       },
       {
         "title": "Página time: esticar no andamento",
         "text": "A página time ajusta o sample ao andamento do projeto. Gire [X] para escolher o modo: BPM estica o sample até o andamento do projeto (você informa o BPM do sample), BAR encaixa o sample em 1, 2 ou mais compassos, e rev toca o sample de trás para frente.",
         "comboIds": [
           "time-stretch-mode"
-        ]
+        ],
+        "screen": {
+          "display": "TIM",
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-time"
+          ],
+          "text": "O visor mostra TIM. Girando [X], ele mostra o modo: BPM, BAR ou REV."
+        }
       },
       {
         "title": "Página time: tempo ou tamanho do sample",
@@ -463,7 +569,14 @@
         "comboIds": [
           "time-sample-tempo",
           "tempo-match-listen"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-sound",
+            "icon.sound-edit-time"
+          ],
+          "text": "Girando [Y], o visor mostra o andamento ou o tamanho do sample; o desenho do guia mostra 120."
+        }
       },
       {
         "title": "Página midi: canal e nota raiz",
@@ -471,7 +584,14 @@
         "comboIds": [
           "midi-channel-knob",
           "midi-root-note-knob"
-        ]
+        ],
+        "screen": {
+          "display": "MID",
+          "icons": [
+            "icon.mode-sound"
+          ],
+          "text": "O visor mostra MID. Girando [X], aparece o canal (Ch. e o número); girando [Y], a nota raiz (C 4 no desenho do guia)."
+        }
       },
       {
         "title": "Pad vazio só para MIDI",
@@ -485,7 +605,15 @@
         "text": "Um mute group junta sons que não devem tocar juntos: só o último som apertado toca e corta os anteriores. Se nenhum pad estiver selecionado, todos piscam; aperte um pad para colocá-lo no grupo, e ele acende.",
         "comboIds": [
           "mute-group-add-pad"
-        ]
+        ],
+        "screen": {
+          "display": "GRP",
+          "icons": [
+            "icon.mode-sound",
+            "icon.mute"
+          ],
+          "text": "O visor mostra GRP e o ícone MUTE acende."
+        }
       }
     ],
     "sources": [
@@ -598,14 +726,27 @@
         "text": "Gire [X] para mudar o BPM. O knob cobre de 60 a 180 BPM.",
         "comboIds": [
           "tempo-bpm-knob"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-tempo"
+          ],
+          "text": "TEMPO acende e o visor mostra o BPM; o desenho do guia mostra 120."
+        }
       },
       {
         "title": "Digitar o BPM",
         "text": "Segure [TEMPO] e digite o valor nos pads, de 40 a 399 BPM. Use [.] para decimais, por exemplo 120.51.",
         "comboIds": [
           "tempo-type-bpm"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-tempo",
+            "icon.numpad-active"
+          ],
+          "text": "TEMPO e o ícone NUMPAD ACTIVE (a mão) acendem enquanto você digita."
+        }
       },
       {
         "title": "Volume do metrônomo",
@@ -613,7 +754,14 @@
         "comboIds": [
           "tempo-metronome-volume",
           "metronome-setting-path"
-        ]
+        ],
+        "screen": {
+          "display": "MET",
+          "icons": [
+            "icon.mode-tempo"
+          ],
+          "text": "O visor mostra MET."
+        }
       },
       {
         "title": "Fórmula de compasso",
@@ -621,14 +769,27 @@
         "comboIds": [
           "time-signature-enter",
           "time-signature-knobs"
-        ]
+        ],
+        "screen": {
+          "display": "4/4",
+          "icons": [
+            "icon.metronome"
+          ],
+          "text": "O visor mostra a fórmula de compasso, como 4/4, com o ícone do metrônomo."
+        }
       },
       {
         "title": "Descobrir o andamento de um áudio",
         "text": "Segure [SAMPLE] + [TEMPO] para o K.O. II ouvir o áudio que entra pela [INPUT] ou pelo [MIC]. Ele detecta o andamento, mostra no visor e ajusta o andamento do projeto.",
         "comboIds": [
           "tempo-match-listen"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.sample-mode"
+          ],
+          "text": "O ícone SAMPLE MODE acende e o visor fica só com os pontos enquanto o aparelho escuta."
+        }
       }
     ],
     "sources": [
@@ -1510,7 +1671,14 @@
         "text": "Sem escolher nada, o [SLIDER] controla o volume (level) do grupo atual.",
         "comboIds": [
           "fader-default-level"
-        ]
+        ],
+        "screen": {
+          "display": "LEV",
+          "icons": [
+            "icon.mode-main"
+          ],
+          "text": "O visor mostra LEV, o nível."
+        }
       },
       {
         "title": "Escolher o que o fader controla",
@@ -1596,7 +1764,14 @@
         "text": "Aperte [SHIFT] + [B] para desfazer. O guarda-chuva acende no visor quando há algo a desfazer.",
         "comboIds": [
           "undo"
-        ]
+        ],
+        "screen": {
+          "icons": [
+            "icon.mode-main",
+            "icon.umbrella"
+          ],
+          "text": "O guarda-chuva acende quando existe algo para desfazer."
+        }
       },
       {
         "title": "Copiar um compasso ou pattern",
@@ -1604,14 +1779,30 @@
         "comboIds": [
           "copy-bar",
           "copy-pattern"
-        ]
+        ],
+        "screen": {
+          "display": "BAR",
+          "icons": [
+            "icon.mode-main",
+            "icon.copy"
+          ],
+          "text": "O ícone COPY acende e o visor mostra BAR (um toque) ou PTN (dois toques)."
+        }
       },
       {
         "title": "Colar",
         "text": "Aperte [SHIFT] + [D] para colar.",
         "comboIds": [
           "paste"
-        ]
+        ],
+        "screen": {
+          "display": "BAR",
+          "icons": [
+            "icon.mode-main",
+            "icon.paste"
+          ],
+          "text": "O ícone PASTE acende e o visor mostra BAR ou PTN."
+        }
       },
       {
         "title": "Andar pelos compassos",
