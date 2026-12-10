@@ -471,7 +471,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Sampling de mãos livres: segure [SHIFT] e aperte um [PAD]. O KO II segura o pad por você e a gravação continua até você parar (veja sample-stop-hands-free). Com a fonte RSP, dá para trocar de grupo depois de ativar, para samplear sons de outro grupo. Segundo o cheat sheet, só o pad de destino pisca e o visor pisca 0.0 até o som passar do limiar; aí a gravação começa e o visor conta os segundos.",
+    "action": "Sampling de mãos livres: segure [SHIFT] e aperte um [PAD]. O K.O. II segura o pad por você e a gravação continua até você parar: aperte [SAMPLE] enquanto grava. Com a fonte RSP, dá para trocar de grupo depois de ativar, para samplear sons de outro grupo. Segundo o cheat sheet, só o pad de destino pisca e o visor pisca 0.0 até o som passar do limiar; aí a gravação começa e o visor conta os segundos.",
     "category": "sample",
     "os": "2.0",
     "sources": [
@@ -510,7 +510,7 @@
       }
     ],
     "context": "No modo SAMPLE, com a fonte resample (RSP)",
-    "action": "Ative o sampling de mãos livres ([SHIFT] + [PAD]) e aperte [PLAY]: o KO II samplea o comprimento do pattern selecionado. Dica do guia: com o pattern tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. O guia não diz se a fonte RSP é escolhida sozinha.",
+    "action": "Ative o sampling de mãos livres ([SHIFT] + [PAD]) e aperte [PLAY]: o K.O. II samplea o comprimento do pattern selecionado. Dica do guia: com o pattern tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. O guia não diz se a fonte RSP é escolhida sozinha.",
     "category": "sample",
     "os": "2.0",
     "sources": [
@@ -707,7 +707,7 @@
         "intent": "hold"
       }
     ],
-    "context": "No modo SAMPLE, com o KO II ligado por USB-C a um computador ou celular (host de áudio USB)",
+    "context": "No modo SAMPLE, com o K.O. II ligado por USB-C a um computador ou celular (host de áudio USB)",
     "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar usb, e segure um [PAD] para samplear o áudio que vem do computador ou do celular. No microfone, o guia diz que a gravação para quando você solta; para USB, supomos o mesmo (dedução nossa). No computador, escolha o ko2 como saída de áudio antes.",
     "category": "sample",
     "os": "2.5",
@@ -2476,7 +2476,7 @@
       }
     ],
     "context": "No modo MAIN, com o aparelho parado",
-    "action": "Avança e volta pelos passos do pattern. O KO II sequencia passo a passo. Desde o OS 2.0, [-] e [+] andam de passo em passo também a partir do compasso 10; aí o visor mostra os passos no formato TIC.",
+    "action": "Avança e volta pelos passos do pattern. O K.O. II sequencia passo a passo. Desde o OS 2.0, [-] e [+] andam de passo em passo também a partir do compasso 10; aí o visor mostra os passos no formato TIC.",
     "category": "sequencer",
     "os": "2.0",
     "sources": [
