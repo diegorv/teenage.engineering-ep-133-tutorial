@@ -819,7 +819,7 @@
           "icon.play"
         ]
       },
-      "warning": "Isso apaga notas gravadas. Se apagar demais, o passo seguinte mostra como desfazer.",
+      "warning": "Isso apaga notas gravadas. Se apagar demais, daqui a dois passos você aprende a desfazer.",
       "tip": "Para apagar de uma vez todas as notas de um pad, com o beat parado: segure [ERASE] e o pad até TRK piscar no visor.",
       "sources": [
         {
