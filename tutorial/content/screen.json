@@ -243,9 +243,15 @@
         "page": "screen",
         "anchor": "3.1-icon-map",
         "note": "Legenda lida na imagem do mapa de ícones (68b18e6515c8d9516a4fa88e); os nomes e textos do mapa existem só como imagem."
+      },
+      {
+        "page": "modes",
+        "anchor": "8.2.6-mute-group",
+        "note": "Desenhos 655678c310a83aaf4eeecded e 655678c310a83aaf4eeecde8: MUTE aceso na página GRP."
       }
     ],
-    "provenance": "guide-image"
+    "provenance": "guide-image",
+    "conflictNote": "O mapa de ícones (screen 3.1) diz que MUTE indica dois ou mais pads num mute group, ou um grupo mudo. Já os dois desenhos de modes 8.2.6 mostram MUTE aceso na página GRP, sem nenhum pad e com um pad só. O guia não explica a diferença. Este item traz a legenda do mapa; só o aparelho confirma quando o ícone acende."
   },
   {
     "id": "icon.fader-value-high",

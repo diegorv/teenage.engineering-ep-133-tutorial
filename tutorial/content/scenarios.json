@@ -2084,7 +2084,11 @@
         ],
         "expect": {
           "display": "GRP",
-          "text": "Página mute group do SOUND EDIT."
+          "text": "Página mute group do SOUND EDIT. Nos desenhos do guia, o ícone MUTE já aparece aceso aqui.",
+          "icons": [
+            "icon.mode-sound",
+            "icon.mute"
+          ]
         }
       },
       {
@@ -2096,7 +2100,7 @@
           }
         ],
         "expect": {
-          "text": "Com dois ou mais pads no mute group, o ícone MUTE acende.",
+          "text": "Pelo mapa de ícones, MUTE indica dois ou mais pads no mute group.",
           "icons": [
             "icon.mute"
           ]
@@ -2132,7 +2136,8 @@
         "note": "Ícone MUTE e a letra GRP da página, lidos nos desenhos do guia."
       }
     ],
-    "provenance": "guide"
+    "provenance": "guide",
+    "conflictNote": "O mapa de ícones (screen 3.1) diz que MUTE indica dois ou mais pads num mute group, ou um grupo mudo. Já os dois desenhos de modes 8.2.6 mostram MUTE aceso na página GRP, sem nenhum pad e com um pad só. O guia não explica a diferença. Este item mostra o ícone aceso na página, como nos desenhos, e cita a legenda do mapa; só o aparelho confirma quando ele acende."
   },
   {
     "id": "loop",
