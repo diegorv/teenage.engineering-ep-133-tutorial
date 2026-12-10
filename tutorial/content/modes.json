@@ -1170,7 +1170,8 @@
     "sources": [
       {
         "page": "functions",
-        "anchor": "10.3-chop"
+        "anchor": "10.3-chop",
+        "note": "O visor Cho e o ícone da tesoura aparecem no desenho 65578537465b920b145a4ca0 (SHIFT + SAMPLE); o texto do guia não escreve a palavra Cho."
       },
       {
         "page": "whats-new",
