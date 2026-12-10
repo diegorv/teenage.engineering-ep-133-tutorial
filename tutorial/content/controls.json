@@ -547,22 +547,26 @@
       {
         "context": "no modo SAMPLE",
         "action": "Aperte [SAMPLE], segure um pad e cante, grite ou toque algo perto do microfone. Solte o pad para parar.",
-        "comboId": "sample-hold-pad-record"
+        "comboId": "sample-hold-pad-record",
+        "provenance": "guide"
       },
       {
         "context": "no modo SAMPLE",
         "action": "Escolha o microfone (mic) como fonte com [-] e [+]; mic é a primeira opção da lista de fontes.",
-        "comboId": "sample-source-select"
+        "comboId": "sample-source-select",
+        "provenance": "guide"
       },
       {
         "context": "no modo SAMPLE",
         "action": "Gire [X] para o nível de entrada e [Y] para o limiar (threshold): a gravação só começa quando o som passa desse ponto.",
-        "comboId": "sample-input-level"
+        "comboId": "sample-input-level",
+        "provenance": "guide"
       },
       {
         "context": "segurando [SAMPLE] + [TEMPO]",
         "action": "O aparelho ouve o som que entra pelo microfone (ou pela [INPUT]), descobre o andamento e ajusta o do projeto.",
-        "comboId": "tempo-match-listen"
+        "comboId": "tempo-match-listen",
+        "provenance": "guide"
       },
       {
         "context": "no visor",
