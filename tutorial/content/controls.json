@@ -371,7 +371,7 @@
       },
       {
         "context": "samplear do computador",
-        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação para quando você solta.",
+        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboId": "sample-usb-source"
       },
       {
@@ -429,6 +429,11 @@
         "page": "system",
         "anchor": null,
         "note": "A tabela de códigos de configuração fica no topo da página system, sem id próprio."
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "step 12: o exemplo é com microfone ou entrada de linha"
       }
     ],
     "provenance": "guide"
@@ -4558,7 +4563,7 @@
       },
       {
         "context": "fonte USB",
-        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação para quando você solta.",
+        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboId": "sample-usb-source"
       },
       {

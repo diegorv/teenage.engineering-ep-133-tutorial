@@ -1471,7 +1471,7 @@
         }
       },
       {
-        "text": "Toque o som no computador e segure um pad para gravar. Quando você solta, a gravação para.",
+        "text": "Toque o som no computador e segure um pad para gravar. Ao soltar, a gravação deve parar (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "controls": [
           {
             "control": "PAD_ANY",
@@ -1489,7 +1489,7 @@
         ]
       }
     ],
-    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz que a gravação dura enquanto o pad fica segurado e para quando você solta. Seguimos 10.1, que descreve o gesto em detalhe.",
+    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz “press and hold a pad” para gravar, então seguimos o gesto de segurar. Que a gravação para quando você solta vem do get-started 7.1, escrito para microfone e entrada de linha; para USB, isso é dedução nossa.",
     "comboIds": [
       "sample-usb-source",
       "sample-hold-pad-record",
@@ -1507,6 +1507,11 @@
       {
         "page": "functions",
         "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "step 12: o exemplo é com microfone ou entrada de linha"
       }
     ],
     "provenance": "guide"

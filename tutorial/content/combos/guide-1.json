@@ -703,10 +703,10 @@
       }
     ],
     "context": "No modo SAMPLE, com o KO II ligado por USB-C a um computador ou celular (host de áudio USB)",
-    "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar usb, e segure um [PAD] para samplear o áudio que vem do computador ou do celular. A gravação para quando você solta o pad. No computador, escolha o KO II como saída de áudio antes.",
+    "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar usb, e segure um [PAD] para samplear o áudio que vem do computador ou do celular. No microfone, o guia diz que a gravação para quando você solta; para USB, supomos o mesmo (dedução nossa). No computador, escolha o KO II como saída de áudio antes.",
     "category": "sample",
     "os": "2.5",
-    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz que a gravação dura enquanto o pad fica segurado e para quando você solta. Seguimos 10.1, que descreve o gesto em detalhe.",
+    "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz “press and hold a pad” para gravar, então seguimos o gesto de segurar. Que a gravação para quando você solta vem do get-started 7.1, escrito para microfone e entrada de linha; para USB, isso é dedução nossa.",
     "sources": [
       {
         "page": "how-to",
@@ -719,6 +719,11 @@
       {
         "page": "functions",
         "anchor": "10.1-sample"
+      },
+      {
+        "page": "get-started",
+        "anchor": "7.1-make-a-beat-from-scratch",
+        "note": "step 12: o exemplo é com microfone ou entrada de linha"
       }
     ],
     "provenance": "guide",
