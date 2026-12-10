@@ -2583,7 +2583,7 @@
       },
       {
         "title": "Sync e MIDI clock",
-        "text": "Em syn (sync), escolha in ou out e depois 8, 16 ou 24 (códigos 200 a 202 para in e 210 a 212 para out). Em MIDI, Clock, escolha off, in ou out (códigos 100 a 102).",
+        "text": "Em syn (sync), escolha in ou out e depois 8, 16 ou 24 (códigos 200 a 202 para in e 210 a 212 para out). Em mid (MIDI), clk (clock), escolha off, in ou out (códigos 100 a 102).",
         "comboIds": [
           "sync-setting-path",
           "midi-clock-setting-path"

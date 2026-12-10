@@ -5320,17 +5320,17 @@
       },
       {
         "context": "caminho de configurações",
-        "action": "Metrônomo: sequencer, met, on/rec/cnt (códigos 400 a 402).",
+        "action": "Metrônomo: seq (sequencer), met, on/rec/cnt (códigos 400 a 402).",
         "comboId": "metronome-setting-path"
       },
       {
         "context": "caminho de configurações",
-        "action": "Sync: sync, in ou out, 8/16/24 (códigos 200 a 212).",
+        "action": "Sync: syn (sync), in ou out, 8/16/24 (códigos 200 a 202 para in e 210 a 212 para out).",
         "comboId": "sync-setting-path"
       },
       {
         "context": "caminho de configurações",
-        "action": "Clock MIDI: MIDI, clock, off/in/out (códigos 100 a 102).",
+        "action": "Clock MIDI: mid (MIDI), clk (clock), off/in/out (códigos 100 a 102).",
         "comboId": "midi-clock-setting-path"
       },
       {
