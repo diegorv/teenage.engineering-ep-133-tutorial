@@ -4227,7 +4227,7 @@
         ]
       },
       {
-        "text": "No computador, abra teenage.engineering/apps/update e permita o acesso MIDI se o navegador pedir: o app avisa que precisa de web MIDI para funcionar.",
+        "text": "No computador, abra teenage.engineering/apps/update e permita o acesso MIDI se o navegador pedir: o app avisa que precisa de web MIDI para funcionar. Se o navegador não tiver web MIDI, o app pede um compatível: brave, chrome ou edge. Num Mac com Chrome 152, o app pode mostrar o aviso chrome 152 introduced a bug in web midi e sugerir atualizar o Google Chrome (antes de 10/09/2026 sugeria o Chrome beta).",
         "controls": []
       },
       {
