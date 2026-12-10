@@ -295,7 +295,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Segure um [PAD] para gravar um sample nele. Quando você solta, a gravação para. Depois de gravado, o pad para de piscar e fica aceso. Desde o OS 2.0.2, o sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Segundo o cheat sheet, gravar num pad que já tem som troca o som do pad: o sample antigo continua na biblioteca, e as notas já gravadas nesse pad passam a tocar a gravação nova.",
+    "action": "Segure um [PAD] para gravar um sample nele. Quando você solta, a gravação para. Depois de gravado, o pad para de piscar e fica aceso. Desde o OS 2.0.2, o sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Gravar num pad que já tem som não apaga o sample antigo: o guia diz que um sample só é apagado quando você o remove no menu SOUND, então ele continua na biblioteca. Segundo o cheat sheet, o pad passa a ter o som novo, e as notas já gravadas nesse pad passam a tocar a gravação nova.",
     "category": "sample",
     "sources": [
       {

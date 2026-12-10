@@ -855,7 +855,7 @@
       },
       {
         "title": "Gravar num pad",
-        "text": "Segure um pad para gravar; ao soltar, a gravação para. O pad deixa de piscar e fica aceso, mostrando que tem um sample. Aperte o pad de novo para ouvir. O sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Segundo o cheat sheet, só os pads sem som piscam ao entrar no SAMPLE; gravar num pad que já tem som troca o som dele, o sample antigo continua na biblioteca e as notas já gravadas nesse pad passam a tocar a gravação nova.",
+        "text": "Segure um pad para gravar; ao soltar, a gravação para. O pad deixa de piscar e fica aceso, mostrando que tem um sample. Aperte o pad de novo para ouvir. O sample novo não herda os ajustes (como pan e pitch) que o pad tinha antes. Segundo o cheat sheet, só os pads sem som piscam ao entrar no SAMPLE. Gravar num pad que já tem som não apaga o sample antigo: o guia diz que um sample só é apagado quando você o remove no menu SOUND, então ele continua na biblioteca. Segundo o cheat sheet, o pad passa a tocar a gravação nova, inclusive nas notas já gravadas.",
         "comboIds": [
           "sample-hold-pad-record",
           "sample-audition-pad"

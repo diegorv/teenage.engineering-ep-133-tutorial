@@ -103,7 +103,7 @@
           "icon.group-d"
         ]
       },
-      "tip": "Olhe o visor: com o ícone KEYS MODE aceso, os pads tocam como teclado (o mesmo som em notas diferentes), e não um som por pad. O guia não diz se o modo KEYS continua depois de trocar de grupo. Se o grupo D já tiver sons, grave num pad que ainda não toca nada. O guia não explica o que acontece quando você grava por cima. Segundo o cheat sheet, o sample antigo continua na biblioteca, mas o pad passa a tocar a gravação nova, inclusive nas notas que já estavam gravadas nele.",
+      "tip": "Olhe o visor: com o ícone KEYS MODE aceso, os pads tocam como teclado (o mesmo som em notas diferentes), e não um som por pad. O guia não diz se o modo KEYS continua depois de trocar de grupo. Se o grupo D já tiver sons, grave num pad que ainda não toca nada. Gravar por cima não apaga o sample antigo: o guia diz que um sample só é apagado quando você o remove no menu SOUND, então ele continua na biblioteca. Segundo o cheat sheet, o pad passa a tocar a gravação nova, inclusive nas notas que já estavam gravadas nele.",
       "sources": [
         {
           "page": "get-started",
@@ -113,6 +113,10 @@
         {
           "page": "play-and-record",
           "anchor": "9.3-keys"
+        },
+        {
+          "page": "functions",
+          "anchor": "10.1-sample"
         }
       ],
       "provenance": "guide"
