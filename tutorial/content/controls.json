@@ -1608,6 +1608,11 @@
       {
         "page": "get-started",
         "anchor": "7.1-make-a-beat-from-scratch"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide",
@@ -1689,6 +1694,11 @@
       {
         "page": "hardware-overview",
         "anchor": "hardware-overview-illustration"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide",
@@ -2105,6 +2115,11 @@
       {
         "page": "screen",
         "anchor": "3.1-icon-map"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide"
@@ -2253,6 +2268,11 @@
       {
         "page": "screen",
         "anchor": "3.1-icon-map"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide"
@@ -2426,6 +2446,11 @@
       {
         "page": "screen",
         "anchor": "3.1-icon-map"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide"
@@ -2589,6 +2614,11 @@
       {
         "page": "screen",
         "anchor": "3.1-icon-map"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide"
@@ -4695,6 +4725,10 @@
         "page": "system",
         "anchor": null,
         "note": "A tabela de códigos de configuração fica no topo da página system, sem id próprio."
+      },
+      {
+        "page": "whats-new",
+        "anchor": "mono-samples"
       }
     ],
     "provenance": "guide"
@@ -4935,7 +4969,8 @@
       },
       {
         "page": "whats-new",
-        "anchor": "os-2.5"
+        "anchor": "everything-else",
+        "note": "Lista de mudanças do OS 2.5 (primeira ocorrência do id; a segunda é a lista do OS 2.0)."
       }
     ],
     "provenance": "guide"
