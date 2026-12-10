@@ -900,7 +900,7 @@
       },
       {
         "context": "segurando + pad 1 a 9 segurado",
-        "action": "Troca de projeto: segure [MAIN] e um pad de [1] a [9]. Segundo o cheat sheet, é preciso segurar o pad (cerca de 1 segundo); um toque rápido vai para a scene com esse número. Os projetos 1 a 5 já vêm com sons; do 6 ao 9 estão vazios.",
+        "action": "Troca de projeto: segure [MAIN] e um pad de [1] a [9]. Segundo o cheat sheet, é preciso segurar o pad (cerca de 1 segundo); um toque rápido vai para a scene com esse número. De fábrica, os projetos 1 a 5 já vêm com sons e os projetos 6 a 9 vêm vazios.",
         "comboId": "project-change"
       },
       {

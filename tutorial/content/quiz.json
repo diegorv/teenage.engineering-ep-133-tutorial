@@ -21,7 +21,7 @@
     "id": "q-004",
     "question": "Você quer abrir o projeto número 6, que vem vazio de fábrica, para começar um beat do zero. Como você faz?",
     "comboId": "project-change",
-    "explanation": "Segure [MAIN] e segure um dos pads de 1 a 9. Os projetos 6 a 9 vêm vazios; os projetos 1 a 5 já vêm com sons. O guia não explica como isso se diferencia de ir a uma scene com [MAIN] e um número; segundo o cheat sheet, segurar o pad troca de projeto e um toque rápido vai para a scene."
+    "explanation": "Segure [MAIN] e segure um dos pads de 1 a 9. De fábrica, os projetos 6 a 9 vêm vazios e os projetos 1 a 5 já vêm com sons. O guia não explica como isso se diferencia de ir a uma scene com [MAIN] e um número; segundo o cheat sheet, segurar o pad troca de projeto e um toque rápido vai para a scene."
   },
   {
     "id": "q-005",
