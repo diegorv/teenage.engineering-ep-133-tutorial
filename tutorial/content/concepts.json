@@ -1450,7 +1450,7 @@
     "term": "reamostrar",
     "termEn": "resample",
     "summary": "Resample grava a saída do próprio K.O. II em um novo sample, para você juntar sons em um só.",
-    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp e aperte o grupo onde o sample novo vai ficar; depois segure [SHIFT], aperte um pad vazio (segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação) e aperte [PLAY]. Assim o aparelho grava o comprimento do pattern selecionado. Para samplear um acorde, o caminho é outro e não usa [PLAY]. Com a fonte rsp e o grupo de destino escolhidos, segure [SHIFT] e aperte um pad para começar a gravação de mãos livres. Depois volte ao grupo do som, toque o acorde no modo [KEYS] e aperte [SAMPLE] para parar.",
+    "body": "Com o resample você combina vários sons em um sample mais longo, empilha e estica seções inteiras da sua batida. No modo [SAMPLE], aperte [+] até a fonte rsp e aperte o grupo onde o sample novo vai ficar; depois segure [SHIFT], aperte um pad vazio e aperte [PLAY]. Assim o aparelho grava o comprimento do pattern selecionado. Use um pad vazio: segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação. Para samplear um acorde, o caminho é outro e não usa [PLAY]. Com a fonte rsp e o grupo de destino escolhidos, segure [SHIFT] e aperte um pad para começar a gravação de mãos livres. Depois volte ao grupo do som, toque o acorde no modo [KEYS] e aperte [SAMPLE] para parar.",
     "numbers": [],
     "related": [
       "maos-livres",
