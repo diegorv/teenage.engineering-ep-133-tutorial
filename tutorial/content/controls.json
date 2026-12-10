@@ -2750,9 +2750,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [8] faz o fader controlar PITCH, o nome impresso acima do pad. Pelo nome, deve ser a altura (pitch) do som; o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [8] faz o fader controlar PITCH, o nome impresso acima do pad. Segundo o cheat sheet, muda a altura do som (pitch) em semitons; o guia não explica.",
+        "comboId": "cs-fader-pitch",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -2910,9 +2910,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [9] faz o fader controlar TIME, o nome impresso acima do pad. O guia não explica o que TIME controla.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "guide-image"
+        "action": "[FADER] + [9] faz o fader controlar TIME, o nome impresso acima do pad. Segundo o cheat sheet, muda a velocidade de reprodução ou o esticamento do som; o guia não explica.",
+        "comboId": "cs-fader-time",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -3070,9 +3070,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [4] faz o fader controlar LPF, o nome impresso acima do pad. Pelo nome, deve ser um filtro passa-baixas (que corta agudos); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [4] faz o fader controlar LPF, o nome impresso acima do pad. Segundo o cheat sheet, é um filtro passa-baixas (que corta agudos); o guia não explica.",
+        "comboId": "cs-fader-lpf",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -3230,9 +3230,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [5] faz o fader controlar HPF, o nome impresso acima do pad. Pelo nome, deve ser um filtro passa-altas (que corta graves); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [5] faz o fader controlar HPF, o nome impresso acima do pad. Segundo o cheat sheet, é um filtro passa-altas (que corta graves); o guia não explica.",
+        "comboId": "cs-fader-hpf",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -3391,7 +3391,7 @@
       {
         "context": "segurando [FADER]",
         "action": "[FADER] + [6] faz o fader controlar →FX, o nome impresso acima do pad. Segundo o cheat sheet da comunidade, é o envio do grupo ao efeito (FX send). O guia não explica.",
-        "comboId": "fader-hold-select-function",
+        "comboId": "cs-fader-fx",
         "provenance": "cheatsheet"
       },
       {
@@ -3550,9 +3550,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [1] faz o fader controlar ATK, o nome impresso acima do pad. Pelo nome, deve ser o attack (entrada gradual do som, como no editor de envelope); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [1] faz o fader controlar ATK, o nome impresso acima do pad. Segundo o cheat sheet, muda o attack do envelope (a rapidez com que o som chega ao volume máximo); o guia não explica.",
+        "comboId": "cs-fader-atk",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -3710,9 +3710,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [2] faz o fader controlar REL, o nome impresso acima do pad. Pelo nome, deve ser o release (quanto o som continua depois de soltar); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [2] faz o fader controlar REL, o nome impresso acima do pad. Segundo o cheat sheet, muda o release do envelope (o tempo que o som leva para sumir); o guia não explica.",
+        "comboId": "cs-fader-rel",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -3870,9 +3870,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [3] faz o fader controlar PAN, o nome impresso acima do pad. Pelo nome, deve ser o pan (posição entre esquerda e direita); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [3] faz o fader controlar PAN, o nome impresso acima do pad. Segundo o cheat sheet, muda o pan (a posição do som entre o lado esquerdo e o direito); o guia não explica.",
+        "comboId": "cs-fader-pan",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -4027,9 +4027,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [.] faz o fader controlar TUNE, o nome impresso acima do pad. Pelo nome, deve ser a afinação; o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [.] faz o fader controlar TUNE, o nome impresso acima do pad. Segundo o cheat sheet, é um ajuste fino da afinação; o guia não explica.",
+        "comboId": "cs-fader-tune",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -4195,9 +4195,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [0] faz o fader controlar VEL, o nome impresso acima do pad. Pelo nome, deve ser a velocity (força da nota); o guia não explica.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "inferred"
+        "action": "[FADER] + [0] faz o fader controlar VEL, o nome impresso acima do pad. Segundo o cheat sheet, muda a resposta do pad à força do toque (velocity); o guia não explica.",
+        "comboId": "cs-fader-vel",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
@@ -4366,9 +4366,9 @@
       },
       {
         "context": "segurando [FADER]",
-        "action": "[FADER] + [ENTER] faz o fader controlar MOD, o nome impresso acima do pad. O guia não explica o que MOD controla.",
-        "comboId": "fader-hold-select-function",
-        "provenance": "guide-image"
+        "action": "[FADER] + [ENTER] faz o fader controlar MOD, o nome impresso acima do pad. Segundo o cheat sheet, controla modulação ou LFO; o guia não explica.",
+        "comboId": "cs-fader-mod",
+        "provenance": "cheatsheet"
       },
       {
         "context": "segurando [FX]",
