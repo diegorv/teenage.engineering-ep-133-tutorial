@@ -1479,6 +1479,25 @@
       "provenance": "guide"
     },
     {
+      "id": "garantia-e-cuidados",
+      "title": "Garantia, sensação das teclas e descarte",
+      "body": "A teenage engineering dá 12 meses de garantia limitada, contados a partir do dia em que enviou o aparelho para você. Se houver um defeito coberto, ela escolhe entre consertar, trocar ou devolver o valor pago, sem cobrar por isso. O frete do aparelho até ela e de volta não entra na garantia.\nA garantia não vale, entre outros casos, se o aparelho foi alterado ou consertado sem autorização por escrito da empresa, se você não seguiu as instruções de armazenamento, uso e manutenção, ou se não avisou do defeito dentro de 12 meses. O guia aponta para um link com os termos completos e a política de devolução.\nA sensação de toque pode variar de uma tecla para outra, e o guia diz que isso não é considerado defeito do aparelho.\nAparelhos eletrônicos, peças e pilhas marcados com o símbolo da lixeira riscada não podem ir para o lixo comum: devem ser recolhidos separadamente. O modelo do EP-133 é TE032AS001. A última página do guia traz também os avisos de conformidade FCC e ICES.",
+      "comboIds": [],
+      "sources": [
+        {
+          "page": "index",
+          "anchor": null,
+          "note": "Aviso 'notice. read this first' e garantia limitada na página inicial do guia; o trecho não tem id próprio."
+        },
+        {
+          "page": "warnings-warranty-fcc",
+          "anchor": null,
+          "note": "A página não tem ids de seção. Traz o modelo, os avisos FCC e ICES, o link da garantia e a nota de reciclagem."
+        }
+      ],
+      "provenance": "guide"
+    },
+    {
       "id": "tech-specs",
       "title": "Especificações técnicas",
       "body": "Números principais:\n- Memória: até 999 samples ou 128 MB, o que acabar primeiro.\n- Gravação: até 20 segundos por sample em estéreo; em mono, até 40 segundos.\n- Polifonia: até 16 sons mono ou 12 estéreo ao mesmo tempo. Samples esticados no tempo (time stretch), estéreo ou com pitch alto podem reduzir esse número.\n- Taxa de amostragem padrão da gravação: 46,875 kHz.\nÁudio e conexões:\n- Entrada de linha estéreo: 24 bits, SNR 96 dBA, impedância 6,5 kOhm, ganho analógico de 0 a 12 dB, nível máximo 8 dBu (2,0 Vrms).\n- Saída estéreo de fones/linha: 24 bits, SNR 98 dBA, nível máximo 5 dBu (1,4 Vrms).\n- Entrada MIDI: pinagem padrão MMA (tipo A), opto-acoplada.\n- Saída MIDI: pinagem padrão MMA (tipo A), 3,3 V.\n- Saída de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V.\n- Entrada de sync: ponta (tip) = sync 8ª, 16ª ou 24 ppqn; anel (ring) = start/stop; 3,3 V; nível máximo 10 V.\n- Resolução do clock e do sequenciador: 96 ticks (ppqn).\nA página do K.O. II Supreme traz no cabeçalho '64 mb sampler'. O guia não explica se é outra edição do aparelho ou um rótulo antigo; as outras páginas falam em 128 MB.",
