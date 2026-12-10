@@ -93,25 +93,25 @@
     "id": "q-016",
     "question": "No modo de andamento, qual knob muda o BPM?",
     "comboId": "tempo-bpm-knob",
-    "explanation": "O [KNOBX] controla o BPM entre 60 e 180. Digitando o número é possível ir de 40 a 399."
+    "explanation": "O [X] controla o BPM entre 60 e 180. Digitando o número é possível ir de 40 a 399."
   },
   {
     "id": "q-017",
     "question": "No modo de andamento, qual knob ajusta o volume do metrônomo que toca na gravação?",
     "comboId": "tempo-metronome-volume",
-    "explanation": "O [KNOBY] controla o volume do metrônomo de gravação."
+    "explanation": "O [Y] controla o volume do metrônomo de gravação."
   },
   {
     "id": "q-018",
     "question": "Com o aparelho parado, você quer mudar o tamanho do pattern (um pattern novo tem 1 compasso). O que você aperta, em ordem?",
     "comboId": "pattern-length-set",
-    "explanation": "Aperte [RECORD] (a gravação fica armada) e depois [PLUS] para aumentar ou [MINUS] para diminuir, até 99 compassos. Com o pattern tocando, segure [RECORD] e aperte [MINUS] ou [PLUS]."
+    "explanation": "Aperte [RECORD] (a gravação fica armada) e depois [+] para aumentar ou [-] para diminuir, até 99 compassos. Com o pattern tocando, segure [RECORD] e aperte [-] ou [+]."
   },
   {
     "id": "q-019",
     "question": "O aparelho está parado e você quer colocar um som em um passo específico, sem tocar em tempo real. O que você faz?",
     "comboId": "step-record-pad",
-    "explanation": "Segure [RECORD] e aperte o [PAD]. O pad acende quando o som é gravado no passo. Use [MINUS] e [PLUS] para andar pelos passos."
+    "explanation": "Segure [RECORD] e aperte o [PAD]. O pad acende quando o som é gravado no passo. Use [-] e [+] para andar pelos passos."
   },
   {
     "id": "q-020",
@@ -153,7 +153,7 @@
     "id": "q-026",
     "question": "Com um som selecionado, você quer editar como ele toca (corte, envelope, tempo...). Como você entra no SOUND EDIT?",
     "comboId": "sound-edit-enter",
-    "explanation": "[SHIFT] e [SOUND] abrem o SOUND EDIT, que tem 6 páginas de edição. Use [MINUS] e [PLUS] para trocar de página."
+    "explanation": "[SHIFT] e [SOUND] abrem o SOUND EDIT, que tem 6 páginas de edição. Use [-] e [+] para trocar de página."
   },
   {
     "id": "q-027",
@@ -165,7 +165,7 @@
     "id": "q-028",
     "question": "Você quer mudar a divisão do compasso do sequenciador, por exemplo de 1/16 para 1/8. Qual combinação faz isso?",
     "comboId": "timing-note-interval",
-    "explanation": "Aperte [TIMING] e gire o [KNOBX]. O intervalo de nota vale antes de gravar, não depois."
+    "explanation": "Aperte [TIMING] e gire o [X]. O intervalo de nota vale antes de gravar, não depois."
   },
   {
     "id": "q-029",
@@ -177,7 +177,7 @@
     "id": "q-030",
     "question": "Você quer voltar ao primeiro passo do pattern, o 1.1.1. Qual combinação?",
     "comboId": "shift-minus-first-step",
-    "explanation": "Segure [SHIFT] e [MINUS] até o visor mostrar 1.1.1."
+    "explanation": "Segure [SHIFT] e [-] até o visor mostrar 1.1.1."
   },
   {
     "id": "q-031",
@@ -195,13 +195,13 @@
     "id": "q-033",
     "question": "No modo KEYS, você quer trocar a escala, por exemplo para Blues. Qual combinação?",
     "comboId": "keys-scale",
-    "explanation": "Segure [KEYS] e gire o [KNOBY]. O [KNOBX], com [KEYS], muda o tom."
+    "explanation": "Segure [KEYS] e gire o [Y]. O [X], com [KEYS], muda o tom."
   },
   {
     "id": "q-034",
     "question": "Com o beat tocando, você quer abrir o menu de efeitos. O que você aperta?",
     "comboId": "fx-enter",
-    "explanation": "[FX] abre o menu de efeitos. Use [MINUS] e [PLUS] para trocar de efeito e o [FADER] para a quantidade."
+    "explanation": "[FX] abre o menu de efeitos. Use [-] e [+] para trocar de efeito e o [FADER] para a quantidade."
   },
   {
     "id": "q-035",
@@ -249,7 +249,7 @@
     "id": "q-042",
     "question": "Você quer pular direto para a scene 5, sem ficar apertando botões de passo. Como?",
     "comboId": "main-select-scene-number",
-    "explanation": "Segure [MAIN] e toque rapidamente o pad do número da scene (segurar o pad troca de projeto, segundo o cheat sheet). Também dá para segurar [MAIN] e usar [MINUS] e [PLUS]."
+    "explanation": "Segure [MAIN] e toque rapidamente o pad do número da scene (segurar o pad troca de projeto, segundo o cheat sheet). Também dá para segurar [MAIN] e usar [-] e [+]."
   },
   {
     "id": "q-043",
@@ -273,7 +273,7 @@
     "id": "q-046",
     "question": "Você quer mudar a fórmula de compasso da scene, por exemplo para 3/4. Qual combinação?",
     "comboId": "time-signature-enter",
-    "explanation": "[MAIN] e [TEMPO] abrem a fórmula de compasso da scene. Depois ajuste com o [KNOBX] e o [KNOBY]."
+    "explanation": "[MAIN] e [TEMPO] abrem a fórmula de compasso da scene. Depois ajuste com o [X] e o [Y]."
   },
   {
     "id": "q-047",
@@ -315,7 +315,7 @@
     "id": "q-053",
     "question": "Você quer dobrar o tamanho do pattern copiando as notas que já existem. Qual sequência?",
     "comboId": "pattern-length-duplicate",
-    "explanation": "Aperte [RECORD] para armar e depois segure [SHIFT] e aperte [PLUS]. As notas são duplicadas e o pattern dobra."
+    "explanation": "Aperte [RECORD] para armar e depois segure [SHIFT] e aperte [+]. As notas são duplicadas e o pattern dobra."
   },
   {
     "id": "q-054",
@@ -339,19 +339,19 @@
     "id": "q-057",
     "question": "Você ligou o aparelho a um computador por USB e quer samplear o áudio dele. Estando no modo MAIN, qual sequência escolhe a fonte e grava?",
     "comboId": "sample-usb-source",
-    "explanation": "No computador, escolha o ko2 como saída de áudio. Aperte [SAMPLE], use [PLUS] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa)."
+    "explanation": "No computador, escolha o ko2 como saída de áudio. Aperte [SAMPLE], use [+] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa)."
   },
   {
     "id": "q-058",
     "question": "Você quer abrir as configurações de sidechain, que ficam logo depois da página de saída (compressor mestre). Qual sequência?",
     "comboId": "sidechain-open",
-    "explanation": "Abra a saída com [SHIFT] e [FX] e depois aperte [PLUS] para chegar ao sidechain."
+    "explanation": "Abra a saída com [SHIFT] e [FX] e depois aperte [+] para chegar ao sidechain."
   },
   {
     "id": "q-059",
     "question": "Para ligar o aparelho a outro por sync, ou para mudar a sensibilidade dos pads, você precisa abrir os ajustes do sistema. Qual combinação?",
     "comboId": "system-settings-open",
-    "explanation": "[SHIFT] e [ERASE] abrem os ajustes do sistema. Navegue com [MINUS] e [PLUS] e confirme com [ENTER]."
+    "explanation": "[SHIFT] e [ERASE] abrem os ajustes do sistema. Navegue com [-] e [+] e confirme com [ENTER]."
   },
   {
     "id": "q-060",
@@ -736,7 +736,7 @@
       "Terminar: a gravação para no fim do compasso",
       "Tripla velocidade: o andamento fica três vezes mais rápido"
     ],
-    "explanation": "O T é de tercina. Aperte [TIMING] e gire o [KNOBX] para escolher o intervalo."
+    "explanation": "O T é de tercina. Aperte [TIMING] e gire o [X] para escolher o intervalo."
   },
   {
     "id": "q-106",
@@ -754,7 +754,7 @@
     "id": "q-107",
     "question": "Na página time do SOUND EDIT, qual knob escolhe se o sample é esticado por BPM, esticado por BAR ou tocado ao contrário (REV)?",
     "comboId": "time-stretch-mode",
-    "explanation": "Gire o [KNOBX]. BPM estica o sample até o andamento do projeto (você informa o BPM do sample). BAR estica para caber no número de compassos escolhido. REV toca de trás para frente."
+    "explanation": "Gire o [X]. BPM estica o sample até o andamento do projeto (você informa o BPM do sample). BAR estica para caber no número de compassos escolhido. REV toca de trás para frente."
   },
   {
     "id": "q-108",
@@ -772,7 +772,7 @@
       "Legato: toca um por vez e, ao mudar de nota, continua do ponto em que estava",
       "Reverse: toca o sample de trás para frente"
     ],
-    "explanation": "O knob [KNOBX] escolhe entre oneshot, key e legato."
+    "explanation": "O knob [X] escolhe entre oneshot, key e legato."
   },
   {
     "id": "q-110",
