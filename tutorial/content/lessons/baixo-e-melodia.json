@@ -379,7 +379,7 @@
     },
     {
       "id": "tom-e-escala",
-      "text": "Opcional: segure [KEYS] e gire [X] para mudar o tom (key), ou gire [Y] para mudar a escala, o conjunto de notas que os pads tocam. Se não souber o que escolher, deixe como está.",
+      "text": "Opcional: segure [KEYS] e gire [X] para mudar o tom (key), ou gire [Y] para mudar a escala, o conjunto de notas que os pads tocam. Também dá para segurar [KEYS] e apertar um [PAD] para transpor a escala (mudar a nota de partida do teclado). Se não souber o que escolher, deixe como está.",
       "controls": [
         {
           "control": "KEYS",
@@ -392,6 +392,10 @@
         {
           "control": "KNOB_Y",
           "intent": "turn"
+        },
+        {
+          "control": "PAD_ANY",
+          "intent": "press"
         }
       ],
       "tip": "Tom e escala ficam salvos em cada projeto. Entre as escalas há Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI).",
