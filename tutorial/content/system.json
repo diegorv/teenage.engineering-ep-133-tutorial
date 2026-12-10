@@ -941,7 +941,7 @@
       "id": "chorus",
       "name": "chorus",
       "summary": "Chorus multiplica o áudio e o deixa mais rico: engrossa acordes e dá um balanço ondulado na bateria.",
-      "x": "Gire [X] para ajustar a modulação (modulation): a velocidade com que o som é movido de um lado para o outro.",
+      "x": "Gire [X] para ajustar a modulação (modulation): a velocidade com que o som se move.",
       "y": "Gire [Y] para ajustar o feedback: o quanto o efeito aparece, realimentando o sinal nele mesmo. No máximo, ele 'ressoa'.",
       "sources": [
         {
