@@ -53,6 +53,10 @@
       {
         "page": "hardware-overview",
         "anchor": "hardware-overview-illustration"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.9-output"
       }
     ],
     "provenance": "guide"
@@ -1288,6 +1292,30 @@
       },
       {
         "page": "effects",
+        "anchor": "11.1-delay"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.2-reverb"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-distortion"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-chorus"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.5-filter"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor"
+      },
+      {
+        "page": "effects",
         "anchor": "11.9-output"
       },
       {
@@ -1529,6 +1557,30 @@
       {
         "page": "effects",
         "anchor": "11-effects"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.1-delay"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.2-reverb"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-distortion"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-chorus"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.5-filter"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.6-compressor"
       },
       {
         "page": "effects",
@@ -5130,6 +5182,10 @@
       {
         "page": "effects",
         "anchor": "11.3-distortion"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.3-chorus"
       },
       {
         "page": "effects",
