@@ -461,6 +461,11 @@
         "page": "whats-new",
         "anchor": "2.0.1",
         "note": "Song mode: 'pause song progression when LOOP mode is active' e 'stay in active scene when leaving song mode'."
+      },
+      {
+        "page": "workflow",
+        "anchor": "workflow",
+        "note": "Definição de song position, que vem antes da seção 6.1."
       }
     ],
     "provenance": "guide"
