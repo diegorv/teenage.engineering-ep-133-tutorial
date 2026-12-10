@@ -3728,8 +3728,8 @@
       },
       {
         "context": "segurando [FX]",
-        "action": "Punch-in FX: \"beat repeat\", que repete um pedaço da batida. Segundo o cheat sheet, quanto mais forte, menor o pedaço repetido. Todos os pads são sensíveis à pressão e os efeitos podem ser combinados.",
-        "comboId": "cs-punch-1",
+        "action": "Punch-in FX: \"beat repeat\" (nome que as notas de versão do guia dão a [FX] + [1]), que repete um pedaço da batida. Segundo o cheat sheet, quanto mais forte, menor o pedaço repetido. Todos os pads são sensíveis à pressão e os efeitos podem ser combinados.",
+        "comboId": "punch-in-fx-beat-repeat",
         "provenance": "cheatsheet"
       },
       {
@@ -3838,6 +3838,10 @@
       {
         "page": "effects",
         "anchor": "11.7-punch-in-fx"
+      },
+      {
+        "page": "whats-new",
+        "anchor": "everything-else"
       },
       {
         "page": "modes",
