@@ -348,7 +348,7 @@
     "summary": "Você arma a gravação, ouve uma contagem e toca junto com o metrônomo.",
     "steps": [
       {
-        "text": "Aperte e solte [RECORD] para armar a gravação.",
+        "text": "Com o aparelho parado, aperte e solte [RECORD] para armar a gravação.",
         "controls": [
           {
             "control": "RECORD",
