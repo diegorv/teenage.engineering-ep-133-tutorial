@@ -2253,6 +2253,10 @@
       {
         "page": "whats-new",
         "anchor": "everything-else"
+      },
+      {
+        "page": "effects",
+        "anchor": "11.7-punch-in-fx"
       }
     ],
     "provenance": "guide",
