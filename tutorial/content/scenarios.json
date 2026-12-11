@@ -1587,7 +1587,7 @@
         }
       },
       {
-        "text": "Aperte [-] ou [+] até a fonte da entrada: in (mono ou estéreo), L.IN ou R.IN. Segundo o cheat sheet, essas fontes só aparecem com um cabo ligado na entrada.",
+        "text": "Aperte [-] ou [+] até a fonte da entrada: IN (mono ou estéreo), L.IN ou R.IN. Segundo o cheat sheet, essas fontes só aparecem com um cabo ligado na entrada.",
         "controls": [
           {
             "control": "MINUS",
@@ -1598,7 +1598,7 @@
           }
         ],
         "expect": {
-          "display": "in",
+          "display": "IN",
           "text": "A fonte agora é a entrada de linha."
         }
       },
@@ -1688,7 +1688,7 @@
         "controls": []
       },
       {
-        "text": "Aperte [SAMPLE] e depois [+] até o visor mostrar usb. Há usb mono e usb estéreo.",
+        "text": "Aperte [SAMPLE] e depois [+] até o visor mostrar USB. Há USB mono e USB estéreo.",
         "controls": [
           {
             "control": "SAMPLE",
@@ -1700,7 +1700,7 @@
           }
         ],
         "expect": {
-          "display": "usb",
+          "display": "USB",
           "text": "A fonte agora é o áudio que chega pelo USB."
         }
       },

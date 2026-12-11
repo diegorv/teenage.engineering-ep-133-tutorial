@@ -161,7 +161,7 @@
     },
     {
       "id": "escolher-fonte-mic",
-      "text": "Se o visor não mostrar MIC, aperte [-] ou [+] até aparecer MIC. Esses botões escolhem a fonte, ou seja, de onde vem o som: microfone, entrada de linha (in, L.IN, R.IN), resample (RSP) ou USB (usb).",
+      "text": "Se o visor não mostrar MIC, aperte [-] ou [+] até aparecer MIC. Esses botões escolhem a fonte, ou seja, de onde vem o som: microfone, entrada de linha (IN, L.IN, R.IN), resample (RSP) ou USB (USB).",
       "controls": [
         {
           "control": "MINUS",
@@ -604,7 +604,7 @@
       "expect": {
         "text": "O celular está ligado à entrada estéreo de 3,5 mm."
       },
-      "tip": "Celular sem saída de fone? Desde o OS 2.5 dá para ligar o K.O. II por USB-C, escolher ko2 como saída de áudio no celular e usar a fonte usb (veja o cenário \"Quero samplear um som do computador pelo USB\").",
+      "tip": "Celular sem saída de fone? Desde o OS 2.5 dá para ligar o K.O. II por USB-C, escolher ko2 como saída de áudio no celular e usar a fonte USB (veja o cenário \"Quero samplear um som do computador pelo USB\").",
       "warning": "Toca-discos: use um amplificador RIAA ou um toca-discos com amplificador embutido. A entrada também aceita sintetizadores e gravadores de fita.",
       "sources": [
         {
@@ -658,7 +658,7 @@
     },
     {
       "id": "escolher-fonte-linha",
-      "text": "Aperte [-] ou [+] até o visor mostrar in, a entrada de linha. Na lista do guia, a primeira opção in é mono e a seguinte é estéreo. Para música, você precisa da estéreo, a segunda: talvez seja preciso apertar mais uma vez. O guia não diz em que sentido a lista anda nem como o visor diferencia as duas; veja a dica.",
+      "text": "Aperte [-] ou [+] até o visor mostrar IN, a entrada de linha. Na lista do guia, a primeira opção IN é mono e a seguinte é estéreo. Para música, você precisa da estéreo, a segunda: talvez seja preciso apertar mais uma vez. O guia não diz em que sentido a lista anda nem como o visor diferencia as duas; veja a dica.",
       "controls": [
         {
           "control": "MINUS",
@@ -669,13 +669,13 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra in e o ícone LINE-IN acende. Para música, escolha a opção estéreo: até 20 segundos (em mono são até 40).",
+        "text": "O visor mostra IN e o ícone LINE-IN acende. Para música, escolha a opção estéreo: até 20 segundos (em mono são até 40).",
         "icons": [
           "icon.sample-mode",
           "icon.line-in"
         ]
       },
-      "tip": "Segundo o cheat sheet, in só aparece enquanto o cabo está ligado em [INPUT]. Segundo o cheat sheet, ícones do visor mostram se a fonte escolhida grava em mono ou em estéreo. O guia não diz quais; achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
+      "tip": "Segundo o cheat sheet, IN só aparece enquanto o cabo está ligado em [INPUT]. Segundo o cheat sheet, ícones do visor mostram se a fonte escolhida grava em mono ou em estéreo. O guia não diz quais; achamos que são os ícones MONO e STEREO, mas isso é dedução nossa.",
       "sources": [
         {
           "page": "functions",

@@ -1627,14 +1627,14 @@
   {
     "id": "msg.in",
     "kind": "message",
-    "name": "in",
+    "name": "IN",
     "meaning": "Fonte do sample: entrada de linha, em mono ou estéreo.",
     "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
         "anchor": "10.1-sample",
-        "note": "O guia lista \"line in mono (in)\" e \"line in stereo (in)\"."
+        "note": "O guia lista \"line in mono (in)\" e \"line in stereo (in)\", em minúsculas. Não achamos desenho do guia com esta fonte no visor; escrevemos IN em maiúsculas, como os desenhos mostram as outras fontes (MIC, RSP)."
       }
     ],
     "provenance": "guide"
@@ -1677,13 +1677,14 @@
   {
     "id": "msg.usb",
     "kind": "message",
-    "name": "usb",
+    "name": "USB",
     "meaning": "Fonte do sample: áudio vindo pelo USB, mono ou estéreo.",
     "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
-        "anchor": "10.1-sample"
+        "anchor": "10.1-sample",
+        "note": "O guia escreve usb em minúsculas. Não achamos desenho do guia com esta fonte no visor; escrevemos USB em maiúsculas, como os desenhos mostram as outras fontes (MIC, RSP)."
       },
       {
         "page": "how-to",

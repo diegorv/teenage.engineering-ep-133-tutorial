@@ -363,7 +363,7 @@
       }
     ],
     "context": "No modo SAMPLE",
-    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (in), line in estéreo (in), resample mono (RSP), resample estéreo (RSP), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (usb) ou USB estéreo (usb). Para chegar em RSP, aperte [+] até aparecer no visor. Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono (até 40 segundos).",
+    "action": "Escolhe a fonte do sample (de onde vem o som): microfone, line in mono (IN), line in estéreo (IN), resample mono (RSP), resample estéreo (RSP), line in só esquerdo (L.IN), line in só direito (R.IN), USB mono (USB) ou USB estéreo (USB). Para chegar em RSP, aperte [+] até aparecer no visor. Segundo o cheat sheet, IN, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono (até 40 segundos).",
     "category": "sample",
     "sources": [
       {
@@ -708,7 +708,7 @@
       }
     ],
     "context": "No modo SAMPLE, com o K.O. II ligado por USB-C a um computador ou celular (host de áudio USB)",
-    "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar usb, e segure um [PAD] para samplear o áudio que vem do computador ou do celular. No microfone, o guia diz que a gravação para quando você solta; para USB, supomos o mesmo (dedução nossa). No computador, escolha o ko2 como saída de áudio antes.",
+    "action": "Aperte [SAMPLE], depois [-] ou [+] (quantas vezes precisar) até o visor mostrar USB, e segure um [PAD] para samplear o áudio que vem do computador ou do celular. No microfone, o guia diz que a gravação para quando você solta; para USB, supomos o mesmo (dedução nossa). No computador, escolha o ko2 como saída de áudio antes.",
     "category": "sample",
     "os": "2.5",
     "conflictNote": "O how-to 12.11 diz “press a pad to sample”. A seção 10.1 diz “press and hold a pad” para gravar, então seguimos o gesto de segurar. Que a gravação para quando você solta vem do get-started 7.1, escrito para microfone e entrada de linha; para USB, isso é dedução nossa.",

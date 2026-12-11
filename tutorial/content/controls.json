@@ -87,7 +87,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "Escolha a entrada como fonte com [-] e [+]: line in mono (in), line in estéreo (in), só o lado esquerdo (L.IN) ou só o direito (R.IN).",
+        "action": "Escolha a entrada como fonte com [-] e [+]: line in mono (IN), line in estéreo (IN), só o lado esquerdo (L.IN) ou só o direito (R.IN).",
         "comboId": "sample-source-select"
       },
       {
@@ -386,7 +386,7 @@
       },
       {
         "context": "samplear do computador",
-        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
+        "action": "Ligue o USB-C, escolha o ko2 como saída de áudio no computador ou celular, aperte [SAMPLE], aperte [+] até a fonte USB e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboId": "sample-usb-source"
       },
       {
@@ -4925,7 +4925,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "[-] e [+] escolhem a fonte: MIC, line in mono ou estéreo (in), resample mono ou estéreo (RSP), line in esquerdo (L.IN) ou direito (R.IN), usb mono ou estéreo.",
+        "action": "[-] e [+] escolhem a fonte: MIC, line in mono ou estéreo (IN), resample mono ou estéreo (RSP), line in esquerdo (L.IN) ou direito (R.IN), USB mono ou estéreo (USB).",
         "comboId": "sample-source-select"
       },
       {
@@ -4955,7 +4955,7 @@
       },
       {
         "context": "fonte USB",
-        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte usb e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
+        "action": "Com um host de áudio USB ligado, aperte [+] até a fonte USB e segure um pad para gravar o som que vem do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboId": "sample-usb-source"
       },
       {
@@ -5716,7 +5716,7 @@
       },
       {
         "context": "no modo SAMPLE",
-        "action": "Para escolher resample ou usb como fonte, aperte [+] até aparecer.",
+        "action": "Para escolher resample ou USB como fonte, aperte [+] até aparecer.",
         "comboId": "sample-usb-source"
       },
       {

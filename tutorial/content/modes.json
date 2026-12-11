@@ -923,7 +923,7 @@
       },
       {
         "title": "Escolher a fonte",
-        "text": "Com [-] e [+] você escolhe a fonte: MIC, line in mono (in), line in estéreo (in), resample mono (RSP), resample estéreo (RSP), line in esquerda (L.IN), line in direita (R.IN), usb mono (usb) ou usb estéreo (usb). Segundo o cheat sheet, in, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono.",
+        "text": "Com [-] e [+] você escolhe a fonte: MIC, line in mono (IN), line in estéreo (IN), resample mono (RSP), resample estéreo (RSP), line in esquerda (L.IN), line in direita (R.IN), USB mono (USB) ou USB estéreo (USB). Segundo o cheat sheet, IN, L.IN e R.IN só aparecem enquanto há um cabo na entrada [INPUT], e o microfone grava em mono.",
         "comboIds": [
           "sample-source-select"
         ]
@@ -938,7 +938,7 @@
       },
       {
         "title": "Gravar áudio do computador ou celular",
-        "text": "Ligue o aparelho por USB-C a um host de áudio e escolha o ko2 como saída de áudio. No modo SAMPLE, aperte [+] até a fonte usb e segure um pad para gravar o som que vem de lá; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
+        "text": "Ligue o aparelho por USB-C a um host de áudio e escolha o ko2 como saída de áudio. No modo SAMPLE, aperte [+] até a fonte USB e segure um pad para gravar o som que vem de lá; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa).",
         "comboIds": [
           "sample-usb-source"
         ]
