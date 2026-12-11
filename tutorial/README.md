@@ -117,11 +117,11 @@ The site is hosted on Vercel, in the project `ep-133-tutorial` with `tutorial/` 
 to `main` builds it with the settings in `vercel.json` and publishes it to production; a failed build leaves the live
 site as it was. A push to any other branch gets its own preview URL and does not touch the live site.
 
-Vercel only runs the build, which includes the type check, not the tests or the browser check: run them before
-pushing.
+Vercel runs `npm test` and then the build, which includes the type check, so a failing test stops the deploy. It
+does not run the browser check, which needs Chromium: run it before pushing.
 
 ```sh
-npm test && npm run build && npm run check
+npm run build && npm run check
 ```
 
 ## Third-party files
