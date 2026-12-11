@@ -12,9 +12,9 @@
    "deferred": 3
   },
   "low": {
-   "fixed": 178,
+   "fixed": 179,
    "skipped": 5,
-   "deferred": 13
+   "deferred": 12
   }
  },
  "findings": {
@@ -1053,9 +1053,9 @@
   },
   "S-pages.hardware-overview:achar-microfone-mic-press": {
    "priority": "low",
-   "status": "deferred",
-   "waitsFor": "The samplear step achar-microfone says 'Ache o microfone embutido [MIC]' but lists MIC with intent 'press', because the schema has no 'locate' intent. Do you prefer (a) keep the chip and the highlight of the mic on the panel and accept 'press' as a pointing convention, (b) add a 'locate' intent to schema.ts, or (c) drop the brackets and the control from this step, which removes the panel highlight? The citation (input-example drawing circles the mic) is correct and stays.",
-   "stillOpen": "Either add a non-press intent such as 'locate' to Intent in tutorial/src/content/schema.ts (and the UI that reads it), or accept the 'press' intent as a highlight-only convention."
+   "status": "fixed",
+   "commit": "d81363e",
+   "note": "fixed after the run, once the user chose to add a 'locate' intent to the schema"
   },
   "cheatsheet:mono-stereo-icons-called-deduction": {
    "priority": "low",

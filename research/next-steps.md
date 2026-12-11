@@ -135,10 +135,6 @@ awaited for each finding id, and the follow-ups.
 - **Erase while playing: press or hold the pad.** [`S-pages.play-and-record-a:erase-while-playing-press-vs-hold`]
   The guide words it both ways (9.2 and 9.6) and the tutorial uses both. Pick one and apply it to the
   combo, the mode item, the controls, the quiz, the scenario and three lesson steps.
-- **The MIC chip in `samplear#achar-microfone`.** [`S-pages.hardware-overview:achar-microfone-mic-press`]
-  The step only points at the microphone, but the schema has no intent for that, so it says `press`.
-  Accept it, add a `locate` intent (schema and UI), or drop the chip. The step that releases a pad (H1)
-  waits for the same decision.
 - **A card for syncing with a DAW.** [`cheatsheet:daw-clock-setup-missing`] The facts are in the cheat
   sheet only.
 
@@ -173,26 +169,13 @@ only as an image; quiz items have no sources). The labels on text that no fix to
 
 ## H. Open after the post-fix-review fixes
 
-The fix run applied 63 of the 64 findings of `research/post-fix-review.json` and deferred one. The
-reviewers and a recheck of the applied fixes found 24 follow-up problems: 21 were fixed, one was a false
-lead and two stay open (H2). `research/post-fix-review-status.json` has the commit or what is awaited
-for each finding id, and the follow-ups.
+The fix run applied 63 of the 64 findings of `research/post-fix-review.json`, and the last one was fixed
+afterwards with the `release` and `locate` intents. The reviewers and a recheck of the applied fixes
+found 24 follow-up problems: 23 were fixed and one was a false lead.
+`research/post-fix-review-status.json` has the commit for each finding id and the follow-ups.
 
-### H1. A step that releases a pad
-[`cross.lessons-a:soltar-pad-intent-press`]
-- **Now:** `samplear#soltar-pad` says "Solte o [PAD]" with intent `press`, because the schema has no
-  intent for releasing a control.
-- **Decide:** together with the `locate` intent of G2: accept `press` as the convention, add the intents
-  (schema, UI and tests), or merge the step into the one before it.
-
-### H2. One thing still written two ways
+### H1. One thing still written two ways
 The fixes made these agree in the places they touched. The rest was outside every finding:
-- **The PLAY icon.** "símbolo de play" in eight readouts of `lessons/baixo-e-melodia.json`,
-  `lessons/primeiro-beat.json` and `situations.json`; "ícone de play" in the eleven that the fixes wrote
-  or that already used it. Pick one.
-- **The TIMING drawing.** `lessons/primeiro-beat.json#abrir-timing` and `screen.json#msg.note-interval`
-  list MAIN, Q and FREE for drawing `65578b2d465b920b145a4eb2`. `situations.json#timing` lists only
-  `icon.mode-main` and says the guide does not tell which of Q and FREE is lit on entering.
 - **"pad de grupo" for a group button.** The chop, EQU and PTN texts now say "botão do grupo". The
   concepts `efeitos`, `sidechain` and `fader` still say "pad de grupo" for other gestures.
 - **The case of the other source readouts.** `MIC` and `RSP` follow the drawings. `in` and `usb` stay
@@ -204,7 +187,7 @@ The fixes made these agree in the places they touched. The rest was outside ever
 - **`sync` in a source note.** A source note of `scenarios.json#dois-ko2` describes the guide's steps as
   "ir até sync"; the display string is `syn`.
 
-### H3. Not covered by this run
+### H2. Not covered by this run
 - The 237 readouts that the first fix run did not touch are still unchecked, as
   `research/post-fix-review.md` says.
 - `quiz.json#q-104` says the EP Sample Tool shows its backup tip only when restoring a project. The fix

@@ -1,5 +1,5 @@
 {
- "about": "Status of every finding of research/post-fix-review.json after the fix run on the branch fix/post-fix-review. fixed: the commit that fixed it. skipped: the tutorial was already right, with the reason. deferred: what it waits for. stillOpen: what the finding still needs outside this run (a fact only the device settles, or a place the fix did not cover); only the part the sources support was applied. followUps: problems that the reviewers and the recheck found in or next to the applied fixes, with the commit that solved each, the reason it was skipped, or open.",
+ "about": "Status of every finding of research/post-fix-review.json after the fix run on the branch fix/post-fix-review. fixed: the commit that fixed it. skipped: the tutorial was already right, with the reason. deferred: what it waits for. stillOpen: what the finding still needs outside this run (a fact only the device settles, or a place the fix did not cover); only the part the sources support was applied. followUps: problems that the reviewers and the recheck found in or next to the applied fixes, with the commit that solved each or the reason it was skipped.",
  "counts": {
   "high": {
    "fixed": 0,
@@ -12,9 +12,9 @@
    "deferred": 0
   },
   "low": {
-   "fixed": 61,
+   "fixed": 62,
    "skipped": 0,
-   "deferred": 1
+   "deferred": 0
   }
  },
  "findings": {
@@ -216,8 +216,9 @@
   },
   "cross.lessons-a:soltar-pad-intent-press": {
    "priority": "low",
-   "status": "deferred",
-   "waitsFor": "A schema decision on an intent for releasing a control, taken together with the 'locate' intent of next-steps G2. The step says 'Solte o [PAD]' with intent 'press' because the schema has no release intent; the user chose to defer both to one decision."
+   "status": "fixed",
+   "commit": "d81363e",
+   "note": "fixed after the run, once the user chose to add the intents 'release' and 'locate' to the schema"
   },
   "cross.lessons-a:linha-in-mono-first-stereo-in-expect": {
    "priority": "low",
@@ -558,8 +559,8 @@
    "item": "situations.json#timing",
    "problem": "The timing situation lists only icon.mode-main for the drawing of entering TIMING (65578b2d465b920b145a4eb2), which also lights the Q and FREE icons; lessons/primeiro-beat.json#abrir-timing and screen.json#msg.note-interval now list them.",
    "foundBy": "reviewer of 2a2591b",
-   "status": "open",
-   "note": "See next-steps H2."
+   "status": "fixed",
+   "commit": "233880c"
   },
   {
    "id": "F24",
@@ -567,8 +568,8 @@
    "item": "lessons/primeiro-beat.json, lessons/baixo-e-melodia.json, situations.json",
    "problem": "The PLAY icon is called 'símbolo de play' in readouts that no fix touched and 'ícone de play' in the ones the fixes wrote.",
    "foundBy": "reviewer of bebd57d",
-   "status": "open",
-   "note": "See next-steps H2."
+   "status": "fixed",
+   "commit": "91d99e4"
   }
  ]
 }
