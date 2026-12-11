@@ -1,4 +1,6 @@
-# Netlify builds the tutorial from the main branch and serves tutorial/dist: one page per language and a root page that picks one.
+# Automatic builds from git are stopped in the Netlify settings: each production deploy costs credits, so the site is
+# deployed by hand with `npm run deploy` in tutorial/ (see tutorial/README.md). These settings apply if builds are
+# turned back on. The site is tutorial/dist: one page per language and a root page that picks one.
 # The tests are not run here: they read the mirror of the official guide, which is not in this repository.
 [build]
   base = "tutorial"
