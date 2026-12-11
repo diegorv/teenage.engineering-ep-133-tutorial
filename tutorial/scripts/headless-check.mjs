@@ -59,6 +59,8 @@ for (const { code: locale } of LOCALES) {
     if (alternates.length !== LOCALES.length + 1) problems.push(`[hreflang] ${locale}: ${alternates.join(" ")}`);
     const github = await page.$$eval('header a[href="https://github.com/diegorv/teenage.engineering-ep-133-tutorial"]', (as) => as.map((x) => x.getAttribute("aria-label")));
     if (github.length !== 1 || !github[0]) problems.push(`[github] ${locale} ${hash}: no labelled link to the repository in the header`);
+    const notice = await page.$$eval('[data-testid=ai-notice] a[href="https://github.com/diegorv/teenage.engineering-ep-133-tutorial/issues/new"]', (as) => as.length);
+    if (notice !== 1) problems.push(`[ai-notice] ${locale} ${hash}: no AI notice with a link to open an issue`);
     const koko = await page.$$eval('footer a[href="https://github.com/diegorv/koko.133studio"] img[alt]', (is) => is.length);
     if (koko !== 1) problems.push(`[koko] ${locale} ${hash}: no koko.133studio logo link in the footer`);
     const broken = await page.evaluate(() =>

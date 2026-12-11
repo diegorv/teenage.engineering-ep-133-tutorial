@@ -7,7 +7,7 @@ import { LOCALE, LOCALES, pageOf, saveLocale, type Locale } from "./i18n/locales
 import { highlightsFor } from "./lib/highlight";
 import { loadProgress, saveProgress, setLast, type Progress } from "./lib/progress";
 import { createRegistry } from "./lib/registry";
-import { centerInScroller } from "./ui/bits";
+import { centerInScroller, Msg } from "./ui/bits";
 import { Ctx, type AppCtx } from "./ui/context";
 import { Panel, type PanelState } from "./ui/Panel";
 import type { HardwareControlId } from "./vendor/loosand/tutorial-types";
@@ -153,6 +153,18 @@ export function App() {
             </div>
           </div>
         </header>
+        <p data-testid="ai-notice" className="border-b border-amber-200 bg-amber-50 px-4 py-1.5 text-center text-xs text-amber-900">
+          <Msg
+            text={ui.app.aiNotice}
+            vars={{
+              issue: (
+                <a href={`${REPO}/issues/new`} className="font-semibold underline">
+                  {ui.app.openIssue}
+                </a>
+              ),
+            }}
+          />
+        </p>
 
         <main className="mx-auto grid max-w-[1400px] gap-6 px-4 py-6 lg:grid-cols-[minmax(320px,440px)_1fr]">
           {/* On a phone the panel stays pinned to the top at a compact size, so the controls a step, a combo or a

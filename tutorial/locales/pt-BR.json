@@ -4,6 +4,8 @@
       "documentTitle": "K.O. II — tutorial guiado",
       "subtitle": "tutorial guiado",
       "guide": "guia oficial OS 2.6",
+      "aiNotice": "Conteúdo gerado com IA: pode ter erros. Se encontrar algum, {issue}.",
+      "openIssue": "abra uma issue no GitHub",
       "language": "Idioma",
       "github": "Código-fonte no GitHub",
       "sections": "Seções",

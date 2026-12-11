@@ -4,6 +4,8 @@
       "documentTitle": "K.O. II — ガイド付きチュートリアル",
       "subtitle": "ガイド付きチュートリアル",
       "guide": "公式ガイド OS 2.6",
+      "aiNotice": "このコンテンツはAIで生成されており、誤りがあるかもしれません。見つけた場合は、{issue}。",
+      "openIssue": "GitHubでissueを作成してください",
       "language": "言語",
       "github": "GitHubのソースコード",
       "sections": "セクション",

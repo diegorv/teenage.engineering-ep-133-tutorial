@@ -15,7 +15,7 @@ function memoryStorage(initial: Record<string, string> = {}) {
 
 describe("detectLocale", () => {
   it("takes the first browser language it supports", () => {
-    expect(detectLocale(["fr-FR", "ja-JP", "en-US"])).toBe("ja");
+    expect(detectLocale(["ko-KR", "ja-JP", "en-US"])).toBe("ja");
     expect(detectLocale(["es-MX"])).toBe("es");
     expect(detectLocale(["en-GB"])).toBe("en");
   });
@@ -31,7 +31,7 @@ describe("detectLocale", () => {
   });
 
   it("falls back to English", () => {
-    expect(detectLocale(["fr-FR", "de"])).toBe("en");
+    expect(detectLocale(["ko-KR", "it"])).toBe("en");
     expect(detectLocale([])).toBe("en");
   });
 });

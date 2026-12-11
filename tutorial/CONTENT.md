@@ -7,7 +7,7 @@ The tutorial's content is split in two:
   `scenarios.json` (the "Cenários básicos" cards), `situations.json`, one file per lesson in `lessons/`, combo lists
   in `combos/*.json` (concatenated) and `coverage-exceptions/*.json` (inventory combo ids deliberately not covered,
   each mapped to a one-line reason). Source `note`s are maintainer notes and stay here, in Portuguese.
-- `locales/<code>.json` holds every string a reader sees, one file per language (`pt-BR`, `en`, `es`, `ja`):
+- `locales/<code>.json` holds every string a reader sees, one file per language (`pt-BR`, `en`, `es`, `fr`, `de`, `ja`, `zh-CN`):
   `ui` for the app's own strings and `content` for the text of the items in `content/`. pt-BR is the source
   language; the others are translations of it.
 
@@ -112,28 +112,30 @@ keys in every other locale file.
   pair; every language has both, and they may be equal (Japanese has no plural).
 - `concepts.<id>.term` is the term in the reader's language, shown in parentheses after the English `termEn`;
   in `en` it is the English term itself, and the app then shows it once.
-- Register: `en` plain US English; `es` neutral Spanish with **tú**; `ja` です・ます, full-width punctuation,
+- Register: `en` plain US English; `es` neutral Spanish with **tú**; `fr` **tu**, a space before `:` `;` `?` `!`
+  and « » quotes; `de` **du**; `zh-CN` Simplified Chinese with 你, full-width punctuation and a space between
+  Chinese and Latin words or numbers; `ja` です・ます, full-width punctuation,
   tokens and device names in half-width Latin.
 
-| pt-BR | en | es | ja |
-|---|---|---|---|
-| pad, pads | pad, pads | pad, pads | パッド |
-| grupo A–D | group A–D | grupo A–D | グループA〜D |
-| knob X / knob Y | knob X / knob Y | knob X / knob Y | ノブX／ノブY |
-| visor | display | pantalla | ディスプレイ |
-| projeto | project | proyecto | プロジェクト |
-| pattern / scene / song | pattern / scene / song | pattern / scene / song | パターン／シーン／ソング |
-| commit / dar commit | commit | commit / hacer commit | コミット |
-| compasso / passo | bar / step | compás / paso | 小節／ステップ |
-| andamento (BPM) | tempo (BPM) | tempo (BPM) | テンポ（BPM） |
-| velocity (força da nota) | velocity | velocity (fuerza de la nota) | ベロシティ |
-| som / sample / samplear | sound / sample / to sample | sonido / sample / samplear | サウンド／サンプル／サンプリングする |
-| vaga (slot) | slot | ranura (slot) | スロット |
-| chop / fatiar, fatia | chop / slice | chop / trocear, trozo | チョップ／スライス |
-| tom (key) / escala | key / scale | tonalidad / escala | キー／スケール |
-| quantizado / tempo livre | quantized / free timing | cuantizado / tiempo libre | クオンタイズ／フリータイミング |
-| aperte / segure / solte / gire | press / hold / release / turn | pulsa / mantén pulsado / suelta / gira | 押す／押したままにする／離す／回す |
-| pisca / acende | blinks / lights up | parpadea / se enciende | 点滅する／点灯する |
+| pt-BR | en | es | fr | de | ja | zh-CN |
+|---|---|---|---|---|---|---|
+| pad, pads | pad, pads | pad, pads | pad, pads | Pad, Pads | パッド | 打击垫 |
+| grupo A–D | group A–D | grupo A–D | groupe A–D | Gruppe A–D | グループA〜D | A–D 组 |
+| knob X / knob Y | knob X / knob Y | knob X / knob Y | potentiomètre X / Y | Regler X / Y | ノブX／ノブY | 旋钮 X／旋钮 Y |
+| visor | display | pantalla | écran | Display | ディスプレイ | 显示屏 |
+| projeto | project | proyecto | projet | Projekt | プロジェクト | 工程 |
+| pattern / scene / song | pattern / scene / song | pattern / scene / song | pattern / scene / song | Pattern / Scene / Song | パターン／シーン／ソング | pattern／scene／song |
+| commit / dar commit | commit | commit / hacer commit | commit / faire un commit | Commit / committen | コミット | commit（提交） |
+| compasso / passo | bar / step | compás / paso | mesure / pas | Takt / Schritt | 小節／ステップ | 小节／步 |
+| andamento (BPM) | tempo (BPM) | tempo (BPM) | tempo (BPM) | Tempo (BPM) | テンポ（BPM） | 速度（BPM） |
+| velocity (força da nota) | velocity | velocity (fuerza de la nota) | vélocité | Velocity (Anschlagstärke) | ベロシティ | 力度（velocity） |
+| som / sample / samplear | sound / sample / to sample | sonido / sample / samplear | son / sample / sampler | Sound / Sample / samplen | サウンド／サンプル／サンプリングする | 音色／采样 |
+| vaga (slot) | slot | ranura (slot) | emplacement (slot) | Slot | スロット | 槽位 |
+| chop / fatiar, fatia | chop / slice | chop / trocear, trozo | chop / découper, tranche | Chop / zerschneiden, Slice | チョップ／スライス | chop／切分，切片 |
+| tom (key) / escala | key / scale | tonalidad / escala | tonalité / gamme | Tonart / Tonleiter | キー／スケール | 调／音阶 |
+| quantizado / tempo livre | quantized / free timing | cuantizado / tiempo libre | quantifié / timing libre | quantisiert / freies Timing | クオンタイズ／フリータイミング | 量化／自由节奏 |
+| aperte / segure / solte / gire | press / hold / release / turn | pulsa / mantén pulsado / suelta / gira | appuie / maintiens / relâche / tourne | drücke / halte / lass los / drehe | 押す／押したままにする／離す／回す | 按／按住／松开／转动 |
+| pisca / acende | blinks / lights up | parpadea / se enciende | clignote / s'allume | blinkt / leuchtet auf | 点滅する／点灯する | 闪烁／亮起 |
 
 ## Adding a language
 
