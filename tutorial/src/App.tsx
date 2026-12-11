@@ -8,6 +8,7 @@ import { highlightsFor } from "./lib/highlight";
 import { loadProgress, saveProgress, setLast, type Progress } from "./lib/progress";
 import { createRegistry } from "./lib/registry";
 import { centerInScroller, Msg } from "./ui/bits";
+import type { Ui } from "./i18n/messages";
 import { Ctx, type AppCtx } from "./ui/context";
 import { Panel, type PanelState } from "./ui/Panel";
 import type { HardwareControlId } from "./vendor/loosand/tutorial-types";
@@ -91,6 +92,7 @@ export function App() {
     [reg, go],
   );
 
+  const home = route.tab === "explorar" && !route.arg;
   const shown: PanelState = hoverKeys ? { ...panel, highlights: highlightsFor(hoverKeys, reg, ui.badges) } : panel;
 
   const onPanelClick = (id: HardwareControlId) => {
@@ -153,24 +155,18 @@ export function App() {
             </div>
           </div>
         </header>
-        <p data-testid="ai-notice" className="border-b border-amber-200 bg-amber-50 px-4 py-1.5 text-center text-xs text-amber-900">
-          <Msg
-            text={ui.app.aiNotice}
-            vars={{
-              issue: (
-                <a href={`${REPO}/issues/new`} className="font-semibold underline">
-                  {ui.app.openIssue}
-                </a>
-              ),
-            }}
-          />
-        </p>
+        {/* The AI notice tops the home page, where first-time readers land, and sits in the footer elsewhere. */}
+        {home && (
+          <div className="mx-auto max-w-[1400px] px-4 pt-4 text-center lg:text-left">
+            <AiNotice ui={ui} />
+          </div>
+        )}
 
-        <main className="mx-auto grid max-w-[1400px] gap-6 px-4 py-6 lg:grid-cols-[minmax(320px,440px)_1fr]">
+        <main className="mx-auto grid max-w-[1400px] gap-6 px-4 pt-3 pb-6 lg:grid-cols-[minmax(320px,440px)_1fr] lg:pt-7">
           {/* On a phone the panel stays pinned to the top at a compact size, so the controls a step, a combo or a
               question lights stay in view while you read; a button hides it. */}
           <aside
-            className="sticky top-0 z-30 -mx-4 -mt-6 border-b border-te-ink/10 bg-paper/95 px-4 pt-2 pb-1 backdrop-blur lg:top-20 lg:mx-0 lg:mt-0 lg:self-start lg:border-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
+            className="sticky top-0 z-30 -mx-4 border-b border-te-ink/10 bg-paper/95 px-4 pt-2 pb-1 backdrop-blur lg:top-20 lg:mx-0 lg:self-start lg:border-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
             aria-label={ui.app.panel}
           >
             <div className={panelOpen ? "mx-auto w-[min(100%,28svh)] lg:w-auto" : "hidden lg:block"}>
@@ -199,6 +195,7 @@ export function App() {
         </main>
 
         <footer className="mx-auto max-w-[1400px] space-y-3 px-4 pb-8 text-xs text-te-ink/60">
+          {!home && <AiNotice ui={ui} />}
           <a href={KOKO} className="inline-flex flex-wrap items-center gap-3 rounded-lg border border-te-ink/10 bg-white px-3 py-2 hover:border-te-orange">
             <img src={kokoLogo} alt="koko.133studio" className="h-5 w-auto" />
             <span className="text-sm text-te-ink/80">{ui.app.koko}</span>
@@ -207,5 +204,30 @@ export function App() {
         </footer>
       </div>
     </Ctx.Provider>
+  );
+}
+
+function AiNotice({ ui }: { ui: Ui }) {
+  return (
+    <p
+      data-testid="ai-notice"
+      className="inline-flex items-start gap-2 rounded-lg border border-te-orange/25 bg-te-orange/[0.06] px-3 py-1.5 text-left text-xs text-te-ink/75"
+    >
+      <svg viewBox="0 0 16 16" className="mt-px h-3.5 w-3.5 shrink-0 text-te-orange" fill="currentColor" aria-hidden>
+        <path d="M8 0l1.8 6.2L16 8l-6.2 1.8L8 16l-1.8-6.2L0 8l6.2-1.8z" />
+      </svg>
+      <span>
+        <Msg
+          text={ui.app.aiNotice}
+          vars={{
+            issue: (
+              <a href={`${REPO}/issues/new`} className="font-medium text-te-ink underline decoration-te-orange/50 underline-offset-2 hover:text-te-orange">
+                {ui.app.openIssue}
+              </a>
+            ),
+          }}
+        />
+      </span>
+    </p>
   );
 }

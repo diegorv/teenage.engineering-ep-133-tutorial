@@ -61,6 +61,9 @@ for (const { code: locale } of LOCALES) {
     if (github.length !== 1 || !github[0]) problems.push(`[github] ${locale} ${hash}: no labelled link to the repository in the header`);
     const notice = await page.$$eval('[data-testid=ai-notice] a[href="https://github.com/diegorv/teenage.engineering-ep-133-tutorial/issues/new"]', (as) => as.length);
     if (notice !== 1) problems.push(`[ai-notice] ${locale} ${hash}: no AI notice with a link to open an issue`);
+    // The notice tops the home page (Explore with nothing selected) and sits in the footer everywhere else.
+    const inFooter = await page.$$eval("footer [data-testid=ai-notice]", (ps) => ps.length);
+    if (inFooter !== (hash === "#/explorar" ? 0 : 1)) problems.push(`[ai-notice] ${locale} ${hash}: notice in the wrong place`);
     const koko = await page.$$eval('footer a[href="https://github.com/diegorv/koko.133studio"] img[alt]', (is) => is.length);
     if (koko !== 1) problems.push(`[koko] ${locale} ${hash}: no koko.133studio logo link in the footer`);
     const broken = await page.evaluate(() =>

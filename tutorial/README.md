@@ -59,8 +59,8 @@ Each language has its own page and URL: `/pt-BR/`, `/en/`, `/es/`, `/fr/`, `/de/
 - **SEO:** every page has `<html lang>` and `hreflang` links to the others, plus `x-default` for the root.
 - **Text:** pt-BR is the source language. UI strings may hold `{placeholders}`; counts use the language's plural
   rules (`Intl.PluralRules`) through `{ "one", "other" }` pairs.
-- **AI notice:** the text was written and translated with AI. Every page says so under the header and links to a
-  new GitHub issue for reporting mistakes.
+- **AI notice:** the text was written and translated with AI. The home page (Explore with nothing selected) says so
+  under the header and every other page in the footer, with a link to a new GitHub issue for reporting mistakes.
 - **Adding a language:** see the end of `CONTENT.md`.
 
 ## Tests and checks
