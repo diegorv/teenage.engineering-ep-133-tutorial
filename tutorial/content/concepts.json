@@ -1557,7 +1557,7 @@
     "term": "efeitos / envio de efeito",
     "termEn": "effects / fx send",
     "summary": "O botão FX tem seis efeitos; cada grupo pode ser enviado para um deles e você controla a quantidade com o fader.",
-    "body": "Os efeitos são delay (eco), reverb (espaço), distortion, chorus, filter e compressor. Cada grupo envia para um efeito mestre e a soma da mistura passa por um compressor mestre. Aperte [FX] enquanto toca, use [-] e [+] para escolher o efeito e mova o [FADER] para definir quanto do efeito vai no grupo atual. Os knobs [X] e [Y] ajustam os parâmetros de cada efeito. Segure [FX] e aperte um pad de grupo para dar solo àquele grupo. A entrada de linha também pode passar pelo efeito: em MAIN, o knob [X] é o volume de entrada e o knob [Y] é o envio para o efeito interno.",
+    "body": "Os efeitos são delay (eco), reverb (espaço), distortion, chorus, filter e compressor. Cada grupo envia para um efeito mestre e a soma da mistura passa por um compressor mestre. Aperte [FX] enquanto toca, use [-] e [+] para escolher o efeito e mova o [FADER] para definir quanto do efeito vai no grupo atual. Os knobs [X] e [Y] ajustam os parâmetros de cada efeito. Segure [FX] e aperte um botão de grupo para dar solo àquele grupo. A entrada de linha também pode passar pelo efeito: em MAIN, o knob [X] é o volume de entrada e o knob [Y] é o envio para o efeito interno.",
     "numbers": [
       "6 efeitos: delay, reverb, distortion, chorus, filter, compressor",
       "1 efeito mestre por envio de grupo"
@@ -1646,7 +1646,7 @@
     "term": "cadeia lateral",
     "termEn": "sidechain",
     "summary": "O sidechain abaixa o volume de um som quando outro toca, por exemplo o baixo cede espaço quando o bumbo entra.",
-    "body": "Aperte [SHIFT] + [FX] para abrir a saída e depois [+] para ir ao sidechain. Segure um pad de grupo e escolha um som para ser a fonte. Segure [SHIFT] e aperte um pad de grupo para adicionar o destino que será abaixado. O knob [X] ajusta o comprimento e o knob [Y] a forma da queda. No K.O. II o sidechain usa notas como gatilho, então ele funciona mesmo sem som.",
+    "body": "Aperte [SHIFT] + [FX] para abrir a saída e depois [+] para ir ao sidechain. Segure um botão de grupo e escolha um som para ser a fonte. Segure [SHIFT] e aperte um botão de grupo para adicionar o destino que será abaixado. O knob [X] ajusta o comprimento e o knob [Y] a forma da queda. No K.O. II o sidechain usa notas como gatilho, então ele funciona mesmo sem som.",
     "numbers": [],
     "related": [
       "compressor-geral",
@@ -1670,7 +1670,7 @@
     "term": "controle deslizante",
     "termEn": "fader",
     "summary": "O fader é o controle deslizante que muda um parâmetro do grupo; por padrão, o volume.",
-    "body": "Por padrão o fader controla o volume do pattern do grupo (level). Segure [FADER] e aperte um pad para escolher outra função; as opções estão impressas acima dos pads. Segure [SHIFT] ao mover o fader para um ajuste mais preciso. Com o aparelho parado, [SHIFT] + [FADER] redefine a posição virtual do fader (o visor mostra RES) e, apertando de novo, desfaz o reset (SET). Segurando um pad de grupo e movendo o fader você muda o volume do grupo no projeto, que não pode ser automatizado e vale para todos os patterns e scenes do projeto. No modo [FX], o fader define a quantidade de efeito do grupo atual.",
+    "body": "Por padrão o fader controla o volume do pattern do grupo (level). Segure [FADER] e aperte um pad para escolher outra função; as opções estão impressas acima dos pads. Segure [SHIFT] ao mover o fader para um ajuste mais preciso. Com o aparelho parado, [SHIFT] + [FADER] redefine a posição virtual do fader (o visor mostra RES) e, apertando de novo, desfaz o reset (SET). Segurando um botão de grupo e movendo o fader você muda o volume do grupo no projeto, que não pode ser automatizado e vale para todos os patterns e scenes do projeto. No modo [FX], o fader define a quantidade de efeito do grupo atual.",
     "numbers": [],
     "related": [
       "automacao-do-fader",
