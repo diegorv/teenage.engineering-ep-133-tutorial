@@ -232,9 +232,11 @@
     "screen": {
       "display": "16",
       "icons": [
-        "icon.mode-main"
+        "icon.mode-main",
+        "icon.quantize",
+        "icon.free-time"
       ],
-      "text": "O visor mostra o intervalo de nota (16 é o padrão) e, no desenho do guia, MAIN fica aceso. Os ícones Q e FREE aparecem juntos no desenho; o guia não diz qual deles está aceso ao entrar no TIMING, então confirme no aparelho."
+      "text": "O visor mostra o intervalo de nota (16 é o padrão). No desenho do guia, acendem MAIN e os ícones de quantizado (Q) e FREE. O guia não diz qual dos dois fica aceso ao entrar no TIMING, então confirme no aparelho."
     },
     "sources": [
       {
