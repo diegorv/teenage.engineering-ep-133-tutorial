@@ -5,9 +5,11 @@
       "subtitle": "ガイド付きチュートリアル",
       "guide": "公式ガイド OS 2.6",
       "language": "言語",
+      "github": "GitHubのソースコード",
       "sections": "セクション",
       "panel": "K.O. IIのパネル",
       "panelHint": "パネルのどのコントロールでもクリックできます。場所を示すだけで、音は鳴りません。",
+      "koko": "同じ作者による、EP-133 K.O. IIのためのデスクトップスタジオです。",
       "footer": "ファンによる非公式チュートリアルで、teenage engineeringとは関係ありません。内容はEP-133 K.O. IIの公式ガイドに基づいています。ディスプレイのアイコンはteenage engineeringのアートワークです（© teenage engineering）。パネルの図：loosand/ep133-studio（MIT）。黄色の⚠が付いた項目は、Joey HarringtonによるEP-133 K.O. II Cheat Sheet（ep133.joeyh.org、CC BY 4.0）から引用しています。フォント：TenSegTeen（SIL OFL 1.1）。"
     },
     "tabs": {

@@ -103,10 +103,13 @@ keys in every other locale file.
 
 ## Translations
 
+- `tests/locales.test.ts` also checks that a string quoting a lesson title, a scenario title or a tab name quotes
+  it exactly as that language's file writes it.
 - Each translation keeps the meaning exact: no added, dropped or softened facts, numbers, warnings or hedges.
 - Copy every `[TOKEN]` exactly and keep every token of the pt-BR string; never add one. `tests/locales.test.ts` fails otherwise.
 - Control names, display strings, system menu paths, guide page ids and section numbers stay as in pt-BR.
-- UI strings may hold `{placeholders}`; keep each one.
+- UI strings may hold `{placeholders}`; keep each one. A string that depends on a count is a `{ "one", "other" }`
+  pair; every language has both, and they may be equal (Japanese has no plural).
 - `concepts.<id>.term` is the term in the reader's language, shown in parentheses after the English `termEn`;
   in `en` it is the English term itself, and the app then shows it once.
 - Register: `en` plain US English; `es` neutral Spanish with **tú**; `ja` です・ます, full-width punctuation,
@@ -131,3 +134,10 @@ keys in every other locale file.
 | quantizado / tempo livre | quantized / free timing | cuantizado / tiempo libre | クオンタイズ／フリータイミング |
 | aperte / segure / solte / gire | press / hold / release / turn | pulsa / mantén pulsado / suelta / gira | 押す／押したままにする／離す／回す |
 | pisca / acende | blinks / lights up | parpadea / se enciende | 点滅する／点灯する |
+
+## Adding a language
+
+1. Add it to `LOCALES` in `src/i18n/locales.ts` (code and the language's own name for it).
+2. Copy `locales/pt-BR.json` to `locales/<code>.json` and translate every string, following the rules above.
+3. Run `npm test`, then `npm run build && npm run check`: the build, the root page, the `hreflang` links and the
+   checks all take the list from `LOCALES`.

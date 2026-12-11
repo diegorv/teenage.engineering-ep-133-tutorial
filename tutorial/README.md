@@ -71,3 +71,4 @@ It writes screenshots to `.screenshots/<language>/`.
 - **Combos marked "cheat sheet":** EP-133 K.O. II Cheat Sheet by Joey Harrington (https://ep133.joeyh.org/), CC BY 4.0, reworded.
 - **Font:** TenSegTeen, SIL OFL 1.1 (`src/assets/fonts/OFL.txt`).
 - **Screen icons:** `src/assets/icon-map.svg` is the icon map from the guide's screen page (Teenage Engineering artwork). The Visor tab crops each icon from it using the `art` box in `content/screen.json`. The app footer credits it.
+- **koko.133studio logo:** `src/assets/koko-133studio-logo.svg`, from the author's koko.133studio (https://github.com/diegorv/koko.133studio, MIT); the footer links to it.

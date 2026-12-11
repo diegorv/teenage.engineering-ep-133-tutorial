@@ -6,6 +6,7 @@ import { mkdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { chromium } from "playwright";
+import { LOCALES } from "../src/i18n/locales.ts";
 
 const root = resolve(import.meta.dirname, "..");
 const outDir = resolve(process.argv[2] ?? join(root, ".screenshots"));
@@ -25,10 +26,9 @@ function readFileSyncJsonDir(dir) {
 
 const problems = [];
 const browser = await chromium.launch({ headless: true });
-// The browser language each tutorial language is detected from.
-const LOCALES = { "pt-BR": "pt-BR", en: "en-US", es: "es-ES", ja: "ja-JP" };
-
-for (const [locale, browserLocale] of Object.entries(LOCALES)) {
+// The browser runs in each tutorial language in turn, so the root must pick that language.
+for (const { code: locale } of LOCALES) {
+  const browserLocale = locale;
   const dir = join(outDir, locale);
   mkdirSync(dir, { recursive: true });
   const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, locale: browserLocale });
@@ -55,6 +55,12 @@ for (const [locale, browserLocale] of Object.entries(LOCALES)) {
     if (lang !== locale) problems.push(`[locale] ${hash}: expected ${locale}, got ${lang}`);
     const left = await page.evaluate(() => document.body.innerText.match(/\{\w+\}/g));
     if (left) problems.push(`[placeholder] ${locale} ${hash}: ${left.join(" ")}`);
+    const alternates = await page.$$eval("link[rel=alternate][hreflang]", (ls) => ls.map((l) => l.hreflang));
+    if (alternates.length !== LOCALES.length + 1) problems.push(`[hreflang] ${locale}: ${alternates.join(" ")}`);
+    const github = await page.$$eval('header a[href="https://github.com/diegorv/teenage.engineering-ep-133-tutorial"]', (as) => as.map((x) => x.getAttribute("aria-label")));
+    if (github.length !== 1 || !github[0]) problems.push(`[github] ${locale} ${hash}: no labelled link to the repository in the header`);
+    const koko = await page.$$eval('footer a[href="https://github.com/diegorv/koko.133studio"] img[alt]', (is) => is.length);
+    if (koko !== 1) problems.push(`[koko] ${locale} ${hash}: no koko.133studio logo link in the footer`);
     const broken = await page.evaluate(() =>
       [...document.images].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.src),
     );

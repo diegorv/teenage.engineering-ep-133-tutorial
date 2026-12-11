@@ -5,9 +5,11 @@
       "subtitle": "tutorial guiado",
       "guide": "guía oficial OS 2.6",
       "language": "Idioma",
+      "github": "Código fuente en GitHub",
       "sections": "Secciones",
       "panel": "Panel del K.O. II",
       "panelHint": "Haz clic en cualquier control del panel. Solo muestra dónde están las cosas — no suena.",
+      "koko": "Del mismo autor: un estudio de escritorio para tu EP-133 K.O. II.",
       "footer": "Tutorial no oficial, hecho por fans, sin vínculo con teenage engineering. Contenido basado en la guía oficial del EP-133 K.O. II; los iconos de la pantalla son arte de teenage engineering (© teenage engineering). Dibujo del panel: loosand/ep133-studio (MIT). Los elementos marcados con ⚠ amarillo vienen del EP-133 K.O. II Cheat Sheet de Joey Harrington (ep133.joeyh.org), CC BY 4.0. Fuente TenSegTeen (SIL OFL 1.1)."
     },
     "tabs": {

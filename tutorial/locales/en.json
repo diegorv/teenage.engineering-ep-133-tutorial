@@ -5,9 +5,11 @@
       "subtitle": "guided tutorial",
       "guide": "official guide OS 2.6",
       "language": "Language",
+      "github": "Source code on GitHub",
       "sections": "Sections",
       "panel": "K.O. II panel",
       "panelHint": "Click any control on the panel. It only shows where things are — it makes no sound.",
+      "koko": "By the same author: a desktop studio for your EP-133 K.O. II.",
       "footer": "Unofficial fan-made tutorial, not affiliated with teenage engineering. Content based on the official EP-133 K.O. II guide; the display icons are teenage engineering artwork (© teenage engineering). Panel drawing: loosand/ep133-studio (MIT). Items marked with a yellow ⚠ come from the EP-133 K.O. II Cheat Sheet by Joey Harrington (ep133.joeyh.org), CC BY 4.0. TenSegTeen font (SIL OFL 1.1)."
     },
     "tabs": {

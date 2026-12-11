@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import controls from "../content/controls.json";
 import type { Control } from "../src/content/schema";
 import { LOCALES } from "../src/i18n/locales";
+import type { Messages } from "../src/i18n/messages";
 import { MESSAGES } from "./messages";
 import { controlsInText } from "../src/lib/chips";
 import { createRegistry } from "../src/lib/registry";
@@ -48,4 +49,26 @@ describe.each(LOCALES.filter((l) => l.code !== "pt-BR"))("locale $code", ({ code
     }
     expect(diff).toEqual([]);
   });
+
+  it("quotes lesson, scenario and tab names exactly as this language writes them", () => {
+    const pt = titles(source);
+    const own = titles(MESSAGES[code]);
+    const diff: string[] = [];
+    for (const [k, v] of expected) {
+      for (const [id, title] of pt) {
+        const quoted = id.startsWith("tab ") ? v.includes(`aba ${title}`) : v.includes(`"${title}"`) || v.includes(`“${title}”`);
+        if (quoted && !actual.get(k)?.includes(own.get(id)!)) diff.push(`${k} should quote ${id}: ${own.get(id)}`);
+      }
+    }
+    expect(diff).toEqual([]);
+  });
 });
+
+/** The names other strings refer to readers by: lesson and scenario titles, and the tab names. */
+function titles(m: Messages): Map<string, string> {
+  return new Map([
+    ...Object.entries(m.content.lessons).map(([id, l]) => [`lesson ${id}`, l.title] as const),
+    ...Object.entries(m.content.scenarios).map(([id, s]) => [`scenario ${id}`, s.title] as const),
+    ...Object.entries(m.ui.tabs).map(([id, t]) => [`tab ${id}`, t] as const),
+  ]);
+}
