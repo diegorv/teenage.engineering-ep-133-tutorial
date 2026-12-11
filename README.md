@@ -1,4 +1,4 @@
-# EP-133 K.O. II guidebook
+# EP-133 K.O. II tutorial
 
 A guided tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O. II, built from the
 official guide (OS 2.6). It is an unofficial fan project, not affiliated with Teenage Engineering.
@@ -17,10 +17,10 @@ tutorial/             our tutorial: the app, its content and its tests
 
 ### `sources/official/`: copy of the official site
 Teenage Engineering holds the copyright. Do not publish it. The copy lives outside this repository, in
-`../teenage-ep-133-official-mirror`, and `sources/official` is a link to it that stays out of git:
+`../teenage-ep-133-unofficial-mirror`, and `sources/official` is a link to it that stays out of git:
 
 ```sh
-ln -s ../../teenage-ep-133-official-mirror sources/official
+ln -s ../../teenage-ep-133-unofficial-mirror sources/official
 ```
 
 `sources/scraper/` regenerates the copy through that link.
@@ -82,4 +82,4 @@ https://ep-133-tutorial.koko.legal.
 ## Outside this repository
 
 `../hardware-validation/` is a separate firmware-analysis project, with its own git repository and
-Python environment. It is not part of this guidebook.
+Python environment. It is not part of this tutorial.

@@ -1,5 +1,5 @@
 # Copies of the official site and third-party material, not ours to redistribute.
-# sources/official is a link to ../teenage-ep-133-official-mirror, which sources/scraper/ regenerates
+# sources/official is a link to ../teenage-ep-133-unofficial-mirror, which sources/scraper/ regenerates
 # (scrape_ep133.py, scrape_te_apps.py, snapshot_static.mjs). No trailing slash: a link is not a folder to git.
 sources/official
 sources/third-party/
