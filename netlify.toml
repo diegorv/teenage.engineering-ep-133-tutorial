@@ -1,0 +1,10 @@
+# Netlify builds the tutorial from the main branch and serves the single file in tutorial/dist.
+# The tests are not run here: they read the mirror of the official guide, which is not in this repository.
+[build]
+  base = "tutorial"
+  command = "npm run build"
+  # Relative to base.
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "26"

@@ -74,6 +74,11 @@ SysEx protocol, project export to a DAW and a firmware flasher.
 - How to build and use it: [`tutorial/README.md`](tutorial/README.md).
 - How to write content: [`tutorial/CONTENT.md`](tutorial/CONTENT.md).
 
+## Deploy
+
+Netlify builds `tutorial/` on every push to `main` (settings in `netlify.toml`) and serves it at
+https://ep-133-tutorial.koko.legal.
+
 ## Outside this repository
 
 `../hardware-validation/` is a separate firmware-analysis project, with its own git repository and
