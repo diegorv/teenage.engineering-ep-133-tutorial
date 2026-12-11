@@ -16,4 +16,3 @@ Local changes:
   (the Visor tab uses it to select the icon that was clicked).
 
 `ep133-screen-data.ts` says it was generated from Teenage Engineering's screen artwork.
-Keep this tutorial local; do not publish it.

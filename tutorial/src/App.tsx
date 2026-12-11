@@ -133,8 +133,9 @@ export function App() {
         </main>
 
         <footer className="mx-auto max-w-[1400px] px-4 pb-8 text-xs text-te-ink/60">
-          Conteúdo baseado no guia oficial do EP-133 K.O. II © teenage engineering — cópia local para uso pessoal; não
-          publique. Desenho do painel: loosand/ep133-studio (MIT). Itens marcados com ⚠ amarelo vêm do EP-133 K.O. II
+          Tutorial não oficial, feito por fã, sem vínculo com a teenage engineering. Conteúdo baseado no guia oficial do
+          EP-133 K.O. II; os ícones do visor são arte da teenage engineering (© teenage engineering). Desenho do painel:
+          loosand/ep133-studio (MIT). Itens marcados com ⚠ amarelo vêm do EP-133 K.O. II
           Cheat Sheet de Joey Harrington (ep133.joeyh.org), CC BY 4.0. Fonte TenSegTeen (SIL OFL 1.1).
         </footer>
       </div>

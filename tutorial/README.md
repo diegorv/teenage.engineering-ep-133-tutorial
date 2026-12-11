@@ -1,11 +1,12 @@
 # K.O. II guided tutorial
 
-A local, offline tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O. II
-(guide OS 2.6). It does not talk to the device: the drawn panel only shows where things are
-and what they do.
+A guided tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O. II
+(guide OS 2.6), built as a single HTML file that also opens offline. It does not talk to the
+device: the drawn panel only shows where things are and what they do.
 
-It is built from the official guide mirror in `../sources/official`, which is copyrighted by Teenage
-Engineering. Keep it local and never publish or deploy it.
+It is an unofficial fan project, not affiliated with Teenage Engineering. Its facts come from the
+official guide. The mirror of that guide in `../sources/official` is copyrighted by Teenage Engineering
+and is never published; the tests read it, the build does not.
 
 ## Use
 
@@ -53,4 +54,4 @@ It writes screenshots to `.screenshots/`.
 - **Panel drawing:** loosand/ep133-studio (MIT).
 - **Combos marked "cheat sheet":** EP-133 K.O. II Cheat Sheet by Joey Harrington (https://ep133.joeyh.org/), CC BY 4.0, reworded.
 - **Font:** TenSegTeen, SIL OFL 1.1 (`src/assets/fonts/OFL.txt`).
-- **Screen icons:** `src/assets/icon-map.svg` is the icon map from the guide's screen page (Teenage Engineering artwork). The Visor tab crops each icon from it using the `art` box in `content/screen.json`. Keep it local.
+- **Screen icons:** `src/assets/icon-map.svg` is the icon map from the guide's screen page (Teenage Engineering artwork). The Visor tab crops each icon from it using the `art` box in `content/screen.json`. The app footer credits it.
