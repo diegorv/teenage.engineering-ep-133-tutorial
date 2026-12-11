@@ -542,7 +542,7 @@
           "intent": "press"
         }
       ],
-      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com o beat tocando, segure [RECORD] e aperte [+]; com tudo parado, aperte [RECORD] e depois [+]. O visor mostra o tamanho (Ln.2 = 2 compassos).",
+      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com o beat tocando, segure [RECORD] e aperte [+]; com tudo parado, aperte [RECORD] e depois [+]. Essa divisão entre tocando e parado é leitura nossa do guia. O visor mostra o tamanho (Ln.2 = 2 compassos).",
       "sources": [
         {
           "page": "play-and-record",
