@@ -70,9 +70,10 @@ npm test                          # logic, content integrity and translations
 npm run build && npm run check    # headless Chromium on file://, in every language
 ```
 
-`npm test` checks that every source anchor exists in the copy of the guide, that every combo the guide lists is
-covered, and that every translation has the keys, controls, placeholders and quoted titles of pt-BR. The content
-tests need the `sources` and `research` links.
+`npm test` checks that every source anchor exists in the guide, that every combo the guide lists is covered, and
+that every translation has the keys, controls, placeholders and quoted titles of pt-BR. The guide's anchors and
+combos come from `tests/guide-index.json` (see [Sources and research](#sources-and-research)), so the tests run
+without the private folder.
 
 `npm run check` opens the built site in every language and visits every view, lesson and lesson step. It fails if
 any of these happens:
@@ -93,15 +94,22 @@ copyrighted by Teenage Engineering and is never published, the community materia
 is in a private folder next to the repository, `../teenage-ep-133-unofficial-mirror`, under `sources/` and
 `research/`.
 
-The build does not need that folder. The content tests do: they check the tutorial against the copy of the guide
-and against `research/inventory/combos.json`. With the folder in place, link it from the repository root:
+Neither the build nor the tests need that folder. What the tests check against is in `tests/guide-index.json`: the
+element ids of every page of the guide (the only valid anchors) and the combo ids of
+`research/inventory/combos.json`. Regenerate it after the copy of the guide or the inventory changes:
+
+```sh
+npm run guide-index
+```
+
+That script, and writing content, need the folder. With it in place, link it from the repository root:
 
 ```sh
 ln -s ../teenage-ep-133-unofficial-mirror/sources sources
 ln -s ../teenage-ep-133-unofficial-mirror/research research
 ```
 
-The paths under `sources/` and `research/` that `CONTENT.md` and the tests name go through these links.
+The paths under `sources/` and `research/` that `CONTENT.md` names go through these links.
 
 ## Deploy
 
@@ -109,8 +117,8 @@ The site is hosted on Vercel, in the project `ep-133-tutorial` with `tutorial/` 
 to `main` builds it with the settings in `vercel.json` and publishes it to production; a failed build leaves the live
 site as it was. A push to any other branch gets its own preview URL and does not touch the live site.
 
-Vercel only runs the build, which includes the type check. The tests and the browser check need the `sources` and
-`research` links, so they cannot run there: run them before pushing.
+Vercel only runs the build, which includes the type check, not the tests or the browser check: run them before
+pushing.
 
 ```sh
 npm test && npm run build && npm run check

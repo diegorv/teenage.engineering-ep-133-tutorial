@@ -1,5 +1,6 @@
-// Checks the real content, in every language, against the mirrored guide and the inventory in research/inventory.
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+// Checks the real content, in every language, against guide-index.json: the element ids of each page of the official
+// guide and the combo ids of the inventory, written from the private mirror by scripts/guide-index.mjs.
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { localizeContent } from "../src/content";
@@ -10,9 +11,8 @@ import { PANEL_IDS } from "../src/lib/panel";
 import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
 
-const ROOT = join(__dirname, "..", "..");
-const STATIC = join(ROOT, "sources/official/offline/static/guides/ep-133");
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
+const GUIDE: { anchors: Record<string, string[]>; combos: string[] } = read(join(__dirname, "guide-index.json"));
 const CONTENT = join(__dirname, "..", "content");
 /** Every JSON file in a folder; arrays are concatenated, objects merged. */
 const loadDir = (dir: string) =>
@@ -21,26 +21,13 @@ const loadDir = (dir: string) =>
     .sort()
     .map((f) => read(join(CONTENT, dir, f)));
 
-function mirrorAnchors(): Record<string, Set<string>> {
-  if (!existsSync(STATIC)) throw new Error(`mirror missing at ${STATIC}; regenerate it with the scripts in sources/scraper/`);
-  const out: Record<string, Set<string>> = {};
-  for (const page of GUIDE_PAGES) {
-    const file =
-      page === "apps"
-        ? join(ROOT, "sources/official/offline/apps/index.html")
-        : page === "index"
-          ? join(STATIC, "index.html")
-          : join(STATIC, page, "index.html");
-    out[page] = new Set([...readFileSync(file, "utf8").matchAll(/\sid="([^"]*)"/g)].map((m) => m[1]));
-  }
-  return out;
-}
+const anchors = Object.fromEntries(Object.entries(GUIDE.anchors).map(([page, ids]) => [page, new Set(ids)]));
 
 const content = localizeContent(MESSAGES["pt-BR"].content);
 
 describe("content", () => {
-  it.each(LOCALES.map((l) => l.code))("is consistent in %s and every source resolves in the mirror", (locale) => {
-    expect(validateContent(localizeContent(MESSAGES[locale].content), mirrorAnchors())).toEqual([]);
+  it.each(LOCALES.map((l) => l.code))("is consistent in %s and every source resolves in the guide", (locale) => {
+    expect(validateContent(localizeContent(MESSAGES[locale].content), anchors)).toEqual([]);
   });
 
   it("describes every element of the panel", () => {
@@ -49,10 +36,9 @@ describe("content", () => {
   });
 
   it("covers every combo found in the guide", () => {
-    const inventory: { id: string }[] = read(join(ROOT, "research/inventory/combos.json")).combos;
     const exceptions: Record<string, string> = Object.assign({}, ...loadDir("coverage-exceptions"));
     const covered = new Set(content.combos.flatMap((c) => c.inventoryIds));
-    const missing = inventory.map((c) => c.id).filter((id) => !covered.has(id) && !exceptions[id]);
+    const missing = GUIDE.combos.filter((id) => !covered.has(id) && !exceptions[id]);
     expect(missing).toEqual([]);
     for (const [id, reason] of Object.entries(exceptions)) expect(reason, id).toMatch(/\S{10}/);
   });
@@ -123,8 +109,7 @@ describe("content", () => {
     expect(content.quiz.length).toBeGreaterThanOrEqual(30);
   });
 
-  it("only uses guide pages that exist in the mirror", () => {
-    // apps is mirrored at /apps, outside the guide folder
-    expect(readdirSync(STATIC).filter((f) => f !== "index.html").length + 2).toBe(GUIDE_PAGES.length);
+  it("only uses guide pages that exist in the guide", () => {
+    expect(Object.keys(GUIDE.anchors).sort()).toEqual([...GUIDE_PAGES].sort());
   });
 });
