@@ -664,7 +664,7 @@
         }
       ],
       "expect": {
-        "text": "No visor acendem MAIN, a bolinha de gravação e o símbolo de play, e a posição (compasso.tempo.passo) começa a andar.",
+        "text": "No visor acendem MAIN, a bolinha de gravação e o ícone de play, e a posição (compasso.tempo.passo) começa a andar.",
         "icons": [
           "icon.record",
           "icon.play",
@@ -800,7 +800,7 @@
         }
       ],
       "expect": {
-        "text": "O símbolo de play acende e você ouve bumbo, caixa e chimbal.",
+        "text": "O ícone de play acende e você ouve bumbo, caixa e chimbal.",
         "icons": [
           "icon.play"
         ]

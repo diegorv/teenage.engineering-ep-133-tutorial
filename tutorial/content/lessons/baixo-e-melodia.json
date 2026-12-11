@@ -435,7 +435,7 @@
         }
       ],
       "expect": {
-        "text": "O símbolo de play acende e o beat toca.",
+        "text": "O ícone de play acende e o beat toca.",
         "icons": [
           "icon.play"
         ]
@@ -513,7 +513,7 @@
         }
       ],
       "expect": {
-        "text": "Acendem MAIN, a bolinha de gravação e o símbolo de play, e a posição começa a andar.",
+        "text": "Acendem MAIN, a bolinha de gravação e o ícone de play, e a posição começa a andar.",
         "icons": [
           "icon.record",
           "icon.play",
@@ -591,7 +591,7 @@
         }
       ],
       "expect": {
-        "text": "O símbolo de play acende e você ouve bateria e baixo juntos.",
+        "text": "O ícone de play acende e você ouve bateria e baixo juntos.",
         "icons": [
           "icon.play"
         ]
@@ -831,7 +831,7 @@
         }
       ],
       "expect": {
-        "text": "O símbolo de play acende e você ouve as três partes.",
+        "text": "O ícone de play acende e você ouve as três partes.",
         "icons": [
           "icon.play"
         ]

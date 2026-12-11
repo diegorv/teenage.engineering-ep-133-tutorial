@@ -33,7 +33,7 @@
       "icons": [
         "icon.play"
       ],
-      "text": "O símbolo de play acende enquanto o beat toca."
+      "text": "O ícone de play acende enquanto o beat toca."
     },
     "sources": [
       {
@@ -85,7 +85,7 @@
         "icon.record",
         "icon.play"
       ],
-      "text": "Acendem MAIN, a bolinha de gravação e o símbolo de play, e a posição anda."
+      "text": "Acendem MAIN, a bolinha de gravação e o ícone de play, e a posição anda."
     },
     "sources": [
       {
