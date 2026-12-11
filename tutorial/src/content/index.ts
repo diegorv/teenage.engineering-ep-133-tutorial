@@ -7,9 +7,8 @@ import scenarios from "../../content/scenarios.json";
 import screen from "../../content/screen.json";
 import situations from "../../content/situations.json";
 import system from "../../content/system.json";
-import type { Locale } from "../i18n/locales";
 import { localize } from "../i18n/localize";
-import { MESSAGES } from "../i18n/messages";
+import type { Messages } from "../i18n/messages";
 import type { Content } from "./schema";
 
 const comboFiles = import.meta.glob("../../content/combos/*.json", { eager: true, import: "default" });
@@ -28,11 +27,7 @@ const structure = {
   situations,
 };
 
-const cache = new Map<Locale, Content>();
-
-/** The whole content in one language. */
-export function contentFor(locale: Locale): Content {
-  let c = cache.get(locale);
-  if (!c) cache.set(locale, (c = localize(structure, MESSAGES[locale].content) as unknown as Content));
-  return c;
+/** The whole content in one language, from the `content` section of its locale file. */
+export function localizeContent(text: Messages["content"]): Content {
+  return localize(structure, text) as unknown as Content;
 }

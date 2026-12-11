@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Combo, Concept, PanelId, QuizItem } from "../content/schema";
-import { format } from "../i18n/messages";
+import { format, plural } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { checkAnswer, clickCount, matchingCombos, shuffle, type AnswerState } from "../lib/quiz";
 import { Card, Keys, Msg, Rich, Trace } from "../ui/bits";
@@ -73,7 +73,7 @@ export function Treino() {
 }
 
 function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo; onResult: OnResult }) {
-  const { content, ui, reg, setPanel, setPanelClick } = useApp();
+  const { content, ui, locale, reg, setPanel, setPanelClick } = useApp();
   const [pressed, setPressed] = useState<PanelId[]>([]);
   const [revealed, setRevealed] = useState(false);
   const state: AnswerState = checkAnswer(pressed, combo.keys, reg);
@@ -115,7 +115,7 @@ function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo
           <>
             <p>
               <span className="font-semibold text-red-700">{ui.practice.wrong}</span>{" "}
-              {clickCount(combo.keys) === 1 ? ui.practice.clicksOne : format(ui.practice.clicksMany, { count: clickCount(combo.keys) })}
+              {plural(ui.practice.clicks, clickCount(combo.keys), locale)}
             </p>
             {elsewhere.length > 0 && (
               <ul className="mt-1 space-y-1 text-te-ink/70">

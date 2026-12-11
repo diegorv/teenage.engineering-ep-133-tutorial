@@ -76,7 +76,10 @@
       "intro": "Siga com o K.O. II nas mãos. Cada passo acende no painel os controles que você deve usar e diz o que deve aparecer no visor. Seu progresso fica salvo neste navegador. Mais abaixo, os cenários básicos respondem dúvidas do dia a dia, como desfazer um erro ou começar do zero.",
       "done": "concluída",
       "atStep": "passo {n} de {total}",
-      "steps": "{count} passos",
+      "steps": {
+        "one": "{count} passo",
+        "other": "{count} passos"
+      },
       "meta": "nível {level} · ~{minutes} min",
       "back": "← lições",
       "before": "Antes de começar",
@@ -157,7 +160,10 @@
       "search": "Buscar (ex.: apagar, shift sound, scene)…",
       "category": "Categoria",
       "allCategories": "Todas as categorias",
-      "results": "{count} resultados",
+      "results": {
+        "one": "{count} resultado",
+        "other": "{count} resultados"
+      },
       "categories": {
         "basico": "Básico",
         "projeto": "Projetos",
@@ -186,8 +192,10 @@
       "next": "próxima →",
       "right": "✓ Isso mesmo!",
       "wrong": "✗ Não é isso. Clique de novo para recomeçar.",
-      "clicksOne": "A resposta tem 1 clique.",
-      "clicksMany": "A resposta tem {count} cliques.",
+      "clicks": {
+        "one": "A resposta tem {count} clique.",
+        "other": "A resposta tem {count} cliques."
+      },
       "elsewhere": "O que você apertou faz outra coisa ({context}):",
       "keepGoing": "Continue…",
       "answer": "Resposta: {keys}",

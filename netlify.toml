@@ -1,4 +1,4 @@
-# Netlify builds the tutorial from the main branch and serves the single file in tutorial/dist.
+# Netlify builds the tutorial from the main branch and serves tutorial/dist: one page per language and a root page that picks one.
 # The tests are not run here: they read the mirror of the official guide, which is not in this repository.
 [build]
   base = "tutorial"

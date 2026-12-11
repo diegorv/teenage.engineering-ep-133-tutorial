@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Lesson, PanelId } from "../content/schema";
-import { format } from "../i18n/messages";
+import { format, plural } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { clickStep, lessonParts, type StepClick } from "../lib/lesson";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
@@ -16,7 +16,7 @@ interface Props {
 }
 
 export function Licoes({ lessonId, progress, setProgress }: Props) {
-  const { content, ui } = useApp();
+  const { content, ui, locale } = useApp();
   const lesson = content.lessons.find((l) => l.id === lessonId);
   if (lesson) return <LessonView key={lesson.id} lesson={lesson} progress={progress} setProgress={setProgress} />;
 
@@ -42,7 +42,7 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
                       ? ui.lessons.done
                       : at !== undefined
                         ? format(ui.lessons.atStep, { n: at + 1, total: l.steps.length })
-                        : format(ui.lessons.steps, { count: l.steps.length })}
+                        : plural(ui.lessons.steps, l.steps.length, locale)}
                   </span>
                 </div>
                 <p className="mt-1 text-sm text-te-ink/70">

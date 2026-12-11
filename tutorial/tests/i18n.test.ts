@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { detectLocale, loadLocale, saveLocale } from "../src/i18n/locales";
+import { detectLocale, loadLocale, pageOf, saveLocale } from "../src/i18n/locales";
 import { localize } from "../src/i18n/localize";
-import { format } from "../src/i18n/messages";
+import { format, plural } from "../src/i18n/messages";
 
 function memoryStorage(initial: Record<string, string> = {}) {
   const data = { ...initial };
@@ -90,5 +90,26 @@ describe("localize", () => {
 describe("format", () => {
   it("replaces named placeholders", () => {
     expect(format("passo {n} de {total}", { n: 2, total: 9 })).toBe("passo 2 de 9");
+  });
+});
+
+describe("plural", () => {
+  const forms = { one: "{count} passo", other: "{count} passos" };
+
+  it("picks the form by the language's plural rules", () => {
+    expect(plural(forms, 1, "en")).toBe("1 passo");
+    expect(plural(forms, 2, "en")).toBe("2 passos");
+    expect(plural(forms, 0, "es")).toBe("0 passos");
+    expect(plural(forms, 1, "ja")).toBe("1 passos");
+  });
+});
+
+describe("pageOf", () => {
+  it("links to the page of a language from the site root, keeping the route", () => {
+    expect(pageOf("ja", "#/licoes/chop", ".")).toBe("./ja/index.html#/licoes/chop");
+  });
+
+  it("links to a sibling language page, with index.html so it also works from file://", () => {
+    expect(pageOf("pt-BR", "", "..")).toBe("../pt-BR/index.html");
   });
 });

@@ -76,7 +76,10 @@
       "intro": "K.O. IIを手元に置いて進めてください。各ステップでは、使うコントロールがパネル上で点灯し、ディスプレイに表示されるはずの内容が示されます。進捗はこのブラウザに保存されます。下のほうにある基本シナリオでは、ミスを取り消す、ゼロから始めるなど、日常的な疑問に答えています。",
       "done": "完了",
       "atStep": "ステップ{n}/{total}",
-      "steps": "{count}ステップ",
+      "steps": {
+        "one": "{count}ステップ",
+        "other": "{count}ステップ"
+      },
       "meta": "レベル{level}・約{minutes}分",
       "back": "← レッスン一覧",
       "before": "始める前に",
@@ -157,7 +160,10 @@
       "search": "検索（例：消去、shift sound、scene）…",
       "category": "カテゴリー",
       "allCategories": "すべてのカテゴリー",
-      "results": "{count}件",
+      "results": {
+        "one": "{count}件",
+        "other": "{count}件"
+      },
       "categories": {
         "basico": "基本",
         "projeto": "プロジェクト",
@@ -186,8 +192,10 @@
       "next": "次へ →",
       "right": "✓ 正解です！",
       "wrong": "✗ 違います。もう一度クリックすると最初からやり直せます。",
-      "clicksOne": "答えは1クリックです。",
-      "clicksMany": "答えは{count}クリックです。",
+      "clicks": {
+        "one": "答えは{count}クリックです。",
+        "other": "答えは{count}クリックです。"
+      },
       "elsewhere": "押した操作は別の働きをします（{context}）：",
       "keepGoing": "続けてください…",
       "answer": "答え：{keys}",

@@ -76,7 +76,10 @@
       "intro": "Follow along with the K.O. II in your hands. Each step lights up the controls you should use on the panel and tells you what should appear on the display. Your progress is saved in this browser. Further down, the basic scenarios answer everyday questions, like undoing a mistake or starting from scratch.",
       "done": "completed",
       "atStep": "step {n} of {total}",
-      "steps": "{count} steps",
+      "steps": {
+        "one": "{count} step",
+        "other": "{count} steps"
+      },
       "meta": "level {level} · ~{minutes} min",
       "back": "← lessons",
       "before": "Before you start",
@@ -157,7 +160,10 @@
       "search": "Search (e.g. erase, shift sound, scene)…",
       "category": "Category",
       "allCategories": "All categories",
-      "results": "{count} results",
+      "results": {
+        "one": "{count} result",
+        "other": "{count} results"
+      },
       "categories": {
         "basico": "Basics",
         "projeto": "Projects",
@@ -186,8 +192,10 @@
       "next": "next →",
       "right": "✓ Exactly!",
       "wrong": "✗ That's not it. Click again to start over.",
-      "clicksOne": "The answer takes 1 click.",
-      "clicksMany": "The answer takes {count} clicks.",
+      "clicks": {
+        "one": "The answer takes {count} click.",
+        "other": "The answer takes {count} clicks."
+      },
       "elsewhere": "What you pressed does something else ({context}):",
       "keepGoing": "Keep going…",
       "answer": "Answer: {keys}",

@@ -31,7 +31,8 @@ tests name go through them.
 
 ## Deploy
 
-Netlify builds `tutorial/` on every push to `main` (settings in `netlify.toml`).
+Netlify builds `tutorial/` on every push to `main` (settings in `netlify.toml`). Each language is served at its
+own path (`/pt-BR/`, `/en/`, `/es/`, `/ja/`); `/` sends the reader to one of them.
 
 ## Outside this repository
 

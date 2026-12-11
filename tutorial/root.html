@@ -1,0 +1,16 @@
+<!doctype html>
+<!-- The site root: sends the reader to the page of the language they picked before, else their browser's.
+     Built into dist/index.html by scripts/build.mjs. -->
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>K.O. II tutorial</title>
+    %ALTERNATES%
+  </head>
+  <body style="font-family: sans-serif; padding: 2rem">
+    <p>K.O. II tutorial</p>
+    <ul>%LINKS%</ul>
+    <script type="module" src="/src/root.ts"></script>
+  </body>
+</html>

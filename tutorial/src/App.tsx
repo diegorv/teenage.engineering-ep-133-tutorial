@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { contentFor } from "./content";
+import messages from "@locale";
+import { localizeContent } from "./content";
 import type { KeyStep, PanelId } from "./content/schema";
-import { LOCALES, loadLocale, saveLocale, type Locale } from "./i18n/locales";
-import { MESSAGES } from "./i18n/messages";
+import { LOCALE, LOCALES, pageOf, saveLocale, type Locale } from "./i18n/locales";
 import { highlightsFor } from "./lib/highlight";
 import { loadProgress, saveProgress, setLast, type Progress } from "./lib/progress";
 import { createRegistry } from "./lib/registry";
@@ -29,11 +29,12 @@ function parseHash(): { tab: TabId; arg?: string } {
   return known ? { tab: tab as TabId, arg: arg ? decodeURIComponent(arg) : undefined } : { tab: "explorar" };
 }
 
+// This page is built for one language (scripts/build.mjs); the others are sibling pages.
+const content = localizeContent(messages.content);
+const ui = messages.ui;
+
 export function App() {
-  const [locale, setLocale] = useState<Locale>(() => loadLocale(localStorage, navigator.languages));
-  const content = useMemo(() => contentFor(locale), [locale]);
-  const ui = MESSAGES[locale].ui;
-  const reg = useMemo(() => createRegistry(content.controls), [content]);
+  const reg = useMemo(() => createRegistry(content.controls), []);
   const [route, setRoute] = useState(parseHash);
   const [progress, setProgress] = useState<Progress>(() => loadProgress(localStorage));
   const [panel, setPanel] = useState<PanelState>({ highlights: [] });
@@ -58,14 +59,9 @@ export function App() {
 
   useEffect(() => saveProgress(localStorage, progress), [progress]);
 
-  useEffect(() => {
-    document.documentElement.lang = locale;
-    document.title = ui.app.documentTitle;
-  }, [locale, ui]);
-
   const changeLocale = (l: Locale) => {
     saveLocale(localStorage, l);
-    setLocale(l);
+    location.href = pageOf(l, location.hash, "..");
   };
 
   const go = useCallback((hash: string) => {
@@ -74,7 +70,7 @@ export function App() {
 
   const ctx: AppCtx = useMemo(
     () => ({
-      locale,
+      locale: LOCALE,
       ui,
       content,
       reg,
@@ -86,7 +82,7 @@ export function App() {
       go,
       inspect: (id: PanelId) => go(`#/explorar/${id}`),
     }),
-    [locale, ui, content, reg, go],
+    [reg, go],
   );
 
   const shown: PanelState = hoverKeys ? { ...panel, highlights: highlightsFor(hoverKeys, reg, ui.badges) } : panel;
@@ -120,7 +116,7 @@ export function App() {
               ))}
             </nav>
             <select
-              value={locale}
+              value={LOCALE}
               onChange={(e) => changeLocale(e.target.value as Locale)}
               aria-label={ui.app.language}
               title={ui.app.language}

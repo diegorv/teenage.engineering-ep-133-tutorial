@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
 import { COMBO_CATEGORIES, type Combo, type ComboCategory } from "../content/schema";
-import { format } from "../i18n/messages";
+import { format, plural } from "../i18n/messages";
 import { searchCombos } from "../lib/combos";
 import { highlightsFor } from "../lib/highlight";
 import { Card, Keys, Msg, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
 export function Atalhos() {
-  const { content, ui, reg, setPanel, hover } = useApp();
+  const { content, ui, locale, reg, setPanel, hover } = useApp();
   const [q, setQ] = useState("");
   const [cat, setCat] = useState<ComboCategory | "">("");
   const [selected, setSelected] = useState<Combo | null>(null);
@@ -54,7 +54,7 @@ export function Atalhos() {
             ))}
           </select>
         </div>
-        <p className="mt-2 text-xs text-te-ink/50">{format(ui.shortcuts.results, { count: list.length })}</p>
+        <p className="mt-2 text-xs text-te-ink/50">{plural(ui.shortcuts.results, list.length, locale)}</p>
       </Card>
       <ul className="space-y-2">
         {list.map((c) => (

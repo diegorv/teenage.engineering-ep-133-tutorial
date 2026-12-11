@@ -8,6 +8,9 @@ export const LOCALES = [
 
 export type Locale = (typeof LOCALES)[number]["code"];
 
+/** The language of the page being run, set per build by vite.config.ts; env is absent when Node loads this file. */
+export const LOCALE = (import.meta.env?.VITE_LOCALE ?? "pt-BR") as Locale;
+
 /** Used when none of the browser's languages is supported. */
 export const FALLBACK: Locale = "en";
 
@@ -35,4 +38,13 @@ export function loadLocale(storage: Storage, languages: readonly string[]): Loca
 
 export function saveLocale(storage: Storage, locale: Locale): void {
   storage.setItem(KEY, locale);
+}
+
+/**
+ * The page of a language, as built by scripts/build.mjs: `<root>/<code>/index.html` plus the route (`#/...`).
+ * `root` is "." from the site root and ".." from another language's page. index.html is explicit because a
+ * folder does not open its index.html from file://.
+ */
+export function pageOf(locale: Locale, hash: string, root: "." | ".."): string {
+  return `${root}/${locale}/index.html${hash}`;
 }

@@ -1,6 +1,6 @@
-// Opens the built single-file tutorial from file:// in headless Chromium once per language, with the browser
-// set to that language, visits every view, lesson and lesson step, and fails on console errors, page errors,
-// broken images, a language that was not detected, or a {placeholder} left in the page.
+// Opens the built tutorial from file:// in headless Chromium once per language, with the browser set to that
+// language: the site root must send it to that language's page. Then it visits every view, lesson and lesson
+// step, and fails on console errors, page errors, broken images, a wrong language, or a {placeholder} left in the page.
 // Usage: npm run build && node scripts/headless-check.mjs [screenshot-dir]
 import { mkdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -10,7 +10,8 @@ import { chromium } from "playwright";
 const root = resolve(import.meta.dirname, "..");
 const outDir = resolve(process.argv[2] ?? join(root, ".screenshots"));
 mkdirSync(outDir, { recursive: true });
-const url = pathToFileURL(join(root, "dist/index.html")).href;
+const site = pathToFileURL(join(root, "dist/index.html")).href;
+const pageUrl = (locale) => pathToFileURL(join(root, "dist", locale, "index.html")).href;
 const lessons = readFileSyncJsonDir(join(root, "content/lessons"));
 
 function readFileSyncJsonDir(dir) {
@@ -40,6 +41,12 @@ for (const [locale, browserLocale] of Object.entries(LOCALES)) {
   page.on("request", (r) => {
     if (!/^(file|data|blob):/.test(r.url())) problems.push(`[network] ${r.url()}`);
   });
+
+  const url = pageUrl(locale);
+
+  // The root keeps the route while it picks the language.
+  await page.goto(`${site}#/atalhos`);
+  await page.waitForURL(`${url}#/atalhos`).catch(() => problems.push(`[redirect] ${browserLocale}: root went to ${page.url()}, not ${locale}`));
 
   async function visit(hash, shot) {
     await page.goto(`${url}${hash}`);
@@ -96,14 +103,14 @@ for (const [locale, browserLocale] of Object.entries(LOCALES)) {
   await page.close();
 }
 
-// A language picked in the switcher wins over the browser's and survives a reload.
+// The switcher opens the same route in the other language, and the root then prefers that choice to the browser's.
 {
   const page = await browser.newPage({ locale: "en-US" });
-  await page.goto(`${url}#/explorar`);
+  await page.goto(`${pageUrl("en")}#/licoes/chop`);
   await page.selectOption("header select", "ja");
-  await page.reload();
-  const lang = await page.evaluate(() => document.documentElement.lang);
-  if (lang !== "ja") problems.push(`[locale] the switcher choice did not survive a reload: got ${lang}`);
+  await page.waitForURL(`${pageUrl("ja")}#/licoes/chop`).catch(() => problems.push(`[switcher] went to ${page.url()}`));
+  await page.goto(site);
+  await page.waitForURL(`${pageUrl("ja")}*`).catch(() => problems.push(`[switcher] the root ignored the saved choice: ${page.url()}`));
   await page.close();
 }
 

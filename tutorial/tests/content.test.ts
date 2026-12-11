@@ -2,9 +2,10 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { contentFor } from "../src/content";
+import { localizeContent } from "../src/content";
 import { GUIDE_PAGES, SCENARIO_GROUPS } from "../src/content/schema";
 import { LOCALES } from "../src/i18n/locales";
+import { MESSAGES } from "./messages";
 import { PANEL_IDS } from "../src/lib/panel";
 import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
@@ -35,11 +36,11 @@ function mirrorAnchors(): Record<string, Set<string>> {
   return out;
 }
 
-const content = contentFor("pt-BR");
+const content = localizeContent(MESSAGES["pt-BR"].content);
 
 describe("content", () => {
   it.each(LOCALES.map((l) => l.code))("is consistent in %s and every source resolves in the mirror", (locale) => {
-    expect(validateContent(contentFor(locale), mirrorAnchors())).toEqual([]);
+    expect(validateContent(localizeContent(MESSAGES[locale].content), mirrorAnchors())).toEqual([]);
   });
 
   it("describes every element of the panel", () => {

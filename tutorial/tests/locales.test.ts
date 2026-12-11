@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import controls from "../content/controls.json";
 import type { Control } from "../src/content/schema";
 import { LOCALES } from "../src/i18n/locales";
-import { MESSAGES } from "../src/i18n/messages";
+import { MESSAGES } from "./messages";
 import { controlsInText } from "../src/lib/chips";
 import { createRegistry } from "../src/lib/registry";
 

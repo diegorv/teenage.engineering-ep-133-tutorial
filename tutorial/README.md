@@ -1,7 +1,7 @@
 # K.O. II guided tutorial
 
 A guided tutorial in Brazilian Portuguese, English, Spanish and Japanese for the Teenage Engineering EP-133 K.O. II
-(guide OS 2.6), built as a single HTML file that also opens offline. It does not talk to the
+(guide OS 2.6), built as one single HTML file per language that also opens offline. It does not talk to the
 device: the drawn panel only shows where things are and what they do.
 
 It is an unofficial fan project, not affiliated with Teenage Engineering. Its facts come from the
@@ -12,23 +12,27 @@ reached through the `sources` link described in the root README; the tests read 
 
 ```sh
 npm install
-npm run build          # → dist/index.html, a single file that opens from file://
-open dist/index.html
+npm run build          # → dist/<language>/index.html, one single file per language that opens from file://
+open dist/index.html   # the root sends you to your language's page
 ```
 
-During development, run `npm run dev`.
+During development, run `npm run dev` (pt-BR) or `LOCALE=en npm run dev`. The language selector links to the
+built pages, so it only works after `npm run build`.
 
 ## Languages
 
-The tutorial opens in the reader's browser language when it has it (pt-BR for any Portuguese, `en`, `es`, `ja`),
-and in English otherwise. The selector in the header changes it; the choice is saved in the browser.
-Every language is built into the same single file.
+Each language has its own page and URL: `/pt-BR/`, `/en/`, `/es/`, `/ja/`. Each page holds only its own
+language and links to the others with `hreflang`. The site root (`dist/index.html`) is a small page that sends
+the reader to the language they picked before, else to their browser's language (pt-BR for any Portuguese),
+else to English. Only the root redirects. The selector in the header opens the same view in another language
+and saves the choice. Counts use each language's plural rules (`Intl.PluralRules`): a plural string in the
+locale files is a `{ "one", "other" }` pair.
 
 ## Check
 
 ```sh
 npm test               # logic + content integrity (anchors, tokens, references, guide coverage, translations)
-npm run build && npm run check   # headless Chromium on file://: every view, lesson and step, in every language
+npm run build && npm run check   # headless Chromium on file://: the root redirect, then every view, lesson and step, in every language
 ```
 
 `npm run check` fails if any of these happens:
@@ -38,7 +42,7 @@ npm run build && npm run check   # headless Chromium on file://: every view, les
 - a broken image;
 - a missing font;
 - any network request;
-- a language not detected from the browser, or a `{placeholder}` left on the page.
+- a root that does not send the browser's language to its page, or a `{placeholder}` left on the page.
 
 It writes screenshots to `.screenshots/<language>/`.
 
@@ -47,7 +51,9 @@ It writes screenshots to `.screenshots/<language>/`.
 - `content/`: the structure of the content (ids, keys, sources), the same in every language.
 - `locales/`: one file per language with every string a reader sees: the app's (`ui`) and the content's (`content`).
   See `CONTENT.md` for the rules and `src/content/schema.ts` for the types.
-- `src/i18n/`: the list of languages and browser detection, the locale files, and the join of structure and text.
+- `src/i18n/`: the list of languages, browser detection, plurals, and the join of structure and text.
+- `scripts/build.mjs`: runs Vite once per language (`LOCALE=<code>`, which `vite.config.ts` points `@locale` at)
+  and once for the root page (`root.html`, `src/root.ts`).
 - `src/lib/`: pure logic, tested in `tests/`. It covers:
   - the control registry and its aliases;
   - turning `[TOKENS]` in text into chips;
