@@ -75,7 +75,9 @@ everything (anchors, tokens, references, coverage).
   - `press`, `hold`, `turn` (knobs), `slide` (fader);
   - `double` (double press);
   - `power-on` (hold while switching on);
-  - `plug` (connect a cable to a jack).
+  - `plug` (connect a cable to a jack);
+  - `release` (let go of a control that is being held);
+  - `locate` (find the control on the panel, without touching it).
 - Put held modifiers first, in the order you press them: SHIFT+SOUND is `[{SHIFT, hold}, {SOUND, press}]`.
 - In lessons, every control named in a step's text must also be in its `controls`.
 

@@ -27,6 +27,13 @@ describe("highlightsFor", () => {
     expect(highlightsFor([{ control: "SHIFT", intent: "plug" }], reg)).toEqual([{ id: "SHIFT", intent: "press", label: "CONECTE" }]);
   });
 
+  it("labels a control to release and a control to find", () => {
+    expect(highlightsFor([{ control: "SHIFT", intent: "release" }, { control: "MAIN", intent: "locate" }], reg)).toEqual([
+      { id: "SHIFT", intent: "press", label: "SOLTE" },
+      { id: "MAIN", intent: "press", label: "AQUI" },
+    ]);
+  });
+
   it("lights alternatives too", () => {
     expect(highlightsFor([{ control: "MINUS", intent: "press", or: ["PLUS"] }], reg).map((h) => h.id)).toEqual(["MINUS", "PLUS"]);
   });

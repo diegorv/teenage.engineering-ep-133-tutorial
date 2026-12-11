@@ -60,7 +60,7 @@ export type PanelId = HardwareControlId | "POWER" | "SPEAKER" | "MIC" | "SCREEN"
 export type Wildcard = "PAD_ANY" | "PAD_DIGIT" | "GROUP_ANY";
 export type KeyRef = PanelId | Wildcard;
 
-export type Intent = "press" | "hold" | "turn" | "slide" | "double" | "power-on" | "plug";
+export type Intent = "press" | "hold" | "turn" | "slide" | "double" | "power-on" | "plug" | "release" | "locate";
 
 export interface KeyStep {
   control: KeyRef;

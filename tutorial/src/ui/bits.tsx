@@ -46,6 +46,8 @@ const VERB: Record<KeyStep["intent"], string> = {
   double: "2×",
   "power-on": "segure ao ligar",
   plug: "conecte em",
+  release: "solte",
+  locate: "ache",
 };
 
 /** "segure SHIFT + SOUND", "RECORD → PLAY" */

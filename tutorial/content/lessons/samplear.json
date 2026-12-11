@@ -68,7 +68,7 @@
       "controls": [
         {
           "control": "MIC",
-          "intent": "press"
+          "intent": "locate"
         }
       ],
       "expect": {
@@ -286,7 +286,7 @@
       "controls": [
         {
           "control": "PAD_ANY",
-          "intent": "press"
+          "intent": "release"
         }
       ],
       "expect": {

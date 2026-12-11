@@ -10,6 +10,8 @@ const BADGE: Partial<Record<KeyStep["intent"], { intent: ControlHighlight["inten
   double: { intent: "press", label: "2×" },
   "power-on": { intent: "hold", label: "AO LIGAR" },
   plug: { intent: "press", label: "CONECTE" },
+  release: { intent: "press", label: "SOLTE" },
+  locate: { intent: "press", label: "AQUI" },
 };
 
 /** Panel highlights for a list of keys; wildcards light every matching pad or group. */
