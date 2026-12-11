@@ -224,7 +224,7 @@
    "priority": "low",
    "status": "fixed",
    "commit": "b107308",
-   "stillOpen": "Which of minus and plus reaches the stereo in, and how the display tells the two in apart, is not in the guide; the step hedges both."
+   "stillOpen": "Which of minus and plus reaches the stereo IN, and how the display tells the two IN apart, is not in the guide; the step hedges both."
   },
   "labels.L10:controles-basicos-number-typing-uncited": {
    "priority": "low",
@@ -315,7 +315,7 @@
    "status": "fixed",
    "commit": "f57d211",
    "note": "applied as revised by the reviewer",
-   "stillOpen": "Only the device settles the case of the readout. The source readouts in and usb stay lowercase: no drawing was compared for them."
+   "stillOpen": "Only the device settles the case of the readout. The source readouts IN and USB were put in capitals afterwards by the same rule (9698dec), with no drawing that shows them."
   },
   "cross.new-content:gravar-beat-chord-step-after-play": {
    "priority": "low",

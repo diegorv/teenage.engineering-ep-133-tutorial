@@ -167,33 +167,20 @@ supported, 238 uncited, 161 in a section the item does not cite and 35 contradic
 text that a fix wrote were read by hand, and almost all were limits of the check (icon-map captions exist
 only as an image; quiz items have no sources). The labels on text that no fix touched were not examined.
 
-## H. Open after the post-fix-review fixes
+## H. Not covered by the post-fix-review fixes
 
 The fix run applied 63 of the 64 findings of `research/post-fix-review.json`, and the last one was fixed
 afterwards with the `release` and `locate` intents. The reviewers and a recheck of the applied fixes
-found 24 follow-up problems: 23 were fixed and one was a false lead.
+found 24 follow-up problems: 23 were fixed and one was a false lead. Four more places where one thing was
+written two ways, outside every finding, were fixed after that.
 `research/post-fix-review-status.json` has the commit for each finding id and the follow-ups.
 
-### H1. One thing still written two ways
-The fixes made these agree in the places they touched. The rest was outside every finding:
-- **"pad de grupo" for a group button.** The chop, EQU and PTN texts now say "botão do grupo". The
-  concepts `efeitos`, `sidechain` and `fader` still say "pad de grupo" for other gestures.
-- **The case of the other source readouts.** `MIC` and `RSP` follow the drawings. `in` and `usb` stay
-  lowercase in the same lists: no drawing was compared for them. Check the drawings, then apply the
-  rule in `tutorial/CONTENT.md`.
-- **Pattern length, stopped or playing.** The conflict notes of `primeiro-beat#resumo` and
-  `baixo-e-melodia#gravar-baixo` now say the split is our reading; the tips of the same two steps give
-  it as plain advice.
-- **`sync` in a source note.** A source note of `scenarios.json#dois-ko2` describes the guide's steps as
-  "ir até sync"; the display string is `syn`.
+Two things stay unchecked:
 
-### H2. Not covered by this run
 - The 237 readouts that the first fix run did not touch are still unchecked, as
   `research/post-fix-review.md` says.
 - `quiz.json#q-104` says the EP Sample Tool shows its backup tip only when restoring a project. The fix
   marked the advice as ours; the claim about the app was not checked again in the app mirror.
-- `tutorial/content/coverage-exceptions/` is an empty folder, so git does not keep it and the coverage
-  test fails in a fresh checkout or worktree until the folder is created by hand.
 
 ## Known limitations left on purpose
 
@@ -236,11 +223,12 @@ The guide does not settle these; check them on a K.O. II before changing the tex
 - whether PLAY in the song list editor also leaves the editor (cheat sheet only);
 - whether the scissors icon also lights for a trimmed sound that was never chopped;
 - which of minus and plus raises the octave in KEYS;
-- whether the display writes the lock message, the resample source and the microphone source in capitals
-  (the tutorial writes `LOK`, `RSP` and `MIC`, as the drawings do; the guide text writes `lok` and `rsp`);
+- whether the display writes the lock message and the sample sources in capitals (the tutorial writes
+  `LOK`, `RSP` and `MIC`, as the drawings do, and `IN` and `USB` by the same rule, with no drawing of
+  those two; the guide text writes `lok`, `rsp`, `in` and `usb`);
 - what holding a pad and pressing minus or plus does in timing correct while the sequencer plays;
 - whether a slice count chosen in AUTO-CHOP is kept when the chop type is changed afterwards;
-- which of minus and plus reaches the stereo `in` source, and how the display tells the two `in` apart;
+- which of minus and plus reaches the stereo `IN` source, and how the display tells the two `IN` apart;
 - which group is selected after leaving CHOP when the slices went to another group;
 - what still works while the device is in lock mode;
 - whether the order of ERASE + FADER and the pad matters when erasing the fader automation of one pad;
