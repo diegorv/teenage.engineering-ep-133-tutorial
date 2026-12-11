@@ -5,8 +5,8 @@ A guided tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O
 device: the drawn panel only shows where things are and what they do.
 
 It is an unofficial fan project, not affiliated with Teenage Engineering. Its facts come from the
-official guide. The mirror of that guide in `../sources/official` is copyrighted by Teenage Engineering
-and is never published; the tests read it, the build does not.
+official guide. The mirror of that guide is copyrighted by Teenage Engineering and is never published. It is
+reached through the `sources` link described in the root README; the tests read it, the build does not.
 
 ## Use
 
@@ -47,7 +47,7 @@ It writes screenshots to `.screenshots/`.
   - content validation.
 - `src/views/`: one component per tab.
 - `src/vendor/loosand/`: the panel drawing from loosand/ep133-studio (MIT). The local changes are listed in its README.
-- `research/inventory/` (repo root): the raw inventory extracted from the guide, used by the coverage test.
+- `research/inventory/` (through the `research` link at the repo root): the raw inventory extracted from the guide, used by the coverage test.
 
 ## Credits
 
