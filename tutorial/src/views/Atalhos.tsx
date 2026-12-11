@@ -60,10 +60,20 @@ export function Atalhos() {
         {list.map((c) => (
           <li
             key={c.id}
+            role="button"
+            tabIndex={0}
+            aria-pressed={selected?.id === c.id}
             onClick={() => setSelected(c)}
+            onKeyDown={(e) => {
+              if (e.target !== e.currentTarget || (e.key !== "Enter" && e.key !== " ")) return;
+              e.preventDefault();
+              setSelected(c);
+            }}
             onMouseEnter={() => hover(c.keys)}
             onMouseLeave={() => hover(null)}
-            className={`cursor-pointer rounded-md border bg-white p-3 ${selected?.id === c.id ? "border-te-orange ring-1 ring-te-orange" : "border-te-ink/10 hover:border-te-orange/60"}`}
+            className={`cursor-pointer rounded-md border bg-white p-3 shadow-[0_1px_0_#0001] active:bg-te-orange/10 ${
+              selected?.id === c.id ? "border-te-orange ring-1 ring-te-orange" : "border-te-ink/15 hover:border-te-orange/60"
+            }`}
           >
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <Keys keys={c.keys} />

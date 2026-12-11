@@ -109,6 +109,27 @@ for (const { code: locale } of LOCALES) {
   await page.close();
 }
 
+// On a phone: no view scrolls sideways, and the panel stays in view while you read a lesson step or answer
+// a practice question, so the controls it lights are visible.
+for (const { code: locale } of LOCALES) {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale });
+  const url = pageUrl(locale);
+  for (const hash of ["#/explorar", "#/explorar/SHIFT", "#/licoes", "#/licoes/primeiro-beat", "#/modos", "#/conceitos", "#/visor", "#/atalhos", "#/treino", "#/sistema"]) {
+    await page.goto(`${url}${hash}`);
+    await page.waitForTimeout(150);
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    if (wide > 0) problems.push(`[mobile] ${locale} ${hash}: the page scrolls sideways by ${wide}px`);
+  }
+  for (const [hash, target] of [["#/licoes/primeiro-beat", "[data-testid=next-step]"], ["#/treino", "[data-testid=next-question]"]]) {
+    await page.goto(`${url}${hash}`);
+    await page.waitForTimeout(150);
+    await page.locator(target).scrollIntoViewIfNeeded();
+    const panel = await page.locator("[data-control-id=PLAY]").boundingBox();
+    if (!panel || panel.y < 0 || panel.y + panel.height > 844) problems.push(`[mobile] ${locale} ${hash}: the panel is out of view next to ${target}`);
+  }
+  await page.close();
+}
+
 // The switcher opens the same route in the other language, and the root then prefers that choice to the browser's.
 {
   const page = await browser.newPage({ locale: "en-US" });

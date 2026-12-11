@@ -9,6 +9,8 @@
       "sections": "Secciones",
       "panel": "Panel del K.O. II",
       "panelHint": "Haz clic en cualquier control del panel. Solo muestra dónde están las cosas — no suena.",
+      "hidePanel": "ocultar panel",
+      "showPanel": "mostrar panel",
       "koko": "Del mismo autor: un estudio de escritorio para tu EP-133 K.O. II.",
       "footer": "Tutorial no oficial, hecho por fans, sin vínculo con teenage engineering. Contenido basado en la guía oficial del EP-133 K.O. II; los iconos de la pantalla son arte de teenage engineering (© teenage engineering). Dibujo del panel: loosand/ep133-studio (MIT). Los elementos marcados con ⚠ amarillo vienen del EP-133 K.O. II Cheat Sheet de Joey Harrington (ep133.joeyh.org), CC BY 4.0. Fuente TenSegTeen (SIL OFL 1.1)."
     },
@@ -102,7 +104,7 @@
     },
     "scenarios": {
       "title": "Escenarios básicos",
-      "intro": "Respuestas rápidas para el día a día. Abre una tarjeta y pasa el ratón por un paso para ver sus controles en el panel.",
+      "intro": "Respuestas rápidas para el día a día. Abre una tarjeta y pasa el ratón por un paso o tócalo para ver sus controles en el panel.",
       "groups": {
         "projetos": "Proyectos",
         "gravar": "Grabar y regrabar",
@@ -139,7 +141,7 @@
       "situationsIntro": "Elige una situación para ver en el dibujo lo que muestra la pantalla.",
       "kinds": {
         "icon": "Iconos",
-        "iconIntro": "La pantalla tiene 66 iconos. Pasa el ratón para ver dónde está cada uno o haz clic en un botón del panel para ver sus iconos.",
+        "iconIntro": "La pantalla tiene 66 iconos. Pasa el ratón o toca para ver dónde está cada uno o haz clic en un botón del panel para ver sus iconos.",
         "readout": "Lecturas",
         "readoutIntro": "Las zonas de la pantalla que muestran números y niveles.",
         "message": "Mensajes",

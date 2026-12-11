@@ -51,6 +51,12 @@ export function Msg({ text, vars = {} }: { text: string; vars?: Record<string, R
   );
 }
 
+/** Ref callback for the current item of a row that scrolls sideways (tabs, modes): scrolls the row to show it. */
+export function centerInScroller(el: HTMLElement | null) {
+  const row = el?.parentElement?.closest<HTMLElement>(".overflow-x-auto");
+  if (el && row && row.scrollWidth > row.clientWidth) row.scrollLeft = el.offsetLeft - (row.clientWidth - el.offsetWidth) / 2;
+}
+
 /** "segure SHIFT + SOUND", "RECORD → PLAY" */
 export function Keys({ keys }: { keys: KeyStep[] }) {
   const { ui } = useApp();
@@ -58,7 +64,7 @@ export function Keys({ keys }: { keys: KeyStep[] }) {
   return (
     <span className="inline-flex flex-wrap items-center gap-1">
       {keys.map((k, i) => (
-        <span key={i} className="inline-flex items-center gap-1">
+        <span key={i} className="inline-flex flex-wrap items-center gap-1">
           {i > 0 && <span className="text-te-ink/50">{joiner(keys, i)}</span>}
           {verb(k.intent) && <span className="text-xs text-te-ink/60">{verb(k.intent)}</span>}
           <Chip control={k.control} />

@@ -14,6 +14,7 @@ export function ComboRow({ combo }: { combo: Combo }) {
       className="rounded-md border border-te-ink/10 bg-white p-3 hover:border-te-orange/60"
       onMouseEnter={() => hover(combo.keys)}
       onMouseLeave={() => hover(null)}
+      onClick={() => hover(combo.keys)}
     >
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <Keys keys={combo.keys} />

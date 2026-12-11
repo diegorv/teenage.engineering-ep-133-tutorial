@@ -45,6 +45,7 @@ function ScenarioCard({ scenario: s }: { scenario: Scenario }) {
               className="flex gap-2 rounded px-2 py-1 text-sm hover:bg-te-orange/10"
               onMouseEnter={() => hover(st.controls.length ? st.controls : null)}
               onMouseLeave={() => hover(null)}
+              onClick={() => hover(st.controls.length ? st.controls : null)}
             >
               <span className="font-semibold text-te-orange">{i + 1}.</span>
               <span>

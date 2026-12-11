@@ -62,7 +62,7 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
 }
 
 function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit<Props, "lessonId">) {
-  const { content, ui, reg, setPanel, setPanelClick, hover } = useApp();
+  const { content, ui, reg, setPanel, setPanelClick } = useApp();
   const saved = progress.lessonStep[lesson.id] ?? 0;
   const [index, setIndex] = useState(Math.min(saved, lesson.steps.length - 1));
   const [click, setClick] = useState<StepClick>({ clicked: [], wrong: null, complete: false });
@@ -108,6 +108,7 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
   }, [lesson.steps.length]);
 
   const finish = () => setProgress((p) => completeLesson(p, lesson.id));
+  const stepList = <StepList lesson={lesson} index={index} setIndex={setIndex} />;
   const next = content.lessons.find((l) => l.order > lesson.order);
 
   return (
@@ -243,30 +244,44 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
         </Card>
       </div>
 
-      <nav aria-label={ui.lessons.stepsNav} className="xl:sticky xl:top-20 xl:self-start">
-        <ol className="max-h-[70vh] space-y-1 overflow-auto rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
-          {lesson.steps.map((s, i) => (
-            <li key={s.id}>
-              {s.part && (
-                <p className={`px-2 pb-1 text-xs font-semibold uppercase tracking-wider text-te-ink/50 ${i > 0 ? "mt-3" : ""}`}>{s.part}</p>
-              )}
-              <button
-                type="button"
-                onClick={() => setIndex(i)}
-                onMouseEnter={() => hover(s.controls.length ? s.controls : null)}
-                onMouseLeave={() => hover(null)}
-                className={`w-full rounded px-2 py-1 text-left ${i === index ? "bg-te-orange/15 font-semibold" : "hover:bg-te-ink/5"} ${
-                  i < index ? "text-te-ink/50" : ""
-                }`}
-              >
-                <span className="mr-1 text-te-ink/40">{i + 1}.</span>
-                {stripTokens(s.text).slice(0, 70)}
-              </button>
-            </li>
-          ))}
-        </ol>
+      {/* The step list: folded under the step on a phone, a sidebar on a wide screen. */}
+      <details className="rounded-lg border border-te-ink/10 bg-white xl:hidden">
+        <summary className="cursor-pointer px-3 py-2 text-sm font-semibold">
+          {ui.lessons.stepsNav} ({lesson.steps.length})
+        </summary>
+        {stepList}
+      </details>
+      <nav aria-label={ui.lessons.stepsNav} className="hidden rounded-lg border border-te-ink/10 bg-white xl:sticky xl:top-20 xl:block xl:self-start">
+        {stepList}
       </nav>
     </div>
+  );
+}
+
+function StepList({ lesson, index, setIndex }: { lesson: Lesson; index: number; setIndex: (i: number) => void }) {
+  const { hover } = useApp();
+  return (
+    <ol className="max-h-[70vh] space-y-1 overflow-auto p-2 text-sm">
+      {lesson.steps.map((s, i) => (
+        <li key={s.id}>
+          {s.part && (
+            <p className={`px-2 pb-1 text-xs font-semibold uppercase tracking-wider text-te-ink/50 ${i > 0 ? "mt-3" : ""}`}>{s.part}</p>
+          )}
+          <button
+            type="button"
+            onClick={() => setIndex(i)}
+            onMouseEnter={() => hover(s.controls.length ? s.controls : null)}
+            onMouseLeave={() => hover(null)}
+            className={`w-full rounded px-2 py-1 text-left ${i === index ? "bg-te-orange/15 font-semibold" : "hover:bg-te-ink/5"} ${
+              i < index ? "text-te-ink/50" : ""
+            }`}
+          >
+            <span className="mr-1 text-te-ink/40">{i + 1}.</span>
+            {stripTokens(s.text).slice(0, 70)}
+          </button>
+        </li>
+      ))}
+    </ol>
   );
 }
 

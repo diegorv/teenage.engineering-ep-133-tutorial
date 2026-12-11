@@ -43,6 +43,8 @@ npm run build && npm run check   # headless Chromium on file://: the root redire
 - a missing font;
 - any network request;
 - a root that does not send the browser's language to its page, or a `{placeholder}` left on the page.
+- on a phone-sized screen (390×844): a view that scrolls sideways, or a panel out of view next to a lesson step or a
+  practice question. On a phone the panel stays pinned to the top at a compact size, with a button that hides it.
 
 It writes screenshots to `.screenshots/<language>/`.
 

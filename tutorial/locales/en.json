@@ -9,6 +9,8 @@
       "sections": "Sections",
       "panel": "K.O. II panel",
       "panelHint": "Click any control on the panel. It only shows where things are — it makes no sound.",
+      "hidePanel": "hide panel",
+      "showPanel": "show panel",
       "koko": "By the same author: a desktop studio for your EP-133 K.O. II.",
       "footer": "Unofficial fan-made tutorial, not affiliated with teenage engineering. Content based on the official EP-133 K.O. II guide; the display icons are teenage engineering artwork (© teenage engineering). Panel drawing: loosand/ep133-studio (MIT). Items marked with a yellow ⚠ come from the EP-133 K.O. II Cheat Sheet by Joey Harrington (ep133.joeyh.org), CC BY 4.0. TenSegTeen font (SIL OFL 1.1)."
     },
@@ -102,7 +104,7 @@
     },
     "scenarios": {
       "title": "Basic scenarios",
-      "intro": "Quick answers for everyday use. Open a card and hover over a step to see its controls on the panel.",
+      "intro": "Quick answers for everyday use. Open a card and hover over or tap a step to see its controls on the panel.",
       "groups": {
         "projetos": "Projects",
         "gravar": "Recording and re-recording",
@@ -139,7 +141,7 @@
       "situationsIntro": "Pick a situation to see in the drawing what the display shows.",
       "kinds": {
         "icon": "Icons",
-        "iconIntro": "The display has 66 icons. Hover to see where each one is, or click a button on the panel to see its icons.",
+        "iconIntro": "The display has 66 icons. Hover or tap to see where each one is, or click a button on the panel to see its icons.",
         "readout": "Readouts",
         "readoutIntro": "The areas of the display that show numbers and levels.",
         "message": "Messages",

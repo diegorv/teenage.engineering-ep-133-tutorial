@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { format } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { itemKeys } from "../lib/modes";
-import { Card, Keys, Msg, Rich, Trace } from "../ui/bits";
+import { Card, centerInScroller, Keys, Msg, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { ComboRow } from "./Explorar";
 
@@ -16,15 +16,18 @@ export function Modos({ focus }: { focus?: string }) {
 
   return (
     <div className="grid gap-4 xl:grid-cols-[220px_1fr]">
-      <nav aria-label={ui.modes.nav} className="xl:sticky xl:top-20 xl:self-start">
-        <ul className="space-y-1 rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
+      <nav aria-label={ui.modes.nav} className="min-w-0 xl:sticky xl:top-20 xl:self-start">
+        <ul className="no-scrollbar -mx-4 flex gap-1.5 overflow-x-auto px-4 text-sm xl:mx-0 xl:block xl:space-y-1 xl:rounded-lg xl:border xl:border-te-ink/10 xl:bg-white xl:p-2">
           {content.modes.map((m) => (
-            <li key={m.id}>
+            <li key={m.id} className="shrink-0">
               <a
                 href={`#/modos/${m.id}`}
+                ref={m.id === mode.id ? centerInScroller : undefined}
                 onMouseEnter={() => hover(m.enter.length ? m.enter : null)}
                 onMouseLeave={() => hover(null)}
-                className={`block rounded px-2 py-1 ${m.id === mode.id ? "bg-te-ink text-white" : "hover:bg-te-ink/5"}`}
+                className={`block whitespace-nowrap rounded-full border px-3 py-1 xl:rounded xl:border-0 xl:px-2 xl:whitespace-normal ${
+                  m.id === mode.id ? "border-te-ink bg-te-ink text-white" : "border-te-ink/20 bg-white hover:bg-te-ink/5"
+                }`}
               >
                 {m.name}
               </a>
@@ -73,6 +76,10 @@ export function Modos({ focus }: { focus?: string }) {
           <Card
             key={i}
             onMouseEnter={() => {
+              const keys = itemKeys(it, content.combos);
+              hover(keys.length ? keys : null);
+            }}
+            onClick={() => {
               const keys = itemKeys(it, content.combos);
               hover(keys.length ? keys : null);
             }}

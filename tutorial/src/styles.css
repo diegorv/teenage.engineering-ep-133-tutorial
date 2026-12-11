@@ -21,3 +21,16 @@ html {
   background: var(--color-paper);
   color: var(--color-te-ink);
 }
+
+/* Rows that scroll sideways on a phone (tabs, modes) without a visible scrollbar. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* On a phone the panel is pinned to the top (App.tsx): jumps to an element (#c-…, #cenario-…) stop below it.
+   The panel is 28svh wide with a 240:176 aspect ratio, plus its hide button. */
+@media (width < 64rem) {
+  [id] {
+    scroll-margin-top: calc(28svh * 240 / 176 + 3rem);
+  }
+}
