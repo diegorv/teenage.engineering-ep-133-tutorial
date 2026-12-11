@@ -6,8 +6,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && node scripts/build.mjs",
     "test": "vitest run",
-    "check": "node scripts/headless-check.mjs",
-    "deploy": "npm test && npm run build && npm run check && netlify deploy --prod --no-build --dir dist --site 9f126c04-8706-4340-ac14-8c6024f8973a --message \"$(git rev-parse --short HEAD)\""
+    "check": "node scripts/headless-check.mjs"
   },
   "dependencies": {
     "motion": "^15.0.0",

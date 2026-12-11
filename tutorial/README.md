@@ -9,7 +9,7 @@ also opens offline from `file://`. It never talks to the device: the drawn panel
 ## Repository layout
 
 - `tutorial/`: the app, its content, its translations and its tests (this folder).
-- `netlify.toml`: the build settings of the site.
+- `tutorial/vercel.json`: the build settings of the site on Vercel.
 - `sources`, `research`: links to the private material the tutorial was written from; see
   [Sources and research](#sources-and-research). They stay out of git.
 
@@ -33,7 +33,7 @@ Inside `tutorial/`:
 
 ## Build and run
 
-Node 26 (the version Netlify uses).
+Node 26 (the version the Vercel project uses).
 
 ```sh
 npm install
@@ -105,20 +105,15 @@ The paths under `sources/` and `research/` that `CONTENT.md` and the tests name 
 
 ## Deploy
 
-A push to `main` does not deploy. Automatic builds are stopped in the Netlify settings, because each production
-deploy costs Netlify credits (15 each), so the site is published by hand from `tutorial/`:
+The site is hosted on Vercel, in the project `ep-133-tutorial` with `tutorial/` as its root directory. Every push
+to `main` builds it with the settings in `vercel.json` and publishes it to production; a failed build leaves the live
+site as it was. A push to any other branch gets its own preview URL and does not touch the live site.
+
+Vercel only runs the build, which includes the type check. The tests and the browser check need the `sources` and
+`research` links, so they cannot run there: run them before pushing.
 
 ```sh
-npm run deploy
-```
-
-It runs `npm test`, `npm run build` and `npm run check`, and only if all pass it uploads `dist/` to production with
-the Netlify CLI (`netlify`, logged in to the account), tagged with the current commit. It needs the `sources` and
-`research` links, like the tests. To look at a build before publishing it, upload a draft, which gets its own
-preview URL and does not touch the live site:
-
-```sh
-netlify deploy --no-build --dir dist --site 9f126c04-8706-4340-ac14-8c6024f8973a
+npm test && npm run build && npm run check
 ```
 
 ## Third-party files
