@@ -5,7 +5,7 @@ import { useApp } from "../ui/context";
 import { ComboRow } from "./Explorar";
 
 export function Sistema() {
-  const { content, setPanel } = useApp();
+  const { content, ui, setPanel } = useApp();
   const { settings, effects, topics } = content.system;
   const [q, setQ] = useState("");
   useEffect(() => setPanel({ highlights: [] }), [setPanel]);
@@ -16,7 +16,7 @@ export function Sistema() {
   return (
     <div className="space-y-6">
       <section className="space-y-3">
-        <h2 className="text-xl font-semibold">Efeitos</h2>
+        <h2 className="text-xl font-semibold">{ui.system.effects}</h2>
         <div className="grid gap-3 md:grid-cols-2">
           {effects.map((e) => (
             <Card key={e.id}>
@@ -44,7 +44,7 @@ export function Sistema() {
       </section>
 
       <section className="space-y-3">
-        <h2 className="text-xl font-semibold">Sistema</h2>
+        <h2 className="text-xl font-semibold">{ui.system.system}</h2>
         {topics.map((t) => (
           <Card key={t.id}>
             <h3 className="font-semibold">{t.title}</h3>
@@ -65,16 +65,16 @@ export function Sistema() {
       </section>
 
       <section className="space-y-3">
-        <h2 className="text-xl font-semibold">Configurações (códigos)</h2>
-        <SearchBox value={q} onChange={setQ} placeholder="Buscar por código ou palavra (ex.: 301, metrônomo, sync)…" />
-        {shown.length === 0 && <p className="text-sm text-te-ink/60">Nenhuma configuração encontrada.</p>}
+        <h2 className="text-xl font-semibold">{ui.system.settings}</h2>
+        <SearchBox value={q} onChange={setQ} placeholder={ui.system.search} />
+        {shown.length === 0 && <p className="text-sm text-te-ink/60">{ui.system.none}</p>}
         <Card className="overflow-x-auto p-0">
           <table className="w-full text-sm">
             <thead className="bg-te-ink/5 text-left text-xs uppercase tracking-wider text-te-ink/60">
               <tr>
-                <th className="px-3 py-2">código</th>
-                <th className="px-3 py-2">caminho no menu</th>
-                <th className="px-3 py-2">o que faz</th>
+                <th className="px-3 py-2">{ui.system.code}</th>
+                <th className="px-3 py-2">{ui.system.path}</th>
+                <th className="px-3 py-2">{ui.system.meaning}</th>
               </tr>
             </thead>
             {groups.map((g) => (
@@ -86,7 +86,7 @@ export function Sistema() {
                       <td className="px-3 py-1.5 font-mono">{s.code}</td>
                       <td className="px-3 py-1.5 font-mono whitespace-nowrap">
                         {s.group} {s.value}
-                        {s.isDefault && <span className="ml-1 rounded bg-good/15 px-1 text-[10px] text-good">padrão</span>}
+                        {s.isDefault && <span className="ml-1 rounded bg-good/15 px-1 text-[10px] text-good">{ui.system.default}</span>}
                       </td>
                       <td className="px-3 py-1.5">
                         <Rich text={s.meaning} />

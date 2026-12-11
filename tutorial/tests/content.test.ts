@@ -1,8 +1,10 @@
-// Checks the real content against the mirrored guide and the inventory in research/inventory.
+// Checks the real content, in every language, against the mirrored guide and the inventory in research/inventory.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { GUIDE_PAGES, SCENARIO_GROUPS, type Content } from "../src/content/schema";
+import { contentFor } from "../src/content";
+import { GUIDE_PAGES, SCENARIO_GROUPS } from "../src/content/schema";
+import { LOCALES } from "../src/i18n/locales";
 import { PANEL_IDS } from "../src/lib/panel";
 import { SCREEN_LAYERS } from "../src/vendor/loosand/ep133-screen-data";
 import { validateContent } from "../src/lib/validate";
@@ -11,7 +13,6 @@ const ROOT = join(__dirname, "..", "..");
 const STATIC = join(ROOT, "sources/official/offline/static/guides/ep-133");
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 const CONTENT = join(__dirname, "..", "content");
-const load = (name: string) => read(join(CONTENT, `${name}.json`));
 /** Every JSON file in a folder; arrays are concatenated, objects merged. */
 const loadDir = (dir: string) =>
   readdirSync(join(CONTENT, dir))
@@ -34,22 +35,11 @@ function mirrorAnchors(): Record<string, Set<string>> {
   return out;
 }
 
-const content: Content = {
-  controls: load("controls"),
-  combos: loadDir("combos").flat(),
-  modes: load("modes"),
-  concepts: load("concepts"),
-  screen: load("screen"),
-  system: load("system"),
-  lessons: loadDir("lessons"),
-  scenarios: load("scenarios"),
-  quiz: load("quiz"),
-  situations: load("situations"),
-};
+const content = contentFor("pt-BR");
 
 describe("content", () => {
-  it("is consistent and every source resolves in the mirror", () => {
-    expect(validateContent(content, mirrorAnchors())).toEqual([]);
+  it.each(LOCALES.map((l) => l.code))("is consistent in %s and every source resolves in the mirror", (locale) => {
+    expect(validateContent(contentFor(locale), mirrorAnchors())).toEqual([]);
   });
 
   it("describes every element of the panel", () => {

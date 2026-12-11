@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Combo, Concept, PanelId, QuizItem } from "../content/schema";
+import { format } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { checkAnswer, clickCount, matchingCombos, shuffle, type AnswerState } from "../lib/quiz";
-import { Card, Keys, Rich, Trace } from "../ui/bits";
+import { Card, Keys, Msg, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
 
@@ -11,7 +12,7 @@ type OnResult = (right: boolean) => void;
 
 /** "How do you do X?" answered on the panel, and multiple-choice questions about concepts. */
 export function Treino() {
-  const { content } = useApp();
+  const { content, ui } = useApp();
   const items = useMemo(
     () => shuffle(content.quiz.filter((q) => (q.comboId ? content.combos.some((c) => c.id === q.comboId) : true))),
     [content],
@@ -21,7 +22,7 @@ export function Treino() {
   const [score, setScore] = useState({ right: 0, done: 0 });
 
   const item = items[index];
-  if (!item) return <Card>Nenhuma pergunta disponível.</Card>;
+  if (!item) return <Card>{ui.practice.none}</Card>;
 
   const onResult: OnResult = (right) => {
     setAnswered(true);
@@ -39,15 +40,12 @@ export function Treino() {
     <div className="space-y-4">
       <Card>
         <div className="flex items-center justify-between">
-          <h2 className="text-xl font-semibold">Treino</h2>
+          <h2 className="text-xl font-semibold">{ui.practice.title}</h2>
           <span className="text-sm text-te-ink/60">
-            pergunta {index + 1} de {items.length} · acertos {score.right}/{score.done}
+            {format(ui.practice.progress, { n: index + 1, total: items.length, right: score.right, done: score.done })}
           </span>
         </div>
-        <p className="mt-1 text-sm text-te-ink/70">
-          Nas perguntas de "como fazer", responda clicando nos controles do painel, na ordem em que você os usaria (o que se
-          segura vem primeiro). Nas de conceito, escolha uma alternativa.
-        </p>
+        <p className="mt-1 text-sm text-te-ink/70">{ui.practice.intro}</p>
       </Card>
 
       <Card className="border-te-orange/50">
@@ -60,8 +58,13 @@ export function Treino() {
           concept && <ChoiceQuestion key={item.id} item={item} concept={concept} onResult={onResult} />
         )}
         <div className="mt-4 flex">
-          <button type="button" onClick={next} className="ml-auto rounded-md bg-te-orange px-4 py-2 text-sm font-semibold text-white">
-            próxima →
+          <button
+            type="button"
+            data-testid="next-question"
+            onClick={next}
+            className="ml-auto rounded-md bg-te-orange px-4 py-2 text-sm font-semibold text-white"
+          >
+            {ui.practice.next}
           </button>
         </div>
       </Card>
@@ -70,7 +73,7 @@ export function Treino() {
 }
 
 function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo; onResult: OnResult }) {
-  const { content, reg, setPanel, setPanelClick } = useApp();
+  const { content, ui, reg, setPanel, setPanelClick } = useApp();
   const [pressed, setPressed] = useState<PanelId[]>([]);
   const [revealed, setRevealed] = useState(false);
   const state: AnswerState = checkAnswer(pressed, combo.keys, reg);
@@ -83,8 +86,8 @@ function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo
       intent: state === "wrong" && i === pressed.length - 1 ? "hold" : "verified",
       label: state === "wrong" && i === pressed.length - 1 ? "✗" : String(i + 1),
     }));
-    setPanel({ highlights: revealed ? highlightsFor(combo.keys, reg) : highlights });
-  }, [pressed, state, revealed, combo, reg, setPanel]);
+    setPanel({ highlights: revealed ? highlightsFor(combo.keys, reg, ui.badges) : highlights });
+  }, [pressed, state, revealed, combo, reg, ui, setPanel]);
 
   useEffect(() => {
     setPanelClick((id) => {
@@ -107,30 +110,30 @@ function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo
   return (
     <>
       <div className="mt-3 min-h-6 text-sm" aria-live="polite">
-        {state === "correct" && <span className="font-semibold text-good">✓ Isso mesmo!</span>}
+        {state === "correct" && <span className="font-semibold text-good">{ui.practice.right}</span>}
         {state === "wrong" && (
           <>
             <p>
-              <span className="font-semibold text-red-700">✗ Não é isso. Clique de novo para recomeçar.</span> A resposta tem{" "}
-              {clickCount(combo.keys)} {clickCount(combo.keys) === 1 ? "clique" : "cliques"}.
+              <span className="font-semibold text-red-700">{ui.practice.wrong}</span>{" "}
+              {clickCount(combo.keys) === 1 ? ui.practice.clicksOne : format(ui.practice.clicksMany, { count: clickCount(combo.keys) })}
             </p>
             {elsewhere.length > 0 && (
               <ul className="mt-1 space-y-1 text-te-ink/70">
                 {elsewhere.map((c) => (
                   <li key={c.id}>
-                    O que você apertou faz outra coisa ({c.context}): <Rich text={c.action} />
+                    <Msg text={ui.practice.elsewhere} vars={{ context: c.context }} /> <Rich text={c.action} />
                   </li>
                 ))}
               </ul>
             )}
           </>
         )}
-        {state === "incomplete" && pressed.length > 0 && !revealed && <span className="text-te-ink/60">Continue…</span>}
+        {state === "incomplete" && pressed.length > 0 && !revealed && <span className="text-te-ink/60">{ui.practice.keepGoing}</span>}
       </div>
       {finished && (
         <div className="mt-2 rounded-md bg-paper p-3 text-sm">
           <p>
-            Resposta: <Keys keys={combo.keys} />
+            <Msg text={ui.practice.answer} vars={{ keys: <Keys keys={combo.keys} /> }} />
           </p>
           <p className="mt-1">
             <Rich text={combo.action} />
@@ -146,10 +149,10 @@ function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo
       {!finished && (
         <div className="mt-4 flex gap-2">
           <button type="button" onClick={() => setPressed([])} className="rounded-md border border-te-ink/20 px-3 py-2 text-sm">
-            limpar
+            {ui.common.clear}
           </button>
-          <button type="button" onClick={reveal} className="rounded-md border border-te-ink/20 px-3 py-2 text-sm">
-            mostrar resposta
+          <button type="button" data-testid="reveal" onClick={reveal} className="rounded-md border border-te-ink/20 px-3 py-2 text-sm">
+            {ui.practice.reveal}
           </button>
         </div>
       )}
@@ -158,7 +161,7 @@ function ComboQuestion({ item, combo, onResult }: { item: QuizItem; combo: Combo
 }
 
 function ChoiceQuestion({ item, concept, onResult }: { item: QuizItem; concept: Concept; onResult: OnResult }) {
-  const { setPanel } = useApp();
+  const { ui, setPanel } = useApp();
   const choices = useMemo(() => shuffle([item.answer!, ...item.wrong!]), [item]);
   const [picked, setPicked] = useState<string | null>(null);
 
@@ -197,8 +200,8 @@ function ChoiceQuestion({ item, concept, onResult }: { item: QuizItem; concept: 
         })}
       </ul>
       <div className="mt-3 min-h-6 text-sm" aria-live="polite">
-        {picked === item.answer && <span className="font-semibold text-good">✓ Isso mesmo!</span>}
-        {picked && picked !== item.answer && <span className="font-semibold text-red-700">✗ Não é isso. A certa está em verde.</span>}
+        {picked === item.answer && <span className="font-semibold text-good">{ui.practice.right}</span>}
+        {picked && picked !== item.answer && <span className="font-semibold text-red-700">{ui.practice.wrongChoice}</span>}
       </div>
       {picked && (
         <div className="mt-2 rounded-md bg-paper p-3 text-sm">

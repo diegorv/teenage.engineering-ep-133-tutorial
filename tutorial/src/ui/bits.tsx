@@ -1,15 +1,14 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import type { KeyStep, PanelId, Provenance, Traceable } from "../content/schema";
 import { parseRich } from "../lib/chips";
 import { joiner } from "../lib/combos";
+import type { Ui } from "../i18n/messages";
 import { isWildcard } from "../lib/registry";
 import { useApp } from "./context";
 
-const WILDCARD_LABEL = { PAD_ANY: "qualquer pad", PAD_DIGIT: "pad 0–9", GROUP_ANY: "qualquer grupo" } as const;
-
 export function Chip({ control, raw }: { control: string; raw?: string }) {
-  const { reg, hover, inspect } = useApp();
-  const label = isWildcard(control) ? WILDCARD_LABEL[control] : (raw ?? reg.get(control)?.label ?? control);
+  const { reg, hover, inspect, ui } = useApp();
+  const label = isWildcard(control) ? ui.chip[control] : (raw ?? reg.get(control)?.label ?? control);
   return (
     <button
       type="button"
@@ -19,7 +18,7 @@ export function Chip({ control, raw }: { control: string; raw?: string }) {
       onFocus={() => hover([{ control: control as PanelId, intent: "press" }])}
       onBlur={() => hover(null)}
       onClick={() => !isWildcard(control) && inspect(control as PanelId)}
-      title="Ver no painel"
+      title={ui.chip.title}
     >
       {label}
     </button>
@@ -38,30 +37,34 @@ export function Rich({ text, className }: { text?: string; className?: string })
   );
 }
 
-const VERB: Record<KeyStep["intent"], string> = {
-  press: "",
-  hold: "segure",
-  turn: "gire",
-  slide: "deslize",
-  double: "2×",
-  "power-on": "segure ao ligar",
-  plug: "conecte em",
-  release: "solte",
-  locate: "ache",
-};
+/**
+ * A UI string with {placeholders}: each one is replaced by the node of the same name, and the text
+ * around them may hold control tokens, rendered as chips.
+ */
+export function Msg({ text, vars = {} }: { text: string; vars?: Record<string, ReactNode> }) {
+  return (
+    <>
+      {text.split(/\{(\w+)\}/).map((part, i) =>
+        i % 2 ? <Fragment key={i}>{vars[part] ?? `{${part}}`}</Fragment> : part && <Rich key={i} text={part} />,
+      )}
+    </>
+  );
+}
 
 /** "segure SHIFT + SOUND", "RECORD → PLAY" */
 export function Keys({ keys }: { keys: KeyStep[] }) {
+  const { ui } = useApp();
+  const verb = (intent: KeyStep["intent"]) => (intent === "press" || intent === "double" ? "" : ui.keys[intent]);
   return (
     <span className="inline-flex flex-wrap items-center gap-1">
       {keys.map((k, i) => (
         <span key={i} className="inline-flex items-center gap-1">
           {i > 0 && <span className="text-te-ink/50">{joiner(keys, i)}</span>}
-          {VERB[k.intent] && k.intent !== "double" && <span className="text-xs text-te-ink/60">{VERB[k.intent]}</span>}
+          {verb(k.intent) && <span className="text-xs text-te-ink/60">{verb(k.intent)}</span>}
           <Chip control={k.control} />
           {k.or?.map((alt) => (
             <span key={alt} className="inline-flex items-center gap-1">
-              <span className="text-xs text-te-ink/60">ou</span>
+              <span className="text-xs text-te-ink/60">{ui.keys.or}</span>
               <Chip control={alt} />
             </span>
           ))}
@@ -73,26 +76,24 @@ export function Keys({ keys }: { keys: KeyStep[] }) {
 }
 
 /** Only provenances that warn the reader get a badge; guide sources stay in the data, not on screen. */
-const PROVENANCE: Record<Provenance, { label: string; cls: string; title: string } | null> = {
-  guide: null,
-  "guide-image": null,
-  // Shown as a bare warning icon that opens this text, since it repeats on many items.
-  cheatsheet: {
-    label: "⚠",
-    cls: "bg-amber-100 text-amber-900",
-    title:
-      "Vem do cheat sheet da comunidade; o guia oficial não confirma. Fonte: EP-133 K.O. II Cheat Sheet, de Joey Harrington (ep133.joeyh.org), CC BY 4.0.",
-  },
-  inferred: { label: "inferido", cls: "bg-violet-100 text-violet-900", title: "Dedução nossa; o guia não diz isso explicitamente." },
-  app: {
-    label: "app da TE",
-    cls: "bg-sky-100 text-sky-900",
-    title: "Visto no app web da Teenage Engineering (EP Sample Tool ou update utility); o guia não descreve isso.",
-  },
-};
+function provenanceBadge(p: Provenance, ui: Ui): { label: string; cls: string; title: string } | null {
+  switch (p) {
+    case "guide":
+    case "guide-image":
+      return null;
+    // Shown as a bare warning icon that opens this text, since it repeats on many items.
+    case "cheatsheet":
+      return { label: "⚠", cls: "bg-amber-100 text-amber-900", title: ui.trace.cheatsheet };
+    case "inferred":
+      return { label: ui.trace.inferred, cls: "bg-violet-100 text-violet-900", title: ui.trace.inferredTitle };
+    case "app":
+      return { label: ui.trace.app, cls: "bg-sky-100 text-sky-900", title: ui.trace.appTitle };
+  }
+}
 
 export function Trace({ item, className = "" }: { item: Traceable; className?: string }) {
-  const p = PROVENANCE[item.provenance];
+  const { ui } = useApp();
+  const p = provenanceBadge(item.provenance, ui);
   if (!p && !item.conflictNote) return null;
   return (
     <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-te-ink/70 ${className}`}>
@@ -100,8 +101,8 @@ export function Trace({ item, className = "" }: { item: Traceable; className?: s
         <details className={`rounded px-1.5 py-[1px] ${p.cls} open:w-full open:py-1`}>
           <summary
             className="cursor-pointer list-none font-medium select-none [&::-webkit-details-marker]:hidden"
-            title="Só no cheat sheet: o guia não confirma"
-            aria-label="Só no cheat sheet: o guia não confirma"
+            title={ui.trace.cheatsheetShort}
+            aria-label={ui.trace.cheatsheetShort}
           >
             {p.label}
           </summary>
@@ -117,7 +118,7 @@ export function Trace({ item, className = "" }: { item: Traceable; className?: s
         // Keyed by the note so a different note (e.g. the next lesson step) starts closed.
         <details key={item.conflictNote} className="group rounded bg-red-50 px-1.5 py-[1px] text-red-900 open:w-full open:py-1">
           <summary className="cursor-pointer list-none select-none font-medium [&::-webkit-details-marker]:hidden">
-            ⚠ o guia diverge <span className="inline-block transition-transform group-open:rotate-90">▸</span>
+            ⚠ {ui.trace.conflict} <span className="inline-block transition-transform group-open:rotate-90">▸</span>
           </summary>
           <p className="mt-1">
             <Rich text={item.conflictNote} />

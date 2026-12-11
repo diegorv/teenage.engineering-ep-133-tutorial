@@ -3,9 +3,6 @@
     "id": "icon.battery",
     "kind": "icon",
     "family": "conexoes",
-    "name": "BATTERY",
-    "meaning": "Mostra que o aparelho está funcionando com pilhas.",
-    "when": "Fica aceso enquanto o aparelho usa pilhas e pisca quando elas estão fracas.",
     "art": [21.7, 19.3, 53, 27.7],
     "paths": ["s-129-9"],
     "sources": [
@@ -21,9 +18,6 @@
     "id": "icon.fader-value-highest",
     "kind": "icon",
     "family": "niveis",
-    "name": "FADER VALUE (HIGHEST)",
-    "meaning": "Mostra o valor do [FADER]: o nível mais alto. É uma de quatro versões do ícone de valor do fader.",
-    "when": "Acende quando o fader está no nível mais alto. O guia traz só a legenda \"HIGHEST\" e não explica em que situações isso aparece.",
     "art": [117, 5, 55.5, 56.7],
     "paths": ["s-90-0", "s-91-0"],
     "controls": ["FADER", "FADER_SLIDER"],
@@ -40,9 +34,6 @@
     "id": "icon.group-a",
     "kind": "icon",
     "family": "grupos",
-    "name": "GROUP A",
-    "meaning": "Mostra que o grupo A está ativo. Um grupo é um conjunto de 12 pads com seus sons.",
-    "when": "Acende quando o grupo A é o grupo ativo.",
     "art": [211.6, 5, 55.5, 55.5],
     "paths": ["s-80-0", "s-81-0", "s-82-0"],
     "controls": ["GROUP_A"],
@@ -59,9 +50,6 @@
     "id": "icon.sync-activity",
     "kind": "icon",
     "family": "conexoes",
-    "name": "SYNC ACTIVITY",
-    "meaning": "Mostra que o aparelho está recebendo sinal de sync (relógio de outro aparelho).",
-    "when": "Acende enquanto um sinal de sync está sendo recebido.",
     "art": [310, 10.6, 53.6, 38.8],
     "paths": ["s-56-0", "s-57-1", "s-58-1", "s-58-2", "s-58-3", "s-58-4", "s-60-0"],
     "controls": ["SYNC"],
@@ -78,9 +66,6 @@
     "id": "icon.midi-activity",
     "kind": "icon",
     "family": "conexoes",
-    "name": "MIDI ACTIVITY",
-    "meaning": "Mostra que mensagens MIDI estão sendo enviadas ou recebidas.",
-    "when": "Acende quando há MIDI entrando ou saindo. Ao tocar notas de um teclado MIDI ligado pela entrada MIDI, esse ícone acende. Nos desenhos do guia, ele também aparece na página MID do SOUND EDIT, ao lado de MID, Ch. e da nota raiz.",
     "art": [404, 4.4, 58, 56.1],
     "paths": ["s-41-1"],
     "controls": ["MIDI"],
@@ -107,9 +92,6 @@
     "id": "icon.usb-midi",
     "kind": "icon",
     "family": "conexoes",
-    "name": "USB MIDI",
-    "meaning": "Mostra que o USB está conectado e se há atividade USB MIDI.",
-    "when": "Fica aceso quando o USB está conectado e pisca quando há atividade. Também acende ao receber notas de um teclado MIDI ligado por USB.",
     "art": [500.5, 4.4, 57.3, 58],
     "paths": ["s-36-0", "s-37-0", "s-38-0"],
     "controls": ["USB"],
@@ -131,9 +113,6 @@
     "id": "icon.bar-mode",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "BAR MODE",
-    "meaning": "Mostra que você está se movendo na grade quantizada, ou seja, por compassos e passos encaixados no tempo.",
-    "when": "Fica aceso quando você navega pela grade quantizada.",
     "art": [595.8, 5, 57.3, 56.7],
     "paths": ["s-140-0", "s-141-0", "s-143-1", "s-144-0", "s-146-1", "s-147-0", "s-150-0"],
     "sources": [
@@ -149,9 +128,6 @@
     "id": "icon.bpm",
     "kind": "icon",
     "family": "modos",
-    "name": "BPM",
-    "meaning": "Mostra que o visor está exibindo o andamento (BPM, batidas por minuto).",
-    "when": "Acende quando o número do visor é o BPM.",
     "art": [19.9, 585.3, 57.3, 56.7],
     "paths": ["s-15-1", "s-16-1", "s-17-1", "s-18-0", "s-60-1"],
     "controls": ["TEMPO"],
@@ -168,9 +144,6 @@
     "id": "icon.sample-mode",
     "kind": "icon",
     "family": "modos",
-    "name": "SAMPLE MODE",
-    "meaning": "Mostra que o aparelho está no modo de sample, pronto para gravar um som ou já gravando.",
-    "when": "Acende assim que você aperta [SAMPLE], antes de gravar, e continua aceso enquanto você está sampleando. O desenho do tempo match ([SAMPLE] + [TEMPO]) também mostra esse ícone aceso enquanto o aparelho escuta o áudio, com o visor só com pontos, sem números.",
     "art": [115.8, 584.6, 57.3, 58],
     "paths": ["s-114-2", "s-114-3"],
     "controls": ["SAMPLE"],
@@ -197,9 +170,6 @@
     "id": "icon.time-stretch-enabled",
     "kind": "icon",
     "family": "som",
-    "name": "TIME",
-    "meaning": "Mostra se o som ativo tem time stretch ligado. Time stretch estica ou encolhe o som para acompanhar o andamento.",
-    "when": "Acende quando o som ativo está com time stretch ligado.",
     "art": [216, 584.6, 49.9, 57.3],
     "paths": ["s-152-0", "s-153-0", "s-154-0", "s-154-1"],
     "sources": [
@@ -215,9 +185,6 @@
     "id": "icon.stereo",
     "kind": "icon",
     "family": "som",
-    "name": "STEREO",
-    "meaning": "Mostra que o sample é estéreo (dois canais, esquerdo e direito).",
-    "when": "Acende quando o sample é estéreo.",
     "art": [308.1, 585.9, 57.3, 55.5],
     "paths": ["s-106-0", "s-107-1", "s-108-1", "s-109-1", "s-110-1", "s-111-1", "s-113-0", "s-114-0"],
     "sources": [
@@ -233,9 +200,6 @@
     "id": "icon.mute",
     "kind": "icon",
     "family": "som",
-    "name": "MUTE",
-    "meaning": "Mostra um mute group: pads do mesmo mute group se cortam, e só o último som tocado continua soando.",
-    "when": "Indica que dois ou mais pads estão em um mute group, ou que um grupo está mudo.",
     "art": [19.3, 120.1, 58, 57.3],
     "paths": ["s-22-1"],
     "sources": [
@@ -250,16 +214,12 @@
         "note": "Desenhos 655678c310a83aaf4eeecded e 655678c310a83aaf4eeecde8: MUTE aceso na página GRP."
       }
     ],
-    "provenance": "guide-image",
-    "conflictNote": "O mapa de ícones (screen 3.1) diz que MUTE indica dois ou mais pads num mute group, ou um grupo mudo. Já os dois desenhos de modes 8.2.6 mostram MUTE aceso na página GRP, sem nenhum pad e com um pad só. O guia não explica a diferença. Este item traz a legenda do mapa; só o aparelho confirma quando o ícone acende."
+    "provenance": "guide-image"
   },
   {
     "id": "icon.fader-value-high",
     "kind": "icon",
     "family": "niveis",
-    "name": "FADER VALUE (HIGH)",
-    "meaning": "Mostra o valor do [FADER]: nível alto. É uma de quatro versões do ícone de valor do fader.",
-    "when": "Acende quando o fader está no nível alto. O guia traz só a legenda \"HIGH\" e não explica em que situações isso aparece.",
     "art": [117, 121.3, 55.5, 56.1],
     "paths": ["s-138-0", "s-139-0"],
     "controls": ["FADER", "FADER_SLIDER"],
@@ -276,9 +236,6 @@
     "id": "icon.group-b",
     "kind": "icon",
     "family": "grupos",
-    "name": "GROUP B",
-    "meaning": "Mostra que o grupo B está ativo.",
-    "when": "Acende quando o grupo B é o grupo ativo.",
     "art": [211.6, 120.7, 55.5, 55.5],
     "paths": ["s-127-0", "s-127-1", "s-128-0", "s-129-0"],
     "controls": ["GROUP_B"],
@@ -295,9 +252,6 @@
     "id": "icon.copy",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "COPY",
-    "meaning": "Mostra que algo foi copiado.",
-    "when": "Aparece quando um compasso, um pattern ou um som é copiado.",
     "art": [308.1, 120.1, 57.3, 57.3],
     "paths": ["s-160-1", "s-161-0", "s-162-0"],
     "controls": ["GROUP_C"],
@@ -314,9 +268,6 @@
     "id": "icon.paste",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "PASTE",
-    "meaning": "Mostra que algo foi colado.",
-    "when": "Aparece quando um compasso, um pattern ou um som é colado.",
     "art": [404, 120.1, 58, 57.3],
     "paths": ["s-20-3", "s-21-0", "s-22-0"],
     "controls": ["GROUP_D"],
@@ -333,9 +284,6 @@
     "id": "icon.floppy",
     "kind": "icon",
     "family": "conexoes",
-    "name": "FLOPPY!",
-    "meaning": "O disquete mostra que dados estão sendo salvos.",
-    "when": "Fica aceso enquanto os dados são salvos. Depois de apagar um som, o disquete pisca.",
     "art": [500.5, 120.1, 57.3, 57.3],
     "paths": ["s-130-0", "s-130-1", "s-132-0", "s-133-0"],
     "sources": [
@@ -351,9 +299,6 @@
     "id": "icon.tic-mode",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "TIC MODE",
-    "meaning": "Mostra que você está se movendo em tempo livre, medido em ticks (a menor unidade de tempo do sequenciador).",
-    "when": "Fica aceso quando você navega em tempo livre (ticks). O guia explica que um tick é a menor unidade de tempo do sequenciador, com 96 ticks por batida.",
     "art": [595.8, 121.3, 56.7, 56.1],
     "paths": ["s-29-0", "s-30-0", "s-32-1", "s-33-1", "s-35-0"],
     "sources": [
@@ -374,9 +319,6 @@
     "id": "icon.metronome",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "METRONOME",
-    "meaning": "Mostra o metrônomo.",
-    "when": "Pisca no tempo do metrônomo.",
     "art": [26.1, 700.9, 43.7, 57.3],
     "paths": ["s-3-1", "s-129-10"],
     "controls": ["TEMPO"],
@@ -393,9 +335,6 @@
     "id": "icon.chop",
     "kind": "icon",
     "family": "modos",
-    "name": "CHOP",
-    "meaning": "Mostra que você está fatiando (chop) um sample.",
-    "when": "Acende enquanto você fatia um sample.",
     "art": [115.8, 700.9, 58, 57.3],
     "paths": ["s-74-0", "s-75-1", "s-76-1", "s-77-1", "s-79-0"],
     "controls": ["SAMPLE"],
@@ -412,9 +351,6 @@
     "id": "icon.umbrella",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "UMBRELLA",
-    "meaning": "O guarda-chuva mostra que dá para desfazer (undo) a última ação.",
-    "when": "Acende quando um undo é possível. Para desfazer, use [SHIFT] + [GROUP B].",
     "art": [214.1, 700.9, 53, 57.3],
     "paths": ["s-114-1"],
     "controls": ["GROUP_B"],
@@ -441,9 +377,6 @@
     "id": "icon.mono",
     "kind": "icon",
     "family": "som",
-    "name": "MONO",
-    "meaning": "Mostra que o sample é mono (um único canal).",
-    "when": "Acende quando o sample é mono.",
     "art": [310, 699.1, 57.3, 59.2],
     "paths": ["s-119-0", "s-119-1", "s-120-0", "s-120-1", "s-121-0", "s-122-0", "s-123-0"],
     "sources": [
@@ -459,9 +392,6 @@
     "id": "icon.keys-mode",
     "kind": "icon",
     "family": "modos",
-    "name": "KEYS MODE",
-    "meaning": "Mostra o modo KEYS: os 12 pads viram um teclado (uma nota por pad) com o som selecionado, seguindo a escala escolhida.",
-    "when": "Acende no modo [KEYS].",
     "art": [20.5, 237.6, 55.5, 55.5],
     "paths": ["s-25-0", "s-25-1", "s-25-2", "s-25-3"],
     "controls": ["KEYS"],
@@ -481,16 +411,12 @@
         "anchor": "12.2-change-the-scale-in-keys-mode"
       }
     ],
-    "provenance": "guide",
-    "conflictNote": "A legenda do mapa de ícones (screen 3.1) diz \"todos os 12 pads em modo cromático\" e play-and-record 9.3 diz que [KEYS] transpõe o pad cromaticamente pelos 12 pads. Seguimos how-to 12.2, mais recente: o som é espalhado pelos pads seguindo a escala escolhida."
+    "provenance": "guide"
   },
   {
     "id": "icon.fader-value-low",
     "kind": "icon",
     "family": "niveis",
-    "name": "FADER VALUE (LOW)",
-    "meaning": "Mostra o valor do [FADER]: nível baixo. É uma de quatro versões do ícone de valor do fader.",
-    "when": "Acende quando o fader está no nível baixo. O guia traz só a legenda \"LOW\" e não explica em que situações isso aparece.",
     "art": [116.4, 237.6, 55.5, 56.1],
     "paths": ["s-27-0", "s-28-0"],
     "controls": ["FADER", "FADER_SLIDER"],
@@ -507,9 +433,6 @@
     "id": "icon.group-c",
     "kind": "icon",
     "family": "grupos",
-    "name": "GROUP C",
-    "meaning": "Mostra que o grupo C está ativo.",
-    "when": "Acende quando o grupo C é o grupo ativo.",
     "art": [211.6, 237, 55.5, 55.5],
     "paths": ["s-25-4", "s-26-0"],
     "controls": ["GROUP_C"],
@@ -526,9 +449,6 @@
     "id": "icon.sound-edit-sound",
     "kind": "icon",
     "family": "som",
-    "name": "SOUND (sample sound page)",
-    "meaning": "Mostra a página SOUND do sound edit, onde se ajusta o modo de tocar (oneshot, key, legato) e o pan do sample.",
-    "when": "Aparece no modo sound edit, na página SOUND do sample.",
     "art": [308.8, 237.6, 56.1, 56.1],
     "paths": ["s-61-0", "s-63-0"],
     "controls": ["SOUND"],
@@ -550,9 +470,6 @@
     "id": "icon.sound-edit-trim",
     "kind": "icon",
     "family": "som",
-    "name": "TRIM",
-    "meaning": "Mostra a página TRIM do sound edit, onde se ajustam o início e o fim do sample.",
-    "when": "Aparece no sound edit, na página TRIM do sample.",
     "art": [402.8, 237.6, 60.4, 56.1],
     "paths": ["s-155-0", "s-157-1", "s-157-2", "s-157-3", "s-157-4", "s-157-5", "s-157-6", "s-158-0", "s-159-1", "s-157-0"],
     "controls": ["SOUND"],
@@ -574,9 +491,6 @@
     "id": "icon.sound-edit-envelope",
     "kind": "icon",
     "family": "som",
-    "name": "ENVELOPE",
-    "meaning": "Mostra a página ENVELOPE do sound edit, onde se ajustam o ataque e a liberação do som.",
-    "when": "Aparece no sound edit, na página ENVELOPE do sample.",
     "art": [500.5, 237.6, 58.6, 56.1],
     "paths": ["s-64-0", "s-66-0"],
     "controls": ["SOUND"],
@@ -598,9 +512,6 @@
     "id": "icon.sound-edit-time",
     "kind": "icon",
     "family": "som",
-    "name": "TIME (sample time stretch)",
-    "meaning": "Mostra a página TIME do sound edit, onde se ajusta o time stretch do sample.",
-    "when": "Aparece no sound edit, na página TIME do sample.",
     "art": [597, 237.6, 58, 56.1],
     "paths": ["s-67-0", "s-68-1", "s-69-0", "s-72-0"],
     "controls": ["SOUND"],
@@ -622,9 +533,6 @@
     "id": "icon.record",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "RECORD",
-    "meaning": "Mostra o estado de gravação do sequenciador.",
-    "when": "Pisca quando o aparelho está armado para gravar e fica aceso enquanto grava.",
     "art": [694.7, 238.2, 53, 53.6],
     "paths": ["s-118-1"],
     "controls": ["RECORD"],
@@ -641,9 +549,6 @@
     "id": "icon.play",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "PLAY",
-    "meaning": "Mostra que o sequenciador está tocando.",
-    "when": "Fica aceso enquanto toca.",
     "art": [796.8, 240.7, 45, 49.9],
     "paths": ["s-2-2"],
     "controls": ["PLAY"],
@@ -660,9 +565,6 @@
     "id": "icon.loop",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "LOOP",
-    "meaning": "Mostra que o loop está ativo.",
-    "when": "Fica aceso enquanto está em loop.",
     "art": [696.6, 8.1, 52.4, 45],
     "paths": ["s-20-1"],
     "controls": ["TEMPO"],
@@ -684,9 +586,6 @@
     "id": "icon.numpad-active",
     "kind": "icon",
     "family": "modos",
-    "name": "NUMPAD ACTIVE",
-    "meaning": "Mostra que os pads estão funcionando como teclado numérico.",
-    "when": "Acende quando dá para digitar um valor nos pads (teclado numérico).",
     "art": [790, 4.4, 58, 58],
     "paths": ["s-39-0", "s-41-0"],
     "sources": [
@@ -702,9 +601,6 @@
     "id": "icon.fx-send-a",
     "kind": "icon",
     "family": "efeitos",
-    "name": "FX (red bars, variant 1)",
-    "meaning": "Barras vermelhas que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões das barras.",
-    "when": "Acende quando o FX está ativo.",
     "art": [18, 827.7, 58, 35.7],
     "paths": ["s-123-1", "s-123-2", "s-123-3", "s-123-4", "s-123-5", "s-123-6", "s-123-7", "s-123-8", "s-123-9", "s-123-10", "s-123-11", "s-123-12", "s-123-13", "s-123-14", "s-123-15", "s-123-16", "s-123-17", "s-123-18"],
     "controls": ["FX"],
@@ -721,9 +617,6 @@
     "id": "icon.fx-mode",
     "kind": "icon",
     "family": "modos",
-    "name": "FX (white letters)",
-    "meaning": "As letras brancas FX mostram o modo FX.",
-    "when": "Acende no modo FX.",
     "art": [116.4, 827.7, 53.6, 35.7],
     "paths": ["s-1-0", "s-1-1"],
     "controls": ["FX"],
@@ -740,9 +633,6 @@
     "id": "icon.fx-send-b",
     "kind": "icon",
     "family": "efeitos",
-    "name": "FX (red bars, variant 2)",
-    "meaning": "Barras vermelhas (segunda versão) que mostram que o FX está ativo. O guia não explica a diferença entre as duas versões.",
-    "when": "Acende quando o FX está ativo.",
     "art": [210.4, 827.7, 58, 35.7],
     "paths": ["s-123-19", "s-123-20", "s-123-21", "s-123-22", "s-123-23", "s-123-24", "s-123-25", "s-123-26", "s-123-27", "s-123-28", "s-123-29", "s-123-30", "s-123-31", "s-123-32", "s-123-33", "s-123-34", "s-123-35", "s-123-36"],
     "controls": ["FX"],
@@ -759,9 +649,6 @@
     "id": "icon.compressor",
     "kind": "icon",
     "family": "efeitos",
-    "name": "COMPRESSOR",
-    "meaning": "Mostra que o compressor de saída (mestre) está ligado. O compressor segura os picos de volume e dá mais punch.",
-    "when": "Acende quando o compressor de saída está ativo.",
     "art": [319.3, 816.6, 32, 58.6],
     "paths": ["s-101-0", "s-102-0", "s-102-1", "s-102-2", "s-102-3", "s-102-4", "s-102-5", "s-102-6", "s-102-7", "s-102-8", "s-102-9", "s-102-10", "s-102-11", "s-102-12", "s-102-13", "s-103-0", "s-104-0"],
     "sources": [
@@ -782,9 +669,6 @@
     "id": "icon.mic",
     "kind": "icon",
     "family": "som",
-    "name": "MIC",
-    "meaning": "Mostra que o microfone está em uso.",
-    "when": "Acende enquanto o microfone é usado.",
     "art": [404, 816.6, 58, 58],
     "paths": ["s-83-0", "s-85-0"],
     "controls": ["MIC"],
@@ -801,9 +685,6 @@
     "id": "icon.line-in",
     "kind": "icon",
     "family": "som",
-    "name": "LINE-IN",
-    "meaning": "Mostra que uma entrada de linha está em uso.",
-    "when": "Acende quando uma entrada de linha é usada.",
     "art": [500.5, 816.6, 57.3, 58],
     "paths": ["s-86-0", "s-87-1", "s-89-0"],
     "controls": ["INPUT"],
@@ -820,9 +701,6 @@
     "id": "icon.quantize",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "QUANTIZE",
-    "meaning": "Mostra o modo quantizado: as notas gravadas se encaixam na grade de tempo.",
-    "when": "Acende quando você está no modo quantizado.",
     "art": [697.2, 823.4, 46.2, 45.6],
     "paths": ["s-12-1", "s-14-0"],
     "controls": ["TIMING"],
@@ -844,9 +722,6 @@
     "id": "icon.free-time",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "FREE",
-    "meaning": "Mostra o modo de tempo livre: as notas não são encaixadas na grade.",
-    "when": "Acende quando você está no modo de tempo livre.",
     "art": [790.6, 820.9, 51.2, 51.8],
     "paths": ["s-47-0", "s-48-1", "s-49-1", "s-50-1", "s-51-1", "s-52-1", "s-53-1", "s-55-0"],
     "controls": ["TIMING"],
@@ -868,9 +743,6 @@
     "id": "icon.fader",
     "kind": "icon",
     "family": "niveis",
-    "name": "FADER",
-    "meaning": "Mostra a automação do fader, ou seja, movimentos do [FADER] gravados no pattern.",
-    "when": "Aparece em conexão com a automação do fader.",
     "art": [21.1, 349.6, 54.2, 58.6],
     "paths": ["s-124-0", "s-125-0", "s-125-1", "s-126-0"],
     "controls": ["FADER"],
@@ -892,9 +764,6 @@
     "id": "icon.fader-value-lowest",
     "kind": "icon",
     "family": "niveis",
-    "name": "FADER VALUE (LOWEST)",
-    "meaning": "Mostra o valor do [FADER]: o nível mais baixo. É uma de quatro versões do ícone de valor do fader.",
-    "when": "Acende quando o fader está no nível mais baixo. O guia traz só a legenda \"LOWEST\" e não explica em que situações isso aparece.",
     "art": [117, 353.3, 55.5, 56.1],
     "paths": ["s-42-0", "s-43-0"],
     "controls": ["FADER", "FADER_SLIDER"],
@@ -911,9 +780,6 @@
     "id": "icon.group-d",
     "kind": "icon",
     "family": "grupos",
-    "name": "GROUP D",
-    "meaning": "Mostra que o grupo D está ativo.",
-    "when": "Acende quando o grupo D é o grupo ativo.",
     "art": [211.6, 352.7, 55.5, 55.5],
     "paths": ["s-44-0", "s-45-0", "s-46-0"],
     "controls": ["GROUP_D"],
@@ -930,9 +796,6 @@
     "id": "icon.mode-sound",
     "kind": "icon",
     "family": "modos",
-    "name": "SOUND",
-    "meaning": "Mostra que você está no modo SOUND.",
-    "when": "Acende no modo [SOUND].",
     "art": [324.2, 361.3, 121.7, 40.6],
     "paths": ["s-22-2", "s-22-3", "s-23-0"],
     "controls": ["SOUND"],
@@ -949,9 +812,6 @@
     "id": "icon.auto-save",
     "kind": "icon",
     "family": "conexoes",
-    "name": "AUTO-SAVE",
-    "meaning": "Mostra que o aparelho está salvando automaticamente.",
-    "when": "Acende durante o salvamento automático.",
     "art": [503.6, 360.7, 51.2, 41.9],
     "paths": ["s-4-1", "s-93-0"],
     "sources": [
@@ -966,16 +826,12 @@
         "note": "Lista 'everything else' do OS 2.0; o id everything-else da página abre a lista do OS 2.5. O changelog cita um \"brain icon\" que antes mostrava alterações não salvas e diz que ele deixou de ser necessário; é provável, mas não certo, que seja este ícone da cabeça."
       }
     ],
-    "provenance": "guide-image",
-    "conflictNote": "O mapa de ícones do guia (screen 3.1) legenda o ícone como aceso ao salvar automaticamente. Já as notas da OS 2.0 (whats-new) dizem que as mudanças agora são salvas também durante a reprodução de samples e que o \"brain icon\" não é mais necessário para mostrar mudanças não salvas. É provável, mas não certo, que seja este ícone; o guia não diz quando ele acende na OS 2.6. Seguimos a legenda do mapa."
+    "provenance": "guide-image"
   },
   {
     "id": "icon.mode-main",
     "kind": "icon",
     "family": "modos",
-    "name": "MAIN",
-    "meaning": "Mostra que você está no modo MAIN.",
-    "when": "Acende no modo [MAIN].",
     "art": [612.5, 361.3, 121.7, 40.6],
     "paths": ["s-104-1", "s-105-0"],
     "controls": ["MAIN"],
@@ -992,9 +848,6 @@
     "id": "icon.new-pattern",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "NEW PATTERN",
-    "meaning": "Mostra a busca por um pattern vazio.",
-    "when": "Acende quando o aparelho encontra um pattern vazio (por exemplo com [SHIFT] + [GROUP A]). No desenho do guia de [SHIFT] + [GROUP A] só o MAIN e o visor aparecem; já o desenho do desfazer ([SHIFT] + [GROUP B]) mostra este ícone aceso ao lado do guarda-chuva. O guia não explica a diferença.",
     "art": [791.2, 362, 51.8, 39.4],
     "paths": ["s-94-1", "s-95-0", "s-96-0", "s-99-1"],
     "controls": ["GROUP_A"],
@@ -1016,9 +869,6 @@
     "id": "icon.mode-tempo",
     "kind": "icon",
     "family": "modos",
-    "name": "TEMPO",
-    "meaning": "Mostra que você está mudando o andamento, no modo TEMPO.",
-    "when": "Acende quando você muda o andamento.",
     "art": [706.5, 129.4, 121.7, 40.6],
     "paths": ["s-72-1", "s-72-2", "s-73-0"],
     "controls": ["TEMPO"],
@@ -1035,9 +885,6 @@
     "id": "icon.erase",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "ERASE",
-    "meaning": "Mostra que algo está sendo apagado.",
-    "when": "Acende enquanto algo está sendo apagado.",
     "art": [33.5, 941.6, 121.7, 40.6],
     "paths": ["s-170-1", "s-170-2", "s-170-3", "s-171-0"],
     "controls": ["ERASE"],
@@ -1054,9 +901,6 @@
     "id": "icon.mode-system",
     "kind": "icon",
     "family": "modos",
-    "name": "SYSTEM",
-    "meaning": "Mostra que você está nas configurações do sistema.",
-    "when": "Acende nas configurações do sistema.",
     "art": [225.9, 941.6, 121.7, 40.6],
     "paths": ["s-35-1"],
     "controls": ["ERASE"],
@@ -1073,9 +917,6 @@
     "id": "icon.computer",
     "kind": "icon",
     "family": "conexoes",
-    "name": "COMPUTER",
-    "meaning": "Mostra que o aparelho está conectado a um computador e transferindo dados.",
-    "when": "Acende quando o aparelho está conectado e transferindo dados de ou para um computador. A legenda do mapa está cortada na borda da imagem; o texto foi completado a partir das palavras visíveis.",
     "art": [404, 934.1, 54.9, 55.5],
     "paths": ["s-20-2"],
     "controls": ["USB"],
@@ -1092,9 +933,6 @@
     "id": "icon.clip",
     "kind": "icon",
     "family": "niveis",
-    "name": "CLIP",
-    "meaning": "Aviso de clipping: o sinal de entrada está alto demais e distorce.",
-    "when": "Acende quando a entrada estoura (clipa).",
     "art": [498.7, 936.6, 58, 49.9],
     "paths": ["s-172-0", "s-172-1", "s-173-0", "s-174-0"],
     "controls": ["INPUT"],
@@ -1111,9 +949,6 @@
     "id": "icon.swing",
     "kind": "icon",
     "family": "sequenciador",
-    "name": "SWING",
-    "meaning": "Mostra que o swing está ligado. Swing atrasa algumas notas para dar um balanço ao ritmo.",
-    "when": "Acende quando o swing foi ativado.",
     "art": [707.7, 933.5, 124.1, 57.3],
     "paths": ["s-163-0", "s-164-0", "s-164-1", "s-165-0", "s-166-0", "s-167-0", "s-168-0", "s-168-1", "s-168-2", "s-168-3", "s-168-4", "s-168-5", "s-168-6", "s-169-5", "s-170-0"],
     "controls": ["TIMING"],
@@ -1130,9 +965,6 @@
     "id": "icon.level-high",
     "kind": "icon",
     "family": "niveis",
-    "name": "HIGH LEVEL",
-    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH.",
-    "when": "Acende para mostrar o volume da faixa atual.",
     "art": [610, 586.5, 27.7, 53],
     "paths": ["s-129-1", "s-129-2", "s-129-3", "s-129-4", "s-129-5", "s-129-6", "s-129-7", "s-129-8"],
     "sources": [
@@ -1148,9 +980,6 @@
     "id": "icon.level-high-mid",
     "kind": "icon",
     "family": "niveis",
-    "name": "HIGH MID LEVEL",
-    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o HIGH MID.",
-    "when": "Acende para mostrar o volume da faixa atual.",
     "art": [610, 702.2, 27.7, 53.6],
     "paths": ["s-26-1", "s-26-2", "s-26-3", "s-26-4", "s-26-5", "s-26-6", "s-26-7", "s-26-8"],
     "sources": [
@@ -1166,9 +995,6 @@
     "id": "icon.level-low-mid",
     "kind": "icon",
     "family": "niveis",
-    "name": "LOW MID LEVEL",
-    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW MID.",
-    "when": "Acende para mostrar o volume da faixa atual.",
     "art": [610, 818.5, 27.7, 53.6],
     "paths": ["s-46-1", "s-46-2", "s-46-3", "s-46-4", "s-46-5", "s-46-6", "s-46-7", "s-46-8"],
     "sources": [
@@ -1184,9 +1010,6 @@
     "id": "icon.level-low",
     "kind": "icon",
     "family": "niveis",
-    "name": "LOW LEVEL",
-    "meaning": "Parte do medidor de volume (VU) da faixa atual. O medidor tem quatro blocos de cor diferente (HIGH, HIGH MID, LOW MID e LOW); este é o LOW.",
-    "when": "Acende para mostrar o volume da faixa atual.",
     "art": [610, 934.1, 27.7, 53.6],
     "paths": ["s-4-2", "s-5-1", "s-6-1", "s-7-1", "s-8-1", "s-9-1", "s-10-1", "s-11-1"],
     "sources": [
@@ -1202,9 +1025,6 @@
     "id": "icon.x-level-tl",
     "kind": "icon",
     "family": "niveis",
-    "name": "X LEVEL (segmento superior esquerdo, vermelho)",
-    "meaning": "Segmento vermelho (superior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
-    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [405.9, 598.9, 66.6, 66.6],
     "paths": ["s-118-0"],
     "controls": ["KNOB_X"],
@@ -1221,9 +1041,6 @@
     "id": "icon.x-level-tr",
     "kind": "icon",
     "family": "niveis",
-    "name": "X LEVEL (segmento superior direito, magenta)",
-    "meaning": "Segmento magenta (superior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
-    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [486.9, 598.9, 66.6, 66.6],
     "paths": ["s-115-0"],
     "controls": ["KNOB_X"],
@@ -1240,9 +1057,6 @@
     "id": "icon.x-level-bl",
     "kind": "icon",
     "family": "niveis",
-    "name": "X LEVEL (segmento inferior esquerdo, laranja)",
-    "meaning": "Segmento laranja (inferior esquerdo) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
-    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [405.9, 679.3, 66.6, 67.2],
     "paths": ["s-117-0"],
     "controls": ["KNOB_X"],
@@ -1259,9 +1073,6 @@
     "id": "icon.x-level-br",
     "kind": "icon",
     "family": "niveis",
-    "name": "X LEVEL (segmento inferior direito, azul)",
-    "meaning": "Segmento azul (inferior direito) do anel X LEVEL, que mostra o nível atual do parâmetro X, o que o [X] controla agora.",
-    "when": "O guia mostra um único anel X LEVEL que acende para indicar o nível atual do parâmetro X. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [486.9, 679.3, 66.6, 67.2],
     "paths": ["s-116-0"],
     "controls": ["KNOB_X"],
@@ -1278,9 +1089,6 @@
     "id": "icon.y-level-tl",
     "kind": "icon",
     "family": "niveis",
-    "name": "Y LEVEL (segmento superior esquerdo, vermelho)",
-    "meaning": "Segmento vermelho (superior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
-    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [694.7, 598.9, 67.2, 67.2],
     "paths": ["s-134-0", "s-137-0"],
     "controls": ["KNOB_Y"],
@@ -1297,9 +1105,6 @@
     "id": "icon.y-level-tr",
     "kind": "icon",
     "family": "niveis",
-    "name": "Y LEVEL (segmento superior direito, magenta)",
-    "meaning": "Segmento magenta (superior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
-    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [775.8, 598.9, 67.2, 67.2],
     "paths": ["s-134-3"],
     "controls": ["KNOB_Y"],
@@ -1316,9 +1121,6 @@
     "id": "icon.y-level-bl",
     "kind": "icon",
     "family": "niveis",
-    "name": "Y LEVEL (segmento inferior esquerdo, laranja)",
-    "meaning": "Segmento laranja (inferior esquerdo) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
-    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [694.7, 679.9, 67.2, 67.2],
     "paths": ["s-134-1", "s-136-0"],
     "controls": ["KNOB_Y"],
@@ -1335,9 +1137,6 @@
     "id": "icon.y-level-br",
     "kind": "icon",
     "family": "niveis",
-    "name": "Y LEVEL (segmento inferior direito, azul)",
-    "meaning": "Segmento azul (inferior direito) do anel Y LEVEL, que mostra o nível atual do parâmetro Y, o que o [Y] controla agora.",
-    "when": "O guia mostra um único anel Y LEVEL que acende para indicar o nível atual do parâmetro Y. A divisão do anel em quatro segmentos é escolha nossa (para chegar aos 66 ícones); o guia não diz qual segmento corresponde a qual valor.",
     "art": [775.8, 679.9, 67.2, 67.2],
     "paths": ["s-134-2", "s-135-0"],
     "controls": ["KNOB_Y"],
@@ -1353,9 +1152,6 @@
   {
     "id": "readout.segment-display",
     "kind": "readout",
-    "name": "Visor de segmentos",
-    "meaning": "É a área de letras e números do visor. O desenho do guia mostra três caracteres, separados por pontos decimais (como em 1.1.1). Mostra números (número do sample, BPM, scene, pattern), códigos de três letras e a posição do sequenciador.",
-    "when": "O que aparece depende do modo em que você está.",
     "sources": [
       {
         "page": "screen",
@@ -1378,9 +1174,6 @@
   {
     "id": "readout.position",
     "kind": "readout",
-    "name": "Posição 1.1.1",
-    "meaning": "No modo MAIN o visor mostra o passo atual como três números separados por pontos, por exemplo 1.1.1: o compasso (BAR), o tempo (BEAT) e o passo (STEP), como rotula o desenho do guia.",
-    "when": "Aparece no modo [MAIN]. Para voltar ao primeiro passo do pattern, segure [SHIFT] e aperte [-] até o visor mostrar 1. 1 .1. No exemplo do guia, um bumbo em 1.1.1, 1.2.1, 1.3.1 e 1.4.1 faz o \"four on the floor\" (bumbo em cada batida).",
     "sources": [
       {
         "page": "get-started",
@@ -1403,9 +1196,6 @@
   {
     "id": "readout.position-tic",
     "kind": "readout",
-    "name": "Display TIC",
-    "meaning": "A partir do compasso 10, uma posição como 10.1.2 não cabe no visor. Então [-] e [+] passam a andar por passos, e os passos aparecem no formato TIC. O guia não descreve esse formato.",
-    "when": "Aparece no modo [MAIN] a partir do compasso 10.",
     "sources": [
       {
         "page": "whats-new",
@@ -1418,9 +1208,6 @@
   {
     "id": "readout.numbers",
     "kind": "readout",
-    "name": "Números do visor",
-    "meaning": "No modo SOUND o visor mostra o número do sample do pad. No modo TEMPO mostra o BPM. Com [MAIN] apertado, [-] e [+] escolhem a scene de 01 a 99. Com um grupo apertado, [-] e [+] escolhem o pattern.",
-    "when": "Em [SOUND], [-] e [+] percorrem os sons e [SHIFT] + [-]/[+] pulam de dez em dez. Em [TEMPO], segure [TEMPO] e digite o BPM nos pads. Use o pad [.] para decimais, como 120.51.",
     "sources": [
       {
         "page": "modes",
@@ -1445,9 +1232,6 @@
   {
     "id": "readout.scene-pattern",
     "kind": "readout",
-    "name": "S.01 / A.01",
-    "meaning": "Número da scene ou do pattern. A scene aparece como S mais o número (S.01 a S.99). O pattern aparece como a letra do grupo mais o número: A.01 é o pattern 01 do grupo A.",
-    "when": "Com [MAIN] segurado (scene) ou com um grupo segurado (pattern), enquanto [-] e [+] escolhem o número. O ícone da mãozinha (NUMPAD ACTIVE) acende junto.",
     "controls": ["MAIN"],
     "sources": [
       {
@@ -1461,9 +1245,6 @@
   {
     "id": "readout.song-position",
     "kind": "readout",
-    "name": "L.01",
-    "meaning": "Posição atual da song, de L.01 a L.99.",
-    "when": "No editor da song ([MAIN] + [ENTER]), o visor mostra a posição atual.",
     "controls": ["MAIN", "PAD_ENTER"],
     "sources": [
       {
@@ -1482,9 +1263,6 @@
   {
     "id": "readout.time-code-view",
     "kind": "readout",
-    "name": "Visão de código de tempo (convenção do guia)",
-    "meaning": "Nas ilustrações do guia, quando uma célula mostra a visão de código de tempo, a função dessa visão vem descrita abaixo da célula. Os ícones acesos no visor em certos casos aparecem numa barra no topo da ilustração.",
-    "when": "A convenção só vale para ler as ilustrações do guia. A visão que a célula mostra é o visor de três caracteres do aparelho, como o 1.2.1 do desenho (veja \"Posição 1.1.1\").",
     "sources": [
       {
         "page": "guide-conventions",
@@ -1497,9 +1275,6 @@
   {
     "id": "readout.pad-leds",
     "kind": "readout",
-    "name": "LEDs dos pads",
-    "meaning": "Os pads têm LEDs. Pad aceso quer dizer nota gravada no passo, sample gravado no pad ou pad dentro de um mute group. Pad piscando tem outros significados.",
-    "when": "Os pads piscam no modo SAMPLE (podem receber um sample), no mute group quando nenhum pad está selecionado e, segurando [FADER], nas atribuições com automação. Nas ilustrações do guia, pads piscando aparecem como pontinhos acima dos pads. O texto do guia diz que eles são vermelhos; no desenho eles são vermelho-alaranjados.",
     "sources": [
       {
         "page": "guide-conventions",
@@ -1528,9 +1303,6 @@
   {
     "id": "readout.pad-layout",
     "kind": "readout",
-    "name": "Pads como teclado numérico",
-    "meaning": "Os 12 pads também são um teclado numérico. Nas ilustrações o arranjo é 7 8 9, 4 5 6, 1 2 3 e depois . 0 ENTER.",
-    "when": "Quando o ícone NUMPAD ACTIVE está aceso, dá para digitar um valor nos pads.",
     "sources": [
       {
         "page": "buttons-and-combos",
@@ -1551,9 +1323,6 @@
   {
     "id": "readout.level-meters",
     "kind": "readout",
-    "name": "Medidores de nível",
-    "meaning": "O visor tem quatro blocos de medidores de volume (HIGH, HIGH MID, LOW MID e LOW LEVEL) e dois anéis, X LEVEL e Y LEVEL. Os blocos mostram o volume da faixa atual e os anéis mostram o nível dos parâmetros X e Y.",
-    "when": "Mudam enquanto você toca ou gira os knobs [X] e [Y].",
     "sources": [
       {
         "page": "screen",
@@ -1567,8 +1336,6 @@
     "id": "msg.amp",
     "kind": "message",
     "name": "AMP",
-    "meaning": "Amplitude, ou seja, o volume do som do pad.",
-    "when": "No modo [SOUND], o knob [X] controla AMP.",
     "sources": [
       {
         "page": "modes",
@@ -1581,8 +1348,6 @@
     "id": "msg.ptc",
     "kind": "message",
     "name": "PTC",
-    "meaning": "Pitch, a altura (afinação) do som do pad. O ajuste é contínuo, sem degraus.",
-    "when": "No modo [SOUND], o knob [Y] controla PTC.",
     "sources": [
       {
         "page": "modes",
@@ -1600,8 +1365,6 @@
     "id": "msg.l-in",
     "kind": "message",
     "name": "L.IN",
-    "meaning": "Fonte do sample: entrada de linha esquerda, em mono.",
-    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
@@ -1614,8 +1377,6 @@
     "id": "msg.r-in",
     "kind": "message",
     "name": "R.IN",
-    "meaning": "Fonte do sample: entrada de linha direita, em mono.",
-    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
@@ -1628,8 +1389,6 @@
     "id": "msg.in",
     "kind": "message",
     "name": "IN",
-    "meaning": "Fonte do sample: entrada de linha, em mono ou estéreo.",
-    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
@@ -1643,8 +1402,6 @@
     "id": "msg.mic",
     "kind": "message",
     "name": "MIC",
-    "meaning": "Fonte do sample: o microfone embutido.",
-    "when": "No modo [SAMPLE], é uma das fontes que [-] e [+] escolhem. No desenho de entrada no modo SAMPLE, o visor já mostra MIC.",
     "controls": ["SAMPLE", "MIC"],
     "sources": [
       {
@@ -1659,8 +1416,6 @@
     "id": "msg.rsp",
     "kind": "message",
     "name": "RSP",
-    "meaning": "Fonte do sample: resample, mono ou estéreo. Resample grava o que o próprio K.O. II toca, para juntar samples ou empilhar efeitos.",
-    "when": "Em [SAMPLE], aperte [+] até aparecer RSP.",
     "sources": [
       {
         "page": "functions",
@@ -1678,8 +1433,6 @@
     "id": "msg.usb",
     "kind": "message",
     "name": "USB",
-    "meaning": "Fonte do sample: áudio vindo pelo USB, mono ou estéreo.",
-    "when": "Em [SAMPLE], use [-] e [+] para escolher a fonte do sample.",
     "sources": [
       {
         "page": "functions",
@@ -1697,8 +1450,6 @@
     "id": "msg.lvl-thr",
     "kind": "message",
     "name": "LVL / THR",
-    "meaning": "Em [SAMPLE], LVL é o nível de entrada (knob [X]) e THR é o limiar (threshold, knob [Y]), que só começa a gravar quando o som passa de certo volume. Nos desenhos do guia, o caractere do meio de cada palavra não é nítido. LVL e THR são a leitura provável.",
-    "when": "Aparecem no modo [SAMPLE] ao girar [X] ou [Y].",
     "sources": [
       {
         "page": "functions",
@@ -1712,8 +1463,6 @@
     "id": "msg.equ",
     "kind": "message",
     "name": "EQU",
-    "meaning": "Modo de auto chop de tamanho igual: divide o sample em fatias iguais.",
-    "when": "Em [CHOP], segure o botão do grupo e use [-] e [+] até EQU. Depois escolha o número de fatias com [-] e [+].",
     "sources": [
       {
         "page": "whats-new",
@@ -1730,8 +1479,6 @@
     "id": "msg.tim",
     "kind": "message",
     "name": "tim",
-    "meaning": "Página TIME do sound edit (time stretch).",
-    "when": "Em sound edit ([SHIFT] + [SOUND]), aperte [+] até chegar em tim.",
     "sources": [
       {
         "page": "whats-new",
@@ -1744,8 +1491,6 @@
     "id": "msg.note-interval",
     "kind": "message",
     "name": "1 / 2 / 4 / 8 / 8T / 16 / 16T / 32",
-    "meaning": "Intervalo de nota: quantos passos cabem num compasso. O T indica tercina.",
-    "when": "No [TIMING], gire [X]. No desenho de entrada no TIMING, o visor mostra MAIN, 16 e os ícones de quantizado (Q) e FREE.",
     "controls": ["TIMING", "KNOB_X"],
     "sources": [
       {
@@ -1764,9 +1509,6 @@
   {
     "id": "readout.swing",
     "kind": "readout",
-    "name": "50 (swing)",
-    "meaning": "Quantidade de swing, mostrada como número com o ícone SWING aceso.",
-    "when": "No [TIMING], gire [Y]. O desenho do guia mostra 50; o guia não diz qual valor é sem swing.",
     "controls": ["TIMING", "KNOB_Y"],
     "sources": [
       {
@@ -1781,8 +1523,6 @@
     "id": "msg.tc",
     "kind": "message",
     "name": "T.C.",
-    "meaning": "Página do timing correct, que encaixa no tempo as notas de um pad ou notas soltas.",
-    "when": "Aparece ao segurar [SHIFT] e apertar [TIMING]. O desenho da quantização ao vivo também mostra T.C.",
     "controls": ["TIMING"],
     "sources": [
       {
@@ -1797,8 +1537,6 @@
     "id": "msg.rev",
     "kind": "message",
     "name": "rev",
-    "meaning": "Modo de time stretch que toca o sample de trás para a frente (reverse).",
-    "when": "Na página tim do sound edit, gire [X] até o visor mostrar rev. O desenho do guia mostra REV em maiúsculas.",
     "sources": [
       {
         "page": "whats-new",
@@ -1815,8 +1553,6 @@
     "id": "msg.time-modes",
     "kind": "message",
     "name": "BPM / BAR / REV",
-    "meaning": "Os três modos de time stretch: BPM estica o sample para o andamento do projeto, BAR encaixa o sample em um número de compassos e REV toca ao contrário.",
-    "when": "Na página tim do sound edit, o knob [X] escolhe o modo.",
     "sources": [
       {
         "page": "modes",
@@ -1830,8 +1566,6 @@
     "id": "msg.sound-edit-pages",
     "kind": "message",
     "name": "SND / TRI / ENV / TIM / MID / GRP",
-    "meaning": "Nomes das páginas do sound edit, na ordem: SND (som), TRI (trim), ENV (envelope), TIM (time), MID (midi) e GRP (mute group). O changelog também cita TRI, que mostra a posição em segundos enquanto você segura um pad.",
-    "when": "No sound edit ([SHIFT] + [SOUND]), [-] e [+] percorrem as páginas.",
     "sources": [
       {
         "page": "modes",
@@ -1855,8 +1589,6 @@
     "id": "msg.sav",
     "kind": "message",
     "name": "SAV",
-    "meaning": "As edições do som foram salvas.",
-    "when": "No SOUND EDIT, ao segurar [SHIFT] + [SOUND] por dois segundos. Na página trim, o mesmo gesto grava o corte no arquivo, e o visor mostra CRP.",
     "controls": ["SOUND"],
     "sources": [
       {
@@ -1876,8 +1608,6 @@
     "id": "msg.crp",
     "kind": "message",
     "name": "CRP",
-    "meaning": "O corte do trim foi gravado no próprio arquivo do sample. Não dá para desfazer.",
-    "when": "Na página trim do SOUND EDIT, ao segurar [SHIFT] + [SOUND]. O desenho mostra TRI à esquerda e CRP ao lado.",
     "controls": ["SOUND"],
     "sources": [
       {
@@ -1892,8 +1622,6 @@
     "id": "msg.ch",
     "kind": "message",
     "name": "Ch.",
-    "meaning": "Canal MIDI do pad, na página MID do SOUND EDIT.",
-    "when": "Na página MID, gire [X] para escolher o canal. O desenho mostra Ch. com o ponto aceso depois do h, sem o número do canal.",
     "controls": ["KNOB_X"],
     "sources": [
       {
@@ -1907,9 +1635,6 @@
   {
     "id": "readout.midi-root",
     "kind": "readout",
-    "name": "C 4",
-    "meaning": "Nota raiz MIDI do pad: a nota em notação inglesa (C = dó) seguida de um número. Achamos que o número é a oitava, mas o guia não explica; isso é dedução nossa.",
-    "when": "Na página MID do SOUND EDIT, gire [Y]. O desenho do guia mostra C 4.",
     "controls": ["KNOB_Y"],
     "sources": [
       {
@@ -1924,8 +1649,6 @@
     "id": "msg.play-modes",
     "kind": "message",
     "name": "ONE / KEY / LEG",
-    "meaning": "Modos de tocar o sample: oneshot (monofônico, toca o sample inteiro), key (polifônico) e legato (monofônico, continua do mesmo ponto ao trocar a nota).",
-    "when": "Na página SOUND do sound edit, o knob [X] escolhe o modo.",
     "sources": [
       {
         "page": "modes",
@@ -1939,8 +1662,6 @@
     "id": "msg.pan",
     "kind": "message",
     "name": "PAN",
-    "meaning": "Pan: leva o som mais para o lado esquerdo, direito ou centro.",
-    "when": "Na página SOUND do sound edit, o knob [Y] controla o pan.",
     "sources": [
       {
         "page": "modes",
@@ -1954,8 +1675,6 @@
     "id": "msg.met",
     "kind": "message",
     "name": "MET",
-    "meaning": "Volume do metrônomo de gravação.",
-    "when": "No modo [TEMPO], o knob [Y] controla o volume do metrônomo.",
     "sources": [
       {
         "page": "modes",
@@ -1969,8 +1688,6 @@
     "id": "msg.sign",
     "kind": "message",
     "name": "4/4",
-    "meaning": "Fórmula de compasso da scene atual, ajustada com os knobs [X] e [Y]. 4/4 é só o exemplo mais simples do guia.",
-    "when": "Aperte [MAIN] e [TEMPO] e gire [X] e [Y].",
     "sources": [
       {
         "page": "modes",
@@ -1984,8 +1701,6 @@
     "id": "msg.bar-ptn",
     "kind": "message",
     "name": "BAR / PTN",
-    "meaning": "Escopo da cópia: BAR copia só o compasso atual, PTN copia o pattern inteiro.",
-    "when": "Com [SHIFT] + [GROUP C]: uma vez copia o compasso (BAR) e duas vezes copia o pattern. Essa leitura é do modo [MAIN]; no modo [SOUND], duas vezes mostra GRP.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2003,8 +1718,6 @@
     "id": "msg.grp-copy",
     "kind": "message",
     "name": "GRP",
-    "meaning": "Cópia de todos os sons de um grupo. O desenho do guia mostra GRP com o rótulo SOUND e os ícones COPY e PASTE acesos. Não é a página GRP (mute group) do sound edit.",
-    "when": "No modo [SOUND], depois de apertar [SHIFT] + [C] duas vezes. Para colar, escolha o grupo de destino e aperte [SHIFT] + [D].",
     "sources": [
       {
         "page": "play-and-record",
@@ -2018,8 +1731,6 @@
     "id": "msg.vel-dur",
     "kind": "message",
     "name": "VEL / DUR",
-    "meaning": "VEL é a velocidade (força) da nota e DUR é a duração da nota de um passo.",
-    "when": "No modo [MAIN], segure [SHIFT] e gire [X] para velocity ou [Y] para duração.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2033,8 +1744,6 @@
     "id": "msg.lev",
     "kind": "message",
     "name": "LEV",
-    "meaning": "Atribuição do fader: nível (level).",
-    "when": "Segure [FADER] e um pad para escolher o parâmetro do fader.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2048,8 +1757,6 @@
     "id": "msg.cho",
     "kind": "message",
     "name": "Cho",
-    "meaning": "Modo [CHOP] (fatiar sample).",
-    "when": "Aparece ao entrar no modo CHOP.",
     "sources": [
       {
         "page": "functions",
@@ -2063,8 +1770,6 @@
     "id": "msg.trk",
     "kind": "message",
     "name": "TRK",
-    "meaning": "Apagar a faixa de um pad: todas as notas gravadas naquele pad no pattern.",
-    "when": "Com o aparelho parado, segure [ERASE] e um pad até TRK piscar.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2077,8 +1782,6 @@
     "id": "msg.ptn",
     "kind": "message",
     "name": "PTN",
-    "meaning": "Apagar o pattern atual (segundo o cheat sheet, vale para cada grupo que você segurar).",
-    "when": "Segure [ERASE] e os botões de grupo [A]-[D] até PTN piscar.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2091,8 +1794,6 @@
     "id": "msg.snd",
     "kind": "message",
     "name": "SND",
-    "meaning": "Apagar o som: remove de forma permanente o sample selecionado da memória do aparelho.",
-    "when": "Segure [ERASE] e [SOUND] até SND piscar.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2109,8 +1810,6 @@
     "id": "msg.fdr",
     "kind": "message",
     "name": "FDR",
-    "meaning": "Apagar a automação do fader.",
-    "when": "Com o aparelho parado, segure [ERASE] e [FADER] até FDR piscar. Em seguida aparece DEL.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2127,8 +1826,6 @@
     "id": "msg.del",
     "kind": "message",
     "name": "DEL",
-    "meaning": "Deleted: apagado.",
-    "when": "Pisca ao apagar uma scene vazia que não está na lista da song, e depois de apagar a automação do fader (depois de FDR).",
     "sources": [
       {
         "page": "play-and-record",
@@ -2141,8 +1838,6 @@
     "id": "msg.clr",
     "kind": "message",
     "name": "CLR",
-    "meaning": "Cleared: limpo. Aparece no lugar de DEL quando a scene tem conteúdo ou está na lista da song.",
-    "when": "Aparece depois de [ERASE] + [MAIN] por dois segundos, quando a scene não está vazia ou está na lista da song.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2155,8 +1850,6 @@
     "id": "msg.scn",
     "kind": "message",
     "name": "SCN",
-    "meaning": "Apagar a scene. Aparece com DEL no desenho do guia.",
-    "when": "Segure [ERASE] e [MAIN] por dois segundos.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2170,8 +1863,6 @@
     "id": "msg.res",
     "kind": "message",
     "name": "RES",
-    "meaning": "Reset: a posição virtual do fader volta ao valor padrão para todas as atribuições do grupo atual.",
-    "when": "Aperte [SHIFT] + [FADER].",
     "sources": [
       {
         "page": "play-and-record",
@@ -2184,8 +1875,6 @@
     "id": "msg.set",
     "kind": "message",
     "name": "SET",
-    "meaning": "Desfaz o reset do fader.",
-    "when": "Aperte [SHIFT] + [FADER] de novo logo depois de RES.",
     "sources": [
       {
         "page": "play-and-record",
@@ -2198,8 +1887,6 @@
     "id": "msg.fmt",
     "kind": "message",
     "name": "FMT",
-    "meaning": "O aparelho está formatando a memória: apaga todos os sons e patterns.",
-    "when": "Aparece por uns 10 segundos quando você liga o aparelho segurando [SHIFT] + [ERASE]. Depois ele liga normalmente, sem conteúdo.",
     "sources": [
       {
         "page": "erase-drive",
@@ -2212,8 +1899,6 @@
     "id": "msg.lok",
     "kind": "message",
     "name": "LOK",
-    "meaning": "Modo de bloqueio (lock mode) ativo. O guia diz que ele serve para impedir mudanças em projetos, patterns, scenes, pads e configurações, e que qualquer mudança feita no aparelho é desfeita quando ele é reiniciado.",
-    "when": "Aparece por cerca de 1 segundo ao ligar o aparelho segurando [MAIN].",
     "sources": [
       {
         "page": "system",
@@ -2227,8 +1912,6 @@
     "id": "msg.bat",
     "kind": "message",
     "name": "BAT",
-    "meaning": "Mensagem de carga crítica das pilhas: o aparelho desliga ou reinicia de forma limpa.",
-    "when": "Aparece quando a carga das pilhas cai a um nível crítico, ou quando uma queda de energia causa a reinicialização.",
     "sources": [
       {
         "page": "whats-new",
@@ -2246,8 +1929,6 @@
     "id": "msg.ful",
     "kind": "message",
     "name": "FUL",
-    "meaning": "Provavelmente é uma mensagem de disco cheio, mas isso é dedução nossa: o guia não diz o que FUL significa. Ele só cita FUL em uma correção: a mensagem aparecia por engano ao samplear 20 segundos estéreo no modo mãos livres, e a gravação era descartada.",
-    "when": "O guia não diz quando ela aparece, além dessa correção.",
     "sources": [
       {
         "page": "whats-new",
@@ -2261,8 +1942,6 @@
     "id": "msg.disk-low",
     "kind": "message",
     "name": "disk low",
-    "meaning": "Aviso de pouco espaço em disco para gravar 20 segundos.",
-    "when": "Aparece ao apertar [SAMPLE] sem espaço suficiente.",
     "sources": [
       {
         "page": "whats-new",
@@ -2276,8 +1955,6 @@
     "id": "msg.hands-free-wait",
     "kind": "message",
     "name": "0.0",
-    "meaning": "Gravação com mãos livres armada, esperando o som passar do limiar.",
-    "when": "No modo [SAMPLE], depois de [SHIFT] + pad. Segundo o cheat sheet, 0.0 pisca até o som passar do limiar; depois o visor conta os segundos gravados.",
     "controls": ["SAMPLE"],
     "sources": [
       {
@@ -2292,8 +1969,6 @@
     "id": "msg.ln",
     "kind": "message",
     "name": "Ln.1",
-    "meaning": "Comprimento do pattern em compassos. Pattern novo começa com 1 compasso. No texto o guia escreve ln.1 (get-started 7.1) e len:1 (7.2); o desenho de play-and-record 9.1 mostra Ln.1.",
-    "when": "Aparece ao mudar o comprimento do pattern. Com o aparelho parado, aperte [RECORD] (a gravação fica armada) e depois [-] ou [+]. Com o pattern tocando, segure [RECORD] e aperte [-] ou [+].",
     "sources": [
       {
         "page": "get-started",
@@ -2310,15 +1985,12 @@
         "note": "O desenho 655686b810a83aaf4eeed11c mostra Ln.1."
       }
     ],
-    "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz só para segurar RECORD e apertar PLUS, sem separar parado e tocando. Seguimos play-and-record 9.1, mais específico."
+    "provenance": "guide"
   },
   {
     "id": "msg.blu",
     "kind": "message",
     "name": "BLU",
-    "meaning": "Escala do modo KEYS: Blues.",
-    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
     "sources": [
       {
         "page": "whats-new",
@@ -2335,8 +2007,6 @@
     "id": "msg.h-mi",
     "kind": "message",
     "name": "H.MI",
-    "meaning": "Escala do modo KEYS: Harmonic Minor (menor harmônica).",
-    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
     "sources": [
       {
         "page": "whats-new",
@@ -2353,8 +2023,6 @@
     "id": "msg.m-mi",
     "kind": "message",
     "name": "M.MI",
-    "meaning": "Escala do modo KEYS: Melodic Minor (menor melódica).",
-    "when": "Segure [KEYS] e gire [Y] para trocar a escala.",
     "sources": [
       {
         "page": "whats-new",
@@ -2371,8 +2039,6 @@
     "id": "msg.error-codes",
     "kind": "message",
     "name": "E.01, E.02, E.03, E.05, E.10, E.11, E.12",
-    "meaning": "Códigos de erro mostrados no visor. E.01 (erro de sram), E.02 (erro de flash) e E.03 (erro de codec) pedem reparo do aparelho. E.05 (sample_fs), E.10 (LFS INVALID), E.11 (LFS CORRUPT) e E.12 (OTHER LFS ERROR) são erros do sistema de arquivos e pedem formatar a memória.",
-    "when": "Aparecem no visor quando há falha. O guia não diz em que momento; nos erros de sistema de arquivos ele diz que formatar ajuda o aparelho a ligar de novo, então é provável que apareçam ao ligar. Para formatar: desligue, segure [SHIFT] + [ERASE] e ligue. Isso apaga todos os sons.",
     "sources": [
       {
         "page": "system",
@@ -2385,8 +2051,6 @@
     "id": "msg.sy1-sy2",
     "kind": "message",
     "name": "SY1 / SY2",
-    "meaning": "Modos de sync do Pocket Operator: SY1 envia o sync e SY2 escuta o sync. Essas mensagens aparecem no Pocket Operator, não no K.O. II.",
-    "when": "No Pocket Operator, nas receitas de sync com o K.O. II.",
     "sources": [
       {
         "page": "how-to",
@@ -2403,8 +2067,6 @@
     "id": "msg.menu-labels",
     "kind": "message",
     "name": "mid clk chn thr rst / syn in out / pad vel aud led pot / seq met scn lop ply / smp rec usb",
-    "meaning": "Rótulos curtos (até três letras) da árvore de configurações do sistema (mid, syn, pad, seq e smp são os grupos). Os valores de cada configuração estão no conteúdo de sistema.",
-    "when": "Aparecem ao abrir as configurações com [SHIFT] + [ERASE] e navegar com [-], [+] e [ENTER].",
     "sources": [
       {
         "page": "system",
@@ -2418,8 +2080,6 @@
     "id": "msg.fx-names",
     "kind": "message",
     "name": "OFF / DLY / RVB / DST / CHO / FLT / CMP",
-    "meaning": "Nomes dos efeitos na página FX: OFF (efeito desligado, segundo o cheat sheet; o guia só mostra OFF no desenho), delay, reverb, distortion, chorus, filter e compressor. No desenho do chorus (6557d7fa465b920b145a55c9) o caractere do meio parece um X; CHO é a leitura provável.",
-    "when": "Em [FX], [-] e [+] percorrem os efeitos.",
     "sources": [
       {
         "page": "effects",
@@ -2463,8 +2123,6 @@
     "id": "msg.fx-params",
     "kind": "message",
     "name": "LEN / FDB / COL / DRV / MOD / CUT / RES / SPD / ShP",
-    "meaning": "Nomes dos parâmetros dos efeitos, ajustados com [X] e [Y]: tamanho (length), feedback, cor (color), drive, modulação, corte (cutoff), ressonância, velocidade (speed) e forma (shape, que aparece como ShP, só na página do sidechain).",
-    "when": "Aparecem ao girar [X] ou [Y] dentro de um efeito.",
     "sources": [
       {
         "page": "effects",
@@ -2507,8 +2165,6 @@
     "id": "msg.sch",
     "kind": "message",
     "name": "S.Ch",
-    "meaning": "Página do sidechain, dentro das configurações de saída (compressor mestre). O desenho do guia mostra S.Ch: um ponto aceso depois do S e nenhum entre o C e o h.",
-    "when": "Em [SHIFT] + [FX] aparece a saída; aperte [+] para abrir o sidechain.",
     "sources": [
       {
         "page": "effects",
@@ -2522,8 +2178,6 @@
     "id": "msg.out",
     "kind": "message",
     "name": "OUT",
-    "meaning": "Página de saída: as configurações do compressor mestre.",
-    "when": "Aparece ao segurar [SHIFT] e apertar [FX]. Dali, [+] abre o sidechain (S.Ch).",
     "controls": ["FX"],
     "sources": [
       {

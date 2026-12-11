@@ -11,8 +11,6 @@
         "intent": "press"
       }
     ],
-    "context": "No modo MAIN",
-    "action": "Segure [MAIN] e aperte o pad [ENTER] para abrir o editor da lista de song. A song é uma lista de scenes que tocam uma depois da outra (até 99 scenes).",
     "category": "song",
     "os": "2.0",
     "sources": [
@@ -41,8 +39,6 @@
         ]
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Aperte [+] para ir à próxima posição da song ou [-] para voltar à anterior. O visor mostra a posição atual.",
     "category": "song",
     "sources": [
       {
@@ -67,8 +63,6 @@
         "intent": "press"
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [A] para adicionar uma posição à lista da song. O guia diz que entra uma scene nova; segundo o cheat sheet, entra a scene atual. Na primeira vez que você monta uma song, a lista tem só uma scene. Fora do editor, essa mesma combinação cria um pattern novo.",
     "category": "song",
     "sources": [
       {
@@ -100,8 +94,6 @@
         ]
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [-] ou [+] para trocar a scene que vai tocar na posição atual da song.",
     "category": "song",
     "sources": [
       {
@@ -126,8 +118,6 @@
         "intent": "press"
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [C] para recortar a scene atual para a área de transferência. Segundo o cheat sheet, só a posição sai da lista da song: a scene continua no projeto.",
     "category": "song",
     "sources": [
       {
@@ -152,8 +142,6 @@
         "intent": "press"
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [D] para inserir uma scene na posição da song que está selecionada. Segundo o cheat sheet, é também assim que você cola uma posição recortada com [SHIFT] + [C].",
     "category": "song",
     "sources": [
       {
@@ -174,8 +162,6 @@
         "intent": "press"
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Aperte [PLAY] para tocar a song a partir da posição selecionada. Segundo o cheat sheet, isso também sai do editor da song.",
     "category": "song",
     "sources": [
       {
@@ -200,8 +186,6 @@
         "intent": "press"
       }
     ],
-    "context": "No editor da lista de song",
-    "action": "Segure [SHIFT] e aperte [PLAY] para tocar a song desde o começo.",
     "category": "song",
     "sources": [
       {
@@ -222,8 +206,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com o aparelho ligado",
-    "action": "Aperte [TEMPO] para entrar no modo TEMPO, onde você ajusta o andamento (BPM) e o volume do metrônomo.",
     "category": "tempo",
     "sources": [
       {
@@ -248,8 +230,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com o aparelho ligado",
-    "action": "Aperte [TEMPO] várias vezes, no ritmo que você quer, para definir o andamento batendo o tempo (tap tempo).",
     "category": "tempo",
     "sources": [
       {
@@ -270,8 +250,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo TEMPO",
-    "action": "Gire o knob [X] para mudar o andamento (BPM). O knob cobre de 60 a 180 BPM. Digitando o valor nos pads dá para ir de 40 até 399 BPM.",
     "category": "tempo",
     "sources": [
       {
@@ -292,8 +270,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo TEMPO",
-    "action": "Gire o knob [Y] para ajustar o volume do metrônomo de gravação. Para o metrônomo também soar durante a reprodução, mude isso nas configurações do sistema (código 400).",
     "category": "tempo",
     "sources": [
       {
@@ -331,8 +307,6 @@
         "intent": "press"
       }
     ],
-    "context": "No modo TEMPO",
-    "action": "Segure [TEMPO] e digite o andamento nos pads numéricos (de 40 a 399). Use o pad [.] para casas decimais, por exemplo 120.51.",
     "category": "tempo",
     "sources": [
       {
@@ -358,8 +332,6 @@
         "together": true
       }
     ],
-    "context": "Com o aparelho ligado",
-    "action": "Aperte [MAIN] e [TEMPO] juntos para mudar a fórmula de compasso da scene atual (por exemplo 4/4). O desenho do guia mostra os dois botões como combinação, sem indicar que um deles fica segurado.",
     "category": "tempo",
     "sources": [
       {
@@ -383,8 +355,6 @@
         ]
       }
     ],
-    "context": "Na página da fórmula de compasso",
-    "action": "Gire os knobs [X] e [Y] para ajustar a fórmula de compasso.",
     "category": "tempo",
     "sources": [
       {
@@ -409,8 +379,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com o aparelho parado",
-    "action": "Toque e solte [RECORD] e depois aperte [PLAY]. Você ouve uma contagem de quatro tempos e a gravação começa. Aí é só tocar nos pads.",
     "category": "gravacao",
     "sources": [
       {
@@ -439,8 +407,6 @@
         "intent": "press"
       }
     ],
-    "context": "Gravando",
-    "action": "Aperte [PLAY] para parar a gravação e pausar o beat.",
     "category": "gravacao",
     "sources": [
       {
@@ -465,8 +431,6 @@
         "intent": "press"
       }
     ],
-    "context": "Gravando",
-    "action": "Aperte [RECORD] para parar de gravar, mas deixar o beat continuar tocando.",
     "category": "gravacao",
     "sources": [
       {
@@ -496,8 +460,6 @@
         "together": true
       }
     ],
-    "context": "Com o aparelho parado",
-    "action": "Aperte [RECORD] e [PLAY] juntos para começar a gravar na hora, sem a contagem de quatro tempos.",
     "category": "gravacao",
     "sources": [
       {
@@ -526,8 +488,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com a gravação armada",
-    "action": "Aperte [RECORD] para armar a gravação. Depois segure [SHIFT] e aperte [PLAY] para gravar desde o começo do pattern, em vez de começar no compasso atual.",
     "category": "gravacao",
     "sources": [
       {
@@ -555,8 +515,6 @@
         ]
       }
     ],
-    "context": "Com o aparelho parado",
-    "action": "Com o aparelho parado, aperte [RECORD] (isso arma a gravação) e depois [-] ou [+] para escolher o tamanho do pattern. O valor padrão é 1 compasso, e cada grupo aceita até 99 compassos.",
     "category": "pattern",
     "sources": [
       {
@@ -573,7 +531,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar [RECORD] e apertar [+], e o desenho de play-and-record 9.1 mostra [RECORD] + [-]/[+] como combinação. Seguimos play-and-record 9.1, mais específico: aperte [RECORD] (armar) e depois [-] ou [+]. Segurar [RECORD] e apertar [-] ou [+] é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa.",
     "inventoryIds": [
       "pattern-length-set"
     ]
@@ -594,8 +551,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com a gravação armada",
-    "action": "Aperte [RECORD] para armar a gravação e depois segure [SHIFT] e aperte [+]. Isso duplica as notas do pattern e dobra o tamanho dele.",
     "category": "pattern",
     "sources": [
       {
@@ -623,8 +578,6 @@
         ]
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [RECORD] e aperte [-] ou [+] para mudar o tamanho do pattern sem parar a reprodução.",
     "category": "pattern",
     "sources": [
       {
@@ -653,8 +606,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com um pattern já gravado",
-    "action": "Aperte [PLAY] para tocar o pattern. Depois segure [RECORD] e toque nos pads para gravar novas notas por cima do que já existe (overdub). Se errar, dá para apagar: veja as combinações de [ERASE].",
     "category": "gravacao",
     "sources": [
       {
@@ -684,8 +635,6 @@
         "together": true
       }
     ],
-    "context": "No modo MAIN",
-    "action": "Segure [RECORD] e aperte [ERASE] e [+]. Isso apaga a gravação que existe e grava a nova no lugar. O texto do guia só lista os três botões; que [RECORD] fica segurado aparece no desenho.",
     "category": "gravacao",
     "sources": [
       {
@@ -710,8 +659,6 @@
         "intent": "press"
       }
     ],
-    "context": "Parado, no modo MAIN (também no modo KEYS)",
-    "action": "Segure [RECORD] e aperte um pad para gravar esse pad no passo atual. O pad acende quando há uma nota gravada naquele passo. Para andar entre os passos, aperte [-] e [+].",
     "category": "sequencer",
     "sources": [
       {
@@ -744,8 +691,6 @@
         "intent": "press"
       }
     ],
-    "context": "Parado (também no modo KEYS)",
-    "action": "Segure [ERASE] e aperte rápido o pad da nota que você quer tirar. Segundo o cheat sheet, isso apaga só a nota desse pad no passo atual. Não segure o pad: se TRK piscar, todas as notas dele no pattern são apagadas.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -774,8 +719,6 @@
         "intent": "hold"
       }
     ],
-    "context": "Parado",
-    "action": "Segure [ERASE] e segure o pad até TRK piscar no visor: isso apaga todas as notas gravadas nesse pad no pattern.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -800,8 +743,6 @@
         "intent": "press"
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [ERASE] durante a reprodução e aperte o pad que você quer limpar: as notas dele que passam pelo pattern são apagadas. Segure vários pads ao mesmo tempo para apagar todos de uma vez; funciona até com notas gravadas no modo KEYS.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -837,8 +778,6 @@
         ]
       }
     ],
-    "context": "Parado, em tempo livre",
-    "action": "Segure [SHIFT] e o pad da nota. Aperte [-] ou [+] para empurrar a nota em ticks. O tick é o menor pedaço de tempo do sequenciador: são 96 por tempo, e um passo tem 24 ticks. Em tempo livre as notas saem da grade, entre os passos.",
     "category": "sequencer",
     "sources": [
       {
@@ -874,8 +813,6 @@
         ]
       }
     ],
-    "context": "Parado, em modo quantizado",
-    "action": "Segure [SHIFT] e o pad da nota. Aperte [-] ou [+] para mover a nota de passo em passo, de acordo com o intervalo de notas escolhido.",
     "category": "sequencer",
     "sources": [
       {
@@ -904,8 +841,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo MAIN, com um passo escolhido",
-    "action": "Segure [SHIFT] e gire o knob [X] para mudar a força (velocity) de todas as notas do passo escolhido.",
     "category": "sequencer",
     "sources": [
       {
@@ -930,8 +865,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo MAIN, com um passo escolhido",
-    "action": "Segure [SHIFT] e gire o knob [Y] para mudar a duração de todas as notas do passo escolhido. A duração máxima é um compasso e a mínima é um tick.",
     "category": "sequencer",
     "sources": [
       {
@@ -952,8 +885,6 @@
         "intent": "press"
       }
     ],
-    "context": "No modo MAIN, com um pad selecionado",
-    "action": "Escolha um pad e aperte [KEYS]. Os 12 pads viram um teclado que toca o som desse pad em tons diferentes.",
     "category": "keys",
     "sources": [
       {
@@ -1001,8 +932,6 @@
         ]
       }
     ],
-    "context": "No modo KEYS",
-    "action": "Segure [KEYS] e aperte [-] ou [+] para escolher a oitava. Passando da oitava mais alta, as notas da mesma oitava se repetem para você continuar tocando.",
     "category": "keys",
     "sources": [
       {
@@ -1031,8 +960,6 @@
         "intent": "press"
       }
     ],
-    "context": "No modo KEYS",
-    "action": "Segure [KEYS] e aperte um pad para transpor a escala (muda a nota de partida do teclado).",
     "category": "keys",
     "sources": [
       {
@@ -1061,8 +988,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo KEYS",
-    "action": "Segure [KEYS] e gire o knob [X] para mudar o tom (a nota de partida da escala). O tom e a escala ficam salvos em cada projeto.",
     "category": "keys",
     "os": "2.5",
     "sources": [
@@ -1092,8 +1017,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No modo KEYS",
-    "action": "Segure [KEYS] e gire o knob [Y] para mudar a escala (o conjunto de notas que os pads tocam). Entre as escalas há três novas: Blues, Harmonic Minor e Melodic Minor.",
     "category": "keys",
     "os": "2.5",
     "sources": [
@@ -1107,7 +1030,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads é mudada nas configurações do sistema. Em how-to 12.2 e em whats-new o caminho é segurar [KEYS] e girar [Y]. Seguimos esses dois, que são mais novos; a tabela de códigos do sistema não tem códigos de escala.",
     "inventoryIds": [
       "keys-scale"
     ]
@@ -1128,8 +1050,6 @@
         "intent": "press"
       }
     ],
-    "context": "No modo KEYS",
-    "action": "Aperte [RECORD] e depois [PLAY] para começar a gravar e toque as notas nos pads para colocá-las no pattern.",
     "category": "keys",
     "sources": [
       {
@@ -1150,8 +1070,6 @@
         "intent": "hold"
       }
     ],
-    "context": "Parado ou tocando (o guia não restringe)",
-    "action": "Segure [FADER] para ver as automações de fader já gravadas: os pads dos parâmetros que têm automação piscam.",
     "category": "fader",
     "sources": [
       {
@@ -1176,8 +1094,6 @@
         "intent": "slide"
       }
     ],
-    "context": "Gravando o beat, ou passo a passo",
-    "action": "Segure [RECORD] e mova o fader para gravar o movimento dele no beat. Passo a passo: segure [RECORD] e mova o fader para gravar a posição dele no passo atual. Essa posição fica gravada (é fixa, não momentânea).",
     "category": "fader",
     "sources": [
       {
@@ -1202,8 +1118,6 @@
         "intent": "press"
       }
     ],
-    "context": "Parado (desde o OS 2.5, não funciona durante a reprodução)",
-    "action": "Aperte [SHIFT] e [FADER] para voltar a posição virtual do fader ao valor padrão em todos os parâmetros do grupo atual (o visor mostra RES). Apertar de novo desfaz o reset (o visor mostra SET).",
     "category": "fader",
     "sources": [
       {
@@ -1232,8 +1146,6 @@
         "intent": "hold"
       }
     ],
-    "context": "Parado",
-    "action": "Segure [ERASE] e [FADER] até FDR piscar no visor (cerca de 2 segundos): a automação de fader de todos os parâmetros é apagada e a posição de cada um fica no valor atual. Depois o visor mostra DEL.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -1246,7 +1158,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "Em play-and-record 9.4 o guia diz que segurar 2 segundos reseta os níveis do fader do grupo e do pattern selecionados. Em 9.6 diz que segurar até FDR piscar apaga a automação de todos os parâmetros e põe a posição do fader no valor atual. Parece o mesmo gesto descrito duas vezes; seguimos 9.6, mais específico.",
     "inventoryIds": [
       "fader-erase-automation-2s",
       "fader-erase-automation-until-fdr"
@@ -1264,8 +1175,6 @@
         "intent": "hold"
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [ERASE] e [FADER] durante a reprodução para apagar os movimentos de fader de todos os parâmetros. A posição de cada um volta ao valor que tinha quando você apertou os dois.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -1294,8 +1203,6 @@
         "intent": "press"
       }
     ],
-    "context": "Parado ou tocando (o guia não restringe)",
-    "action": "Segure [ERASE] e [FADER] e aperte o pad do parâmetro para apagar só a automação daquele parâmetro (nível, pitch, pan e outros).",
     "category": "apagar-desfazer",
     "os": "2.5",
     "sources": [
@@ -1309,7 +1216,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O texto de play-and-record 9.6 diz para segurar [ERASE] + [FADER] e o pad do parâmetro; o desenho mostra primeiro o pad e depois [ERASE] + [FADER]. Seguimos o texto, que manda segurar [ERASE] e [FADER] e depois apertar o pad. O guia não diz se a ordem importa.",
     "inventoryIds": [
       "fader-erase-individual"
     ]
@@ -1326,8 +1232,6 @@
         "intent": "slide"
       }
     ],
-    "context": "Parado ou tocando (o guia não restringe)",
-    "action": "Segure [SHIFT] enquanto mexe o fader para ajustar o valor com mais precisão.",
     "category": "fader",
     "sources": [
       {
@@ -1352,8 +1256,6 @@
         "intent": "slide"
       }
     ],
-    "context": "Parado ou tocando (o guia não restringe)",
-    "action": "Segure um botão de grupo ([A] a [D]) e mova o fader para mudar o volume do grupo no projeto. Ele vale para todos os patterns e scenes do projeto, é independente do parâmetro LEVEL do fader e não pode ser automatizado.",
     "category": "fader",
     "sources": [
       {
@@ -1382,8 +1284,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com um pad que tem notas gravadas",
-    "action": "Segure o pad e aperte [SHIFT] e [C] para copiar as notas (o pattern) só desse pad.",
     "category": "pattern",
     "os": "2.5",
     "sources": [
@@ -1397,7 +1297,6 @@
       }
     ],
     "provenance": "guide",
-    "conflictNote": "O texto da seção diz para copiar o pattern do pad e as notas de versão falam em 'SHIFT+C'; o desenho dessa seção mostra o visor com SOUND e os ícones de copiar e colar, e o guia não diz em que modo fazer. Seguimos o texto e as notas de versão.",
     "inventoryIds": [
       "pad-pattern-copy"
     ]
@@ -1418,8 +1317,6 @@
         "intent": "press"
       }
     ],
-    "context": "Depois de copiar com [SHIFT] e [C]",
-    "action": "Segure outro pad e aperte [SHIFT] e [D] para colar nele as notas copiadas.",
     "category": "pattern",
     "os": "2.5",
     "sources": [
@@ -1449,8 +1346,6 @@
         "intent": "hold"
       }
     ],
-    "context": "O guia não diz o modo nem se o aparelho precisa estar parado",
-    "action": "Segure [ERASE] e o botão do grupo ([A] a [D]) até PTN piscar no visor para apagar o pattern atual desse grupo. Segundo o cheat sheet, se você segurar vários grupos, apaga o pattern atual de cada um.",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -1475,8 +1370,6 @@
         "intent": "hold"
       }
     ],
-    "context": "Parado ou tocando (o guia não restringe)",
-    "action": "Segure [ERASE] e [MAIN] por 2 segundos. Se a scene atual está vazia e fora da lista da song, ela é apagada (visor DEL). Senão, o conteúdo dela é limpo (visor CLR).",
     "category": "apagar-desfazer",
     "os": "2.0.1",
     "sources": [
@@ -1506,8 +1399,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com o aparelho já ligado",
-    "action": "Aperte [SHIFT] e [ERASE] para abrir as configurações do sistema. Cuidado: essa mesma combinação segurada ao ligar o aparelho formata a memória.",
     "category": "sistema",
     "sources": [
       {
@@ -1563,8 +1454,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Aperte [-] ou [+] para andar pelas configurações e [ENTER] (o pad) para escolher o item ou confirmar a opção.",
     "category": "sistema",
     "sources": [
       {
@@ -1597,8 +1486,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Segure [SHIFT] e aperte o pad [ENTER] para voltar à página anterior.",
     "category": "sistema",
     "sources": [
       {
@@ -1623,8 +1510,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Digite o código de 3 números nos pads e aperte [ENTER] para ir direto a uma configuração. Exemplos: 301 liga a sensibilidade dos pads (hi), 400 a 402 mudam o metrônomo e 500 a 502 mudam a taxa de gravação de samples.",
     "category": "sistema",
     "sources": [
       {
@@ -1654,8 +1539,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Aperte [MAIN] para voltar ao modo MAIN e sair das configurações do sistema.",
     "category": "sistema",
     "sources": [
       {
@@ -1712,8 +1595,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Para ligar o MIDI thru (repassar as mensagens MIDI que chegam para a saída MIDI e USB): [SHIFT] + [ERASE], [+] até mid, [ENTER], [+] duas vezes até thr, [ENTER], [+] para on e [ENTER]. É o mesmo que o código 131.",
     "category": "midi-sync",
     "os": "2.0",
     "sources": [
@@ -1740,8 +1621,6 @@
         "intent": "power-on"
       }
     ],
-    "context": "Ao ligar o aparelho",
-    "action": "Segure [MAIN] ao ligar para travar o aparelho: LOK aparece no visor por cerca de 1 segundo. Qualquer mudança feita nesse modo é desfeita quando você reinicia.",
     "category": "sistema",
     "sources": [
       {
@@ -1766,8 +1645,6 @@
         "intent": "power-on"
       }
     ],
-    "context": "Ao ligar o aparelho",
-    "action": "Cuidado: isso apaga tudo. Com o aparelho desligado, segure [SHIFT] e [ERASE] e ligue. O visor mostra FMT por cerca de 10 segundos, a memória é formatada e o aparelho liga sem samples, patterns nem sons de fábrica (só dá para recuperá-los com o EP Sample Tool).",
     "category": "apagar-desfazer",
     "sources": [
       {
@@ -1792,8 +1669,6 @@
         "intent": "press"
       }
     ],
-    "context": "Tocando",
-    "action": "Aperte [FX] enquanto o beat toca para abrir o menu de efeitos.",
     "category": "fx",
     "sources": [
       {
@@ -1825,8 +1700,6 @@
         ]
       }
     ],
-    "context": "No menu FX",
-    "action": "Aperte [-] e [+] para passar pelos efeitos.",
     "category": "fx",
     "sources": [
       {
@@ -1858,8 +1731,6 @@
         ]
       }
     ],
-    "context": "No menu FX",
-    "action": "Navegue com [-] e [+] pelos efeitos até a posição OFF. O desenho do guia mostra OFF no visor ao entrar no FX, mas o texto não explica essa posição. Segundo o cheat sheet, OFF desliga o efeito mestre compartilhado.",
     "category": "fx",
     "sources": [
       {
@@ -1881,8 +1752,6 @@
         "intent": "slide"
       }
     ],
-    "context": "No menu FX",
-    "action": "Mova o fader para ajustar a quantidade de efeito no grupo atual. Suba o fader para ouvir mais efeito. No passo 14 do guia, o desenho mostra o fader no topo, com a marca MAX.",
     "category": "fx",
     "sources": [
       {
@@ -1916,8 +1785,6 @@
         "intent": "press"
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [FX] e aperte o botão de um grupo para deixar só esse grupo tocando (solo). Segure vários grupos para fazer solo de vários. Desde o OS 2.5, o grupo também passa a ser o grupo ativo para edição.",
     "category": "fx",
     "sources": [
       {
@@ -1942,8 +1809,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito delay (eco)",
-    "action": "Gire o knob [X] para mudar o tamanho do delay, ou seja, o tempo entre uma repetição e outra.",
     "category": "fx",
     "sources": [
       {
@@ -1964,8 +1829,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito delay (eco)",
-    "action": "Gire o knob [Y] para mudar o feedback do delay, ou seja, quantas vezes o som se repete.",
     "category": "fx",
     "sources": [
       {
@@ -1986,8 +1849,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito reverb",
-    "action": "Gire o knob [X] para mudar o tamanho do reverb, que muda o tamanho da sala.",
     "category": "fx",
     "sources": [
       {
@@ -2008,8 +1869,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito reverb",
-    "action": "Gire o knob [Y] para mudar a cor do reverb: ele filtra agudos ou graves e deixa o reverb mais escuro ou mais claro.",
     "category": "fx",
     "sources": [
       {
@@ -2030,8 +1889,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito distortion",
-    "action": "Gire o knob [X] para ajustar o drive, que satura o som mais ou menos.",
     "category": "fx",
     "sources": [
       {
@@ -2052,8 +1909,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito distortion",
-    "action": "Gire o knob [Y] para ajustar a cor da distorção: ele filtra e ressalta agudos ou graves.",
     "category": "fx",
     "sources": [
       {
@@ -2074,8 +1929,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito chorus",
-    "action": "Gire o knob [X] para ajustar a modulação do chorus, que é a velocidade com que ele move o som.",
     "category": "fx",
     "sources": [
       {
@@ -2096,8 +1949,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito chorus",
-    "action": "Gire o knob [Y] para ajustar o feedback do chorus, que controla o quanto o efeito aparece.",
     "category": "fx",
     "sources": [
       {
@@ -2118,8 +1969,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito filter",
-    "action": "Gire o knob [X] para ajustar o corte (cutoff). Para a esquerda corta os agudos e para a direita corta os graves.",
     "category": "fx",
     "sources": [
       {
@@ -2130,8 +1979,7 @@
     "provenance": "guide",
     "inventoryIds": [
       "fx-filter-cutoff"
-    ],
-    "conflictNote": "No diagrama do filtro (6557d84a465b920b145a55f4) o guia rotula RESONANCE com o knob X e CUTOFF com o knob Y. Seguimos o texto de effects 11.5 e os desenhos de cada knob: [X] é o cutoff e [Y] é a ressonância."
+    ]
   },
   {
     "id": "fx-filter-resonance",
@@ -2141,8 +1989,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito filter",
-    "action": "Gire o knob [Y] para ajustar a ressonância, que reforça o filtro e cria um som de varredura.",
     "category": "fx",
     "sources": [
       {
@@ -2153,8 +1999,7 @@
     "provenance": "guide",
     "inventoryIds": [
       "fx-filter-resonance"
-    ],
-    "conflictNote": "No diagrama do filtro (6557d84a465b920b145a55f4) o guia rotula RESONANCE com o knob X e CUTOFF com o knob Y. Seguimos o texto de effects 11.5 e os desenhos de cada knob: [X] é o cutoff e [Y] é a ressonância."
+    ]
   },
   {
     "id": "fx-compressor-drive",
@@ -2164,8 +2009,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito compressor",
-    "action": "Gire o knob [X] para ajustar o drive, que controla o volume do áudio que entra no compressor.",
     "category": "fx",
     "sources": [
       {
@@ -2186,8 +2029,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No efeito compressor",
-    "action": "Gire o knob [Y] para ajustar a velocidade (speed), que controla a rapidez com que o compressor segura o som.",
     "category": "fx",
     "sources": [
       {
@@ -2212,8 +2053,6 @@
         "intent": "press"
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [FX] e aperte os pads para disparar os punch-in FX: efeitos rápidos que criam variações no beat. Eles reagem à pressão e dá para combinar vários.",
     "category": "fx",
     "sources": [
       {
@@ -2246,8 +2085,6 @@
         "intent": "press"
       }
     ],
-    "context": "Tocando",
-    "action": "Segure [FX] e aperte o pad [1] para usar o punch-in FX beat repeat (repetição da batida). As notas de versão do guia citam essa combinação como 'FX+1'.",
     "category": "fx",
     "sources": [
       {
@@ -2279,8 +2116,6 @@
         ]
       }
     ],
-    "context": "Durante o resample com mãos livres (iniciado com [SHIFT] + um pad)",
-    "action": "Segure [FX] e gire os knobs [X] e [Y] para mexer nos parâmetros do efeito ao vivo enquanto o resample grava.",
     "category": "fx",
     "os": "2.5",
     "sources": [
@@ -2306,8 +2141,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com o aparelho ligado",
-    "action": "Aperte [SHIFT] e [FX] para abrir os ajustes de saída (OUTPUT), que controlam o compressor geral da mistura.",
     "category": "fx",
     "sources": [
       {
@@ -2336,8 +2169,6 @@
         "intent": "turn"
       }
     ],
-    "context": "Nos ajustes de saída",
-    "action": "Gire o knob [X] para ajustar o drive do compressor geral. Mais drive deixa a compressão mais forte.",
     "category": "fx",
     "sources": [
       {
@@ -2358,8 +2189,6 @@
         "intent": "turn"
       }
     ],
-    "context": "Nos ajustes de saída",
-    "action": "Gire o knob [Y] para ajustar a velocidade com que o compressor geral reage ao som.",
     "category": "fx",
     "sources": [
       {
@@ -2388,8 +2217,6 @@
         "intent": "press"
       }
     ],
-    "context": "Para chegar ao sidechain",
-    "action": "Aperte [SHIFT] e [FX] para abrir os ajustes de saída e depois [+] para abrir o sidechain (o som de um grupo abaixa o volume de outro).",
     "category": "fx",
     "os": "2.0",
     "sources": [
@@ -2419,8 +2246,6 @@
         "intent": "press"
       }
     ],
-    "context": "No sidechain",
-    "action": "Segure o botão de um grupo e aperte um pad para escolher esse som como fonte do sidechain.",
     "category": "fx",
     "os": "2.0",
     "sources": [
@@ -2450,8 +2275,6 @@
         "intent": "press"
       }
     ],
-    "context": "No sidechain",
-    "action": "Segure [SHIFT] e aperte o botão de um grupo para ele ser um destino do sidechain, o grupo que vai ter o volume abaixado.",
     "category": "fx",
     "os": "2.0",
     "sources": [
@@ -2477,8 +2300,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No sidechain",
-    "action": "Gire o knob [X] para ajustar o comprimento da abaixada de volume (duck).",
     "category": "fx",
     "os": "2.0",
     "sources": [
@@ -2500,8 +2321,6 @@
         "intent": "turn"
       }
     ],
-    "context": "No sidechain",
-    "action": "Gire o knob [Y] para ajustar o formato da abaixada de volume (duck).",
     "category": "fx",
     "os": "2.0",
     "sources": [
@@ -2542,8 +2361,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Para ligar a sensibilidade dos pads: [SHIFT] + [ERASE], vá com [-] e [+] até pad e aperte [ENTER], vá até vel e aperte [ENTER], escolha off, hi (toque leve) ou lo (toque forte) e aperte [ENTER]. Saia com [MAIN]. Atalho: códigos 300 a 302.",
     "category": "sistema",
     "sources": [
       {
@@ -2563,8 +2380,7 @@
     "provenance": "guide",
     "inventoryIds": [
       "velocity-enable-path"
-    ],
-    "conflictNote": "O passo a passo do how-to 12.1 escreve low; a tabela de configurações mostra lo (código 302), que é o que seguimos."
+    ]
   },
   {
     "id": "metronome-setting-path",
@@ -2605,8 +2421,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Para o metrônomo tocar também durante a reprodução: [SHIFT] + [ERASE], vá até seq e aperte [ENTER], vá até met e aperte [ENTER], escolha on, rec (padrão) ou cnt e aperte [ENTER]. Saia com [MAIN], aperte [TEMPO], gire [Y] para o volume e aperte [PLAY]. Atalho: códigos 400 a 402.",
     "category": "sistema",
     "sources": [
       {
@@ -2651,8 +2465,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Para ajustar o sync: [SHIFT] + [ERASE], vá até syn e aperte [ENTER], escolha in ou out e aperte [ENTER], depois escolha 8, 16 ou 24 e aperte [ENTER]. Atalho: códigos 200 a 202 (in) e 210 a 212 (out).",
     "category": "midi-sync",
     "sources": [
       {
@@ -2709,8 +2521,6 @@
         "intent": "press"
       }
     ],
-    "context": "Nas configurações do sistema",
-    "action": "Para o clock MIDI: [SHIFT] + [ERASE], vá até mid e aperte [ENTER], vá até clk e aperte [ENTER], escolha off, in ou out e aperte [ENTER]. Atalho: códigos 100 a 102.",
     "category": "midi-sync",
     "sources": [
       {
@@ -2740,8 +2550,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com um teclado MIDI externo ligado",
-    "action": "Aperte [KEYS] para tocar um único pad transposto ao longo do teclado MIDI.",
     "category": "midi-sync",
     "sources": [
       {
@@ -2762,8 +2570,6 @@
         "intent": "press"
       }
     ],
-    "context": "Parado ou tocando",
-    "action": "Aperte [PLAY] para tocar o pattern e aperte de novo para pausar.",
     "category": "basico",
     "sources": [
       {
@@ -2792,8 +2598,6 @@
         "intent": "press"
       }
     ],
-    "context": "Com um pad que tem som",
-    "action": "Aperte um pad para tocar o som dele. Os 12 pads são os gatilhos de som e também servem de teclado numérico.",
     "category": "basico",
     "sources": [
       {
@@ -2822,8 +2626,6 @@
         "intent": "press"
       }
     ],
-    "context": "Para gravar um sample novo",
-    "action": "Aperte um grupo (por exemplo o [D], vazio) e depois [SAMPLE] para entrar no modo sample. Os pads piscam para mostrar que podem receber um sample.",
     "category": "sample",
     "sources": [
       {

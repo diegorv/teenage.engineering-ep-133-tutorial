@@ -1,15 +1,8 @@
 {
   "id": "gravar-editar-pattern",
   "order": 6,
-  "title": "Gravar e editar um pattern",
   "level": 2,
-  "goal": "Você vai gravar um pattern de bateria de 2 compassos ao vivo, corrigir e ajustar notas passo a passo, e ter uma cópia dele pronta para variar.",
   "minutes": 30,
-  "prerequisites": [
-    "Ter feito a lição \"Seu primeiro beat\" (primeiro-beat).",
-    "Um projeto com sons de bateria carregados nos pads do grupo A: bumbo, caixa, chimbal e mais dois sons em pads livres, como palmas e prato (no modo SOUND, como na lição \"Seu primeiro beat\"; a percussão fica nos samples 300 a 399). Os passos de overdub e de gravar num passo usam esses sons extras.",
-    "Fones ou caixa de som ligados para ouvir o andamento e a contagem."
-  ],
   "sources": [
     {
       "page": "play-and-record",
@@ -55,8 +48,6 @@
   "steps": [
     {
       "id": "ir-para-main",
-      "part": "Preparar",
-      "text": "Aperte [MAIN]. O MAIN é a \"página inicial\" do K.O. II: é daqui que você grava e edita os patterns. Um pattern é a sequência de notas que um grupo toca em loop.",
       "controls": [
         {
           "control": "MAIN",
@@ -64,7 +55,6 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra a posição atual (compasso.tempo.passo), por exemplo 1.1.1.",
         "icons": [
           "icon.mode-main"
         ]
@@ -79,7 +69,6 @@
     },
     {
       "id": "escolher-grupo-a",
-      "text": "Aperte [A]. Você escolhe o grupo A, onde estão os sons de bateria.",
       "controls": [
         {
           "control": "GROUP_A",
@@ -87,7 +76,6 @@
         }
       ],
       "expect": {
-        "text": "Os pads passam a tocar os sons do grupo A.",
         "icons": [
           "icon.group-a"
         ]
@@ -107,7 +95,6 @@
     },
     {
       "id": "pattern-novo",
-      "text": "Segure [SHIFT] e aperte [A]. O K.O. II procura o próximo pattern vazio, então você começa do zero sem apagar o beat da lição anterior.",
       "controls": [
         {
           "control": "SHIFT",
@@ -118,10 +105,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Se você der [PLAY] agora, o grupo A fica em silêncio: o pattern está vazio."
-      },
-      "tip": "Cada grupo guarda até 99 patterns. O guia não diz com todas as letras que o pattern novo é do grupo selecionado; por isso escolhemos o grupo A antes.",
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -136,16 +120,13 @@
     },
     {
       "id": "abrir-timing",
-      "text": "Aperte [TIMING]. Aqui você escolhe o intervalo de notas: em quantos passos cada compasso é dividido.",
       "controls": [
         {
           "control": "TIMING",
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O visor mostra o intervalo atual. O valor padrão é 16 (1/16, ou seja, 16 passos por compasso)."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "functions",
@@ -160,7 +141,6 @@
     },
     {
       "id": "intervalo-de-notas",
-      "text": "Gire [X] para ver as opções e deixe em 16. As opções vão de 1 (1 passo por compasso) até 32 (32 passos); 8T e 16T são tercinas, com 12 e 24 passos por compasso.",
       "controls": [
         {
           "control": "KNOB_X",
@@ -168,10 +148,8 @@
         }
       ],
       "expect": {
-        "text": "O número no visor muda a cada clique do knob. Termine com 16 no visor.",
         "display": "16"
       },
-      "tip": "Mais passos por compasso (32) dão mais detalhe; menos passos (8, 4) deixam a gravação passo a passo mais rápida. O knob [Y] ajusta o swing, que só vale para 8 e 16. Intervalo e swing valem para o que você gravar depois, não para o que já está gravado.",
       "sources": [
         {
           "page": "functions",
@@ -186,12 +164,10 @@
           "anchor": "7.2-sequencing-a-beat-from-scratch"
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "Em get-started 7.2 o guia lista só os intervalos 1/8, 1/8T, 1/16, 1/16T e 1/32; buttons-and-combos 4.7 inclui também 1/1, 1/2 e 1/4."
+      "provenance": "guide"
     },
     {
       "id": "tempo-livre",
-      "text": "Aperte [+] para escolher tempo livre. Em tempo livre, o K.O. II grava as notas exatamente quando você toca; mais à frente você vai corrigir só o que ficou fora do lugar.",
       "controls": [
         {
           "control": "PLUS",
@@ -199,12 +175,10 @@
         }
       ],
       "expect": {
-        "text": "Acende o ícone FREE no visor.",
         "icons": [
           "icon.free-time"
         ]
       },
-      "tip": "[−] escolhe quantizado (ícone Q): tudo o que você gravar \"gruda\" no passo mais próximo. O guia não diz qual dos dois vem ligado de fábrica.",
       "sources": [
         {
           "page": "functions",
@@ -220,7 +194,6 @@
     },
     {
       "id": "voltar-main-1",
-      "text": "Aperte [MAIN] para sair da página TIMING. Seus ajustes ficam valendo.",
       "controls": [
         {
           "control": "MAIN",
@@ -228,7 +201,6 @@
         }
       ],
       "expect": {
-        "text": "O visor volta a mostrar a posição, por exemplo 1.1.1.",
         "icons": [
           "icon.mode-main"
         ]
@@ -244,8 +216,6 @@
     },
     {
       "id": "armar-gravacao",
-      "part": "Gravar ao vivo",
-      "text": "Com o K.O. II parado, aperte e solte [RECORD]. Isso \"arma\" a gravação: o aparelho fica pronto para gravar, mas ainda não começou.",
       "controls": [
         {
           "control": "RECORD",
@@ -253,7 +223,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone de gravação pisca: a gravação está armada.",
         "icons": [
           "icon.record"
         ]
@@ -273,7 +242,6 @@
     },
     {
       "id": "tamanho-do-pattern",
-      "text": "Aperte [+] uma vez. O pattern passa de 1 para 2 compassos, e sobra espaço para variar o beat.",
       "controls": [
         {
           "control": "PLUS",
@@ -281,10 +249,8 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra o tamanho do pattern: Ln.2 (2 compassos).",
         "display": "Ln.2"
       },
-      "tip": "[−] diminui o tamanho. Cada grupo aceita patterns de até 99 compassos. Com o pattern tocando, o gesto é outro: segure [RECORD] e aperte [−] ou [+].",
       "sources": [
         {
           "page": "play-and-record",
@@ -295,12 +261,10 @@
           "anchor": "7.1-make-a-beat-from-scratch"
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Seguimos play-and-record 9.1, mais específico: aperte RECORD (armar) e depois MINUS/PLUS; segurar RECORD + MINUS/PLUS é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa."
+      "provenance": "guide"
     },
     {
       "id": "gravar-com-contagem",
-      "text": "Aperte [PLAY]. Você ouve uma contagem de 4 tempos e a gravação começa.",
       "controls": [
         {
           "control": "PLAY",
@@ -308,14 +272,12 @@
         }
       ],
       "expect": {
-        "text": "Depois da contagem, MAIN e os ícones de gravação e de play ficam acesos e a posição no visor avança.",
         "icons": [
           "icon.record",
           "icon.play",
           "icon.mode-main"
         ]
       },
-      "tip": "Se quiser gravar sem contagem, da próxima vez aperte [RECORD] e [PLAY] juntos.",
       "sources": [
         {
           "page": "play-and-record",
@@ -327,17 +289,13 @@
     },
     {
       "id": "tocar-bumbo-caixa",
-      "text": "Toque os [PAD] do bumbo e da caixa no ritmo. O pattern fica em loop e tudo o que você toca é gravado; toque por uma ou duas voltas.",
       "controls": [
         {
           "control": "PAD_ANY",
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Na volta seguinte do loop, você ouve suas notas tocando sozinhas. O guia não descreve esse loop em detalhes: é o que esperamos de um pattern curto."
-      },
-      "tip": "Não se preocupe se uma batida sair atrasada: você vai corrigir isso com o timing correct. Se os pads tocarem o mesmo som em notas diferentes, o ícone KEYS MODE pode estar aceso: o guia não diz se o modo KEYS continua depois de trocar de grupo.",
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -352,7 +310,6 @@
     },
     {
       "id": "note-repeat",
-      "text": "Ainda gravando, segure [TIMING] e segure o [PAD] do chimbal por um compasso. É o note repeat: o pad se repete sozinho no intervalo escolhido (1/16) e as repetições são gravadas.",
       "controls": [
         {
           "control": "TIMING",
@@ -363,10 +320,7 @@
           "intent": "hold"
         }
       ],
-      "expect": {
-        "text": "Você ouve o chimbal repetindo em 16 passos por compasso enquanto segura."
-      },
-      "tip": "Com a sensibilidade à força ligada (velocity, nas configurações do sistema), o note repeat responde à pressão no pad.",
+      "expect": {},
       "sources": [
         {
           "page": "functions",
@@ -386,7 +340,6 @@
     },
     {
       "id": "parar-gravacao",
-      "text": "Aperte [RECORD]. A gravação para, mas o beat continua tocando.",
       "controls": [
         {
           "control": "RECORD",
@@ -394,7 +347,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone de gravação apaga; o play continua aceso.",
         "icons": [
           "icon.play"
         ]
@@ -414,7 +366,6 @@
     },
     {
       "id": "overdub",
-      "text": "Com o beat tocando, segure [RECORD] e toque outro [PAD] (por exemplo, palmas). Isso é overdub: você soma notas novas sem apagar as que já estão lá.",
       "controls": [
         {
           "control": "RECORD",
@@ -425,10 +376,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "As novas notas entram no loop junto com o bumbo, a caixa e o chimbal."
-      },
-      "tip": "Solte [RECORD] para parar de gravar.",
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -439,7 +387,6 @@
     },
     {
       "id": "apagar-tocando",
-      "text": "Ainda tocando, segure [ERASE] e segure o [PAD] das palmas por uma volta. As notas desse pad são apagadas conforme o pattern passa por elas.",
       "controls": [
         {
           "control": "ERASE",
@@ -451,7 +398,6 @@
         }
       ],
       "expect": {
-        "text": "Enquanto você segura, os ícones MAIN, ERASE e PLAY ficam acesos. As palmas somem do loop. O guarda-chuva acende: dá para desfazer.",
         "icons": [
           "icon.mode-main",
           "icon.umbrella",
@@ -459,7 +405,6 @@
           "icon.play"
         ]
       },
-      "tip": "Dá para segurar vários pads ao mesmo tempo com [ERASE] para apagar todos de uma vez.",
       "sources": [
         {
           "page": "play-and-record",
@@ -480,16 +425,13 @@
     },
     {
       "id": "parar",
-      "text": "Aperte [PLAY] para parar o beat.",
       "controls": [
         {
           "control": "PLAY",
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O som para e o ícone de play apaga."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -505,7 +447,6 @@
     },
     {
       "id": "desfazer",
-      "text": "Segure [SHIFT] e aperte [B]. É o desfazer (undo): ele desfaz a última mudança, aqui o apagar das palmas.",
       "controls": [
         {
           "control": "SHIFT",
@@ -520,10 +461,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Aperte [PLAY] para conferir: as palmas devem estar de volta. Pare de novo com [PLAY] antes do próximo passo."
-      },
-      "tip": "O guarda-chuva aceso no visor significa que existe algo para desfazer.",
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -543,8 +481,6 @@
     },
     {
       "id": "ir-para-inicio",
-      "part": "Passo a passo",
-      "text": "Com o beat parado, segure [SHIFT] e segure [−] até o visor mostrar 1.1.1. Assim você vai para o primeiro passo do pattern.",
       "controls": [
         {
           "control": "SHIFT",
@@ -556,10 +492,8 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra 1.1.1: compasso 1, tempo 1, passo 1.",
         "display": "1.1.1"
       },
-      "tip": "[SHIFT] com [−] ou [+] pula de compasso em compasso.",
       "sources": [
         {
           "page": "get-started",
@@ -574,7 +508,6 @@
     },
     {
       "id": "andar-passos",
-      "text": "Aperte [+] para andar um passo para frente. Agora você está no modo passo a passo (step sequencer), editando o pattern com ele parado.",
       "controls": [
         {
           "control": "PLUS",
@@ -582,10 +515,8 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra 1.1.2. Os pads que têm nota gravada neste passo acendem.",
         "display": "1.1.2"
       },
-      "tip": "[−] volta um passo. Ande pelo pattern e veja onde estão suas notas.",
       "sources": [
         {
           "page": "play-and-record",
@@ -596,7 +527,6 @@
     },
     {
       "id": "gravar-no-passo",
-      "text": "Segure [RECORD] e aperte o [PAD] de um som que você ainda não usou (um prato, por exemplo). Ele é gravado exatamente neste passo, sem precisar tocar no tempo.",
       "controls": [
         {
           "control": "RECORD",
@@ -607,9 +537,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O pad acende: há uma nota dele neste passo."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -620,7 +548,6 @@
     },
     {
       "id": "velocity-do-passo",
-      "text": "Segure [SHIFT] e gire [X]. Você muda a velocity (a força da nota) de todas as notas deste passo. Dedução nossa: mais força, som mais alto (o guia não diz isso).",
       "controls": [
         {
           "control": "SHIFT",
@@ -632,10 +559,8 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra VEL enquanto você gira.",
         "display": "VEL"
       },
-      "tip": "[SHIFT] com o knob [Y] muda a duração das notas do passo (o visor mostra DUR): de 1 tick até 1 compasso.",
       "sources": [
         {
           "page": "play-and-record",
@@ -646,7 +571,6 @@
     },
     {
       "id": "empurrar-nota",
-      "text": "Segure [SHIFT] e o mesmo [PAD], depois aperte [+] algumas vezes. A nota desse pad anda um pouco para frente.",
       "controls": [
         {
           "control": "SHIFT",
@@ -661,10 +585,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Ao tocar o pattern, o prato soa um pouquinho mais tarde."
-      },
-      "tip": "Em tempo livre, a nota anda em ticks, a menor unidade do sequenciador (cada passo tem 24 ticks). O guia não diz quanto cada toque move; confira no aparelho. Em quantizado, cada toque move a nota um passo inteiro.",
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -679,7 +600,6 @@
     },
     {
       "id": "apagar-pad-inteiro",
-      "text": "Ainda parado, segure [ERASE] e segure o mesmo [PAD] até TRK piscar no visor. Todas as notas desse pad neste pattern são apagadas.",
       "controls": [
         {
           "control": "ERASE",
@@ -691,13 +611,11 @@
         }
       ],
       "expect": {
-        "text": "TRK pisca no visor e o prato some do pattern.",
         "display": "TRK",
         "icons": [
           "icon.erase"
         ]
       },
-      "warning": "Isso apaga o pad no pattern inteiro, não só neste passo. Para recuperar, use o desfazer logo em seguida: segure [SHIFT] e aperte [B].",
       "sources": [
         {
           "page": "play-and-record",
@@ -713,7 +631,6 @@
     },
     {
       "id": "desfazer-apagar-pad",
-      "text": "Segure [SHIFT] e aperte [B] para trazer as notas do prato de volta.",
       "controls": [
         {
           "control": "SHIFT",
@@ -724,9 +641,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "As notas do prato voltam ao pattern."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "play-and-record",
@@ -742,8 +657,6 @@
     },
     {
       "id": "abrir-timing-correct",
-      "part": "Corrigir o tempo",
-      "text": "Segure [SHIFT] e aperte [TIMING]. Abre o timing correct, que corrige o tempo de um pad só, sem mexer no resto do beat.",
       "controls": [
         {
           "control": "SHIFT",
@@ -755,10 +668,8 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra T.C., a página do timing correct.",
         "display": "T.C."
       },
-      "tip": "Os dois próximos passos só funcionam dentro do timing correct. Sem ele, segurar um pad e apertar [−] ou [+] não move todas as notas do pad.",
       "sources": [
         {
           "page": "functions",
@@ -778,7 +689,6 @@
     },
     {
       "id": "quantizar-pad",
-      "text": "Com o beat parado, aperte o [PAD] do bumbo. Todas as notas do bumbo são puxadas para o passo mais próximo (quantizadas); caixa e chimbal continuam como você tocou.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -789,10 +699,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Aperte [PLAY] para ouvir: o bumbo agora cai certinho no tempo. Aperte [PLAY] de novo para parar antes do próximo passo."
-      },
-      "tip": "Neste modo, o knob [X] escolhe para qual intervalo as notas serão corrigidas, e o [Y] ajusta o swing quando o intervalo é 8 ou 16. Com o beat tocando, segurar um pad corrige só as notas que tocarem enquanto você segura.",
+      "expect": {},
       "sources": [
         {
           "page": "functions",
@@ -803,7 +710,6 @@
     },
     {
       "id": "deslocar-pad-inteiro",
-      "text": "Ainda no timing correct, segure o [PAD] da caixa e aperte [−] uma vez. Todas as notas da caixa andam 1 tick para trás.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -814,9 +720,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "A caixa inteira fica levemente adiantada. Aperte [+] para devolver."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "functions",
@@ -836,7 +740,6 @@
     },
     {
       "id": "voltar-main-2",
-      "text": "Aperte [MAIN] para sair do timing correct.",
       "controls": [
         {
           "control": "MAIN",
@@ -844,7 +747,6 @@
         }
       ],
       "expect": {
-        "text": "O visor volta a mostrar a posição no pattern.",
         "icons": [
           "icon.mode-main"
         ]
@@ -860,8 +762,6 @@
     },
     {
       "id": "copiar-pattern",
-      "part": "Copiar e colar",
-      "text": "Segure [SHIFT] e aperte [C] duas vezes. Uma vez copia só o compasso atual (BAR); duas vezes copia o pattern inteiro (PTN).",
       "controls": [
         {
           "control": "SHIFT",
@@ -873,7 +773,6 @@
         }
       ],
       "expect": {
-        "text": "O visor mostra PTN e o ícone de copiar acende.",
         "display": "PTN",
         "icons": [
           "icon.copy"
@@ -893,7 +792,6 @@
     },
     {
       "id": "pattern-novo-para-copia",
-      "text": "Segure [SHIFT] e aperte [A] para ir a um pattern vazio do grupo A.",
       "controls": [
         {
           "control": "SHIFT",
@@ -904,9 +802,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O grupo A agora está num pattern vazio."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -917,7 +813,6 @@
     },
     {
       "id": "colar-pattern",
-      "text": "Segure [SHIFT] e aperte [D] para colar. O pattern copiado entra no pattern vazio.",
       "controls": [
         {
           "control": "SHIFT",
@@ -933,12 +828,10 @@
         }
       ],
       "expect": {
-        "text": "O ícone de colar acende. Aperte [PLAY]: você ouve o mesmo beat, agora numa cópia. Aperte [PLAY] de novo para parar.",
         "icons": [
           "icon.paste"
         ]
       },
-      "tip": "Mude a cópia à vontade: o original continua guardado. Para voltar a ele, segure [A] e aperte [−].",
       "sources": [
         {
           "page": "play-and-record",
@@ -953,9 +846,7 @@
     },
     {
       "id": "resumo",
-      "text": "Pronto! Você gravou ao vivo com contagem, escolheu intervalo e tempo livre, mudou o tamanho do pattern, usou note repeat e overdub, apagou e desfez, editou passo a passo (velocity e empurrar nota), corrigiu um pad com o timing correct e copiou o pattern. Na próxima lição, \"Scenes e song: montar uma música\", você junta patterns em scenes para montar a estrutura da música.",
       "controls": [],
-      "tip": "Para apagar um pattern inteiro: segure [ERASE] e o botão do grupo até PTN piscar. Por enquanto não dê commit: você aprende o commit na próxima lição, que começa da scene 1.",
       "sources": [
         {
           "page": "play-and-record",

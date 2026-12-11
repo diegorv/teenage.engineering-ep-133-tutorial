@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
+import { format } from "../i18n/messages";
 import { fold } from "../lib/combos";
 import { Card, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
 export function Conceitos({ focus }: { focus?: string }) {
-  const { content, setPanel } = useApp();
+  const { content, ui, setPanel } = useApp();
   const [q, setQ] = useState("");
   useEffect(() => setPanel({ highlights: [] }), [setPanel]);
   useEffect(() => {
@@ -29,12 +30,10 @@ export function Conceitos({ focus }: { focus?: string }) {
   return (
     <div className="space-y-4">
       <Card>
-        <h2 className="text-xl font-semibold">Conceitos</h2>
-        <p className="mt-1 text-sm text-te-ink/70">
-          As ideias por trás do K.O. II, explicadas para quem nunca usou um sampler.
-        </p>
+        <h2 className="text-xl font-semibold">{ui.concepts.title}</h2>
+        <p className="mt-1 text-sm text-te-ink/70">{ui.concepts.intro}</p>
         <div className="mt-3">
-          <SearchBox value={q} onChange={setQ} placeholder="Buscar conceito (ex.: pattern, scene, chop)…" />
+          <SearchBox value={q} onChange={setQ} placeholder={ui.concepts.search} />
         </div>
       </Card>
       {list.map((c) => (
@@ -43,8 +42,8 @@ export function Conceitos({ focus }: { focus?: string }) {
             <details data-popover className="absolute top-3 right-3">
               <summary
                 className="flex cursor-pointer list-none items-center gap-1 rounded-full border border-te-ink/15 px-2 py-1 text-xs text-te-ink/70 select-none hover:border-te-orange hover:text-te-orange [&::-webkit-details-marker]:hidden"
-                title="Veja também"
-                aria-label={`Veja também (${c.related.length})`}
+                title={ui.concepts.seeAlso}
+                aria-label={format(ui.concepts.seeAlsoCount, { count: c.related.length })}
               >
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
                   <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5" />
@@ -53,7 +52,7 @@ export function Conceitos({ focus }: { focus?: string }) {
                 {c.related.length}
               </summary>
               <div className="absolute top-full right-0 z-10 mt-1 w-64 rounded-md border border-te-ink/10 bg-white p-3 text-sm shadow-lg">
-                <p className="mb-1 text-xs text-te-ink/60">Veja também</p>
+                <p className="mb-1 text-xs text-te-ink/60">{ui.concepts.seeAlso}</p>
                 <ul className="space-y-1">
                   {c.related.map((id) => (
                     <li key={id}>
@@ -92,7 +91,7 @@ export function Conceitos({ focus }: { focus?: string }) {
           <Trace item={c} className="mt-2" />
         </Card>
       ))}
-      {list.length === 0 && <Card>Nada encontrado para “{q}”.</Card>}
+      {list.length === 0 && <Card>{format(ui.concepts.notFound, { q })}</Card>}
     </div>
   );
 }

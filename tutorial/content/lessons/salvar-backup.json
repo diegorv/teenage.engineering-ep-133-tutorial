@@ -1,14 +1,8 @@
 {
   "id": "salvar-backup",
   "order": 10,
-  "title": "Salvar, organizar e fazer backup",
   "level": 1,
-  "goal": "No fim você vai saber o que o K.O. II guarda em cada projeto, como salvar edições de som sem estragar o sample, como apagar sons com segurança, como levar samples para o computador e como proteger seu trabalho com o lock mode.",
   "minutes": 25,
-  "prerequisites": [
-    "Ter feito a lição do primeiro beat e saber em qual projeto (1 a 9) você o gravou.",
-    "Para a parte de USB: um cabo USB-C e um computador com navegador (opcional)."
-  ],
   "sources": [
     {
       "page": "workflow",
@@ -46,10 +40,7 @@
   "steps": [
     {
       "id": "o-que-e-um-projeto",
-      "part": "Projetos e commit",
-      "text": "Antes de apertar qualquer coisa, entenda onde seu trabalho mora. O K.O. II tem 9 projetos; pense em cada projeto como uma música. Cada projeto tem 4 grupos (A–D) de 12 sons, até 99 patterns por grupo e até 99 scenes, e as configurações dos pads são guardadas por projeto.",
       "controls": [],
-      "tip": "De fábrica, os projetos 1 a 5 vêm com sons e os projetos 6 a 9 vêm vazios.",
       "sources": [
         {
           "page": "workflow",
@@ -64,7 +55,6 @@
     },
     {
       "id": "voltar-ao-projeto",
-      "text": "Segure [MAIN] e segure também o pad numérico [0-9] do projeto onde você fez seu primeiro beat (pads 1 a 9) por cerca de 1 segundo; depois solte os dois. O aparelho passa para esse projeto. Um toque rápido no pad trocaria de scene, não de projeto.",
       "controls": [
         {
           "control": "MAIN",
@@ -82,24 +72,19 @@
       "expect": {
         "icons": [
           "icon.mode-main"
-        ],
-        "text": "O ícone MAIN fica aceso e você está no projeto escolhido. Aperte [PLAY] se quiser ouvir o beat de novo."
+        ]
       },
-      "tip": "MAIN é a \"página inicial\" do K.O. II: é dali que você troca de projeto, de scene e de pattern.",
       "sources": [
         {
           "page": "modes",
           "anchor": "8.3-main"
         }
       ],
-      "provenance": "cheatsheet",
-      "conflictNote": "O guia diz que segurar MAIN e apertar os pads 1 a 9 troca de projeto (modes 8.3, get-started 7.1), e também que segurar MAIN e digitar um número troca de scene (modes 8.3, whats-new OS 2.0 e 2.0.2), sem explicar a diferença. A diferença (segurar o pad cerca de 1 segundo = projeto; toque rápido = scene) vem do cheat sheet."
+      "provenance": "cheatsheet"
     },
     {
       "id": "salvamento-automatico",
-      "text": "Repare que não existe um botão \"salvar projeto\". O guia não tem uma seção sobre salvar projetos e não diz quando eles são gravados; as notas de versão dizem apenas que as mudanças são salvas no disco também durante a reprodução, e o mapa de ícones mostra o FLOPPY, que acende quando dados estão sendo salvos. Por isso deduzimos que o projeto se salva sozinho.",
       "controls": [],
-      "tip": "Dedução nossa: antes de desligar, espere o ícone FLOPPY apagar. O guia não diz se desligar no meio de um salvamento perde algo.",
       "sources": [
         {
           "page": "whats-new",
@@ -117,12 +102,10 @@
           "note": "Correção: 'improved handling of disk full when saving settings and pattern data'."
         }
       ],
-      "provenance": "inferred",
-      "conflictNote": "O mapa de ícones do guia ainda mostra um ícone AUTO-SAVE (uma cabeça com cérebro, 'aceso ao salvar automaticamente'), mas as notas da OS 2.0 dizem que o ícone do cérebro não é mais necessário para indicar mudanças não salvas. Por isso usamos o FLOPPY como referência."
+      "provenance": "inferred"
     },
     {
       "id": "commit-guarda-ideia",
-      "text": "Segure [SHIFT] e aperte [MAIN] para dar commit. A scene atual é duplicada: a versão de agora fica guardada e você continua mexendo numa cópia.",
       "controls": [
         {
           "control": "SHIFT",
@@ -133,10 +116,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "Você passa para a nova scene, que começa igual à anterior."
-      },
-      "tip": "O commit é o jeito de \"salvar uma ideia\" dentro do projeto antes de experimentar variações.",
+      "expect": {},
       "sources": [
         {
           "page": "workflow",
@@ -151,8 +131,6 @@
     },
     {
       "id": "entrar-sound",
-      "part": "Editar o som",
-      "text": "Aperte [SOUND]. Você entra no modo SOUND, onde escolhe qual sample toca em cada pad e onde apaga o que não precisa mais.",
       "controls": [
         {
           "control": "SOUND",
@@ -162,8 +140,7 @@
       "expect": {
         "icons": [
           "icon.mode-sound"
-        ],
-        "text": "O ícone SOUND acende."
+        ]
       },
       "sources": [
         {
@@ -175,14 +152,12 @@
     },
     {
       "id": "escolher-pad-editar",
-      "text": "Aperte o [PAD] cujo som você quer editar. Esse pad passa a ser o selecionado. Sugestão nossa: prefira um sample que você mesmo gravou e que não seja fatia de um chop (por exemplo, o acorde da lição de resample), porque o crop da página trim, mais adiante, sobrescreve o arquivo do sample.",
       "controls": [
         {
           "control": "PAD_ANY",
           "intent": "press"
         }
       ],
-      "tip": "Se o pad for de outro grupo, aperte antes o grupo ([A] a [D]) e depois o pad.",
       "sources": [
         {
           "page": "modes",
@@ -193,7 +168,6 @@
     },
     {
       "id": "entrar-sound-edit",
-      "text": "Segure [SHIFT] e aperte [SOUND]. Você entra na edição de som (sound edit), que tem 6 páginas: sound, trim, envelope, time, midi e mute group.",
       "controls": [
         {
           "control": "SHIFT",
@@ -208,8 +182,7 @@
         "display": "SND",
         "icons": [
           "icon.mode-sound"
-        ],
-        "text": "O visor mostra SND: você está na primeira página, sound."
+        ]
       },
       "sources": [
         {
@@ -221,17 +194,13 @@
     },
     {
       "id": "mudar-pan",
-      "text": "Gire o knob [Y] para mudar o pan. O som passa a tocar mais para a esquerda, mais para a direita ou no centro.",
       "controls": [
         {
           "control": "KNOB_Y",
           "intent": "turn"
         }
       ],
-      "expect": {
-        "text": "Toque o pad: com fones, você percebe o som mudar de lado."
-      },
-      "tip": "Pan é a posição do som entre o lado esquerdo e o direito.",
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -242,7 +211,6 @@
     },
     {
       "id": "salvar-edicao",
-      "text": "Segure [SHIFT] e [SOUND] juntos por dois segundos. Isso salva as edições no som atual.",
       "controls": [
         {
           "control": "SHIFT",
@@ -257,10 +225,8 @@
         "icons": [
           "icon.mode-sound"
         ],
-        "text": "O visor mostra SAV: as edições ficam salvas. Elas valem só para este projeto e não alteram o arquivo do sample.",
         "display": "SAV"
       },
-      "tip": "Esse gesto funciona também com o beat tocando.",
       "sources": [
         {
           "page": "modes",
@@ -284,7 +250,6 @@
     },
     {
       "id": "ir-para-trim",
-      "text": "Aperte [+] uma vez para ir à página trim. Trim serve para escolher onde o som começa e onde termina.",
       "controls": [
         {
           "control": "PLUS",
@@ -296,8 +261,7 @@
         "icons": [
           "icon.mode-sound",
           "icon.sound-edit-trim"
-        ],
-        "text": "O visor mostra TRI e o ícone TRIM acende."
+        ]
       },
       "sources": [
         {
@@ -313,7 +277,6 @@
     },
     {
       "id": "ajustar-inicio",
-      "text": "Gire o knob [X] para mover o ponto onde o som começa. Toque o pad para ouvir a diferença.",
       "controls": [
         {
           "control": "KNOB_X",
@@ -321,13 +284,11 @@
         }
       ],
       "expect": {
-        "text": "O visor continua em SOUND com o ícone TRIM. No desenho do guia, os pontos de início (X) e de fim (Y) aparecem com valores como 0.42 e 3.88.",
         "icons": [
           "icon.mode-sound",
           "icon.sound-edit-trim"
         ]
       },
-      "tip": "Segure [SHIFT] enquanto gira para um ajuste mais fino.",
       "sources": [
         {
           "page": "modes",
@@ -342,7 +303,6 @@
     },
     {
       "id": "ajustar-comprimento",
-      "text": "Gire o knob [Y] para ajustar o comprimento do som. Toque o pad de novo para conferir.",
       "controls": [
         {
           "control": "KNOB_Y",
@@ -350,7 +310,6 @@
         }
       ],
       "expect": {
-        "text": "O visor continua em SOUND com o ícone TRIM.",
         "icons": [
           "icon.mode-sound",
           "icon.sound-edit-trim"
@@ -366,7 +325,6 @@
     },
     {
       "id": "crop-cuidado",
-      "text": "Atenção: aqui na página trim, segurar [SHIFT] e [SOUND] não é um \"salvar\" comum. Esse gesto corta (crop) o arquivo do sample nos pontos escolhidos, sobrescreve o arquivo e não pode ser desfeito. Só faça se tiver certeza.",
       "controls": [
         {
           "control": "SHIFT",
@@ -379,14 +337,11 @@
       ],
       "expect": {
         "display": "CRP",
-        "text": "O desenho do guia mostra TRI e depois CRP, em dois visores lado a lado. Como o visor tem só três dígitos, entendemos que são dois momentos: TRI antes do crop e CRP depois (leitura nossa).",
         "icons": [
           "icon.mode-sound",
           "icon.sound-edit-trim"
         ]
       },
-      "warning": "O crop é permanente: o trecho cortado some do arquivo e não há como desfazer. Dedução nossa: o arquivo fica na biblioteca de sons, então o corte deve valer para todo pad e projeto que usa esse sample, inclusive sons de fábrica e fatias do chop. O guia não detalha isso. Na dúvida, não segure [SHIFT] e [SOUND] na página trim.",
-      "tip": "Dedução nossa: para salvar outras edições sem cortar nada, volte antes para uma página diferente de trim.",
       "sources": [
         {
           "page": "modes",
@@ -401,7 +356,6 @@
     },
     {
       "id": "voltar-main",
-      "text": "Aperte [MAIN] para voltar à página inicial.",
       "controls": [
         {
           "control": "MAIN",
@@ -411,8 +365,7 @@
       "expect": {
         "icons": [
           "icon.mode-main"
-        ],
-        "text": "O ícone MAIN acende de novo."
+        ]
       },
       "sources": [
         {
@@ -424,10 +377,7 @@
     },
     {
       "id": "memoria-e-biblioteca",
-      "part": "Apagar samples",
-      "text": "Agora, a memória. Cada sample que você grava vai sozinho para a biblioteca de sons, na próxima vaga livre. O K.O. II guarda até 999 samples ou 128 MB, o que acabar primeiro, e, segundo o texto do guia, um sample só sai dali se você apagá-lo no modo SOUND.",
       "controls": [],
-      "tip": "Se faltar espaço para gravar 20 segundos, aparece o aviso \"disk low\" ao apertar [SAMPLE]. Gravar com taxa de amostragem mais baixa (configuração smp > rec: lo, mid ou hi) ocupa menos espaço.",
       "sources": [
         {
           "page": "functions",
@@ -451,12 +401,10 @@
           "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5. disk low warning"
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
+      "provenance": "guide"
     },
     {
       "id": "sound-para-apagar",
-      "text": "Aperte [SOUND] para voltar ao modo SOUND. O guia diz que é só nele que dá para apagar samples no aparelho.",
       "controls": [
         {
           "control": "SOUND",
@@ -466,8 +414,7 @@
       "expect": {
         "icons": [
           "icon.mode-sound"
-        ],
-        "text": "O ícone SOUND acende."
+        ]
       },
       "sources": [
         {
@@ -475,19 +422,16 @@
           "anchor": "10.1-sample"
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "O texto de functions 10.1 diz que os samples só podem ser apagados no menu SOUND. Mas o desenho 655736c3465b920b145a1d33, na mesma seção, mostra a biblioteca de sons (uma web app) com um X de apagar no sample selecionado, e o cheat sheet diz que o EP Sample Tool permite apagar samples da biblioteca. Aqui explicamos o gesto no aparelho, que é o que o texto do guia descreve."
+      "provenance": "guide"
     },
     {
       "id": "escolher-pad-apagar",
-      "text": "Aperte o [PAD] que tem o sample que você quer apagar. Esse sample passa a ser o selecionado.",
       "controls": [
         {
           "control": "PAD_ANY",
           "intent": "press"
         }
       ],
-      "warning": "Pratique só com um sample que você mesmo gravou e não quer mais. Se não tiver nenhum, apenas leia o próximo passo sem fazê-lo.",
       "sources": [
         {
           "page": "play-and-record",
@@ -498,7 +442,6 @@
     },
     {
       "id": "apagar-sample",
-      "text": "Segure [ERASE] e [SOUND] até SND piscar no visor. O sample selecionado é removido de vez da memória do aparelho.",
       "controls": [
         {
           "control": "ERASE",
@@ -513,10 +456,8 @@
         "display": "SND",
         "icons": [
           "icon.erase"
-        ],
-        "text": "SND pisca e o ícone ERASE acende. Depois de apagar um som, o ícone FLOPPY pisca."
+        ]
       },
-      "warning": "Isso é permanente e o guia não fala em desfazer. O sample some da memória do aparelho, não só deste pad; o guia não diz o que acontece em outros projetos que usem o mesmo sample, então trate como se eles também perdessem o som.",
       "sources": [
         {
           "page": "play-and-record",
@@ -536,8 +477,6 @@
     },
     {
       "id": "conectar-usb",
-      "part": "Computador e backup",
-      "text": "Ligue um cabo USB-C na porta [USB] do K.O. II e no computador. Pela USB você transfere samples nos dois sentidos e atualiza o firmware.",
       "controls": [
         {
           "control": "USB",
@@ -545,12 +484,10 @@
         }
       ],
       "expect": {
-        "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado.",
         "icons": [
           "icon.usb-midi"
         ]
       },
-      "tip": "Pela mesma USB o K.O. II também funciona como dispositivo MIDI e como placa de áudio.",
       "sources": [
         {
           "page": "hardware-overview",
@@ -571,12 +508,8 @@
     },
     {
       "id": "abrir-sample-tool",
-      "text": "No computador, abra o navegador e vá para teenage.engineering/apps/ep-sample-tool. Esse é o EP Sample Tool, a ferramenta da Teenage Engineering para transferir samples entre o computador e o K.O. II.",
       "controls": [],
-      "expect": {
-        "text": "A página do EP Sample Tool abre. A ilustração do guia mostra uma lista com a biblioteca de samples ao lado do aparelho e um sample sendo arrastado para um pad."
-      },
-      "tip": "A página de apps diz que a ferramenta é só para computador (desktop only), não para celular.",
+      "expect": {},
       "sources": [
         {
           "page": "functions",
@@ -596,7 +529,6 @@
     },
     {
       "id": "se-nao-conectar",
-      "text": "Se o app não achar o aparelho, ele fica em looking for devices. Use o Chrome ou o Brave, permita o acesso MIDI quando o navegador perguntar (sem isso aparece web MIDI must be enabled). Por precaução, deixe o EP Sample Tool aberto numa aba só (esse conselho é nosso). Se o app mostrar your device needs an update, atualize o K.O. II pelo update utility, em teenage.engineering/apps/update. Num Mac com Chrome 152, o app pode mostrar o aviso chrome 152 introduced a bug in web midi: ele sugere atualizar o Google Chrome (antes de 10/09/2026 sugeria o Chrome beta).",
       "controls": [],
       "sources": [
         {
@@ -616,9 +548,7 @@
     },
     {
       "id": "o-que-a-ferramenta-faz",
-      "text": "Use o EP Sample Tool para mandar arquivos de áudio do computador para o K.O. II e para trazer seus samples de volta ao computador. Arquivos com taxa de amostragem menor que 46875 Hz mantêm essa taxa e ocupam menos espaço. Ao exportar um sample e importar de volta, os pontos de trim são mantidos (OS 2.5). Nos samples importados, a primeira estimativa de BPM e do tamanho em compassos ficou melhor, principalmente com taxas de amostragem fora do comum (OS 2.0.2).",
       "controls": [],
-      "tip": "Um sample só tem nome se for importado ou renomeado pelo EP Sample Tool. No modo SOUND, segure o pad para ver o nome. Segundo o código do app, ao enviar ou renomear, o EP Sample Tool tira os acentos e escreve em minúsculas. As barras (/ e \\) e as aspas duplas são apagadas. O que não for letra sem acento, número, espaço ou símbolo comum vira ?. Nomes com mais de 16 caracteres são encurtados: 7 primeiros, um ponto e 8 últimos.",
       "sources": [
         {
           "page": "functions",
@@ -652,9 +582,7 @@
     },
     {
       "id": "usar-biblioteca-da-ferramenta",
-      "text": "Na biblioteca de samples do app, a ajuda do próprio app traz quatro dicas em inglês. \"drag & drop to upload samples\": arraste arquivos de áudio para a lista para enviá-los. \"drag & drop to assign sample\": arraste um sample da lista até um pad para atribuí-lo a ele. \"SPACE TO LISTEN\": a barra de espaço toca o sample. \"MOVE UP & DOWN WITH KEYBOARD ARROWS\": as setas do teclado sobem e descem na lista.",
       "controls": [],
-      "tip": "Essas dicas foram lidas no próprio app, não no guia, e o app pode mudar. O guia, em functions 10.2, só manda usar a ferramenta e aponta para as instruções dela.",
       "sources": [
         {
           "page": "functions",
@@ -670,10 +598,7 @@
     },
     {
       "id": "backup-projetos",
-      "text": "Backup: o guia não descreve, mas o próprio EP Sample Tool tem. Clique em backup & restore e escolha create local backup: todos os samples e projetos vão para um arquivo .pak no computador. Para trazer tudo de volta, use restore local backup com esse arquivo.",
       "controls": [],
-      "tip": "Também dá para guardar um projeto só, num arquivo .ppak com os sons que ele usa, na área PROJECT BACKUP to local file do app. Para chegar lá, clique no botão project dentro de backup & restore; o app abre em system. Nessa área, UPLOAD restaura um arquivo .ppak no projeto escolhido.",
-      "warning": "Restaurar substitui o que está no aparelho. Para o restore completo, o app pede para você digitar overwrite. Enquanto o app mostra \"in progress. do not close browser window!\" (não feche a janela do navegador), deixe a aba aberta até ele terminar. O app só restaura um backup feito por um aparelho do mesmo modelo; se não for, ele mostra \"skus does not match\".",
       "sources": [
         {
           "page": "functions",
@@ -688,14 +613,12 @@
     },
     {
       "id": "gravar-audio-no-computador",
-      "text": "Outra forma de guardar sua música: com o K.O. II ligado ao computador pela [USB], ele funciona como placa de áudio e você pode gravar o som dele direto no computador, num programa de gravação.",
       "controls": [
         {
           "control": "USB",
           "intent": "plug"
         }
       ],
-      "tip": "Dedução nossa: no computador, escolha o K.O. II como entrada de áudio do programa de gravação.",
       "sources": [
         {
           "page": "hardware-overview",
@@ -710,9 +633,7 @@
     },
     {
       "id": "atualizar-firmware",
-      "text": "Atualizar o firmware (o sistema do aparelho) também é pela USB, com o update utility: abra teenage.engineering/apps/update no computador. Ele mostra version … is available quando há uma versão nova. Clique para atualizar, confirme no próprio K.O. II quando o app pedir e espere até aparecer has been successfully updated. Nesse tempo, não desconecte o cabo: esse conselho é nosso.",
       "controls": [],
-      "tip": "Por precaução (esse conselho é nosso, o guia não pede isso), faça o backup completo antes de atualizar. Se a atualização falhar, o app pode mostrar the update was declined on your …, the update was not confirmed on your …, lost connection to your … ou device took a long time to reconnect. Confira o cabo e comece de novo (esse conselho também é nosso). No Windows, o app pode mostrar logo de início, ao lado do aparelho, trouble updating on windows? e o link windows setup guide. O endereço do link fala em atualizar o EP-133 K.O. II usando o Windows 11, então vale ler antes de atualizar.",
       "sources": [
         {
           "page": "power-on",
@@ -731,18 +652,13 @@
     },
     {
       "id": "desligar-para-lock",
-      "part": "Lock mode e formatar",
-      "text": "Agora o lock mode, que protege seu trabalho num show ou quando outra pessoa for tocar. Primeiro, deslize a chave [POWER] para desligar o aparelho.",
       "controls": [
         {
           "control": "POWER",
           "intent": "slide"
         }
       ],
-      "expect": {
-        "text": "O visor apaga."
-      },
-      "tip": "Antes de desligar, espere o ícone FLOPPY apagar (dedução nossa).",
+      "expect": {},
       "sources": [
         {
           "page": "power-on",
@@ -753,7 +669,6 @@
     },
     {
       "id": "ligar-em-lock",
-      "text": "Segure [MAIN] e ligue o aparelho com a chave [POWER]. O K.O. II liga travado (lock mode).",
       "controls": [
         {
           "control": "MAIN",
@@ -765,10 +680,8 @@
         }
       ],
       "expect": {
-        "display": "LOK",
-        "text": "LOK aparece no visor por cerca de 1 segundo."
+        "display": "LOK"
       },
-      "tip": "O guia diz que o lock mode impede mudanças em projetos, patterns, scenes, pads e configurações, e que qualquer mudança feita no aparelho é desfeita quando ele é reiniciado.",
       "sources": [
         {
           "page": "system",
@@ -779,16 +692,13 @@
     },
     {
       "id": "sair-do-lock",
-      "text": "Para sair do lock mode, desligue com [POWER] e ligue de novo sem segurar nenhum botão. O guia não descreve a saída; isso é dedução nossa.",
       "controls": [
         {
           "control": "POWER",
           "intent": "slide"
         }
       ],
-      "expect": {
-        "text": "O aparelho liga normalmente, sem mostrar LOK."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "system",
@@ -799,7 +709,6 @@
     },
     {
       "id": "nao-formatar",
-      "text": "O que NÃO fazer: segurar [SHIFT] e [ERASE] enquanto liga o aparelho com [POWER]. Isso formata o K.O. II: FMT aparece no visor por uns 10 segundos e o aparelho volta sem nada, nem os seus trabalhos, nem os sons de fábrica.",
       "controls": [
         {
           "control": "SHIFT",
@@ -814,8 +723,6 @@
           "intent": "slide"
         }
       ],
-      "warning": "Não faça isso a não ser que queira apagar TUDO. Os sons de fábrica só voltam pelo EP Sample Tool. Fora o caso de querer começar do zero, o guia só indica formatar quando o visor mostra um erro de sistema de arquivos (E.05, E.10, E.11 ou E.12).",
-      "tip": "Com o aparelho já ligado, [SHIFT] + [ERASE] só abre as configurações do sistema; o perigo é fazer isso no momento de ligar.",
       "sources": [
         {
           "page": "erase-drive",
@@ -834,7 +741,6 @@
     },
     {
       "id": "recapitulando",
-      "text": "Recapitulando: cada um dos 9 projetos guarda seus grupos, patterns, scenes e configurações de pads; o commit guarda uma ideia antes de você experimentar; segurar SHIFT e SOUND por 2 segundos salva edições de som, mas na página trim corta o arquivo de vez; ERASE e SOUND apagam um sample para sempre; o EP Sample Tool leva samples para o computador e de volta; segurar MAIN ao ligar trava o aparelho; e segurar SHIFT e ERASE ao ligar apaga tudo. Esta é a última lição: agora é voltar a criar música, sabendo onde ela fica guardada.",
       "controls": [],
       "sources": [
         {

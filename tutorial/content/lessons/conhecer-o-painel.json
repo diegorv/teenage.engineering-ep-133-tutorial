@@ -1,17 +1,11 @@
 {
   "id": "conhecer-o-painel",
   "order": 1,
-  "title": "Conhecer o painel",
   "level": 1,
-  "goal": "Antes do primeiro beat, você vai conhecer o painel: os três modos, os grupos, os pads, os botões − e +, o SHIFT, os knobs, o fader e o play.",
   "minutes": 3,
-  "prerequisites": [
-    "Nada: o tour é feito no desenho ao lado."
-  ],
   "steps": [
     {
       "id": "como-ler",
-      "text": "Este tour é feito no desenho ao lado: clique em cada controle que acender. Se tiver o K.O. II por perto, acompanhe olhando para ele. Nas lições, \"aperte\" quer dizer tocar e soltar, e \"segure\" quer dizer manter apertado. Quando dois controles vêm ligados por +, é uma combinação: os dois juntos. Quando vêm ligados por uma seta, é uma sequência: um depois do outro. Nos desenhos do guia, o ícone HOLD! sobre uma tecla quer dizer \"segure\" e o ícone TAP! quer dizer \"aperte e solte\". Com dois HOLD! ligados por uma seta, segure o primeiro botão, solte e segure o segundo. Com TAP! e HOLD! ligados por uma seta, aperte o primeiro e depois segure o segundo.",
       "controls": [],
       "sources": [
         {
@@ -20,13 +14,10 @@
           "note": "Convenções: single press, hold, combination press e sequence press. A dica usa as convenções pads, PRESS pads, X / Y PARAMETER e fader positions; MAX, MIN e MID foram lidos no desenho 6552ab52569637633b712f31."
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "Na página de convenções, a legenda do desenho \"tap, then hold\" (TAP! e HOLD! ligados por uma seta) diz \"sequence hold\", o mesmo nome do desenho com dois HOLD!. Aqui seguimos os ícones de cada desenho.",
-      "tip": "Outros símbolos dos desenhos do guia: um bloco de pads desenhado quer dizer que dá para apertar qualquer pad ou digitar um valor neles. Uma mão sobre os pads quer dizer que você aperta os pads para começar a ação. Um knob desenhado sozinho quer dizer que é para girar o knob. O ícone do fader aparece em uma de três posições: em cima (MAX, máximo), embaixo (MIN, mínimo) ou no meio (MID)."
+      "provenance": "guide"
     },
     {
       "id": "main",
-      "text": "Aperte [MAIN]. O K.O. II tem três modos principais: SOUND, MAIN e TEMPO. O MAIN é a sua página inicial, o lugar para onde você sempre volta: daqui você cuida dos projetos, scenes e patterns, monta a song, grava e toca ao vivo.",
       "controls": [
         {
           "control": "MAIN",
@@ -34,7 +25,6 @@
         }
       ],
       "expect": {
-        "text": "No aparelho, MAIN acende no visor.",
         "icons": [
           "icon.mode-main"
         ]
@@ -59,7 +49,6 @@
     },
     {
       "id": "sound",
-      "text": "Aperte [SOUND]. No modo SOUND você decide qual sample (som gravado) vai em cada pad, apaga o que não precisa e ajusta coisas básicas do som, como volume e afinação.",
       "controls": [
         {
           "control": "SOUND",
@@ -67,7 +56,6 @@
         }
       ],
       "expect": {
-        "text": "No aparelho, SOUND acende no visor.",
         "icons": [
           "icon.mode-sound"
         ]
@@ -87,7 +75,6 @@
     },
     {
       "id": "tempo",
-      "text": "Aperte [TEMPO]. No modo TEMPO fica o andamento da música, em BPM (batidas por minuto), e o volume do metrônomo.",
       "controls": [
         {
           "control": "TEMPO",
@@ -95,7 +82,6 @@
         }
       ],
       "expect": {
-        "text": "No aparelho, TEMPO acende no visor.",
         "icons": [
           "icon.mode-tempo"
         ]
@@ -110,7 +96,6 @@
     },
     {
       "id": "grupos",
-      "text": "Aperte um dos grupos, [A], [B], [C] ou [D]: os 4 botões cinza à esquerda. Cada grupo tem 12 sons e 99 patterns próprios.",
       "controls": [
         {
           "control": "GROUP_A",
@@ -132,7 +117,6 @@
     },
     {
       "id": "pads",
-      "text": "Aperte um dos [PAD], os 12 botões escuros do meio. Eles tocam os sons do grupo atual e também servem de teclado numérico, para digitar números.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -149,7 +133,6 @@
     },
     {
       "id": "menos-mais",
-      "text": "Aperte [-] ou [+]. Eles são controles centrais do K.O. II: trocam scene e pattern, mudam o tamanho do pattern, andam pelos passos, escolhem efeitos e sons, ajustam o andamento e muito mais, conforme o modo.",
       "controls": [
         {
           "control": "MINUS",
@@ -169,7 +152,6 @@
     },
     {
       "id": "shift",
-      "text": "Segure [SHIFT] e aperte [SOUND]. O SHIFT é a porta para outras funções: SOUND sozinho abre o modo SOUND, mas SHIFT + SOUND abre o SOUND EDIT, onde você edita o som. O SHIFT funciona com quase todos os botões.",
       "controls": [
         {
           "control": "SHIFT",
@@ -190,7 +172,6 @@
     },
     {
       "id": "knobs",
-      "text": "Gire o knob [X] ou o [Y]. Eles controlam vários ajustes, do nível dos efeitos ao andamento, ao swing e à velocidade do compressor. Com SHIFT segurado eles reagem mais devagar, para ajustes finos.",
       "controls": [
         {
           "control": "KNOB_X",
@@ -210,7 +191,6 @@
     },
     {
       "id": "fader",
-      "text": "Deslize o fader [SLIDER]. Ele ajusta rápido um parâmetro do grupo atual; de fábrica, o volume do pattern do grupo. Para escolher outra função, segure [FADER] e aperte uma das opções impressas acima dos pads.",
       "controls": [
         {
           "control": "FADER_SLIDER",
@@ -235,7 +215,6 @@
     },
     {
       "id": "play-record",
-      "text": "Aperte [RECORD] e depois [PLAY]. O RECORD prepara a gravação. O PLAY faz o beat tocar e, apertado de novo, parar. Você usa os dois já na próxima lição, \"Seu primeiro beat\", onde liga o aparelho e grava um beat com estes controles.",
       "controls": [
         {
           "control": "RECORD",

@@ -1,14 +1,8 @@
 {
   "id": "resample",
   "order": 9,
-  "title": "Resample: gravar o próprio K.O. II",
   "level": 2,
-  "goal": "Você vai transformar um acorde e depois o seu beat inteiro em samples novos, gravando o som que o próprio K.O. II toca.",
   "minutes": 20,
-  "prerequisites": [
-    "Ter feito a lição \"Baixo e melodia no modo KEYS\": um som melódico no pad 1 do grupo C.",
-    "Ter feito a lição \"Samplear do microfone ou da entrada\" e ter pelo menos dois pads vazios no grupo D."
-  ],
   "sources": [
     {
       "page": "functions",
@@ -40,9 +34,7 @@
   "steps": [
     {
       "id": "o-que-e-resample",
-      "text": "Antes de começar: resample é gravar o som que o próprio K.O. II está tocando num pad novo. Serve para transformar um acorde (várias notas tocando juntas) num sample só, ou para gravar o beat inteiro, com efeitos, num único pad.",
       "controls": [],
-      "tip": "O guia também sugere usar o resample para juntar vários samples num mais longo e para empilhar ou esticar trechos inteiros do beat.",
       "sources": [
         {
           "page": "functions",
@@ -57,7 +49,6 @@
     },
     {
       "id": "modo-main",
-      "text": "Aperte [MAIN]. Se o beat ainda estiver tocando, aperte [PLAY] para pará-lo: a fonte RSP grava o que o K.O. II está tocando, e o beat entraria no acorde.",
       "controls": [
         {
           "control": "MAIN",
@@ -69,7 +60,6 @@
         }
       ],
       "expect": {
-        "text": "MAIN acende no visor.",
         "icons": [
           "icon.mode-main"
         ]
@@ -88,7 +78,6 @@
     },
     {
       "id": "escolher-som",
-      "text": "Aperte o grupo [C] e depois o pad [1], o som melódico da lição de KEYS.",
       "controls": [
         {
           "control": "GROUP_C",
@@ -109,7 +98,6 @@
     },
     {
       "id": "entrar-keys",
-      "text": "Aperte [KEYS] para tocar esse som como teclado.",
       "controls": [
         {
           "control": "KEYS",
@@ -117,12 +105,10 @@
         }
       ],
       "expect": {
-        "text": "O ícone KEYS MODE acende no visor.",
         "icons": [
           "icon.keys-mode"
         ]
       },
-      "tip": "Se o ícone KEYS MODE já estava aceso, os pads provavelmente já são um teclado (dedução nossa); o guia não explica o que apertar [KEYS] de novo faz.",
       "sources": [
         {
           "page": "how-to",
@@ -137,7 +123,6 @@
     },
     {
       "id": "achar-acorde",
-      "text": "Aperte dois ou três [PAD] ao mesmo tempo até achar um acorde de que goste. Guarde quais pads são.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -154,7 +139,6 @@
     },
     {
       "id": "entrar-sample",
-      "text": "Aperte [SAMPLE] para entrar no modo de sample.",
       "controls": [
         {
           "control": "SAMPLE",
@@ -162,7 +146,6 @@
         }
       ],
       "expect": {
-        "text": "Os botões acendem e os LEDs piscam: é o aviso de que você está no modo de sample. O ícone de sample (uma onda sonora vermelha) acende.",
         "icons": [
           "icon.sample-mode"
         ]
@@ -181,7 +164,6 @@
     },
     {
       "id": "fonte-rsp",
-      "text": "Aperte [+] até o visor mostrar RSP. Essa é a fonte resample: em vez do microfone ou da entrada, o sample vem do som do próprio K.O. II.",
       "controls": [
         {
           "control": "PLUS",
@@ -189,10 +171,8 @@
         }
       ],
       "expect": {
-        "display": "RSP",
-        "text": "O visor mostra RSP."
+        "display": "RSP"
       },
-      "tip": "Existem duas fontes RSP, mono e estéreo. O guia não diz como diferenciá-las no visor.",
       "sources": [
         {
           "page": "how-to",
@@ -211,14 +191,12 @@
     },
     {
       "id": "grupo-destino",
-      "text": "Aperte o grupo [D]. É nele que o sample novo vai ficar.",
       "controls": [
         {
           "control": "GROUP_D",
           "intent": "press"
         }
       ],
-      "tip": "O guia sugere deixar o grupo D para loops e samples.",
       "sources": [
         {
           "page": "how-to",
@@ -229,7 +207,6 @@
     },
     {
       "id": "maos-livres-acorde",
-      "text": "Segure [SHIFT] e aperte um [PAD] vazio do grupo D. A gravação com mãos livres começa: o K.O. II segura o pad por você.",
       "controls": [
         {
           "control": "SHIFT",
@@ -240,7 +217,6 @@
           "intent": "press"
         }
       ],
-      "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
       "sources": [
         {
           "page": "how-to",
@@ -264,7 +240,6 @@
     },
     {
       "id": "voltar-grupo-c",
-      "text": "Aperte o grupo [C] para voltar ao grupo do som melódico. A gravação continua.",
       "controls": [
         {
           "control": "GROUP_C",
@@ -285,7 +260,6 @@
     },
     {
       "id": "tocar-acorde",
-      "text": "Toque o acorde: aperte juntos os [PAD] que você escolheu e deixe soar.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -302,7 +276,6 @@
     },
     {
       "id": "parar-acorde",
-      "text": "Aperte [SAMPLE] para parar a gravação.",
       "controls": [
         {
           "control": "SAMPLE",
@@ -323,7 +296,6 @@
     },
     {
       "id": "ouvir-acorde",
-      "text": "Aperte o grupo [D] e depois o pad em que gravou. Você ouve o acorde inteiro saindo de um pad só.",
       "controls": [
         {
           "control": "GROUP_D",
@@ -334,7 +306,6 @@
           "intent": "press"
         }
       ],
-      "tip": "Agora o acorde é um sample como outro qualquer: dá para gravá-lo no beat, fatiá-lo ou mudar o som dele no SOUND EDIT.",
       "sources": [
         {
           "page": "how-to",
@@ -345,7 +316,6 @@
     },
     {
       "id": "fonte-rsp-de-novo",
-      "text": "Agora você vai gravar o beat inteiro num pad. Ainda no modo SAMPLE, confira que o visor mostra RSP. Se não mostrar, aperte [-] ou [+] até aparecer.",
       "controls": [
         {
           "control": "MINUS",
@@ -356,8 +326,7 @@
         }
       ],
       "expect": {
-        "display": "RSP",
-        "text": "O visor mostra RSP."
+        "display": "RSP"
       },
       "sources": [
         {
@@ -365,12 +334,10 @@
           "anchor": "10.1-sample"
         }
       ],
-      "provenance": "guide",
-      "tip": "Outro caminho, que o guia sugere: com o pattern já tocando, entre direto no modo [SAMPLE] para samplear o pattern com a fonte resample. Nesta lição o beat está parado, então siga os passos abaixo. O guia não diz se a fonte RSP é escolhida sozinha; confira no visor."
+      "provenance": "guide"
     },
     {
       "id": "maos-livres-pattern",
-      "text": "Com o grupo [D] escolhido, segure [SHIFT] e aperte outro [PAD] vazio. A gravação com mãos livres fica armada, esperando o play.",
       "controls": [
         {
           "control": "GROUP_D",
@@ -385,7 +352,6 @@
           "intent": "press"
         }
       ],
-      "warning": "Use um pad vazio. Segundo as notas do OS 2.0.1, a gravação com mãos livres não é mais permitida num pad que já tem gravação.",
       "sources": [
         {
           "page": "functions",
@@ -405,7 +371,6 @@
     },
     {
       "id": "compassos",
-      "text": "Aperte [-] ou [+] para escolher quantos compassos gravar. Escolha o tamanho do seu beat: por exemplo, 2 compassos se você fez a lição \"Gravar e editar um pattern\". Se não mexer, o K.O. II grava o comprimento do pattern selecionado, mas o guia não diz de qual grupo é esse pattern. Por isso escolher o número é mais seguro (sugestão nossa).",
       "controls": [
         {
           "control": "MINUS",
@@ -415,7 +380,6 @@
           ]
         }
       ],
-      "tip": "Escolha antes de apertar [PLAY]. Depois que a gravação começa, o tamanho não muda mais.",
       "sources": [
         {
           "page": "functions",
@@ -431,14 +395,12 @@
     },
     {
       "id": "gravar-pattern",
-      "text": "Aperte [PLAY]. O beat toca e o K.O. II grava esse trecho uma vez no pad.",
       "controls": [
         {
           "control": "PLAY",
           "intent": "press"
         }
       ],
-      "tip": "Com o OS 2.5 dá para segurar [FX] e girar [X] e [Y] durante essa gravação para mexer no efeito ao vivo. O efeito fica gravado no sample.",
       "sources": [
         {
           "page": "functions",
@@ -458,14 +420,12 @@
     },
     {
       "id": "ouvir-pattern",
-      "text": "Quando a gravação terminar, aperte o pad em que gravou. Você ouve o beat inteiro saindo de um pad só.",
       "controls": [
         {
           "control": "PAD_ANY",
           "intent": "press"
         }
       ],
-      "tip": "Para parar uma gravação com mãos livres antes da hora, aperte [SAMPLE].",
       "sources": [
         {
           "page": "functions",
@@ -476,7 +436,6 @@
     },
     {
       "id": "sair-sample",
-      "text": "Aperte [MAIN] para sair do modo SAMPLE.",
       "controls": [
         {
           "control": "MAIN",
@@ -484,7 +443,6 @@
         }
       ],
       "expect": {
-        "text": "MAIN acende no visor.",
         "icons": [
           "icon.mode-main"
         ]
@@ -499,7 +457,6 @@
     },
     {
       "id": "resumo",
-      "text": "Pronto! Você gravou um acorde e depois o beat inteiro em pads do grupo D, usando a fonte RSP e a gravação com mãos livres (SHIFT + pad). Na próxima lição, \"Salvar, organizar e fazer backup\", você vê onde o seu trabalho fica guardado.",
       "controls": [],
       "sources": [
         {

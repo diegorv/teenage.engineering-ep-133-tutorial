@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { content } from "./content";
+import { contentFor } from "./content";
 import type { KeyStep, PanelId } from "./content/schema";
+import { LOCALES, loadLocale, saveLocale, type Locale } from "./i18n/locales";
+import { MESSAGES } from "./i18n/messages";
 import { highlightsFor } from "./lib/highlight";
 import { loadProgress, saveProgress, setLast, type Progress } from "./lib/progress";
 import { createRegistry } from "./lib/registry";
@@ -16,27 +18,22 @@ import { Sistema } from "./views/Sistema";
 import { Treino } from "./views/Treino";
 import { Visor } from "./views/Visor";
 
-const TABS = [
-  { id: "explorar", label: "Explorar" },
-  { id: "licoes", label: "Lições" },
-  { id: "modos", label: "Modos & Funções" },
-  { id: "conceitos", label: "Conceitos" },
-  { id: "visor", label: "Visor" },
-  { id: "atalhos", label: "Atalhos" },
-  { id: "treino", label: "Treino" },
-  { id: "sistema", label: "Sistema & Efeitos" },
-] as const;
+// Tab ids are also the URL routes, so they stay the same in every language.
+const TABS = ["explorar", "licoes", "modos", "conceitos", "visor", "atalhos", "treino", "sistema"] as const;
 
-type TabId = (typeof TABS)[number]["id"];
+type TabId = (typeof TABS)[number];
 
 function parseHash(): { tab: TabId; arg?: string } {
   const [tab, arg] = location.hash.replace(/^#\/?/, "").split("/");
-  const known = TABS.some((t) => t.id === tab);
+  const known = TABS.some((t) => t === tab);
   return known ? { tab: tab as TabId, arg: arg ? decodeURIComponent(arg) : undefined } : { tab: "explorar" };
 }
 
 export function App() {
-  const reg = useMemo(() => createRegistry(content.controls), []);
+  const [locale, setLocale] = useState<Locale>(() => loadLocale(localStorage, navigator.languages));
+  const content = useMemo(() => contentFor(locale), [locale]);
+  const ui = MESSAGES[locale].ui;
+  const reg = useMemo(() => createRegistry(content.controls), [content]);
   const [route, setRoute] = useState(parseHash);
   const [progress, setProgress] = useState<Progress>(() => loadProgress(localStorage));
   const [panel, setPanel] = useState<PanelState>({ highlights: [] });
@@ -61,12 +58,24 @@ export function App() {
 
   useEffect(() => saveProgress(localStorage, progress), [progress]);
 
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.title = ui.app.documentTitle;
+  }, [locale, ui]);
+
+  const changeLocale = (l: Locale) => {
+    saveLocale(localStorage, l);
+    setLocale(l);
+  };
+
   const go = useCallback((hash: string) => {
     location.hash = hash;
   }, []);
 
   const ctx: AppCtx = useMemo(
     () => ({
+      locale,
+      ui,
       content,
       reg,
       hover: setHoverKeys,
@@ -77,10 +86,10 @@ export function App() {
       go,
       inspect: (id: PanelId) => go(`#/explorar/${id}`),
     }),
-    [reg, go],
+    [locale, ui, content, reg, go],
   );
 
-  const shown: PanelState = hoverKeys ? { ...panel, highlights: highlightsFor(hoverKeys, reg) } : panel;
+  const shown: PanelState = hoverKeys ? { ...panel, highlights: highlightsFor(hoverKeys, reg, ui.badges) } : panel;
 
   const onPanelClick = (id: HardwareControlId) => {
     if (panelClick.current) panelClick.current(id);
@@ -93,31 +102,44 @@ export function App() {
         <header className="sticky top-0 z-40 border-b border-te-ink/10 bg-paper/95 backdrop-blur">
           <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
             <h1 className="text-lg font-light tracking-wide">
-              K.O. II <span className="text-te-orange">tutorial guiado</span>
-              <span className="ml-2 text-xs text-te-ink/50">guia oficial OS 2.6</span>
+              K.O. II <span className="text-te-orange">{ui.app.subtitle}</span>
+              <span className="ml-2 text-xs text-te-ink/50">{ui.app.guide}</span>
             </h1>
-            <nav className="flex flex-wrap gap-1" aria-label="Seções">
+            <nav className="flex flex-wrap gap-1" aria-label={ui.app.sections}>
               {TABS.map((t) => (
                 <a
-                  key={t.id}
-                  href={`#/${t.id}`}
-                  aria-current={route.tab === t.id ? "page" : undefined}
+                  key={t}
+                  href={`#/${t}`}
+                  aria-current={route.tab === t ? "page" : undefined}
                   className={`rounded-md px-3 py-1.5 text-sm ${
-                    route.tab === t.id ? "bg-te-ink text-white" : "text-te-ink/80 hover:bg-te-ink/10"
+                    route.tab === t ? "bg-te-ink text-white" : "text-te-ink/80 hover:bg-te-ink/10"
                   }`}
                 >
-                  {t.label}
+                  {ui.tabs[t]}
                 </a>
               ))}
             </nav>
+            <select
+              value={locale}
+              onChange={(e) => changeLocale(e.target.value as Locale)}
+              aria-label={ui.app.language}
+              title={ui.app.language}
+              className="ml-auto rounded-md border border-te-ink/20 bg-white px-2 py-1 text-sm"
+            >
+              {LOCALES.map((l) => (
+                <option key={l.code} value={l.code} lang={l.code}>
+                  {l.name}
+                </option>
+              ))}
+            </select>
           </div>
         </header>
 
         <main className="mx-auto grid max-w-[1400px] gap-6 px-4 py-6 lg:grid-cols-[minmax(320px,440px)_1fr]">
-          <aside className="lg:sticky lg:top-20 lg:self-start" aria-label="Painel do K.O. II">
+          <aside className="lg:sticky lg:top-20 lg:self-start" aria-label={ui.app.panel}>
             <Panel state={shown} onControlClick={onPanelClick} />
             <p className="mt-3 text-center text-xs text-te-ink/60">
-              Clique em qualquer controle do painel. Ele só mostra onde as coisas estão — não toca som.
+              {ui.app.panelHint}
             </p>
           </aside>
           <section className="min-w-0">
@@ -133,10 +155,7 @@ export function App() {
         </main>
 
         <footer className="mx-auto max-w-[1400px] px-4 pb-8 text-xs text-te-ink/60">
-          Tutorial não oficial, feito por fã, sem vínculo com a teenage engineering. Conteúdo baseado no guia oficial do
-          EP-133 K.O. II; os ícones do visor são arte da teenage engineering (© teenage engineering). Desenho do painel:
-          loosand/ep133-studio (MIT). Itens marcados com ⚠ amarelo vêm do EP-133 K.O. II
-          Cheat Sheet de Joey Harrington (ep133.joeyh.org), CC BY 4.0. Fonte TenSegTeen (SIL OFL 1.1).
+          {ui.app.footer}
         </footer>
       </div>
     </Ctx.Provider>

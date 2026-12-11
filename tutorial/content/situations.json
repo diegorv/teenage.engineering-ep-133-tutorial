@@ -1,13 +1,11 @@
 [
   {
     "id": "parado",
-    "title": "Parado no MAIN",
     "screen": {
       "display": "1.1.1",
       "icons": [
         "icon.mode-main"
-      ],
-      "text": "O visor mostra a posição no pattern: compasso, tempo e passo. 1.1.1 é o primeiro passo."
+      ]
     },
     "sources": [
       {
@@ -28,12 +26,10 @@
   },
   {
     "id": "tocando",
-    "title": "Tocando",
     "screen": {
       "icons": [
         "icon.play"
-      ],
-      "text": "O ícone de play acende enquanto o beat toca."
+      ]
     },
     "sources": [
       {
@@ -50,13 +46,11 @@
   },
   {
     "id": "gravacao-armada",
-    "title": "Gravação armada",
     "screen": {
       "icons": [
         "icon.mode-main",
         "icon.record"
-      ],
-      "text": "MAIN fica aceso e a bolinha de gravação pisca: o aparelho espera você apertar [PLAY]."
+      ]
     },
     "sources": [
       {
@@ -78,14 +72,12 @@
   },
   {
     "id": "gravando",
-    "title": "Gravando",
     "screen": {
       "icons": [
         "icon.mode-main",
         "icon.record",
         "icon.play"
-      ],
-      "text": "Acendem MAIN, a bolinha de gravação e o ícone de play, e a posição anda."
+      ]
     },
     "sources": [
       {
@@ -102,13 +94,11 @@
   },
   {
     "id": "keys",
-    "title": "Modo KEYS",
     "screen": {
       "icons": [
         "icon.mode-main",
         "icon.keys-mode"
-      ],
-      "text": "MAIN e o ícone KEYS MODE ficam acesos. No desenho do guia, ao mudar a oitava, o visor mostra C 4."
+      ]
     },
     "sources": [
       {
@@ -124,12 +114,10 @@
   },
   {
     "id": "sound",
-    "title": "Modo SOUND",
     "screen": {
       "icons": [
         "icon.mode-sound"
-      ],
-      "text": "SOUND acende e o visor mostra o número do sample do pad selecionado."
+      ]
     },
     "sources": [
       {
@@ -145,13 +133,11 @@
   },
   {
     "id": "sound-edit",
-    "title": "SOUND EDIT",
     "screen": {
       "display": "SND",
       "icons": [
         "icon.mode-sound"
-      ],
-      "text": "O visor abre em SND, a primeira página. Com [-] e [+] ele passa por SND, TRI, ENV, TIM, MID e GRP."
+      ]
     },
     "sources": [
       {
@@ -163,14 +149,12 @@
   },
   {
     "id": "trim",
-    "title": "SOUND EDIT, página trim",
     "screen": {
       "display": "TRI",
       "icons": [
         "icon.mode-sound",
         "icon.sound-edit-trim"
-      ],
-      "text": "O visor mostra TRI e o ícone TRIM acende."
+      ]
     },
     "sources": [
       {
@@ -186,13 +170,11 @@
   },
   {
     "id": "tempo",
-    "title": "Modo TEMPO",
     "screen": {
       "display": "120",
       "icons": [
         "icon.mode-tempo"
-      ],
-      "text": "TEMPO acende e o visor mostra o andamento em BPM; o desenho do guia mostra 120."
+      ]
     },
     "sources": [
       {
@@ -205,13 +187,11 @@
   },
   {
     "id": "metronomo",
-    "title": "Volume do metrônomo",
     "screen": {
       "display": "MET",
       "icons": [
         "icon.mode-tempo"
-      ],
-      "text": "O visor mostra MET enquanto você gira o knob [Y] no modo TEMPO."
+      ]
     },
     "sources": [
       {
@@ -228,15 +208,13 @@
   },
   {
     "id": "timing",
-    "title": "Página TIMING",
     "screen": {
       "display": "16",
       "icons": [
         "icon.mode-main",
         "icon.quantize",
         "icon.free-time"
-      ],
-      "text": "O visor mostra o intervalo de nota (16 é o padrão). No desenho do guia, acendem MAIN e os ícones de quantizado (Q) e FREE. O guia não diz qual dos dois fica aceso ao entrar no TIMING, então confirme no aparelho."
+      ]
     },
     "sources": [
       {
@@ -257,10 +235,8 @@
   },
   {
     "id": "timing-correct",
-    "title": "Timing correct",
     "screen": {
-      "display": "T.C.",
-      "text": "O visor mostra T.C."
+      "display": "T.C."
     },
     "sources": [
       {
@@ -281,15 +257,13 @@
   },
   {
     "id": "sampleando",
-    "title": "Sampleando pelo microfone",
     "screen": {
       "display": "MIC",
       "icons": [
         "icon.sample-mode",
         "icon.mono",
         "icon.stereo"
-      ],
-      "text": "No desenho do guia, o visor mostra o ícone de sample (a onda vermelha) e o texto MIC. O desenho também mostra os ícones MONO e STEREO e um segundo texto, L R, que o guia não explica. Pelo mapa de ícones, o ícone MIC acende quando o microfone está em uso. O guia não diz se ele já acende quando você escolhe a fonte."
+      ]
     },
     "sources": [
       {
@@ -307,13 +281,11 @@
   },
   {
     "id": "resample",
-    "title": "Resample",
     "screen": {
       "display": "RSP",
       "icons": [
         "icon.sample-mode"
-      ],
-      "text": "No modo de sample, com o resample como fonte, o visor mostra RSP."
+      ]
     },
     "sources": [
       {
@@ -329,18 +301,15 @@
         "anchor": "resampling"
       }
     ],
-    "provenance": "guide",
-    "conflictNote": "O texto de functions 10.1 escreve a fonte como rsp, em minúsculas. O desenho de resample da mesma seção e as notas do OS 2.0 (whats-new, resampling) escrevem RSP, em maiúsculas. Escrevemos RSP, como no desenho. Só o aparelho confirma se o visor mostra maiúsculas ou minúsculas."
+    "provenance": "guide"
   },
   {
     "id": "chop",
-    "title": "Modo CHOP",
     "screen": {
       "display": "Cho",
       "icons": [
         "icon.chop"
-      ],
-      "text": "O visor mostra Cho e o ícone da tesoura (CHOP) acende."
+      ]
     },
     "sources": [
       {
@@ -357,13 +326,11 @@
   },
   {
     "id": "fx",
-    "title": "Menu FX",
     "screen": {
       "display": "DLY",
       "icons": [
         "icon.fx-mode"
-      ],
-      "text": "O ícone FX acende e o visor mostra o efeito escolhido, como DLY (delay). Ao entrar no FX, o desenho do guia mostra OFF; segundo o cheat sheet, OFF é o efeito desligado."
+      ]
     },
     "sources": [
       {
@@ -380,13 +347,11 @@
   },
   {
     "id": "output",
-    "title": "Compressor mestre (OUTPUT)",
     "screen": {
       "display": "OUT",
       "icons": [
         "icon.compressor"
-      ],
-      "text": "O visor mostra OUT e o ícone do compressor acende."
+      ]
     },
     "sources": [
       {
@@ -403,13 +368,11 @@
   },
   {
     "id": "sidechain",
-    "title": "Sidechain (página dentro do OUTPUT)",
     "screen": {
       "display": "S.Ch",
       "icons": [
         "icon.compressor"
-      ],
-      "text": "O visor mostra S.Ch e o ícone do compressor acende. Você chega aqui com [SHIFT] + [FX] e depois [+]."
+      ]
     },
     "sources": [
       {
@@ -422,10 +385,8 @@
   },
   {
     "id": "song",
-    "title": "Editor da song",
     "screen": {
-      "display": "L.01",
-      "text": "O visor mostra a posição da song: L.01 é a posição 1."
+      "display": "L.01"
     },
     "sources": [
       {
@@ -446,13 +407,11 @@
   },
   {
     "id": "loop",
-    "title": "Loop ao vivo",
     "screen": {
       "icons": [
         "icon.play",
         "icon.loop"
-      ],
-      "text": "O ícone LOOP acende. Nos desenhos do guia, o ícone de play também aparece aceso."
+      ]
     },
     "sources": [
       {
@@ -470,13 +429,11 @@
   },
   {
     "id": "apagando",
-    "title": "Apagando as notas de um pad",
     "screen": {
       "display": "TRK",
       "icons": [
         "icon.erase"
-      ],
-      "text": "TRK pisca no visor e o ícone ERASE acende."
+      ]
     },
     "sources": [
       {
@@ -488,12 +445,10 @@
   },
   {
     "id": "desfazer",
-    "title": "Dá para desfazer",
     "screen": {
       "icons": [
         "icon.umbrella"
-      ],
-      "text": "O guarda-chuva acende quando existe algo para desfazer."
+      ]
     },
     "sources": [
       {
@@ -509,13 +464,11 @@
   },
   {
     "id": "copiar",
-    "title": "Copiando",
     "screen": {
       "display": "BAR",
       "icons": [
         "icon.copy"
-      ],
-      "text": "O ícone COPY acende e o visor mostra BAR (um toque) ou PTN (dois toques)."
+      ]
     },
     "sources": [
       {
@@ -538,10 +491,8 @@
   },
   {
     "id": "lock",
-    "title": "Ligando travado (lock mode)",
     "screen": {
-      "display": "LOK",
-      "text": "LOK aparece no visor por cerca de 1 segundo."
+      "display": "LOK"
     },
     "sources": [
       {
@@ -553,12 +504,10 @@
   },
   {
     "id": "midi",
-    "title": "Recebendo notas MIDI",
     "screen": {
       "icons": [
         "icon.midi-activity"
-      ],
-      "text": "O ícone MIDI acende quando chegam notas pela entrada MIDI; pela USB, acende o ícone USB."
+      ]
     },
     "sources": [
       {
@@ -574,12 +523,10 @@
   },
   {
     "id": "usb",
-    "title": "Cabo USB conectado",
     "screen": {
       "icons": [
         "icon.usb-midi"
-      ],
-      "text": "O ícone USB MIDI acende enquanto o cabo USB está conectado e pisca quando há atividade."
+      ]
     },
     "sources": [
       {

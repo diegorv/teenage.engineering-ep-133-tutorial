@@ -1,789 +1,442 @@
 [
   {
     "id": "q-001",
-    "question": "O pattern está parado e você quer ouvir o que já gravou. O que você aperta?",
-    "comboId": "transport-play",
-    "explanation": "[PLAY] inicia o pattern. Aperte [PLAY] de novo para pausar."
+    "comboId": "transport-play"
   },
   {
     "id": "q-002",
-    "question": "Você quer ouvir o som que está guardado em um dos 12 botões grandes do aparelho. O que você aperta?",
-    "comboId": "pad-play",
-    "explanation": "Os 12 [PAD] são os gatilhos de som: cada um toca o som que foi colocado nele."
+    "comboId": "pad-play"
   },
   {
     "id": "q-003",
-    "question": "Você quer tocar outro conjunto de 12 sons, em vez do conjunto atual. O que você aperta?",
-    "comboId": "group-select",
-    "explanation": "Os botões [GROUP] A a D escolhem entre 4 grupos. Cada grupo tem 12 sons e 99 patterns."
+    "comboId": "group-select"
   },
   {
     "id": "q-004",
-    "question": "Você quer abrir o projeto número 6, que vem vazio de fábrica, para começar um beat do zero. Como você faz?",
-    "comboId": "project-change",
-    "explanation": "Segure [MAIN] e segure um dos pads de 1 a 9. De fábrica, os projetos 6 a 9 vêm vazios e os projetos 1 a 5 já vêm com sons. O guia não explica como isso se diferencia de ir a uma scene com [MAIN] e um número; segundo o cheat sheet, segurar o pad troca de projeto e um toque rápido vai para a scene."
+    "comboId": "project-change"
   },
   {
     "id": "q-005",
-    "question": "Você se perdeu em outra página e quer voltar à página principal, onde se vê o passo atual e se grava o beat. O que você aperta?",
-    "comboId": "main-enter",
-    "explanation": "[MAIN] é a página inicial: é nela que você controla projetos, scenes e patterns e grava o beat."
+    "comboId": "main-enter"
   },
   {
     "id": "q-006",
-    "question": "Você quer escolher qual som cada pad toca. Qual botão abre esse modo?",
-    "comboId": "sound-enter",
-    "explanation": "[SOUND] abre o modo SOUND, onde você atribui um sample a cada pad e ajusta o básico, como volume e afinação."
+    "comboId": "sound-enter"
   },
   {
     "id": "q-007",
-    "question": "Com o aparelho parado, você quer gravar o que tocar nos pads, ouvindo quatro tempos de contagem antes de começar. O que você aperta, em ordem?",
-    "comboId": "record-count-in",
-    "explanation": "Aperte e solte [RECORD] e depois aperte [PLAY]. Você ouve a contagem de quatro tempos e a gravação começa."
+    "comboId": "record-count-in"
   },
   {
     "id": "q-008",
-    "question": "Você terminou de gravar e quer parar a gravação e também pausar o beat. O que você aperta?",
-    "comboId": "record-stop-stop-playback",
-    "explanation": "[PLAY] para a gravação e pausa o beat."
+    "comboId": "record-stop-stop-playback"
   },
   {
     "id": "q-009",
-    "question": "Você está gravando e quer parar de gravar, mas deixar o beat continuar tocando. O que você aperta?",
-    "comboId": "record-stop-keep-playing",
-    "explanation": "[RECORD] encerra a gravação, mas o beat segue tocando."
+    "comboId": "record-stop-keep-playing"
   },
   {
     "id": "q-010",
-    "question": "O aparelho está parado e você gravou notas erradas em um pad. Como você apaga todas as notas desse pad no pattern?",
-    "comboId": "erase-note-track",
-    "explanation": "Segure [ERASE] e segure o [PAD] até TRK piscar no visor. Isso remove as notas gravadas nesse pad."
+    "comboId": "erase-note-track"
   },
   {
     "id": "q-011",
-    "question": "O beat está tocando e um dos sons gravados atrapalha. Como você apaga esse som em tempo real, enquanto o pattern roda?",
-    "comboId": "erase-note-playing",
-    "explanation": "Segure [ERASE] durante a reprodução e aperte o [PAD] do som indesejado. Segure vários pads para apagar todos de uma vez."
+    "comboId": "erase-note-playing"
   },
   {
     "id": "q-012",
-    "question": "Você errou e quer desfazer a última ação. O que você aperta?",
-    "comboId": "undo",
-    "explanation": "[SHIFT] e [B] desfazem. O ícone do guarda-chuva acende quando um desfazer é possível."
+    "comboId": "undo"
   },
   {
     "id": "q-013",
-    "question": "Você terminou de gravar uma parte do beat e quer guardá-la como scene e já ter uma cópia nova para fazer uma variação. O que você faz?",
-    "comboId": "commit",
-    "explanation": "[SHIFT] e [COMMIT] duplicam a scene atual. Assim você salva a ideia sem sobrescrever a parte anterior."
+    "comboId": "commit"
   },
   {
     "id": "q-014",
-    "question": "Você quer mudar o andamento (BPM) do beat. Qual botão abre o modo de andamento?",
-    "comboId": "tempo-enter",
-    "explanation": "[TEMPO] abre o modo de andamento. Nele, o knob X muda o BPM e o knob Y muda o volume do metrônomo de gravação."
+    "comboId": "tempo-enter"
   },
   {
     "id": "q-015",
-    "question": "Você quer descobrir o andamento batendo o ritmo com o dedo. O que você faz?",
-    "comboId": "tempo-tap",
-    "explanation": "Aperte [TEMPO] várias vezes, no ritmo que você quer. É o tap tempo."
+    "comboId": "tempo-tap"
   },
   {
     "id": "q-016",
-    "question": "No modo de andamento, qual knob muda o BPM?",
-    "comboId": "tempo-bpm-knob",
-    "explanation": "O [X] controla o BPM entre 60 e 180. Digitando o número é possível ir de 40 a 399."
+    "comboId": "tempo-bpm-knob"
   },
   {
     "id": "q-017",
-    "question": "No modo de andamento, qual knob ajusta o volume do metrônomo que toca na gravação?",
-    "comboId": "tempo-metronome-volume",
-    "explanation": "O [Y] controla o volume do metrônomo de gravação."
+    "comboId": "tempo-metronome-volume"
   },
   {
     "id": "q-018",
-    "question": "Com o aparelho parado, você quer mudar o tamanho do pattern (um pattern novo tem 1 compasso). O que você aperta, em ordem?",
-    "comboId": "pattern-length-set",
-    "explanation": "Aperte [RECORD] (a gravação fica armada) e depois [+] para aumentar ou [-] para diminuir, até 99 compassos. Com o pattern tocando, segure [RECORD] e aperte [-] ou [+]."
+    "comboId": "pattern-length-set"
   },
   {
     "id": "q-019",
-    "question": "O aparelho está parado e você quer colocar um som em um passo específico, sem tocar em tempo real. O que você faz?",
-    "comboId": "step-record-pad",
-    "explanation": "Segure [RECORD] e aperte o [PAD]. O pad acende quando o som é gravado no passo. Use [-] e [+] para andar pelos passos."
+    "comboId": "step-record-pad"
   },
   {
     "id": "q-020",
-    "question": "Você quer gravar um som novo com o microfone embutido. O que você aperta primeiro?",
-    "comboId": "sample-enter",
-    "explanation": "[SAMPLE] abre o modo de sample: todos os botões acendem e os LEDs piscam."
+    "comboId": "sample-enter"
   },
   {
     "id": "q-021",
-    "question": "Você já está no modo de sample e os pads estão piscando. Como você grava o som em um pad?",
-    "comboId": "sample-hold-pad-record",
-    "explanation": "Segure o [PAD] enquanto grava. Ao soltar, a gravação para; aperte o pad de novo para ouvir o resultado."
+    "comboId": "sample-hold-pad-record"
   },
   {
     "id": "q-022",
-    "question": "Você gravou um sample, mas não gostou do resultado. Como você grava de novo no lugar dele?",
-    "comboId": "sample-retake",
-    "explanation": "Aperte [SAMPLE] outra vez para refazer o sample."
+    "comboId": "sample-retake"
   },
   {
     "id": "q-023",
-    "question": "Você precisa das duas mãos para tocar um instrumento enquanto grava um sample. Como o aparelho segura o pad por você?",
-    "comboId": "sample-hands-free-start",
-    "explanation": "Aperte [SHIFT] e um [PAD]. A gravação continua sem você segurar o pad, até você apertar [SAMPLE]."
+    "comboId": "sample-hands-free-start"
   },
   {
     "id": "q-024",
-    "question": "Você ouve uma música e quer que o andamento do seu projeto fique igual ao dela. O que você segura?",
-    "comboId": "tempo-match-listen",
-    "explanation": "Segure [SAMPLE] e [TEMPO] e toque o áudio no microfone ou na entrada de linha. O aparelho detecta o BPM e ajusta o projeto."
+    "comboId": "tempo-match-listen"
   },
   {
     "id": "q-025",
-    "question": "Você quer apagar para sempre da memória o sample que está selecionado. Qual combinação você segura?",
-    "comboId": "sample-delete-permanent",
-    "explanation": "Segure [ERASE] e [SOUND] até SND piscar. O sample some da memória do aparelho de forma permanente."
+    "comboId": "sample-delete-permanent"
   },
   {
     "id": "q-026",
-    "question": "Com um som selecionado, você quer editar como ele toca (trim, envelope, time...). Como você entra no SOUND EDIT?",
-    "comboId": "sound-edit-enter",
-    "explanation": "[SHIFT] e [SOUND] abrem o SOUND EDIT, que tem 6 páginas de edição. Use [-] e [+] para trocar de página."
+    "comboId": "sound-edit-enter"
   },
   {
     "id": "q-027",
-    "question": "Você quer fatiar um sample e espalhar as fatias pelos pads. Como você entra no CHOP?",
-    "comboId": "chop-enter",
-    "explanation": "[SHIFT] e [SAMPLE] abrem o CHOP. Depois você escolhe auto-chop (o aparelho fatia) ou live chop (você fatia na mão)."
+    "comboId": "chop-enter"
   },
   {
     "id": "q-028",
-    "question": "Você quer mudar a divisão do compasso do sequenciador, por exemplo de 1/16 para 1/8. Qual combinação faz isso?",
-    "comboId": "timing-note-interval",
-    "explanation": "Aperte [TIMING] e gire o [X]. O intervalo de nota vale antes de gravar, não depois."
+    "comboId": "timing-note-interval"
   },
   {
     "id": "q-029",
-    "question": "Você quer gravar um chimbal rápido: o som deve se repetir sozinho enquanto você segura o pad. Qual combinação?",
-    "comboId": "note-repeat",
-    "explanation": "Segure [TIMING] e aperte um [PAD]. O som se repete no intervalo de nota escolhido."
+    "comboId": "note-repeat"
   },
   {
     "id": "q-030",
-    "question": "Você quer voltar ao primeiro passo do pattern, o 1.1.1. Qual combinação?",
-    "comboId": "shift-minus-first-step",
-    "explanation": "Segure [SHIFT] e [-] até o visor mostrar 1.1.1."
+    "comboId": "shift-minus-first-step"
   },
   {
     "id": "q-031",
-    "question": "Você quer tocar um único som como se fosse um teclado, com uma nota diferente em cada pad. O que você aperta?",
-    "comboId": "keys-enter",
-    "explanation": "[KEYS] espalha o som do pad selecionado pelos 12 pads, seguindo a escala escolhida."
+    "comboId": "keys-enter"
   },
   {
     "id": "q-032",
-    "question": "No modo KEYS, você quer transpor a escala escolhendo, no próprio teclado de pads, a nota em que ela começa. Como?",
-    "comboId": "keys-root-note",
-    "explanation": "Segure [KEYS] e aperte um [PAD] para escolher a nota base."
+    "comboId": "keys-root-note"
   },
   {
     "id": "q-033",
-    "question": "No modo KEYS, você quer trocar a escala, por exemplo para Blues. Qual combinação?",
-    "comboId": "keys-scale",
-    "explanation": "Segure [KEYS] e gire o [Y]. O [X], com [KEYS], muda o tom."
+    "comboId": "keys-scale"
   },
   {
     "id": "q-034",
-    "question": "Com o beat tocando, você quer abrir o menu de efeitos. O que você aperta?",
-    "comboId": "fx-enter",
-    "explanation": "[FX] abre o menu de efeitos. Use [-] e [+] para trocar de efeito e o [FADER] para a quantidade."
+    "comboId": "fx-enter"
   },
   {
     "id": "q-035",
-    "question": "Você quer variar o beat ao vivo com efeitos de impacto que respondem à pressão dos dedos. Como?",
-    "comboId": "punch-in-fx",
-    "explanation": "Segure [FX] e aperte os [PAD]. Os punch-in FX são sensíveis à pressão e podem ser combinados."
+    "comboId": "punch-in-fx"
   },
   {
     "id": "q-036",
-    "question": "Com o beat tocando, você quer ouvir só um dos grupos por um momento. Como?",
-    "comboId": "fx-solo-group",
-    "explanation": "Segure [FX] e aperte o botão de um [GROUP]. Segure vários grupos para ouvir mais de um."
+    "comboId": "fx-solo-group"
   },
   {
     "id": "q-037",
-    "question": "Você quer que o fader controle outra coisa que não o volume do pattern do grupo. Como você escolhe a nova função?",
-    "comboId": "fader-hold-select-function",
-    "explanation": "Segure o [FADER] e aperte um [PAD] com a opção impressa acima dele."
+    "comboId": "fader-hold-select-function"
   },
   {
     "id": "q-038",
-    "question": "Você quer gravar no pattern o movimento que fizer com o fader. Qual combinação?",
-    "comboId": "fader-record-movement",
-    "explanation": "Segure [RECORD] e mova o [FADER]. O movimento fica gravado no beat."
+    "comboId": "fader-record-movement"
   },
   {
     "id": "q-039",
-    "question": "O pattern já tem notas e está tocando. Você quer gravar mais notas por cima sem apagar o que existe. Como?",
-    "comboId": "overdub",
-    "explanation": "Aperte [PLAY], depois segure [RECORD] e toque nos [PAD]. As notas novas se somam às antigas."
+    "comboId": "overdub"
   },
   {
     "id": "q-040",
-    "question": "Você quer um pattern vazio, o próximo disponível. Qual combinação?",
-    "comboId": "main-new-pattern",
-    "explanation": "[SHIFT] e [A] procuram o próximo pattern vazio. O guia não diz de qual grupo ele é; o desenho mostra A.02 no visor."
+    "comboId": "main-new-pattern"
   },
   {
     "id": "q-041",
-    "question": "No modo MAIN, você quer copiar só o compasso atual para colar em outro lugar. Qual combinação?",
-    "comboId": "copy-bar",
-    "explanation": "[SHIFT] e [C] copiam o compasso atual quando apertados uma vez. Depois cole com [SHIFT] e [D]."
+    "comboId": "copy-bar"
   },
   {
     "id": "q-042",
-    "question": "Você quer pular direto para a scene 5, sem ficar apertando botões de passo. Como?",
-    "comboId": "main-select-scene-number",
-    "explanation": "Segure [MAIN] e toque rapidamente o pad do número da scene (segurar o pad troca de projeto, segundo o cheat sheet). Também dá para segurar [MAIN] e usar [-] e [+]."
+    "comboId": "main-select-scene-number"
   },
   {
     "id": "q-043",
-    "question": "Você quer limpar ou apagar a scene atual. Qual combinação, mantida por 2 segundos?",
-    "comboId": "erase-scene",
-    "explanation": "Segure [ERASE] e [MAIN] por 2 segundos. Se a scene está vazia e fora da song, ela é apagada (DEL); senão, ela só é limpa (CLR)."
+    "comboId": "erase-scene"
   },
   {
     "id": "q-044",
-    "question": "Você quer montar uma song com várias scenes. Como você abre o editor da lista da song?",
-    "comboId": "song-editor-enter",
-    "explanation": "Segure [MAIN] e aperte o pad [ENTER]. O visor passa a mostrar a posição atual na song."
+    "comboId": "song-editor-enter"
   },
   {
     "id": "q-045",
-    "question": "No editor da song, você quer tocar a song desde o começo. Qual combinação?",
-    "comboId": "song-play-from-start",
-    "explanation": "[SHIFT] e [PLAY] tocam a song do início. [PLAY] sozinho toca a partir da posição atual."
+    "comboId": "song-play-from-start"
   },
   {
     "id": "q-046",
-    "question": "Você quer mudar a fórmula de compasso da scene, por exemplo para 3/4. Qual combinação?",
-    "comboId": "time-signature-enter",
-    "explanation": "[MAIN] e [TEMPO] abrem a fórmula de compasso da scene. Depois ajuste com o [X] e o [Y]."
+    "comboId": "time-signature-enter"
   },
   {
     "id": "q-047",
-    "question": "O beat está tocando e você quer criar um loop, repetindo um trecho da música. Qual combinação?",
-    "comboId": "loop-enter",
-    "explanation": "Aperte [SHIFT] e [TEMPO]. Dica: se você segurar os dois, o trecho do loop começa quando você segura e termina quando solta, o que define o comprimento. O guia não diz que o beat precisa estar tocando; só os desenhos do loop mostram o ícone de play aceso."
+    "comboId": "loop-enter"
   },
   {
     "id": "q-048",
-    "question": "No modo MAIN, você quer copiar o pattern inteiro, não só um compasso. O que você faz?",
-    "comboId": "copy-pattern",
-    "explanation": "[SHIFT] e [C] apertados duas vezes copiam o pattern inteiro. Depois cole com [SHIFT] e [D]."
+    "comboId": "copy-pattern"
   },
   {
     "id": "q-049",
-    "question": "Você gravou tudo bem, mas uma batida saiu fora do tempo e você não quer quantizar o beat inteiro. Como você abre a função que corrige só alguns pads?",
-    "comboId": "timing-correct-enter",
-    "explanation": "[SHIFT] e [TIMING] abrem o TIMING CORRECT, que quantiza pads ou notas individuais sem mexer no resto."
+    "comboId": "timing-correct-enter"
   },
   {
     "id": "q-050",
-    "question": "Você quer que a repetição de nota continue sozinha, sem você segurar o pad. Qual sequência?",
-    "comboId": "note-repeat-latch",
-    "explanation": "Aperte [TIMING], depois segure [SHIFT] e aperte um [PAD]. Repita a mesma combinação com o mesmo pad para parar."
+    "comboId": "note-repeat-latch"
   },
   {
     "id": "q-051",
-    "question": "Partindo do modo MAIN, com um som oneshot no pad, você quer que as notas toquem em arpejo, na ordem em que você aperta os pads. Qual sequência?",
-    "comboId": "arpeggio",
-    "explanation": "Aperte [KEYS], depois segure [TIMING] e aperte vários [PAD]. As notas tocam na ordem em que foram apertadas."
+    "comboId": "arpeggio"
   },
   {
     "id": "q-052",
-    "question": "Você quer gravar desde o início do pattern, e não a partir do compasso atual. Qual sequência?",
-    "comboId": "record-from-pattern-start",
-    "explanation": "Aperte [RECORD] para armar a gravação e depois [SHIFT] e [PLAY]."
+    "comboId": "record-from-pattern-start"
   },
   {
     "id": "q-053",
-    "question": "Você quer dobrar o tamanho do pattern copiando as notas que já existem. Qual sequência?",
-    "comboId": "pattern-length-duplicate",
-    "explanation": "Aperte [RECORD] para armar e depois segure [SHIFT] e aperte [+]. As notas são duplicadas e o pattern dobra."
+    "comboId": "pattern-length-duplicate"
   },
   {
     "id": "q-054",
-    "question": "Você quer mudar o volume de um grupo no projeto inteiro, independente do volume do pattern (que pode ser automatizado). Como?",
-    "comboId": "group-project-volume",
-    "explanation": "Segure o botão de um [GROUP] e mova o [FADER]. Esse volume vale para todos os patterns e scenes do projeto e não pode ser automatizado."
+    "comboId": "group-project-volume"
   },
   {
     "id": "q-055",
-    "question": "Você quer redefinir a posição virtual do fader em todas as funções do grupo atual. Qual combinação?",
-    "comboId": "fader-reset-virtual",
-    "explanation": "[SHIFT] e [FADER] redefinem a posição virtual (RES no visor). Apertar de novo desfaz (SET)."
+    "comboId": "fader-reset-virtual"
   },
   {
     "id": "q-056",
-    "question": "No modo de sample, com a fonte resample (RSP) já escolhida, você quer gravar o pattern selecionado como um novo sample, sem segurar o pad. Qual sequência?",
-    "comboId": "sample-resample-pattern",
-    "explanation": "Aperte [SHIFT] e um [PAD] e depois [PLAY]. O aparelho grava o tamanho do pattern atual."
+    "comboId": "sample-resample-pattern"
   },
   {
     "id": "q-057",
-    "question": "Você ligou o aparelho a um computador por USB e quer samplear o áudio dele. Estando no modo MAIN, qual sequência escolhe a fonte e grava?",
-    "comboId": "sample-usb-source",
-    "explanation": "No computador, escolha o ko2 como saída de áudio. Aperte [SAMPLE], use [+] até a fonte USB e segure um [PAD] para gravar o áudio do computador; a gravação deve parar quando você solta (o guia diz isso para o microfone; para USB, é dedução nossa)."
+    "comboId": "sample-usb-source"
   },
   {
     "id": "q-058",
-    "question": "Você quer abrir as configurações de sidechain, que ficam logo depois da página de saída (compressor mestre). Qual sequência?",
-    "comboId": "sidechain-open",
-    "explanation": "Abra a saída com [SHIFT] e [FX] e depois aperte [+] para chegar ao sidechain."
+    "comboId": "sidechain-open"
   },
   {
     "id": "q-059",
-    "question": "Para ligar o aparelho a outro por sync, ou para mudar a sensibilidade dos pads, você precisa abrir os ajustes do sistema. Qual combinação?",
-    "comboId": "system-settings-open",
-    "explanation": "[SHIFT] e [ERASE] abrem os ajustes do sistema. Navegue com [-] e [+] e confirme com [ENTER]."
+    "comboId": "system-settings-open"
   },
   {
     "id": "q-060",
-    "question": "Dentro dos ajustes do sistema, você quer voltar à página anterior. Qual combinação?",
-    "comboId": "system-settings-back",
-    "explanation": "[SHIFT] e o pad [ENTER] voltam uma página. [MAIN] sai dos ajustes."
+    "comboId": "system-settings-back"
   },
   {
     "id": "q-061",
-    "question": "O aparelho está desligado e você quer formatar a memória para começar do zero. O que você segura ao ligar?",
-    "comboId": "format-drive",
-    "explanation": "Segure [SHIFT] e [ERASE] e ligue: o visor mostra FMT e a memória é formatada, sem samples, patterns nem sons de fábrica (só o EP Sample Tool traz os sons de volta). Com o aparelho já ligado, a mesma combinação só abre as configurações do sistema."
+    "comboId": "format-drive"
   },
   {
     "id": "q-062",
-    "question": "Você vai tocar ao vivo e quer que nada do que mudar fique salvo depois de reiniciar. O que você segura ao ligar o aparelho?",
-    "comboId": "lock-mode",
-    "explanation": "Segure [MAIN] ao ligar: LOK aparece no visor por cerca de 1 segundo. As mudanças feitas nesse modo são desfeitas quando você reinicia."
+    "comboId": "lock-mode"
   },
   {
     "id": "q-063",
-    "question": "No SOUND EDIT, na página trim, você quer gravar o corte no próprio arquivo do sample. Qual combinação? (Cuidado: o corte é permanente.)",
-    "comboId": "trim-crop",
-    "explanation": "Segure [SHIFT] e [SOUND] na página trim. Nas outras páginas o mesmo gesto só salva as edições; na trim ele sobrescreve o arquivo."
+    "comboId": "trim-crop"
   },
   {
     "id": "q-064",
-    "question": "Você ajustou o envelope de um som no SOUND EDIT e quer guardar a edição. Qual combinação?",
-    "comboId": "sound-edit-save",
-    "explanation": "Segure [SHIFT] e [SOUND] por dois segundos; o visor mostra SAV. Funciona também com o beat tocando. Na página trim, o mesmo gesto corta o arquivo."
+    "comboId": "sound-edit-save"
   },
   {
     "id": "q-065",
-    "question": "Você quer que um som corte o outro, por exemplo o chimbal fechado cortando o aberto. Já na página mute group do SOUND EDIT, o que você aperta?",
-    "comboId": "mute-group-add-pad",
-    "explanation": "Aperte cada [PAD] que deve entrar no mute group; ele acende. Num mute group, só o último som apertado toca e corta os anteriores."
+    "comboId": "mute-group-add-pad"
   },
   {
     "id": "q-066",
-    "question": "Na página envelope do SOUND EDIT, você quer escolher se o som continua depois que você solta o pad ou se corta na hora. O que você gira?",
-    "comboId": "envelope-release",
-    "explanation": "O [Y] ajusta o release. O [X] ajusta o attack."
+    "comboId": "envelope-release"
   },
   {
     "id": "q-067",
-    "question": "No modo KEYS você quer tocar as notas em outra oitava. Qual combinação?",
-    "comboId": "keys-octave",
-    "explanation": "Segure [KEYS] e aperte [-] ou [+] para mudar a oitava. O guia não diz o sentido; por convenção, [+] sobe e [-] desce (dedução nossa). Passando da oitava mais alta, as notas da mesma oitava se repetem."
+    "comboId": "keys-octave"
   },
   {
     "id": "q-068",
-    "question": "No modo KEYS você quer mudar o tom (key), que fica salvo no projeto junto com a escala. Qual combinação?",
-    "comboId": "keys-key",
-    "explanation": "Segure [KEYS] e gire [X]. O tom e a escala ficam salvos em cada projeto."
+    "comboId": "keys-key"
   },
   {
     "id": "q-069",
-    "question": "Você está no LOOP e quer sair dele no fim do compasso, sem cortar no meio. O que você aperta?",
-    "comboId": "loop-exit-bar",
-    "explanation": "[MAIN] sai do loop no próximo compasso. [TEMPO] sai na hora."
+    "comboId": "loop-exit-bar"
   },
   {
     "id": "q-070",
-    "question": "Você quer dar mais balanço (swing) ao ritmo. Qual combinação?",
-    "comboId": "timing-swing",
-    "explanation": "Aperte [TIMING] e gire [Y]. O swing só vale para os intervalos 1/8 e 1/16."
+    "comboId": "timing-swing"
   },
   {
     "id": "q-071",
-    "question": "Você quer alternar entre gravar encaixado na grade (quantizado) e gravar exatamente como tocou (tempo livre). Qual combinação?",
-    "comboId": "timing-quantize-free",
-    "explanation": "Aperte [TIMING]. Depois, [-] liga o modo quantizado e [+] liga o tempo livre."
+    "comboId": "timing-quantize-free"
   },
   {
     "id": "q-072",
-    "question": "O knob pula demais e você quer acertar o BPM com precisão. O que você faz?",
-    "comboId": "shift-knob-fine-adjust",
-    "explanation": "Segure [SHIFT] enquanto gira [X] ou [Y]: os knobs reagem mais devagar."
+    "comboId": "shift-knob-fine-adjust"
   },
   {
     "id": "q-073",
-    "question": "Você quer deixar a mistura inteira com mais punch usando o compressor mestre. Qual combinação abre os ajustes de saída?",
-    "comboId": "output-settings",
-    "explanation": "[SHIFT] e [FX] abrem a saída (OUT). Lá, [X] ajusta o drive e [Y] o speed."
+    "comboId": "output-settings"
   },
   {
     "id": "q-074",
-    "question": "No menu FX você escolheu o delay, mas não ouve eco no grupo atual. O que você mexe?",
-    "comboId": "fx-level",
-    "explanation": "O fader define quanto do grupo atual vai para o efeito. Cada grupo tem a sua quantidade."
+    "comboId": "fx-level"
   },
   {
     "id": "q-075",
-    "question": "Na página do sidechain, você quer que o grupo B abaixe quando o bumbo toca. Como marca o B como destino?",
-    "comboId": "sidechain-destination",
-    "explanation": "Segure [SHIFT] e aperte o grupo. A fonte é escolhida segurando o grupo do bumbo e apertando o pad dele."
+    "comboId": "sidechain-destination"
   },
   {
     "id": "q-076",
-    "question": "Você ligou um teclado na entrada e quer passar o som dele pelo efeito. No modo MAIN, o que você gira?",
-    "comboId": "main-fx-send",
-    "explanation": "O [Y] ajusta o envio da entrada para o efeito; o [X] ajusta o volume da entrada."
+    "comboId": "main-fx-send"
   },
   {
     "id": "q-077",
-    "question": "Você quer apagar o pattern atual de um grupo inteiro. Qual combinação?",
-    "comboId": "erase-pattern",
-    "explanation": "Segure [ERASE] e o botão do grupo até PTN piscar no visor. Segundo o cheat sheet, segurando vários grupos você apaga o pattern atual de cada um."
+    "comboId": "erase-pattern"
   },
   {
     "id": "q-078",
-    "question": "Você copiou um compasso com [SHIFT] e [C] e quer colar em outro lugar. Qual combinação?",
-    "comboId": "paste",
-    "explanation": "[SHIFT] e [D] colam o que foi copiado."
+    "comboId": "paste"
   },
   {
     "id": "q-079",
-    "question": "No modo MAIN, você quer trocar o pattern que um grupo toca. Qual combinação?",
-    "comboId": "main-select-pattern",
-    "explanation": "Segure o grupo e aperte [-] ou [+], ou digite o número nos pads. Segurando vários grupos, muda o pattern de todos de uma vez."
+    "comboId": "main-select-pattern"
   },
   {
     "id": "q-080",
-    "question": "Você quer começar a gravar na hora, sem a contagem de quatro tempos. O que você aperta?",
-    "comboId": "record-no-count-in",
-    "explanation": "[RECORD] e [PLAY] juntos começam a gravar sem contagem."
+    "comboId": "record-no-count-in"
   },
   {
     "id": "q-081",
-    "question": "Você sabe o número do som que quer no pad. Como carrega esse som digitando o número?",
-    "comboId": "sound-enter-number",
-    "explanation": "Segure [SOUND] e digite o número nos pads. Digitar o número age como um carregamento novo do som; segundo o cheat sheet, os ajustes do pad voltam ao padrão."
+    "comboId": "sound-enter-number"
   },
   {
     "id": "q-082",
-    "question": "O beat está tocando e você quer deixar o andamento mais lento só por um instante. O que você segura?",
-    "comboId": "cs-tempo-nudge",
-    "explanation": "Segundo o cheat sheet, segurar [-] ou [+] com o beat tocando deixa o andamento mais lento ou mais rápido; ao soltar, ele volta ao BPM definido. O guia não descreve isso."
+    "comboId": "cs-tempo-nudge"
   },
   {
     "id": "q-083",
-    "question": "Gravando passo a passo, você quer uma nota mais longa no passo. O que você faz?",
-    "comboId": "cs-step-long-note",
-    "explanation": "Segundo o cheat sheet, segure [RECORD] e continue segurando o [PAD]. O guia não fala de duração de nota nesse gesto."
+    "comboId": "cs-step-long-note"
   },
   {
     "id": "q-084",
-    "question": "Com o beat tocando, você quer o efeito de fita parando (tape stop). Qual combinação?",
-    "comboId": "cs-punch-2",
-    "explanation": "Segundo o cheat sheet, segure [FX] e aperte o pad [2]. O guia diz que, com [FX] segurado, os pads viram punch-in FX, mas não lista qual pad é qual."
+    "comboId": "cs-punch-2"
   },
   {
     "id": "q-085",
-    "question": "Você quer que o fader controle quanto do grupo vai para o efeito, em vez do volume. Qual combinação?",
-    "comboId": "cs-fader-fx",
-    "explanation": "Segundo o cheat sheet, segure [FADER] e aperte o pad que tem →FX impresso acima, o [6]. O guia só diz que as opções estão impressas acima dos pads."
+    "comboId": "cs-fader-fx"
   },
   {
     "id": "q-086",
-    "question": "Quantos sons cabem num grupo?",
-    "conceptId": "grupo",
-    "answer": "12, um por pad",
-    "wrong": [
-      "4, um por grupo",
-      "99, um por pattern",
-      "16, um por voz de polifonia"
-    ]
+    "conceptId": "grupo"
   },
   {
     "id": "q-087",
-    "question": "O que é uma scene?",
-    "conceptId": "scene",
-    "answer": "Um arranjo de patterns dos grupos: uma seção da música",
-    "wrong": [
-      "A lista que diz em que ordem as seções tocam",
-      "Um sample gravado pelo microfone",
-      "Um dos 9 projetos do aparelho"
-    ],
-    "explanation": "A lista em ordem é a song; a scene é cada seção que entra nela."
+    "conceptId": "scene"
   },
   {
     "id": "q-088",
-    "question": "O que o commit faz?",
-    "conceptId": "commit",
-    "answer": "Guarda a scene atual e abre uma scene nova igual, para você continuar sem estragar a anterior",
-    "wrong": [
-      "Manda o projeto para o computador",
-      "Apaga a scene atual e volta para a anterior",
-      "Grava o movimento do fader no pattern"
-    ]
+    "conceptId": "commit"
   },
   {
     "id": "q-089",
-    "question": "Para que serve a song?",
-    "conceptId": "song",
-    "answer": "Tocar as scenes em ordem, do começo ao fim, sozinha",
-    "wrong": [
-      "Guardar os samples da biblioteca",
-      "Tocar um som como teclado nos 12 pads",
-      "Repetir um pedaço enquanto você toca por cima"
-    ]
+    "conceptId": "song"
   },
   {
     "id": "q-090",
-    "question": "No modo KEYS, o que os 12 pads tocam?",
-    "conceptId": "modo-keys",
-    "answer": "O mesmo som, cada pad numa nota diferente",
-    "wrong": [
-      "12 sons diferentes, um por pad",
-      "Os efeitos punch-in",
-      "Os números dos samples da biblioteca"
-    ]
+    "conceptId": "modo-keys"
   },
   {
     "id": "q-091",
-    "question": "Qual a diferença entre gravar quantizado e em tempo livre?",
-    "conceptId": "quantizacao-e-tempo-livre",
-    "answer": "Quantizado encaixa as notas na grade do intervalo de nota; tempo livre grava exatamente como você tocou",
-    "wrong": [
-      "Quantizado grava com metrônomo; tempo livre grava sem ele",
-      "Quantizado grava só 1 compasso; tempo livre grava até 99",
-      "Quantizado grava em mono; tempo livre grava em estéreo"
-    ]
+    "conceptId": "quantizacao-e-tempo-livre"
   },
   {
     "id": "q-092",
-    "question": "O que é overdub?",
-    "conceptId": "overdub",
-    "answer": "Gravar mais notas por cima de um pattern que já existe, sem apagar o que estava lá",
-    "wrong": [
-      "Gravar a saída do K.O. II num sample novo",
-      "Apagar o pattern e gravar de novo do zero",
-      "Copiar um pattern para outro grupo"
-    ],
-    "explanation": "Gravar a saída do aparelho num sample novo é o resample."
+    "conceptId": "overdub"
   },
   {
     "id": "q-093",
-    "question": "O que é resample?",
-    "conceptId": "resample",
-    "answer": "Gravar a saída do próprio K.O. II num sample novo",
-    "wrong": [
-      "Trocar a taxa de amostragem de um sample",
-      "Fatiar um sample pelos pads",
-      "Gravar o som do celular pela entrada de linha"
-    ]
+    "conceptId": "resample"
   },
   {
     "id": "q-094",
-    "question": "O que o chop faz com um sample?",
-    "conceptId": "chop",
-    "answer": "Fatia o sample e espalha as fatias pelos pads",
-    "wrong": [
-      "Corta só o começo e o fim do sample",
-      "Estica o sample para acompanhar o andamento",
-      "Junta vários samples num só"
-    ],
-    "explanation": "Cortar o começo e o fim é o trim; esticar para o andamento é o time stretch."
+    "conceptId": "chop"
   },
   {
     "id": "q-095",
-    "question": "Você põe o chimbal aberto e o fechado no mesmo mute group. O que acontece?",
-    "conceptId": "mute-group",
-    "answer": "Um corta o outro: o último que você aperta interrompe o anterior",
-    "wrong": [
-      "Os dois ficam mudos até você tirá-los do mute group",
-      "Os dois passam a tocar juntos num pad só",
-      "O volume do grupo inteiro abaixa"
-    ]
+    "conceptId": "mute-group"
   },
   {
     "id": "q-096",
-    "question": "Para que serve o sidechain?",
-    "conceptId": "sidechain",
-    "answer": "Abaixar o volume de um som quando outro toca, como o baixo cedendo espaço ao bumbo",
-    "wrong": [
-      "Fazer dois aparelhos tocarem no mesmo andamento",
-      "Mandar o som para o computador pela USB",
-      "Repetir o som várias vezes, como um eco"
-    ],
-    "explanation": "Dois aparelhos no mesmo andamento é o sync."
+    "conceptId": "sidechain"
   },
   {
     "id": "q-097",
-    "question": "Como você salva um projeto no K.O. II?",
-    "conceptId": "salvar",
-    "answer": "Não precisa: pelo que o guia indica, o aparelho guarda as mudanças sozinho",
-    "wrong": [
-      "Segurando SHIFT e SOUND por 2 segundos",
-      "Dando commit antes de desligar",
-      "Só fazendo um backup no EP Sample Tool, a cada vez"
-    ],
-    "explanation": "O guia não descreve um comando para salvar o projeto: o aparelho guarda as mudanças sozinho. A exceção são as edições de um som no sound edit, que valem só dentro do projeto e pedem que você segure [SHIFT] e [SOUND] por 2 segundos. Por isso esse gesto sozinho não é a resposta."
+    "conceptId": "salvar"
   },
   {
     "id": "q-098",
-    "question": "Você grava um sample novo. Onde ele fica guardado?",
-    "conceptId": "vaga-de-sample",
-    "answer": "Numa vaga numerada da biblioteca de sons, de 1 a 999",
-    "wrong": [
-      "Só no pad em que você gravou; se trocar o som do pad, ele some",
-      "Só no projeto atual; ele some ao trocar de projeto",
-      "No computador, pela USB"
-    ]
+    "conceptId": "vaga-de-sample"
   },
   {
     "id": "q-099",
-    "question": "Qual é a faixa de andamento do K.O. II?",
-    "conceptId": "andamento",
-    "answer": "De 40 a 399 BPM digitando; o knob X vai de 60 a 180",
-    "wrong": [
-      "De 60 a 180 BPM, de qualquer jeito",
-      "De 1 a 999 BPM",
-      "De 40 a 399 BPM, também pelo knob X"
-    ]
+    "conceptId": "andamento"
   },
   {
     "id": "q-100",
-    "question": "Quantos sons mono o K.O. II consegue tocar ao mesmo tempo?",
-    "conceptId": "polifonia",
-    "answer": "16",
-    "wrong": [
-      "12",
-      "4",
-      "32"
-    ],
-    "explanation": "Com sons estéreo, são 12."
+    "conceptId": "polifonia"
   },
   {
     "id": "q-101",
-    "question": "De fábrica, os pads respondem à força com que você toca?",
-    "conceptId": "velocidade",
-    "answer": "Não: a velocidade vem desligada e se liga nas configurações do sistema",
-    "wrong": [
-      "Sim, sempre",
-      "Só no modo KEYS",
-      "Só enquanto você grava"
-    ]
+    "conceptId": "velocidade"
   },
   {
     "id": "q-102",
-    "question": "Em quais intervalos de nota o swing funciona?",
-    "conceptId": "swing",
-    "answer": "Só em 1/8 e 1/16",
-    "wrong": [
-      "Em todos os intervalos",
-      "Só nos tercinados, 1/8T e 1/16T",
-      "Só em 1/32"
-    ]
+    "conceptId": "swing"
   },
   {
     "id": "q-103",
-    "question": "Você quer guardar no computador uma cópia de todos os samples e projetos do K.O. II. O que você faz?",
-    "conceptId": "ep-sample-tool",
-    "answer": "No EP Sample Tool, em backup & restore, escolhe create local backup",
-    "wrong": [
-      "Segura SHIFT e SOUND por 2 segundos",
-      "Dá commit no projeto",
-      "Formata a memória ao ligar, com SHIFT e ERASE"
-    ],
-    "explanation": "O EP Sample Tool salva todos os samples e projetos num arquivo .pak no computador. O guia não descreve esse backup; ele vem do próprio app."
+    "conceptId": "ep-sample-tool"
   },
   {
     "id": "q-104",
-    "question": "No EP Sample Tool, você escolhe restore factory content. O que o app avisa antes de confirmar?",
-    "conceptId": "ep-sample-tool",
-    "answer": "Que vai apagar todo o conteúdo do aparelho e sobrescrevê-lo com o de fábrica, e você precisa digitar overwrite",
-    "wrong": [
-      "Que só os sons de fábrica voltam e os seus projetos ficam como estão",
-      "Nada: ele restaura sem pedir confirmação",
-      "Que você precisa segurar SHIFT e ERASE no aparelho para confirmar"
-    ],
-    "explanation": "O app pergunta se você quer apagar de forma permanente todo o conteúdo e sobrescrevê-lo com o conteúdo de fábrica, e só segue depois que você digita overwrite. Se quiser guardar seus projetos, faça antes um create local backup (sugestão nossa: o app só dá essa dica ao restaurar um projeto, não ao restaurar o conteúdo de fábrica). O guia não descreve a confirmação nem o create local backup; vêm do próprio app."
+    "conceptId": "ep-sample-tool"
   },
   {
     "id": "q-105",
-    "question": "No intervalo de nota, o que significa o T em 1/8T e 1/16T?",
-    "conceptId": "intervalo-de-nota",
-    "answer": "Tercina (triplet): 1/8T tem 12 passos por compasso e 1/16T tem 24",
-    "wrong": [
-      "Tempo livre: as notas não são quantizadas",
-      "Terminar: a gravação para no fim do compasso",
-      "Tripla velocidade: o andamento fica três vezes mais rápido"
-    ],
-    "explanation": "O T é de tercina. Aperte [TIMING] e gire o [X] para escolher o intervalo."
+    "conceptId": "intervalo-de-nota"
   },
   {
     "id": "q-106",
-    "question": "Sem escolher nenhuma outra função, o que o fader controla?",
-    "conceptId": "fader",
-    "answer": "O volume (level) do pattern do grupo atual",
-    "wrong": [
-      "O andamento (BPM)",
-      "O swing do pattern",
-      "A posição do som entre esquerda e direita (pan)"
-    ],
-    "explanation": "Segure [FADER] e aperte um [PAD] para escolher outra função; as opções estão impressas acima dos pads."
+    "conceptId": "fader"
   },
   {
     "id": "q-107",
-    "question": "Na página time do SOUND EDIT, qual knob escolhe se o sample é esticado por BPM, esticado por BAR ou tocado ao contrário (REV)?",
-    "comboId": "time-stretch-mode",
-    "explanation": "Gire o [X]. BPM estica o sample até o andamento do projeto (você informa o BPM do sample). BAR estica para caber no número de compassos escolhido. REV toca de trás para frente."
+    "comboId": "time-stretch-mode"
   },
   {
     "id": "q-108",
-    "question": "No modo SOUND, você quer pular os números dos sons de dez em dez, em vez de um a um. Qual combinação faz isso?",
-    "comboId": "sound-jump-tens",
-    "explanation": "Segure [SHIFT] e aperte [-] ou [+]."
+    "comboId": "sound-jump-tens"
   },
   {
     "id": "q-109",
-    "question": "Na página sound do SOUND EDIT, você quer tocar várias cópias do mesmo sample ao mesmo tempo, como num teclado. Qual modo de tocar escolher?",
-    "conceptId": "modo-de-tocar",
-    "answer": "Key: é polifônico e deixa soar várias notas do mesmo sample juntas",
-    "wrong": [
-      "Oneshot: toca o sample inteiro, mas só um por vez",
-      "Legato: toca um por vez e, ao mudar de nota, continua do ponto em que estava",
-      "Reverse: toca o sample de trás para frente"
-    ],
-    "explanation": "O knob [X] escolhe entre oneshot, key e legato."
+    "conceptId": "modo-de-tocar"
   },
   {
     "id": "q-110",
-    "question": "De fábrica, em quais números de som ficam os chimbais (hi-hats)?",
-    "conceptId": "vaga-de-sample",
-    "answer": "De 200 a 299",
-    "wrong": [
-      "De 1 a 99",
-      "De 100 a 199",
-      "De 300 a 399"
-    ],
-    "explanation": "Bumbos de 1 a 99, caixas de 100 a 199, chimbais de 200 a 299, percussão de 300 a 399, baixos de 400 a 499 e sons melódicos de 500 a 599."
+    "conceptId": "vaga-de-sample"
   }
 ]

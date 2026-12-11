@@ -1,5 +1,5 @@
-// Content types for content/*.json. All user-facing strings are Brazilian Portuguese;
-// control names stay as printed on the device. "Rich" strings may contain control
+// Content types, after src/i18n/localize.ts has joined the structure in content/*.json with the text of a
+// locale in locales/<code>.json. Control names stay as printed on the device. "Rich" strings may contain control
 // tokens in square brackets, e.g. "segure [SHIFT] e aperte [SOUND]" (see lib/chips.ts).
 
 import type { HardwareControlId } from "../vendor/loosand/tutorial-types";
@@ -152,7 +152,7 @@ export interface Mode extends Traceable {
 
 export interface Concept extends Traceable {
   id: string;
-  /** Portuguese translation, shown in parentheses after termEn. */
+  /** The term in the reader's language, shown in parentheses after termEn when it differs. */
   term: string;
   /** The English term, shown as the concept title. */
   termEn: string;

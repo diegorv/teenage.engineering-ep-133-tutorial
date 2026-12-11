@@ -1,14 +1,8 @@
 {
   "id": "baixo-e-melodia",
   "order": 3,
-  "title": "Baixo e melodia no modo KEYS",
   "level": 1,
-  "goal": "Você vai colocar um baixo no grupo B e um som melódico no grupo C, tocá-los como teclado no modo KEYS e gravar uma linha de baixo e uma melodia por cima do seu beat.",
   "minutes": 25,
-  "prerequisites": [
-    "Ter feito a lição \"Seu primeiro beat\": um projeto com um beat gravado no grupo A.",
-    "Fones de ouvido ou caixa de som ligados."
-  ],
   "sources": [
     {
       "page": "get-started",
@@ -51,10 +45,7 @@
   "steps": [
     {
       "id": "o-que-e-keys",
-      "part": "Escolher os sons",
-      "text": "Até agora, cada pad tocava um som diferente: bumbo, caixa, chimbal. No modo KEYS é diferente: um único som se espalha pelos 12 pads, cada pad numa nota, como um teclado. É assim que se toca uma linha de baixo ou uma melodia com um sample.",
       "controls": [],
-      "tip": "O guia sugere organizar os grupos assim: A para bateria, B para baixo, C para melodias e D para samples. Esta lição segue essa ideia.",
       "sources": [
         {
           "page": "play-and-record",
@@ -69,7 +60,6 @@
     },
     {
       "id": "modo-sound",
-      "text": "Aperte [SOUND]. Primeiro você vai escolher os sons do baixo e da melodia.",
       "controls": [
         {
           "control": "SOUND",
@@ -77,7 +67,6 @@
         }
       ],
       "expect": {
-        "text": "A palavra SOUND acende no visor.",
         "icons": [
           "icon.mode-sound"
         ]
@@ -96,7 +85,6 @@
     },
     {
       "id": "grupo-b",
-      "text": "Aperte o grupo [B] e depois o pad [1]. O pad 1 do grupo B vai receber o som de baixo.",
       "controls": [
         {
           "control": "GROUP_B",
@@ -121,7 +109,6 @@
     },
     {
       "id": "carregar-baixo",
-      "text": "Segure [SOUND], digite 4, 0, 0 nos pads [4] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad recebe o sample 400: os baixos ficam nos números 400 a 499.",
       "controls": [
         {
           "control": "SOUND",
@@ -136,9 +123,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O visor mostra o número do sample que está no pad."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -153,7 +138,6 @@
     },
     {
       "id": "escolher-baixo",
-      "text": "Aperte o pad [1] para ouvir o baixo. Para trocar por outro, aperte [-] ou [+] e toque o pad de novo. Pare quando achar um de que goste.",
       "controls": [
         {
           "control": "PAD_1",
@@ -167,9 +151,7 @@
           ]
         }
       ],
-      "expect": {
-        "text": "A cada toque em [-] ou [+], o número do sample no visor muda."
-      },
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -184,7 +166,6 @@
     },
     {
       "id": "grupo-c",
-      "text": "Agora o som da melodia. Aperte o grupo [C] e depois o pad [1].",
       "controls": [
         {
           "control": "GROUP_C",
@@ -209,7 +190,6 @@
     },
     {
       "id": "carregar-melodia",
-      "text": "Segure [SOUND], digite 5, 0, 0 nos pads [5] e [0] e solte [SOUND] (segundo o cheat sheet, é isso que confirma o número). O pad recebe o sample 500: os sons melódicos ficam nos números 500 a 599.",
       "controls": [
         {
           "control": "SOUND",
@@ -224,10 +204,7 @@
           "intent": "press"
         }
       ],
-      "expect": {
-        "text": "O visor mostra o número do sample que está no pad."
-      },
-      "tip": "Quer outro? Use [-] e [+], como fez com o baixo.",
+      "expect": {},
       "sources": [
         {
           "page": "modes",
@@ -242,7 +219,6 @@
     },
     {
       "id": "modo-main",
-      "text": "Aperte [MAIN] para voltar ao modo de tocar e gravar.",
       "controls": [
         {
           "control": "MAIN",
@@ -250,7 +226,6 @@
         }
       ],
       "expect": {
-        "text": "MAIN acende no visor.",
         "icons": [
           "icon.mode-main"
         ]
@@ -269,8 +244,6 @@
     },
     {
       "id": "selecionar-baixo",
-      "part": "Tocar no KEYS",
-      "text": "Aperte o grupo [B] e depois o pad [1], o do seu baixo. O modo KEYS usa o som do pad selecionado.",
       "controls": [
         {
           "control": "GROUP_B",
@@ -299,7 +272,6 @@
     },
     {
       "id": "entrar-keys",
-      "text": "Aperte [KEYS]. Os 12 pads agora tocam o seu baixo, cada um numa nota.",
       "controls": [
         {
           "control": "KEYS",
@@ -307,7 +279,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone KEYS MODE acende no visor.",
         "icons": [
           "icon.keys-mode"
         ]
@@ -330,7 +301,6 @@
     },
     {
       "id": "tocar-notas",
-      "text": "Toque os [PAD] um de cada vez e ouça: é sempre o mesmo som, cada pad numa nota diferente.",
       "controls": [
         {
           "control": "PAD_ANY",
@@ -351,7 +321,6 @@
     },
     {
       "id": "oitava",
-      "text": "Segure [KEYS] e aperte [-] ou [+] para mudar a oitava. O guia não diz qual dos dois desce e qual sobe; por convenção, [-] desce e [+] sobe (dedução nossa). Uma oitava é o mesmo conjunto de notas, mais grave ou mais agudo. Para um baixo, experimente descer.",
       "controls": [
         {
           "control": "KEYS",
@@ -366,13 +335,11 @@
         }
       ],
       "expect": {
-        "text": "No desenho do guia, o visor mostra MAIN, o ícone KEYS MODE e C 4: a nota C (dó) e, pelo que deduzimos, a oitava.",
         "icons": [
           "icon.mode-main",
           "icon.keys-mode"
         ]
       },
-      "tip": "Passando da oitava mais alta, as notas da mesma oitava se repetem, para você continuar tocando.",
       "sources": [
         {
           "page": "play-and-record",
@@ -387,7 +354,6 @@
     },
     {
       "id": "tom-e-escala",
-      "text": "Opcional: segure [KEYS] e gire [X] para mudar o tom (key), ou gire [Y] para mudar a escala, o conjunto de notas que os pads tocam. Também dá para segurar [KEYS] e apertar um [PAD] para transpor a escala (mudar a nota de partida do teclado). Se não souber o que escolher, deixe como está.",
       "controls": [
         {
           "control": "KEYS",
@@ -406,7 +372,6 @@
           "intent": "press"
         }
       ],
-      "tip": "Tom e escala ficam salvos em cada projeto. Entre as escalas há Blues (BLU), Harmonic Minor (H.MI) e Melodic Minor (M.MI).",
       "sources": [
         {
           "page": "how-to",
@@ -418,12 +383,10 @@
           "note": "Lista de mudanças do OS 2.5, parte keys mode."
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "Em get-started 7.1 e 7.2 o guia diz que a escala dos pads se muda nas configurações do sistema. Seguimos how-to 12.2 e a lista de mudanças do OS 2.5: segurar [KEYS] e girar [X] (tom) ou [Y] (escala)."
+      "provenance": "guide"
     },
     {
       "id": "praticar",
-      "text": "Aperte [PLAY]. Seu beat do grupo A toca em loop. Toque o baixo nos [PAD] por cima dele até achar uma linha simples de que goste. Para começar, tente uma nota no início de cada tempo, junto com o bumbo.",
       "controls": [
         {
           "control": "PLAY",
@@ -435,7 +398,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone de play acende e o beat toca.",
         "icons": [
           "icon.play"
         ]
@@ -455,7 +417,6 @@
     },
     {
       "id": "pausar",
-      "text": "Achou a sua linha? Aperte [PLAY] para parar.",
       "controls": [
         {
           "control": "PLAY",
@@ -472,8 +433,6 @@
     },
     {
       "id": "armar-gravacao",
-      "part": "Gravar o baixo ao vivo",
-      "text": "Aperte e solte [RECORD] para armar a gravação. O que você tocar agora entra no pattern do grupo B, separado da bateria.",
       "controls": [
         {
           "control": "RECORD",
@@ -481,7 +440,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone de gravação (bolinha vermelha) pisca no visor.",
         "icons": [
           "icon.record"
         ]
@@ -505,7 +463,6 @@
     },
     {
       "id": "contagem",
-      "text": "Aperte [PLAY]. Depois de 4 cliques de contagem, a gravação começa.",
       "controls": [
         {
           "control": "PLAY",
@@ -513,7 +470,6 @@
         }
       ],
       "expect": {
-        "text": "Acendem MAIN, a bolinha de gravação e o ícone de play, e a posição começa a andar.",
         "icons": [
           "icon.record",
           "icon.play",
@@ -535,14 +491,12 @@
     },
     {
       "id": "gravar-baixo",
-      "text": "Toque a sua linha de baixo nos [PAD].",
       "controls": [
         {
           "control": "PAD_ANY",
           "intent": "press"
         }
       ],
-      "tip": "A linha é mais longa que o pattern e você acaba tocando por cima do começo? Aumente o pattern: com o beat tocando, segure [RECORD] e aperte [+]; com tudo parado, aperte [RECORD] e depois [+]. Essa divisão entre tocando e parado é leitura nossa do guia. O visor mostra o tamanho (Ln.2 = 2 compassos).",
       "sources": [
         {
           "page": "play-and-record",
@@ -557,12 +511,10 @@
           "anchor": "9.1-live-record"
         }
       ],
-      "provenance": "guide",
-      "conflictNote": "Em get-started 7.1 (passo 6) e 7.2 (passo 12) o guia diz para segurar RECORD e apertar PLUS, sem dizer se o aparelho está parado ou tocando. Nos passos do baixo (7.1 passo 8, 7.2 passo 14), quando você está tocando por cima do pattern, é o mesmo gesto que 9.1 dá para mudar o tamanho com o pattern tocando. Seguimos play-and-record 9.1, mais específico: aperte RECORD (armar) e depois MINUS ou PLUS; segurar RECORD e apertar MINUS ou PLUS é o gesto de 9.1 para mudar o tamanho com o pattern tocando. Separar “parado” e “tocando” desse jeito é leitura nossa. O visor aparece como ln.1 no texto de 7.1, len:1 em 7.2 e Ln.1 nos desenhos de 9.1; seguimos os desenhos."
+      "provenance": "guide"
     },
     {
       "id": "parar-gravacao",
-      "text": "Aperte [PLAY]. A gravação para.",
       "controls": [
         {
           "control": "PLAY",
@@ -583,7 +535,6 @@
     },
     {
       "id": "ouvir-baixo",
-      "text": "Aperte [PLAY] e ouça a bateria com o baixo. Depois aperte [PLAY] de novo para parar.",
       "controls": [
         {
           "control": "PLAY",
@@ -591,12 +542,10 @@
         }
       ],
       "expect": {
-        "text": "O ícone de play acende e você ouve bateria e baixo juntos.",
         "icons": [
           "icon.play"
         ]
       },
-      "tip": "Uma nota saiu errada? Com o beat tocando, segure [ERASE] e o pad dela para apagá-la. O guia diz que isso vale também para notas gravadas no modo KEYS.",
       "sources": [
         {
           "page": "get-started",
@@ -620,8 +569,6 @@
     },
     {
       "id": "selecionar-melodia",
-      "part": "Melodia passo a passo",
-      "text": "Agora a melodia. Aperte o grupo [C] e depois o pad [1], onde está o som melódico.",
       "controls": [
         {
           "control": "GROUP_C",
@@ -632,7 +579,6 @@
           "intent": "press"
         }
       ],
-      "tip": "O guia não explica como sair do modo KEYS. Para saber em que estado os pads estão, olhe o visor: com o ícone KEYS MODE aceso, eles são um teclado.",
       "sources": [
         {
           "page": "get-started",
@@ -647,7 +593,6 @@
     },
     {
       "id": "keys-melodia",
-      "text": "Aperte [KEYS]. Agora os 12 pads tocam o som melódico, cada um numa nota.",
       "controls": [
         {
           "control": "KEYS",
@@ -655,7 +600,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone KEYS MODE fica aceso no visor.",
         "icons": [
           "icon.keys-mode"
         ]
@@ -678,7 +622,6 @@
     },
     {
       "id": "oitava-melodia",
-      "text": "Se quiser, segure [KEYS] e aperte [+] para mudar a oitava; por convenção [+] sobe, mas o guia não diz o sentido (dedução nossa). Uma melodia costuma ficar mais aguda que o baixo.",
       "controls": [
         {
           "control": "KEYS",
@@ -690,7 +633,6 @@
         }
       ],
       "expect": {
-        "text": "No desenho do guia, o visor mostra MAIN, o ícone KEYS MODE e C 4: a nota C (dó) e, pelo que deduzimos, a oitava.",
         "icons": [
           "icon.mode-main",
           "icon.keys-mode"
@@ -710,7 +652,6 @@
     },
     {
       "id": "ir-ao-inicio",
-      "text": "Desta vez você grava nota por nota, sem precisar tocar no tempo. Com tudo parado, segure [SHIFT] e segure [-] até o visor mostrar 1.1.1.",
       "controls": [
         {
           "control": "SHIFT",
@@ -722,8 +663,7 @@
         }
       ],
       "expect": {
-        "display": "1.1.1",
-        "text": "O visor mostra 1.1.1: compasso 1, tempo 1, passo 1."
+        "display": "1.1.1"
       },
       "sources": [
         {
@@ -739,7 +679,6 @@
     },
     {
       "id": "primeira-nota",
-      "text": "Segure [RECORD] e aperte um [PAD]. Essa nota fica gravada no passo 1.1.1.",
       "controls": [
         {
           "control": "RECORD",
@@ -764,7 +703,6 @@
     },
     {
       "id": "andar-um-tempo",
-      "text": "Aperte [+] quatro vezes, até o visor mostrar 1.2.1, o começo do 2º tempo.",
       "controls": [
         {
           "control": "PLUS",
@@ -772,10 +710,8 @@
         }
       ],
       "expect": {
-        "display": "1.2.1",
-        "text": "O visor mostra 1.2.1."
+        "display": "1.2.1"
       },
-      "tip": "Passou do ponto? Aperte [-] para voltar um passo.",
       "sources": [
         {
           "page": "get-started",
@@ -790,7 +726,6 @@
     },
     {
       "id": "mais-notas",
-      "text": "Segure [RECORD] e aperte outro [PAD]. Repita em 1.3.1 e em 1.4.1: aperte [+] quatro vezes e grave uma nota nova. Use pads diferentes para a melodia subir e descer.",
       "controls": [
         {
           "control": "RECORD",
@@ -823,7 +758,6 @@
     },
     {
       "id": "ouvir-tudo",
-      "text": "Aperte [PLAY] e ouça: bateria no grupo A, baixo no B e melodia no C, tocando juntos. Aperte [PLAY] de novo para parar.",
       "controls": [
         {
           "control": "PLAY",
@@ -831,7 +765,6 @@
         }
       ],
       "expect": {
-        "text": "O ícone de play acende e você ouve as três partes.",
         "icons": [
           "icon.play"
         ]
@@ -851,9 +784,7 @@
     },
     {
       "id": "resumo",
-      "text": "Recapitulando: você colocou um baixo no grupo B e um som melódico no grupo C pelo número do sample, tocou cada um como teclado no modo KEYS, mudou a oitava, gravou o baixo ao vivo com contagem e a melodia nota por nota. Na próxima lição, \"Samplear do microfone ou da entrada\", você aprende a gravar seus próprios sons.",
       "controls": [],
-      "tip": "O guia sugere dar commit ([SHIFT] + [MAIN]) depois de gravar cada parte, para ir montando a estrutura da música. Você aprende o commit na lição \"Scenes e song: montar uma música\". Por enquanto não dê commit: assim aquela lição começa da scene 1, como ela espera.",
       "sources": [
         {
           "page": "get-started",

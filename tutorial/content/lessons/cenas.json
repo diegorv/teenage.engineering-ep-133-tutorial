@@ -1,14 +1,8 @@
 {
   "id": "cenas",
   "order": 7,
-  "title": "Scenes e song: montar uma música",
   "level": 2,
-  "goal": "Ter duas scenes diferentes (a batida original e uma variação) tocando uma depois da outra numa song.",
   "minutes": 25,
-  "prerequisites": [
-    "Ter feito a lição sobre gravar e editar um pattern.",
-    "Estar no projeto em que você gravou uma batida no grupo A."
-  ],
   "sources": [
     { "page": "workflow", "anchor": "workflow" },
     { "page": "workflow", "anchor": "6.1-commit" },
@@ -22,47 +16,31 @@
   "steps": [
     {
       "id": "hierarquia",
-      "part": "Criar a scene 2",
-      "text": "Antes de começar, entenda como uma música se organiza no K.O. II. Um projeto tem 4 grupos (A a D) e cada grupo pode ter até 99 patterns, que são sequências de notas. Uma scene é uma combinação de patterns dos grupos tocando juntos: é uma parte da música, como a introdução ou o refrão. A song é a ordem em que as scenes tocam.",
       "controls": [],
-      "tip": "Cada projeto guarda até 99 scenes, e a song pode ter até 99 posições.",
-      "sources": [
-        { "page": "workflow", "anchor": "workflow" },
-        { "page": "modes", "anchor": "8.3.1-song-mode" }
-      ],
+      "sources": [{ "page": "workflow", "anchor": "workflow" }, { "page": "modes", "anchor": "8.3.1-song-mode" }],
       "provenance": "guide"
     },
     {
       "id": "entrar-main",
-      "text": "Aperte [MAIN]. Você está no modo MAIN, a \"página inicial\" onde se controlam scenes, patterns e a song.",
       "controls": [{ "control": "MAIN", "intent": "press" }],
-      "expect": { "text": "O rótulo MAIN acende no visor.", "icons": ["icon.mode-main"] },
-      "sources": [{ "page": "modes", "anchor": "8.3-main" }, { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch", "note": "step 4" }],
+      "expect": { "icons": ["icon.mode-main"] },
+      "sources": [
+        { "page": "modes", "anchor": "8.3-main" },
+        { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch", "note": "step 4" }
+      ],
       "provenance": "guide"
     },
     {
       "id": "ver-scene",
-      "text": "Segure [MAIN] sem apertar mais nada e olhe o visor. Enquanto você segura, o visor mostra o número da scene atual; anote esse número e solte.",
       "controls": [{ "control": "MAIN", "intent": "hold" }],
-      "expect": {
-        "text": "O visor mostra o número da scene e acende o ícone da mãozinha (dá para digitar um número). Nesta lição vamos chamar essa scene de scene 1.",
-        "icons": ["icon.mode-main", "icon.numpad-active"]
-      },
+      "expect": { "icons": ["icon.mode-main", "icon.numpad-active"] },
       "sources": [{ "page": "modes", "anchor": "8.3-main" }],
       "provenance": "guide-image"
     },
     {
       "id": "commit",
-      "text": "Segure [SHIFT] e aperte [MAIN]. Isso é o commit: a scene atual fica guardada e o K.O. II cria uma scene nova, cópia da anterior, para você continuar a partir dela.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "MAIN", "intent": "press" }
-      ],
-      "expect": {
-        "text": "Na ilustração do guia, depois do commit o visor mostra S.02, a scene nova. O som não muda: a scene 2 começa igual à scene 1.",
-        "icons": ["icon.mode-main"]
-      },
-      "tip": "Dá para dar commit com a música tocando, sem parar o som. Dê commit sempre que gostar de algo, antes de testar a próxima ideia.",
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "MAIN", "intent": "press" }],
+      "expect": { "icons": ["icon.mode-main"] },
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
         { "page": "workflow", "anchor": "6.1-commit" },
@@ -77,7 +55,6 @@
     },
     {
       "id": "por-que-pattern-novo",
-      "text": "Agora você vai criar uma variação na scene 2. O guia diz que o commit duplica a scene para você variar sem sobrescrever a parte anterior, mas não explica se os patterns também são copiados. Por isso, aqui a variação vai num pattern novo e vazio: assim a scene 1 com certeza fica como estava.",
       "controls": [],
       "sources": [
         { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" },
@@ -88,100 +65,78 @@
     },
     {
       "id": "selecionar-grupo-a",
-      "text": "Aperte [A] para selecionar o grupo A, onde está a sua bateria.",
       "controls": [{ "control": "GROUP_A", "intent": "press" }],
-      "expect": { "text": "O ícone do grupo A acende no visor.", "icons": ["icon.group-a"] },
-      "sources": [{ "page": "buttons-and-combos", "anchor": "4.1-groups" }, { "page": "screen", "anchor": "3.1-icon-map", "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): GROUP A, com a legenda \"GROUP A ACTIVE\". O desenho de 4.1 mostra o visor vazio." }],
+      "expect": { "icons": ["icon.group-a"] },
+      "sources": [
+        { "page": "buttons-and-combos", "anchor": "4.1-groups" },
+        {
+          "page": "screen",
+          "anchor": "3.1-icon-map",
+          "note": "Mapa de ícones (68b18e6515c8d9516a4fa88e): GROUP A, com a legenda \"GROUP A ACTIVE\". O desenho de 4.1 mostra o visor vazio."
+        }
+      ],
       "provenance": "guide"
     },
     {
       "id": "pattern-novo",
-      "text": "Segure [SHIFT] e aperte [A]. O grupo A passa para o próximo pattern vazio.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "GROUP_A", "intent": "press" }
-      ],
-      "expect": {
-        "text": "Na ilustração do guia o visor mostra A.02 (grupo A, pattern 02); o seu número pode ser outro. Como o pattern novo está vazio, a bateria fica em silêncio nesta scene."
-      },
-      "tip": "Para voltar a um pattern anterior do grupo, segure [A] e aperte [-].",
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "GROUP_A", "intent": "press" }],
+      "expect": {},
       "sources": [{ "page": "modes", "anchor": "8.3-main" }],
       "provenance": "guide"
     },
     {
       "id": "armar-gravacao",
-      "text": "Com o K.O. II parado (se a música estiver tocando, aperte [PLAY] para parar), aperte e solte [RECORD]. A gravação fica armada, esperando você dar o play.",
       "controls": [{ "control": "PLAY", "intent": "press" }, { "control": "RECORD", "intent": "press" }],
-      "expect": { "text": "O ícone de gravação pisca.", "icons": ["icon.record"] },
+      "expect": { "icons": ["icon.record"] },
       "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }, { "page": "functions", "anchor": "10.4-timing" }],
-      "provenance": "guide",
-      "tip": "Se você deixou o tempo livre ligado na lição anterior, esta gravação pode sair solta, sem encaixar nos passos. O guia não diz se essa escolha fica guardada. Para gravar quantizado, antes deste passo aperte [TIMING], depois [-] e então [MAIN] para sair da página TIMING. O guia não diz como sair dela; usamos o MAIN."
+      "provenance": "guide"
     },
     {
       "id": "contagem",
-      "text": "Aperte [PLAY]. Você ouve uma contagem de 4 tempos e, em seguida, a gravação começa.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
-      "expect": {
-        "text": "Depois da contagem, MAIN e os ícones de gravação e de play ficam acesos.",
-        "icons": ["icon.record", "icon.play", "icon.mode-main"]
-      },
+      "expect": { "icons": ["icon.record", "icon.play", "icon.mode-main"] },
       "sources": [
-        { "page": "play-and-record", "anchor": "9.1-live-record", "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1." },
+        {
+          "page": "play-and-record",
+          "anchor": "9.1-live-record",
+          "note": "O desenho 655686b810a83aaf4eeed116 (gravar com contagem) mostra MAIN, a bolinha de gravação, o play e 1.1.1."
+        },
         { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" }
       ],
       "provenance": "guide"
     },
     {
       "id": "tocar-variacao",
-      "text": "Toque os [PAD] para gravar uma batida diferente da scene 1, por exemplo mais cheia, como num refrão.",
       "controls": [{ "control": "PAD_ANY", "intent": "press" }],
-      "expect": { "text": "Você ouve os sons que toca, e eles ficam gravados no pattern novo." },
+      "expect": {},
       "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }],
       "provenance": "guide"
     },
     {
       "id": "parar-gravacao",
-      "text": "Aperte [PLAY] para parar a gravação e pausar a música.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
-      "expect": { "text": "A música para e o ícone de gravação apaga." },
+      "expect": {},
       "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }],
       "provenance": "guide"
     },
     {
       "id": "voltar-scene-1",
-      "part": "Trocar de scene",
-      "text": "Segure [MAIN] e aperte [-]. Você volta para a scene 1.",
-      "controls": [
-        { "control": "MAIN", "intent": "hold" },
-        { "control": "MINUS", "intent": "press" }
-      ],
-      "expect": {
-        "text": "O visor mostra o número da scene 1, o mesmo que você anotou.",
-        "icons": ["icon.numpad-active"]
-      },
+      "controls": [{ "control": "MAIN", "intent": "hold" }, { "control": "MINUS", "intent": "press" }],
+      "expect": { "icons": ["icon.numpad-active"] },
       "sources": [{ "page": "modes", "anchor": "8.3-main" }],
       "provenance": "guide"
     },
     {
       "id": "ouvir-scene-1",
-      "text": "Aperte [PLAY]. Você deve ouvir a batida original da scene 1, sem a variação.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
-      "expect": { "text": "O ícone de play acende e a batida original toca em loop.", "icons": ["icon.play"] },
-      "sources": [
-        { "page": "modes", "anchor": "8.3-main" },
-        { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" }
-      ],
+      "expect": { "icons": ["icon.play"] },
+      "sources": [{ "page": "modes", "anchor": "8.3-main" }, { "page": "get-started", "anchor": "7.1-make-a-beat-from-scratch" }],
       "provenance": "inferred"
     },
     {
       "id": "trocar-scene-tocando",
-      "text": "Com a música tocando, segure [MAIN] e aperte [+]. A música passa para a scene 2, com a batida nova.",
-      "controls": [
-        { "control": "MAIN", "intent": "hold" },
-        { "control": "PLUS", "intent": "press" }
-      ],
-      "expect": { "text": "Você ouve a variação que acabou de gravar." },
-      "tip": "Por padrão a troca de scene é imediata. Nas configurações do sistema (códigos 410, 411 e 412) você pode fazer a troca esperar o fim do compasso ou do pattern.",
+      "controls": [{ "control": "MAIN", "intent": "hold" }, { "control": "PLUS", "intent": "press" }],
+      "expect": {},
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
         { "page": "system", "anchor": "12-how-to", "note": "tabela de configurações, códigos 410-412" }
@@ -190,39 +145,29 @@
     },
     {
       "id": "pular-por-numero",
-      "text": "Segure [MAIN], digite nos pads [0-9] o número da scene 1 que você anotou (um toque rápido em cada pad) e solte [MAIN]. A música pula direto para a scene 1.",
-      "controls": [
-        { "control": "MAIN", "intent": "hold" },
-        { "control": "PAD_DIGIT", "intent": "press" }
-      ],
-      "expect": { "text": "Você volta a ouvir a batida original." },
-      "tip": "Para scenes acima de 9, digite os dois algarismos; por exemplo, 1 e 2 para a scene 12.",
-      "warning": "Não segure o pad. Segundo o cheat sheet, segurar [MAIN] e um pad de 1 a 9 por cerca de 1 segundo troca de projeto.",
+      "controls": [{ "control": "MAIN", "intent": "hold" }, { "control": "PAD_DIGIT", "intent": "press" }],
+      "expect": {},
       "sources": [
         { "page": "modes", "anchor": "8.3-main" },
-        { "page": "whats-new", "anchor": null, "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5." }
+        {
+          "page": "whats-new",
+          "anchor": null,
+          "note": "Notas do OS 2.0.2; o primeiro id 2.0.2 da página abre as notas do 2.0.5."
+        }
       ],
-      "provenance": "cheatsheet",
-      "conflictNote": "Em modes 8.3 o guia diz que segurar MAIN e digitar o número troca de scene, e também que segurar MAIN e apertar os pads 1 a 9 troca de projeto, sem explicar a diferença. A diferença (toque rápido = scene; segurar cerca de 1 segundo = projeto) vem do cheat sheet."
+      "provenance": "cheatsheet"
     },
     {
       "id": "parar",
-      "text": "Aperte [PLAY] para parar a música.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
-      "expect": { "text": "A música para." },
+      "expect": {},
       "sources": [{ "page": "play-and-record", "anchor": "9.1-live-record" }],
       "provenance": "guide"
     },
     {
       "id": "abrir-song",
-      "part": "Montar a song",
-      "text": "Segure [MAIN] e aperte [ENTER], o pad do canto de baixo à direita. Você entra no editor da song, a lista que diz qual scene toca em cada posição.",
-      "controls": [
-        { "control": "MAIN", "intent": "hold" },
-        { "control": "PAD_ENTER", "intent": "press" }
-      ],
-      "expect": { "display": "L.01", "text": "O visor mostra a posição atual da song: L.01 é a posição 1." },
-      "tip": "Na primeira vez que você monta uma song, a lista tem só uma scene.",
+      "controls": [{ "control": "MAIN", "intent": "hold" }, { "control": "PAD_ENTER", "intent": "press" }],
+      "expect": { "display": "L.01" },
       "sources": [
         { "page": "modes", "anchor": "8.3.1-song-mode", "note": "O desenho 6b0d964b50c9b805615e2e08 mostra L.01." },
         { "page": "workflow", "anchor": "6.2-song-mode" },
@@ -232,58 +177,41 @@
     },
     {
       "id": "posicao-1",
-      "text": "Segure [SHIFT] e aperte [-] ou [+] até a posição 1 tocar a scene 1.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "MINUS", "intent": "press", "or": ["PLUS"] }
-      ],
-      "tip": "O guia não mostra o que o visor exibe nesse ajuste. Se ficar em dúvida, siga em frente e confira ouvindo quando tocar a song.",
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "MINUS", "intent": "press", "or": ["PLUS"] }],
       "sources": [{ "page": "modes", "anchor": "8.3.1-song-mode" }],
       "provenance": "guide"
     },
     {
       "id": "adicionar-posicao",
-      "text": "Segure [SHIFT] e aperte [A]. Uma nova posição entra na lista da song.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "GROUP_A", "intent": "press" }
-      ],
-      "expect": { "text": "A song passa a ter mais uma posição." },
-      "tip": "Fora do editor da song, esse mesmo atalho cria um pattern novo, como você fez antes.",
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "GROUP_A", "intent": "press" }],
+      "expect": {},
       "sources": [{ "page": "modes", "anchor": "8.3.1-song-mode" }],
       "provenance": "guide"
     },
     {
       "id": "ir-posicao-2",
-      "text": "Aperte [+] para ir para a próxima posição da song, a posição 2.",
       "controls": [{ "control": "PLUS", "intent": "press" }],
-      "expect": { "text": "O visor mostra a nova posição da song. O desenho do guia chama a posição 2 de L.02." },
-      "tip": "No editor da song, [-] volta uma posição.",
-      "sources": [{ "page": "modes", "anchor": "8.3.1-song-mode" }, { "page": "workflow", "anchor": "6.2-song-mode", "note": "O diagrama 67f6576fa83b625d845c6643 nomeia a posição 2 como SONG POS 2 (L.02). É um diagrama, não um visor desenhado." }],
+      "expect": {},
+      "sources": [
+        { "page": "modes", "anchor": "8.3.1-song-mode" },
+        {
+          "page": "workflow",
+          "anchor": "6.2-song-mode",
+          "note": "O diagrama 67f6576fa83b625d845c6643 nomeia a posição 2 como SONG POS 2 (L.02). É um diagrama, não um visor desenhado."
+        }
+      ],
       "provenance": "guide"
     },
     {
       "id": "posicao-2",
-      "text": "Segure [SHIFT] e aperte [+] ou [-] até a posição 2 tocar a scene 2.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "PLUS", "intent": "press", "or": ["MINUS"] }
-      ],
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "PLUS", "intent": "press", "or": ["MINUS"] }],
       "sources": [{ "page": "modes", "anchor": "8.3.1-song-mode" }],
       "provenance": "guide"
     },
     {
       "id": "tocar-song",
-      "text": "Segure [SHIFT] e aperte [PLAY]. A song toca do começo: primeiro a scene 1, depois a scene 2.",
-      "controls": [
-        { "control": "SHIFT", "intent": "hold" },
-        { "control": "PLAY", "intent": "press" }
-      ],
-      "expect": {
-        "text": "Cada posição dura o mesmo que o pattern mais longo da sua scene. No fim da lista a song para sozinha.",
-        "icons": ["icon.play"]
-      },
-      "tip": "Apertar só [PLAY] toca a partir da posição selecionada. Para a song repetir sem parar, ligue o loop da song nas configurações do sistema (código 421).",
+      "controls": [{ "control": "SHIFT", "intent": "hold" }, { "control": "PLAY", "intent": "press" }],
+      "expect": { "icons": ["icon.play"] },
       "sources": [
         { "page": "modes", "anchor": "8.3.1-song-mode" },
         { "page": "workflow", "anchor": "6.2-song-mode" },
@@ -294,78 +222,54 @@
     },
     {
       "id": "parar-song",
-      "text": "Se a song ainda estiver tocando, aperte [PLAY] para parar. Ela volta para a posição de onde começou.",
       "controls": [{ "control": "PLAY", "intent": "press" }],
-      "expect": { "text": "A música para." },
+      "expect": {},
       "sources": [{ "page": "whats-new", "anchor": "2.0.1" }],
       "provenance": "guide"
     },
     {
       "id": "sair-song",
-      "text": "Aperte [MAIN] para sair do editor da song e voltar ao modo MAIN.",
       "controls": [{ "control": "MAIN", "intent": "press" }],
-      "expect": { "text": "Você continua na scene que estava ativa.", "icons": ["icon.mode-main"] },
-      "tip": "O guia não diz como sair do editor da song; voltar com [MAIN] é a nossa dedução.",
-      "sources": [
-        { "page": "whats-new", "anchor": "2.0.1" },
-        { "page": "modes", "anchor": "8.3-main" }
-      ],
+      "expect": { "icons": ["icon.mode-main"] },
+      "sources": [{ "page": "whats-new", "anchor": "2.0.1" }, { "page": "modes", "anchor": "8.3-main" }],
       "provenance": "inferred"
     },
     {
       "id": "abrir-compasso",
-      "part": "Compasso e apagar",
-      "text": "Aperte [MAIN] e [TEMPO] juntos. Aqui você vê a fórmula de compasso da scene atual, ou seja, quantos tempos cabem em cada compasso.",
-      "controls": [
-        { "control": "MAIN", "intent": "press" },
-        { "control": "TEMPO", "intent": "press", "together": true }
-      ],
-      "expect": { "text": "O visor mostra a fórmula de compasso; na ilustração do guia, 4 e 4 (4/4)." },
-      "tip": "No desenho do guia, MAIN e TEMPO aparecem ligados por um +, que o guia chama de combinação (apertar os dois juntos), sem o ícone de segurar.",
+      "controls": [{ "control": "MAIN", "intent": "press" }, { "control": "TEMPO", "intent": "press", "together": true }],
+      "expect": {},
       "sources": [{ "page": "modes", "anchor": "8.4.1-time-signature" }],
       "provenance": "guide"
     },
     {
       "id": "girar-compasso",
-      "text": "Se quiser mudar, gire [X] e [Y]. Para manter como está, não gire nada.",
-      "controls": [
-        { "control": "KNOB_X", "intent": "turn" },
-        { "control": "KNOB_Y", "intent": "turn" }
-      ],
-      "expect": { "text": "Os números da fórmula de compasso mudam no visor." },
-      "tip": "A mudança vale só para a scene atual: dá para ter uma parte da música em 3/4 e outra em 4/4.",
+      "controls": [{ "control": "KNOB_X", "intent": "turn" }, { "control": "KNOB_Y", "intent": "turn" }],
+      "expect": {},
       "sources": [{ "page": "modes", "anchor": "8.4.1-time-signature" }],
       "provenance": "guide"
     },
     {
       "id": "voltar-main",
-      "text": "Aperte [MAIN] para voltar ao modo MAIN.",
       "controls": [{ "control": "MAIN", "intent": "press" }],
-      "expect": { "text": "O rótulo MAIN acende no visor.", "icons": ["icon.mode-main"] },
-      "tip": "O guia não diz como sair da página da fórmula de compasso; voltar com [MAIN] é a nossa dedução.",
-      "sources": [{ "page": "modes", "anchor": "8.3-main", "note": "O guia não diz como sair da página da fórmula de compasso; usamos o MAIN, a 'tela inicial'." }],
+      "expect": { "icons": ["icon.mode-main"] },
+      "sources": [
+        {
+          "page": "modes",
+          "anchor": "8.3-main",
+          "note": "O guia não diz como sair da página da fórmula de compasso; usamos o MAIN, a 'tela inicial'."
+        }
+      ],
       "provenance": "inferred"
     },
     {
       "id": "apagar-scene",
-      "text": "Não faça agora, só saiba: para apagar a scene atual, segure [ERASE] e [MAIN] juntos por 2 segundos.",
-      "controls": [
-        { "control": "ERASE", "intent": "hold" },
-        { "control": "MAIN", "intent": "hold" }
-      ],
-      "expect": {
-        "text": "Se a scene estiver vazia e fora da song, ela é apagada e DEL pisca no visor. Senão, o conteúdo dela é limpo e aparece CLR."
-      },
-      "warning": "Use só numa scene que você não quer mais: o conteúdo dela é limpo.",
-      "sources": [
-        { "page": "play-and-record", "anchor": "9.6-erase-undo" },
-        { "page": "whats-new", "anchor": "2.0.1" }
-      ],
+      "controls": [{ "control": "ERASE", "intent": "hold" }, { "control": "MAIN", "intent": "hold" }],
+      "expect": {},
+      "sources": [{ "page": "play-and-record", "anchor": "9.6-erase-undo" }, { "page": "whats-new", "anchor": "2.0.1" }],
       "provenance": "guide"
     },
     {
       "id": "resumo",
-      "text": "Pronto! Você aprendeu que uma scene combina patterns dos grupos, que o commit guarda a scene e cria uma cópia para variar, a criar um pattern novo, a trocar de scene segurando MAIN com − e + ou pelo número, e a montar e tocar uma song. Na próxima lição, \"Efeitos e punch-in FX\", você vai dar vida à sua música com efeitos.",
       "controls": [],
       "sources": [
         { "page": "workflow", "anchor": "workflow" },

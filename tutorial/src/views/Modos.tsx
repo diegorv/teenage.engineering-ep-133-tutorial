@@ -1,22 +1,22 @@
 import { useEffect } from "react";
+import { format } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { itemKeys } from "../lib/modes";
-import { Card, Keys, Rich, Trace } from "../ui/bits";
+import { Card, Keys, Msg, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { ComboRow } from "./Explorar";
 
 export function Modos({ focus }: { focus?: string }) {
-  const { content, reg, setPanel, hover } = useApp();
+  const { content, ui, reg, setPanel, hover } = useApp();
   const mode = content.modes.find((m) => m.id === focus) ?? content.modes[0];
 
-  useEffect(() => setPanel({ highlights: mode ? highlightsFor(mode.enter, reg) : [] }), [mode, reg, setPanel]);
+  useEffect(() => setPanel({ highlights: highlightsFor(mode.enter, reg, ui.badges) }), [mode, reg, ui, setPanel]);
 
-  if (!mode) return <Card>Nenhum modo cadastrado.</Card>;
   const combo = (id: string) => content.combos.find((c) => c.id === id);
 
   return (
     <div className="grid gap-4 xl:grid-cols-[220px_1fr]">
-      <nav aria-label="Modos" className="xl:sticky xl:top-20 xl:self-start">
+      <nav aria-label={ui.modes.nav} className="xl:sticky xl:top-20 xl:self-start">
         <ul className="space-y-1 rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
           {content.modes.map((m) => (
             <li key={m.id}>
@@ -37,7 +37,7 @@ export function Modos({ focus }: { focus?: string }) {
           <h2 className="text-2xl font-semibold">{mode.name}</h2>
           {mode.enter.length > 0 && (
             <p className="mt-2 text-sm">
-              Para entrar: <Keys keys={mode.enter} />
+              <Msg text={ui.modes.enter} vars={{ keys: <Keys keys={mode.enter} /> }} />
             </p>
           )}
           <p className="mt-2 leading-relaxed">
@@ -47,7 +47,7 @@ export function Modos({ focus }: { focus?: string }) {
         </Card>
         {mode.quickMap && (
           <Card>
-            <h3 className="font-semibold">Mapa rápido</h3>
+            <h3 className="font-semibold">{ui.modes.quickMap}</h3>
             <table className="mt-2 w-full text-sm">
               <tbody>
                 {mode.quickMap.map((r) => (
@@ -86,9 +86,9 @@ export function Modos({ focus }: { focus?: string }) {
             </p>
             {it.screen && (
               <div className="mt-2 rounded-md bg-te-ink p-3 text-sm text-white">
-                <p className="text-xs uppercase tracking-wider text-white/50">No visor</p>
+                <p className="text-xs uppercase tracking-wider text-white/50">{ui.modes.onDisplay}</p>
                 {it.screen.display && (
-                  <p className="my-1 font-[TenSegTeen] text-3xl tracking-wider" aria-label={`visor: ${it.screen.display}`}>
+                  <p className="my-1 font-[TenSegTeen] text-3xl tracking-wider" aria-label={format(ui.common.displayAria, { text: it.screen.display })}>
                     {it.screen.display}
                   </p>
                 )}
@@ -97,7 +97,9 @@ export function Modos({ focus }: { focus?: string }) {
                 </p>
                 {(it.screen.icons ?? []).length > 0 && (
                   <p className="mt-1 text-xs text-white/70">
-                    Ícones acesos: {it.screen.icons!.map((id) => content.screen.find((x) => x.id === id)?.name ?? id).join(", ")}
+                    {format(ui.common.litIcons, {
+                      icons: it.screen.icons!.map((id) => content.screen.find((x) => x.id === id)?.name ?? id).join(", "),
+                    })}
                   </p>
                 )}
               </div>

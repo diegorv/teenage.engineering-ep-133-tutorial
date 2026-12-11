@@ -1,11 +1,24 @@
 # Writing tutorial content
 
-The tutorial's content lives in `content/`, separate from the UI: `controls.json`, `modes.json`,
-`concepts.json`, `screen.json`, `system.json`, `quiz.json`, `scenarios.json` (the "Cenários básicos" cards), one file per lesson in `lessons/`,
-combo lists in `combos/*.json` (concatenated) and `coverage-exceptions/*.json` (inventory combo
-ids deliberately not covered, each mapped to a one-line reason). Types are in
-`src/content/schema.ts`; read them first. `npx vitest run tests/content.test.ts` checks
-everything (anchors, tokens, references, coverage).
+The tutorial's content is split in two:
+
+- `content/` holds the structure, the same in every language: ids, keys, sources, provenance and the links
+  between items. Files: `controls.json`, `modes.json`, `concepts.json`, `screen.json`, `system.json`, `quiz.json`,
+  `scenarios.json` (the "Cenários básicos" cards), `situations.json`, one file per lesson in `lessons/`, combo lists
+  in `combos/*.json` (concatenated) and `coverage-exceptions/*.json` (inventory combo ids deliberately not covered,
+  each mapped to a one-line reason). Source `note`s are maintainer notes and stay here, in Portuguese.
+- `locales/<code>.json` holds every string a reader sees, one file per language (`pt-BR`, `en`, `es`, `ja`):
+  `ui` for the app's own strings and `content` for the text of the items in `content/`. pt-BR is the source
+  language; the others are translations of it.
+
+The `content` section mirrors `content/`, except that a list of items with an `id` (or a `code`, for system
+settings) becomes an object keyed by that id; other lists, such as a control's `functions` or a scenario's `steps`,
+stay lists and match by position. `src/i18n/localize.ts` joins the two at runtime. Types are in
+`src/content/schema.ts`; read them first. `npx vitest run tests/content.test.ts tests/locales.test.ts` checks
+everything (anchors, tokens, references, coverage, and that every language has the same keys and controls as pt-BR).
+
+To add or change an item, edit its structure in `content/` and its text in `locales/pt-BR.json`, then the same
+keys in every other locale file.
 
 ## Sources
 
@@ -35,19 +48,19 @@ everything (anchors, tokens, references, coverage).
     such as button names and screen messages, but not in the guide. Quote the app's strings as they appear and still
     cite the closest guide section (usually `functions#10.2-sample-tool`, `apps` or `power-on#update-device`).
 - `conflictNote`: required when the guide contradicts itself. Follow the newer or more
-  specific passage (whats-new or how-to over get-started), and write in Portuguese what the
-  other passage says, e.g. `"Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema."`
+  specific passage (whats-new or how-to over get-started), and write what the other passage says,
+  e.g. `"Em get-started 7.1 o guia diz para mudar a escala nas configurações do sistema."`
 - Never invent behavior. If the guide doesn't say it, leave it out or mark it `inferred`.
 
 ## Language
 
-- All user-facing text is Brazilian Portuguese, written for someone who has never used a sampler: short sentences, one idea each, explaining jargon on first use.
+- Write pt-BR first, for someone who has never used a sampler: short sentences, one idea each, explaining jargon on first use.
 - Control and screen names stay exactly as printed on the device: SHIFT, MAIN, COMMIT, ENTER, FX, the screen strings such as `DEL` or `FMT`, and so on.
 - Display strings have one case each, because the 14-segment display does not distinguish case:
   - messages and readouts are written as the guide's drawings show them, which is in capitals (`LOK`, `FMT`, `DEL`, `RSP`),
     even where the guide text writes them in lowercase (`lok`, `rsp`);
   - system menu paths are written in lowercase, as the guide text writes them (`syn`, `mid`, `seq`, `pad`, `vel`).
-- Glossary (keep it consistent): pad, pads; grupo A–D; knob X / knob Y; fader; visor; projeto;
+- pt-BR glossary (keep it consistent): pad, pads; grupo A–D; knob X / knob Y; fader; visor; projeto;
   pattern (m.); scene (f.); song; commit / "dar commit"; compasso; passo (step); andamento (BPM);
   metrônomo; velocity (força da nota); som (sound); sample (m.), samplear; vaga (slot); fonte/entrada; chop/fatiar, fatia;
   resample; modo KEYS; tom (key); escala; quantizado / tempo livre; swing; punch-in FX;
@@ -87,3 +100,34 @@ everything (anchors, tokens, references, coverage).
 - **Cheat-sheet-only combos:** prefix the id with `cs-`.
 - **Screen items:** keep the inventory id from `research/inventory/concepts-screen-system.json`, e.g. `icon.battery`.
 - Everything else uses kebab-case ids.
+
+## Translations
+
+- Each translation keeps the meaning exact: no added, dropped or softened facts, numbers, warnings or hedges.
+- Copy every `[TOKEN]` exactly and keep every token of the pt-BR string; never add one. `tests/locales.test.ts` fails otherwise.
+- Control names, display strings, system menu paths, guide page ids and section numbers stay as in pt-BR.
+- UI strings may hold `{placeholders}`; keep each one.
+- `concepts.<id>.term` is the term in the reader's language, shown in parentheses after the English `termEn`;
+  in `en` it is the English term itself, and the app then shows it once.
+- Register: `en` plain US English; `es` neutral Spanish with **tú**; `ja` です・ます, full-width punctuation,
+  tokens and device names in half-width Latin.
+
+| pt-BR | en | es | ja |
+|---|---|---|---|
+| pad, pads | pad, pads | pad, pads | パッド |
+| grupo A–D | group A–D | grupo A–D | グループA〜D |
+| knob X / knob Y | knob X / knob Y | knob X / knob Y | ノブX／ノブY |
+| visor | display | pantalla | ディスプレイ |
+| projeto | project | proyecto | プロジェクト |
+| pattern / scene / song | pattern / scene / song | pattern / scene / song | パターン／シーン／ソング |
+| commit / dar commit | commit | commit / hacer commit | コミット |
+| compasso / passo | bar / step | compás / paso | 小節／ステップ |
+| andamento (BPM) | tempo (BPM) | tempo (BPM) | テンポ（BPM） |
+| velocity (força da nota) | velocity | velocity (fuerza de la nota) | ベロシティ |
+| som / sample / samplear | sound / sample / to sample | sonido / sample / samplear | サウンド／サンプル／サンプリングする |
+| vaga (slot) | slot | ranura (slot) | スロット |
+| chop / fatiar, fatia | chop / slice | chop / trocear, trozo | チョップ／スライス |
+| tom (key) / escala | key / scale | tonalidad / escala | キー／スケール |
+| quantizado / tempo livre | quantized / free timing | cuantizado / tiempo libre | クオンタイズ／フリータイミング |
+| aperte / segure / solte / gire | press / hold / release / turn | pulsa / mantén pulsado / suelta / gira | 押す／押したままにする／離す／回す |
+| pisca / acende | blinks / lights up | parpadea / se enciende | 点滅する／点灯する |

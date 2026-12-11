@@ -1,6 +1,6 @@
 # K.O. II guided tutorial
 
-A guided tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O. II
+A guided tutorial in Brazilian Portuguese, English, Spanish and Japanese for the Teenage Engineering EP-133 K.O. II
 (guide OS 2.6), built as a single HTML file that also opens offline. It does not talk to the
 device: the drawn panel only shows where things are and what they do.
 
@@ -18,11 +18,17 @@ open dist/index.html
 
 During development, run `npm run dev`.
 
+## Languages
+
+The tutorial opens in the reader's browser language when it has it (pt-BR for any Portuguese, `en`, `es`, `ja`),
+and in English otherwise. The selector in the header changes it; the choice is saved in the browser.
+Every language is built into the same single file.
+
 ## Check
 
 ```sh
-npm test               # logic + content integrity (anchors, tokens, references, guide coverage)
-npm run build && npm run check   # headless Chromium on file://: every view, lesson and step
+npm test               # logic + content integrity (anchors, tokens, references, guide coverage, translations)
+npm run build && npm run check   # headless Chromium on file://: every view, lesson and step, in every language
 ```
 
 `npm run check` fails if any of these happens:
@@ -31,13 +37,17 @@ npm run build && npm run check   # headless Chromium on file://: every view, les
 - a page error;
 - a broken image;
 - a missing font;
-- any network request.
+- any network request;
+- a language not detected from the browser, or a `{placeholder}` left on the page.
 
-It writes screenshots to `.screenshots/`.
+It writes screenshots to `.screenshots/<language>/`.
 
 ## Layout
 
-- `content/`: all text, as JSON. See `CONTENT.md` for the rules and `src/content/schema.ts` for the types.
+- `content/`: the structure of the content (ids, keys, sources), the same in every language.
+- `locales/`: one file per language with every string a reader sees: the app's (`ui`) and the content's (`content`).
+  See `CONTENT.md` for the rules and `src/content/schema.ts` for the types.
+- `src/i18n/`: the list of languages and browser detection, the locale files, and the join of structure and text.
 - `src/lib/`: pure logic, tested in `tests/`. It covers:
   - the control registry and its aliases;
   - turning `[TOKENS]` in text into chips;

@@ -1,29 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 import iconMap from "../assets/icon-map.svg";
 import { SCREEN_FAMILIES, type PanelId, type ScreenItem, type Situation } from "../content/schema";
+import { format } from "../i18n/messages";
 import { fold } from "../lib/combos";
 import { itemAtPath } from "../lib/screen";
-import { Card, Chip, Rich, SearchBox, Trace } from "../ui/bits";
+import { Card, Chip, Msg, Rich, SearchBox, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 
-const KINDS: { kind: ScreenItem["kind"]; title: string; intro: string }[] = [
-  { kind: "icon", title: "Ícones", intro: "O visor tem 66 ícones. Passe o mouse para ver onde fica cada um ou clique num botão do painel para ver os ícones dele." },
-  { kind: "readout", title: "Leituras", intro: "As áreas do visor que mostram números e níveis." },
-  { kind: "message", title: "Mensagens", intro: "Textos que aparecem nos três caracteres do visor." },
-];
-
-const FAMILY_TITLE: Record<(typeof SCREEN_FAMILIES)[number], string> = {
-  modos: "Modos",
-  grupos: "Grupos",
-  sequenciador: "Sequenciador e gravação",
-  som: "Som e sample",
-  niveis: "Fader e níveis",
-  efeitos: "Efeitos",
-  conexoes: "Conexões e energia",
-};
+const KINDS: ScreenItem["kind"][] = ["icon", "readout", "message"];
 
 export function Visor() {
-  const { content, setPanel, setPanelClick } = useApp();
+  const { content, ui, setPanel, setPanelClick } = useApp();
   const [q, setQ] = useState("");
   const [active, setActive] = useState<ScreenItem[]>([]);
   // A click on the panel: which control, and a counter so clicking it again scrolls again.
@@ -47,7 +34,7 @@ export function Visor() {
         ? [{ id: pick.control, intent: "verified" }]
         : active.length || sit
           ? []
-          : [{ id: "SCREEN", intent: "press", label: "VISOR" }],
+          : [{ id: "SCREEN", intent: "press", label: ui.badges.screen }],
       litPaths: sit ? sitPaths(sit) : active.flatMap((s) => s.paths ?? []),
       segmentText: sit ? (sit.screen.display ?? "") : active.length === 1 && active[0].kind === "message" ? active[0].name : "",
       onScreenPathClick: (pathId) => {
@@ -61,7 +48,7 @@ export function Visor() {
         return true;
       },
     });
-  }, [active, pick, sit, content, setPanel]);
+  }, [active, pick, sit, content, ui, setPanel]);
   useEffect(() => {
     setPanelClick((control) => {
       setQ("");
@@ -116,30 +103,23 @@ export function Visor() {
   return (
     <div className="space-y-4">
       <Card>
-        <h2 className="text-xl font-semibold">Visor</h2>
-        <p className="mt-1 text-sm text-te-ink/70">
-          O que significa cada ícone, leitura e mensagem do visor.
-        </p>
+        <h2 className="text-xl font-semibold">{ui.display.title}</h2>
+        <p className="mt-1 text-sm text-te-ink/70">{ui.display.intro}</p>
         <div className="mt-3">
-          <SearchBox value={q} onChange={setQ} placeholder="Buscar (ex.: BAT, metrônomo, FMT)…" />
+          <SearchBox value={q} onChange={setQ} placeholder={ui.display.search} />
         </div>
         {pick && (
           <p className="mt-2 text-sm" role="status">
-            {active.length ? (
-              <>
-                <Chip control={pick.control} />: {active.map((s) => s.name).join(", ")}.
-              </>
-            ) : (
-              <>
-                Nenhum ícone do visor é ligado a <Chip control={pick.control} />.
-              </>
-            )}
+            <Msg
+              text={active.length ? ui.display.picked : ui.display.pickedNone}
+              vars={{ control: <Chip control={pick.control} />, items: active.map((s) => s.name).join(", ") }}
+            />
           </p>
         )}
       </Card>
       <Card>
-        <h3 className="font-semibold">O visor em cada situação</h3>
-        <p className="mt-1 text-sm text-te-ink/70">Escolha uma situação para ver no desenho o que o visor mostra.</p>
+        <h3 className="font-semibold">{ui.display.situations}</h3>
+        <p className="mt-1 text-sm text-te-ink/70">{ui.display.situationsIntro}</p>
         <div className="mt-2 flex flex-wrap gap-1.5">
           {content.situations.map((x) => (
             <button
@@ -160,7 +140,7 @@ export function Visor() {
         {sit && (
           <div className="mt-3 rounded-md bg-te-ink p-3 text-sm text-white" role="status">
             {sit.screen.display && (
-              <p className="mb-1 font-[TenSegTeen] text-3xl tracking-wider" aria-label={`visor: ${sit.screen.display}`}>
+              <p className="mb-1 font-[TenSegTeen] text-3xl tracking-wider" aria-label={format(ui.common.displayAria, { text: sit.screen.display })}>
                 {sit.screen.display}
               </p>
             )}
@@ -169,22 +149,24 @@ export function Visor() {
             </p>
             {(sit.screen.icons ?? []).length > 0 && (
               <p className="mt-1 text-xs text-white/70">
-                Ícones acesos: {sit.screen.icons!.map((id) => content.screen.find((s) => s.id === id)?.name ?? id).join(", ")}
+                {format(ui.common.litIcons, {
+                  icons: sit.screen.icons!.map((id) => content.screen.find((s) => s.id === id)?.name ?? id).join(", "),
+                })}
               </p>
             )}
             <Trace item={sit} className="mt-2" />
           </div>
         )}
       </Card>
-      {KINDS.map(({ kind, title, intro }) => {
+      {KINDS.map((kind) => {
         const items = content.screen.filter((s) => s.kind === kind && match(s));
         if (!items.length) return null;
         return (
           <section key={kind} className="space-y-2">
             <h3 className="text-lg font-semibold">
-              {title} <span className="text-sm font-normal text-te-ink/50">({items.length})</span>
+              {ui.display.kinds[kind]} <span className="text-sm font-normal text-te-ink/50">({items.length})</span>
             </h3>
-            <p className="text-sm text-te-ink/70">{intro}</p>
+            <p className="text-sm text-te-ink/70">{ui.display.kinds[`${kind}Intro`]}</p>
             {kind === "icon" ? (
               SCREEN_FAMILIES.map((f) => {
                 const inFamily = items.filter((s) => s.family === f);
@@ -192,7 +174,7 @@ export function Visor() {
                 return (
                   <div key={f} className="space-y-2 pt-2">
                     <h4 className="text-sm font-semibold uppercase tracking-wider text-te-ink/60">
-                      {FAMILY_TITLE[f]} <span className="font-normal">({inFamily.length})</span>
+                      {ui.display.families[f]} <span className="font-normal">({inFamily.length})</span>
                     </h4>
                     <ul className="grid gap-2 md:grid-cols-2">{inFamily.map(item)}</ul>
                   </div>

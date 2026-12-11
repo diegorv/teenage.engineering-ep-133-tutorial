@@ -1,6 +1,6 @@
 # EP-133 K.O. II tutorial
 
-A guided tutorial in Brazilian Portuguese for the Teenage Engineering EP-133 K.O. II, built from the
+A guided tutorial in Brazilian Portuguese, English, Spanish and Japanese for the Teenage Engineering EP-133 K.O. II, built from the
 official guide (OS 2.6). It is an unofficial fan project, not affiliated with Teenage Engineering.
 
 It is served at https://ep-133-tutorial.koko.legal.

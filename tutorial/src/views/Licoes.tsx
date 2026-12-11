@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Lesson, PanelId } from "../content/schema";
+import { format } from "../i18n/messages";
 import { highlightsFor } from "../lib/highlight";
 import { clickStep, lessonParts, type StepClick } from "../lib/lesson";
 import { completeLesson, setStep, type Progress } from "../lib/progress";
-import { Card, Chip, Rich, Trace } from "../ui/bits";
+import { Card, Chip, Msg, Rich, Trace } from "../ui/bits";
 import { useApp } from "../ui/context";
 import { Cenarios } from "./Cenarios";
 import type { ControlHighlight } from "../vendor/loosand/tutorial-types";
@@ -15,19 +16,15 @@ interface Props {
 }
 
 export function Licoes({ lessonId, progress, setProgress }: Props) {
-  const { content } = useApp();
+  const { content, ui } = useApp();
   const lesson = content.lessons.find((l) => l.id === lessonId);
   if (lesson) return <LessonView key={lesson.id} lesson={lesson} progress={progress} setProgress={setProgress} />;
 
   return (
     <div className="space-y-3">
       <Card>
-        <h2 className="text-xl font-semibold">Lições</h2>
-        <p className="mt-1 text-sm text-te-ink/70">
-          Siga com o K.O. II nas mãos. Cada passo acende no painel os controles que você deve usar e diz o que deve
-          aparecer no visor. Seu progresso fica salvo neste navegador. Mais abaixo, os cenários básicos respondem
-          dúvidas do dia a dia, como desfazer um erro ou começar do zero.
-        </p>
+        <h2 className="text-xl font-semibold">{ui.lessons.title}</h2>
+        <p className="mt-1 text-sm text-te-ink/70">{ui.lessons.intro}</p>
       </Card>
       <ol className="space-y-2">
         {content.lessons.map((l) => {
@@ -41,14 +38,18 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
                     {l.order}. {l.title}
                   </h3>
                   <span className={`shrink-0 rounded px-2 py-0.5 text-xs ${done ? "bg-good text-white" : "bg-te-ink/10"}`}>
-                    {done ? "concluída" : at !== undefined ? `passo ${at + 1} de ${l.steps.length}` : `${l.steps.length} passos`}
+                    {done
+                      ? ui.lessons.done
+                      : at !== undefined
+                        ? format(ui.lessons.atStep, { n: at + 1, total: l.steps.length })
+                        : format(ui.lessons.steps, { count: l.steps.length })}
                   </span>
                 </div>
                 <p className="mt-1 text-sm text-te-ink/70">
                   <Rich text={l.goal} />
                 </p>
                 <p className="mt-1 text-xs text-te-ink/50">
-                  nível {l.level} · ~{l.minutes} min
+                  {format(ui.lessons.meta, { level: l.level, minutes: l.minutes })}
                 </p>
               </a>
             </li>
@@ -61,7 +62,7 @@ export function Licoes({ lessonId, progress, setProgress }: Props) {
 }
 
 function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit<Props, "lessonId">) {
-  const { content, reg, setPanel, setPanelClick, hover } = useApp();
+  const { content, ui, reg, setPanel, setPanelClick, hover } = useApp();
   const saved = progress.lessonStep[lesson.id] ?? 0;
   const [index, setIndex] = useState(Math.min(saved, lesson.steps.length - 1));
   const [click, setClick] = useState<StepClick>({ clicked: [], wrong: null, complete: false });
@@ -83,12 +84,12 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
   }, [index, lesson.id, setProgress]);
 
   useEffect(() => {
-    const highlights: ControlHighlight[] = highlightsFor(step.controls, reg).map((h) =>
+    const highlights: ControlHighlight[] = highlightsFor(step.controls, reg, ui.badges).map((h) =>
       click.clicked.includes(h.id as PanelId) ? { ...h, intent: "verified", label: "✓" } : h,
     );
     if (click.wrong) highlights.push({ id: click.wrong as ControlHighlight["id"], intent: "hold", label: "✗" });
     setPanel({ highlights, litPaths, segmentText: step.expect?.display ?? "" });
-  }, [step, click, litPaths, reg, setPanel]);
+  }, [step, click, litPaths, reg, ui, setPanel]);
 
   useEffect(() => {
     // Clicking the controls of the step ticks them off; it does not check order.
@@ -115,19 +116,19 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <div>
             <a href="#/licoes" className="text-sm text-te-ink/60 hover:text-te-orange">
-              ← lições
+              {ui.lessons.back}
             </a>
             <h2 className="text-2xl font-semibold">{lesson.title}</h2>
             <p className="text-sm text-te-ink/70">
               <Rich text={lesson.goal} />
             </p>
           </div>
-          {done && <span className="rounded bg-good px-2 py-0.5 text-xs text-white">concluída</span>}
+          {done && <span className="rounded bg-good px-2 py-0.5 text-xs text-white">{ui.lessons.done}</span>}
         </div>
 
         {index === 0 && lesson.prerequisites.length > 0 && (
           <Card className="bg-paper">
-            <h3 className="text-sm font-semibold">Antes de começar</h3>
+            <h3 className="text-sm font-semibold">{ui.lessons.before}</h3>
             <ul className="mt-1 list-disc pl-5 text-sm">
               {lesson.prerequisites.map((p, i) => (
                 <li key={i}>
@@ -140,12 +141,8 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
         <Card className="border-te-orange/50" data-testid="step">
           <p className="text-xs uppercase tracking-wider text-te-ink/50">
-            {part && (
-              <>
-                Parte {partIndex + 1} de {parts.length}: {part.title} ·{" "}
-              </>
-            )}
-            Passo {index + 1} de {lesson.steps.length}
+            {part && <>{format(ui.lessons.part, { n: partIndex + 1, total: parts.length, title: part.title })} · </>}
+            {format(ui.lessons.step, { n: index + 1, total: lesson.steps.length })}
           </p>
           <p className="mt-2 text-lg leading-relaxed">
             <Rich text={step.text} />
@@ -159,9 +156,9 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
           {step.expect && (
             <div className="mt-4 rounded-md bg-te-ink p-3 text-sm text-white">
-              <p className="text-xs uppercase tracking-wider text-white/50">O que você deve ver</p>
+              <p className="text-xs uppercase tracking-wider text-white/50">{ui.lessons.expect}</p>
               {step.expect.display && (
-                <p className="my-2 font-[TenSegTeen] text-4xl tracking-wider text-white" aria-label={`visor: ${step.expect.display}`}>
+                <p className="my-2 font-[TenSegTeen] text-4xl tracking-wider text-white" aria-label={format(ui.common.displayAria, { text: step.expect.display })}>
                   {step.expect.display}
                 </p>
               )}
@@ -170,8 +167,9 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
               </p>
               {(step.expect.icons ?? []).length > 0 && (
                 <p className="mt-2 text-xs text-white/70">
-                  Ícones acesos:{" "}
-                  {step.expect.icons!.map((id) => content.screen.find((s) => s.id === id)?.name ?? id).join(", ")}
+                  {format(ui.common.litIcons, {
+                    icons: step.expect.icons!.map((id) => content.screen.find((s) => s.id === id)?.name ?? id).join(", "),
+                  })}
                 </p>
               )}
             </div>
@@ -185,15 +183,17 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
           {step.controls.length > 0 && (
             <p className="mt-3 text-xs text-te-ink/60">
-              Pratique no desenho: clique nos controles acesos — eles ficam verdes quando você acerta.
+              {ui.lessons.practice}
             </p>
           )}
           <p className="mt-1 min-h-5 text-sm" aria-live="polite">
-            {click.complete && <span className="font-semibold text-good">✓ Isso.</span>}
+            {click.complete && <span className="font-semibold text-good">{ui.lessons.right}</span>}
             {click.wrong && (
               <span className="text-red-700">
-                Esse é o <Chip control={click.wrong} />
-                {step.controls.length > 0 ? "; procure os controles acesos." : ". Este passo não usa o painel."}
+                <Msg
+                  text={step.controls.length > 0 ? ui.lessons.wrongLit : ui.lessons.wrongNoPanel}
+                  vars={{ control: <Chip control={click.wrong} /> }}
+                />
               </span>
             )}
           </p>
@@ -202,8 +202,7 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
 
           {part && !last && index === part.end - 1 && (
             <p className="mt-3 rounded-md bg-paper p-3 text-sm">
-              Fim da parte "{part.title}". Se quiser, pare aqui: seu progresso fica salvo e a próxima parte é "
-              {parts[partIndex + 1].title}".
+              {format(ui.lessons.partEnd, { title: part.title, next: parts[partIndex + 1].title })}
             </p>
           )}
 
@@ -214,32 +213,37 @@ function LessonView({ lesson, progress, setProgress }: { lesson: Lesson } & Omit
               onClick={() => setIndex(index - 1)}
               className="rounded-md border border-te-ink/20 px-4 py-2 text-sm disabled:opacity-40"
             >
-              ← anterior
+              {ui.lessons.prev}
             </button>
             {!last ? (
-              <button type="button" onClick={() => setIndex(index + 1)} className="rounded-md bg-te-orange px-4 py-2 text-sm font-semibold text-white">
-                próximo →
+              <button
+                type="button"
+                data-testid="next-step"
+                onClick={() => setIndex(index + 1)}
+                className="rounded-md bg-te-orange px-4 py-2 text-sm font-semibold text-white"
+              >
+                {ui.lessons.next}
               </button>
             ) : done ? (
               next ? (
                 <a href={`#/licoes/${next.id}`} className="rounded-md bg-te-ink px-4 py-2 text-sm font-semibold text-white">
-                  próxima lição: {next.title} →
+                  {format(ui.lessons.nextLesson, { title: next.title })}
                 </a>
               ) : (
                 <a href="#/treino" className="rounded-md bg-te-ink px-4 py-2 text-sm font-semibold text-white">
-                  ir para o treino →
+                  {ui.lessons.toPractice}
                 </a>
               )
             ) : (
               <button type="button" onClick={finish} className="rounded-md bg-good px-4 py-2 text-sm font-semibold text-white">
-                concluir lição ✓
+                {ui.lessons.finish}
               </button>
             )}
           </div>
         </Card>
       </div>
 
-      <nav aria-label="Passos" className="xl:sticky xl:top-20 xl:self-start">
+      <nav aria-label={ui.lessons.stepsNav} className="xl:sticky xl:top-20 xl:self-start">
         <ol className="max-h-[70vh] space-y-1 overflow-auto rounded-lg border border-te-ink/10 bg-white p-2 text-sm">
           {lesson.steps.map((s, i) => (
             <li key={s.id}>

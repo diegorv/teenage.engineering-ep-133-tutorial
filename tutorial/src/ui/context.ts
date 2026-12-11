@@ -1,10 +1,15 @@
 import { createContext, useContext } from "react";
 import type { Content, KeyStep, PanelId } from "../content/schema";
+import type { Locale } from "../i18n/locales";
+import type { Ui } from "../i18n/messages";
 import type { Registry } from "../lib/registry";
 import type { HardwareControlId } from "../vendor/loosand/tutorial-types";
 import type { PanelState } from "./Panel";
 
 export interface AppCtx {
+  locale: Locale;
+  /** The app's own strings in the reader's language. */
+  ui: Ui;
   content: Content;
   reg: Registry;
   /** Temporary highlight while hovering a chip or a row; null clears it. */
